@@ -173,6 +173,8 @@ I created this list as I couldn't find a good list of German words with their di
 
 This data is parsed and processed from `https://kaikki.org/dictionary/downloads/de/de-extract.jsonl`, the dataset that backs `https://de.wiktionary.org`. The generated data was then ran through some validators to ensure that the data was as clean as possible.
 
+The french dataset was generated using the same method, but with the french version of the dataset: `https://kaikki.org/dictionary/downloads/fr/fr-extract.jsonl`.
+
 ## Ephesians 4:6
 
 Don’t use foul or abusive language. Let everything you say be good and helpful, so that your words will be an encouragement to those who hear them.

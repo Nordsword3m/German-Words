@@ -11,14 +11,26 @@ import {
   WordTypes,
   LanguageCode,
   LanguageCodes
-} from './types';
+} from './types.ts';
 
 class Validator {
+  language: LanguageCode;
   errors: { [key: string]: string } = {};
+  allowedChars: { [key in LanguageCode]: string } = {
+    [LanguageCode.English]: 'a-zA-Z',
+    [LanguageCode.German]: 'a-zA-ZäöüÄÖÜß\\-',
+    [LanguageCode.Spanish]: 'a-zA-ZáéíóúÁÉÍÓÚñÑüÜ'
+  };
+
+  constructor(language: LanguageCode) {
+    this.language = language;
+  }
 
   assertValid(obj: object) {
     if (Object.keys(this.errors).length > 0) {
-      throw new Error(`\nObject: ${JSON.stringify(obj, null, 2)}\n\nErrors:${JSON.stringify(this.errors, null, 2)}`);
+      throw new Error(
+        `\nObject: ${JSON.stringify(obj, null, 2)}\n\nErrors:${JSON.stringify(this.errors, null, 2)}`
+      );
     }
   }
 
@@ -34,7 +46,7 @@ class Validator {
   validateWord(
     fieldName: string,
     word: string | null | undefined,
-    allowedChars = '',
+    extraAllowedChars = '',
     numbersAllowed = false,
     nullAllowed = false
   ): boolean {
@@ -42,7 +54,10 @@ class Validator {
       return true;
     }
 
-    const regex = new RegExp(`^[a-zA-ZäöüÄÖÜßé${allowedChars}${numbersAllowed ? '0-9' : ''}]+$`, 'g');
+    const regex = new RegExp(
+      `^[${this.allowedChars[this.language]}${extraAllowedChars}${numbersAllowed ? '0-9' : ''}]+$`,
+      'g'
+    );
 
     if (!word || !regex.test(word)) {
       this.errors[fieldName] = `Invalid '${word}'`;
@@ -128,8 +143,8 @@ class Validator {
   }
 }
 
-export const validateWordBase = (word: WordBase) => {
-  const validator = new Validator();
+export const validateWordBase = (word: WordBase, language: LanguageCode) => {
+  const validator = new Validator(language);
 
   validator.validateWord('word', word.lemma, '·');
   validator.validateCondition(
@@ -139,22 +154,17 @@ export const validateWordBase = (word: WordBase) => {
   );
   validator.validateOneOfType('type', word.type, WordTypes);
 
-  const allowedChars: { [key in LanguageCode]: string } = {
-    en: " \\-\\'éè”&",
-    fr: " \\-\\'”&àâäéèêëïîôöùûüÿçæœÀÂÄÉÈÊÏÎÔÖÙÛÜŸÇÆŒ"
-  };
-
   LanguageCodes.forEach((lang) => {
     word.translations[lang].forEach((translations, i) => {
-      validator.validateWord(`translations.${lang}.[${i}]`, translations, allowedChars[lang], true);
+      validator.validateWord(`translations.${lang}.[${i}]`, translations, '', true);
     });
   });
 
   validator.assertValid(word);
 };
 
-export const validateNoun = (noun: Noun) => {
-  const validator = new Validator();
+export const validateNoun = (noun: Noun, language: LanguageCode) => {
+  const validator = new Validator(language);
 
   validator.validateIsBoolean('singularOnly', noun.singularOnly);
   validator.validateIsBoolean('pluralOnly', noun.pluralOnly);
@@ -190,8 +200,8 @@ export const validateNoun = (noun: Noun) => {
   validator.assertValid(noun);
 };
 
-export const validateVerb = (verb: Verb) => {
-  const validator = new Validator();
+export const validateVerb = (verb: Verb, language: LanguageCode) => {
+  const validator = new Validator(language);
 
   validator.validateIsBoolean('separable', verb.separable);
 
@@ -200,7 +210,9 @@ export const validateVerb = (verb: Verb) => {
   if (verb.separable) {
     validator.validateCondition(
       'zuinfinitive',
-      () => /[a-zäöüß]zu[a-zäöü]/.test(verb.zuinfinitive) || /[a-zäöüß] zu [a-zäöü]/.test(verb.zuinfinitive),
+      () =>
+        /[a-zäöüß]zu[a-zäöü]/.test(verb.zuinfinitive) ||
+        /[a-zäöüß] zu [a-zäöü]/.test(verb.zuinfinitive),
       "'zu' must be sandwiched"
     );
   } else {
@@ -235,13 +247,17 @@ export const validateVerb = (verb: Verb) => {
   validator.assertValid(verb);
 };
 
-export const validateAdjective = (adjective: Adjective) => {
-  const validator = new Validator();
+export const validateAdjective = (adjective: Adjective, language: LanguageCode) => {
+  const validator = new Validator(language);
 
   validator.validateIsBoolean('predicativeOnly', adjective.predicativeOnly);
 
   if (adjective.notDeclinable) {
-    validator.validateEqual('notDeclinable', adjective.strong.nominative.p, adjective.weak.genitive.p);
+    validator.validateEqual(
+      'notDeclinable',
+      adjective.strong.nominative.p,
+      adjective.weak.genitive.p
+    );
   }
 
   if (!adjective.notDeclinable) {

@@ -17,7 +17,8 @@ export type WordInfo = {
 
 export enum LanguageCode {
   English = 'en',
-  French = 'fr'
+  German = 'de',
+  Spanish = 'es'
 }
 export const LanguageCodes = Object.values(LanguageCode);
 
