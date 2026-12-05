@@ -1,6 +1,6 @@
-import { Noun, Word, WordType } from './types';
-import { filterFalsey, removeEmojis } from './utils';
-import { LookupTables } from './wordLookup';
+import { Noun, Word, WordType } from './types.ts';
+import { filterFalsey, removeEmojis } from './utils.ts';
+import { LookupTables } from './wordLookup.ts';
 
 export enum Tag {
   InternalPunct = '$(',
@@ -174,7 +174,8 @@ export class ApiCall {
     sentences: string[],
     batchSize = 1,
     // eslint-disable-next-line @typescript-eslint/no-explicit-any
-    tqdm: any = undefined
+    tqdm: any = undefined,
+    callback?: (taggedBatch: SpacyToken[][]) => void
   ): Promise<SpacyToken[][]> {
     const taggedSentences: SpacyToken[][] = [];
 
@@ -202,8 +203,15 @@ export class ApiCall {
             'Content-Type': 'application/json'
           }
         })
-          .then(async (response) => response.json())
+          .then(async (response) => {
+            if (!response.ok) {
+              throw new Error(`Failed to fetch: ${response.statusText}`);
+            }
+
+            return response.json();
+          })
           .then((data: SpacyToken[][]) => {
+            callback?.(data);
             return data;
           }))
       );
