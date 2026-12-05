@@ -1,4 +1,4 @@
-import { Noun, Word, WordType } from './types.ts';
+import { LanguageCode, Noun, Word, WordType } from './types.ts';
 import { filterFalsey, removeEmojis } from './utils.ts';
 import { LookupTables } from './wordLookup.ts';
 
@@ -116,10 +116,12 @@ export type SpacyToken = {
 export class ApiCall {
   baseUrl: string;
   apiAuthKey: string;
+  lang: LanguageCode;
 
-  constructor(baseUrl: string, apiAuthKey: string) {
+  constructor(baseUrl: string, apiAuthKey: string, lang: LanguageCode) {
     this.baseUrl = baseUrl;
     this.apiAuthKey = apiAuthKey;
+    this.lang = lang;
   }
 
   async healthCheck(): Promise<boolean> {
@@ -143,7 +145,7 @@ export class ApiCall {
     sentence: string,
     logger?: (msg: string, data: object | string | number) => void
   ): Promise<SpacyToken[] | undefined> {
-    const url = new URL(this.baseUrl);
+    const url = new URL(`${this.baseUrl}/${this.lang}`);
     url.searchParams.append('key', this.apiAuthKey);
     url.searchParams.append('s', removeEmojis(sentence));
 
@@ -188,7 +190,7 @@ export class ApiCall {
     const itt = tqdm && sentences.length > batchSize ? tqdm(idxs) : idxs;
 
     for (const i of itt) {
-      const url = new URL(this.baseUrl);
+      const url = new URL(`${this.baseUrl}/${this.lang}`);
       url.searchParams.append('key', this.apiAuthKey);
 
       taggedSentences.push(
