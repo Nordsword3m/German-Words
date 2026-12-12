@@ -237,9 +237,9 @@ export class ApiCall {
   }
 }
 
-export const matchSentence = (
+export const matchSentence = <L extends LanguageCode>(
   sentence: SpacyToken[],
-  lookupTables: LookupTables
+  lookupTables: LookupTables<L>
 ): (Word | undefined)[] => {
   const matched: (Word | undefined)[] = [];
   let firstVerbMatchedIdx = -1;
@@ -255,29 +255,29 @@ export const matchSentence = (
     }
 
     if (isNounTag(token.tag)) {
-      matched.push(lookupTables.nounLookupTable[token.text.toLowerCase()]);
+      matched.push(lookupTables[WordType.Noun][token.text.toLowerCase()]);
     } else if (isAdjectiveTag(token.tag)) {
       if (
         firstVerbMatchedIdx !== -1 &&
         (i === sentence.length - 1 || isPunctuationTag(sentence[i + 1].tag))
       ) {
         matched[firstVerbMatchedIdx] =
-          lookupTables.verbLookupTable[
+          lookupTables[WordType.Verb][
             token.text.toLowerCase() + sentence[firstVerbSentenceIdx].text.toLowerCase()
           ] ?? matched[firstVerbMatchedIdx];
         matched.push(undefined);
       } else {
-        matched.push(lookupTables.adjectiveLookupTable[token.text.toLowerCase()]);
+        matched.push(lookupTables[WordType.Adjective][token.text.toLowerCase()]);
       }
     } else if (isVerbTag(token.tag)) {
       if (firstVerbMatchedIdx === -1) {
         firstVerbMatchedIdx = matched.length;
         firstVerbSentenceIdx = i;
       }
-      matched.push(lookupTables.verbLookupTable[token.text.toLowerCase()]);
+      matched.push(lookupTables[WordType.Verb][token.text.toLowerCase()]);
     } else if (firstVerbMatchedIdx !== -1 && token.tag === Tag.SeparableVerbalParticle) {
       matched[firstVerbMatchedIdx] =
-        lookupTables.verbLookupTable[
+        lookupTables[WordType.Verb][
           token.text.toLowerCase() + sentence[firstVerbSentenceIdx].text.toLowerCase()
         ] ?? matched[firstVerbMatchedIdx];
       matched.push(undefined);
@@ -287,7 +287,7 @@ export const matchSentence = (
         (i === sentence.length - 1 || isPunctuationTag(sentence[i + 1].tag))
       ) {
         matched[firstVerbMatchedIdx] =
-          lookupTables.verbLookupTable[
+          lookupTables[WordType.Verb][
             token.text.toLowerCase() + sentence[firstVerbSentenceIdx].text.toLowerCase()
           ] ?? matched[firstVerbMatchedIdx];
       }
@@ -300,14 +300,14 @@ export const matchSentence = (
   return matched;
 };
 
-export const getVocabWords = (
+export const getVocabWords = <L extends LanguageCode>(
   sentence: string,
   caller: ApiCall,
-  lookupTables: LookupTables
+  lookupTables: LookupTables<L>
 ): Promise<(Word | undefined)[] | undefined> =>
   caller.tagSentence(sentence).then((tagged) => {
     if (!tagged) return undefined;
-    return matchSentence(tagged, lookupTables);
+    return matchSentence<L>(tagged, lookupTables);
   });
 
 export const getWordId = (word: Word) =>

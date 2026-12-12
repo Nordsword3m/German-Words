@@ -214,3 +214,8 @@ export type LanguageWords = {
     [WordType.Adjective]: BaseAdjective;
   };
 };
+
+export type Noun = LanguageWords[LanguageCode][WordType.Noun];
+export type Verb = LanguageWords[LanguageCode][WordType.Verb];
+export type Adjective = LanguageWords[LanguageCode][WordType.Adjective];
+export type Word = Noun | Verb | Adjective;

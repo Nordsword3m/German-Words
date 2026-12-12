@@ -1,19 +1,6 @@
-import {
-  Adjective,
-  WordBase,
-  Cases,
-  Forms,
-  GenderedForms,
-  Genders,
-  Noun,
-  Pronouns,
-  Verb,
-  WordTypes,
-  LanguageCode,
-  LanguageCodes
-} from './types.ts';
+import { WordBase, WordTypes, LanguageCode, LanguageCodes } from './types.ts';
 
-class Validator {
+export class Validator {
   language: LanguageCode;
   errors: { [key: string]: string } = {};
   allowedChars: { [key in LanguageCode]: string } = {
@@ -124,8 +111,8 @@ class Validator {
     }
   }
 
-  validateWordCount(fieldName: string, field: string, count: number) {
-    if (field.split(' ').length !== count) {
+  validateWordCount(fieldName: string, field: string | undefined, count: number) {
+    if ((field?.split(' ').length ?? 0) !== count) {
       this.errors[fieldName] = `'${field}' must have ${count} words`;
     }
   }
@@ -161,120 +148,4 @@ export const validateWordBase = (word: WordBase, language: LanguageCode) => {
   });
 
   validator.assertValid(word);
-};
-
-export const validateNoun = (noun: Noun, language: LanguageCode) => {
-  const validator = new Validator(language);
-
-  validator.validateIsBoolean('singularOnly', noun.singularOnly);
-  validator.validateIsBoolean('pluralOnly', noun.pluralOnly);
-  validator.validateCondition(
-    'singularOnly/pluralOnly',
-    () => !noun.singularOnly || !noun.pluralOnly,
-    "Can't be singularOnly and pluralOnly at the same time"
-  );
-  validator.validateIsBoolean('noArticle', noun.noArticle);
-
-  if (noun.noArticle) {
-    validator.validateIsNull('gender', noun.gender);
-  } else {
-    if (!noun.pluralOnly) {
-      validator.validateOneOfTypeOrNull('gender', noun.gender, Genders);
-    }
-  }
-
-  Cases.forEach((c) => {
-    if (!noun.singularOnly && !noun.pluralOnly) {
-      Forms.forEach((f) => {
-        validator.validateWord(`${c}.${f}`, noun.cases[c][f]);
-      });
-    } else if (noun.singularOnly) {
-      validator.validateWord(`${c}.singular`, noun.cases[c].singular);
-      validator.validateIsNull(`${c}.plural`, noun.cases[c].plural);
-    } else if (noun.pluralOnly) {
-      validator.validateIsNull(`${c}.singular`, noun.cases[c].singular);
-      validator.validateWord(`${c}.plural`, noun.cases[c].plural);
-    }
-  });
-
-  validator.assertValid(noun);
-};
-
-export const validateVerb = (verb: Verb, language: LanguageCode) => {
-  const validator = new Validator(language);
-
-  validator.validateIsBoolean('separable', verb.separable);
-
-  const separableChar = verb.separable ? ' ' : '';
-
-  if (verb.separable) {
-    validator.validateCondition(
-      'zuinfinitive',
-      () =>
-        /[a-zäöüß]zu[a-zäöü]/.test(verb.zuinfinitive) ||
-        /[a-zäöüß] zu [a-zäöü]/.test(verb.zuinfinitive),
-      "'zu' must be sandwiched"
-    );
-  } else {
-    validator.validateNotContains('lemma', verb.lemma, '·');
-    validator.validateContains('zuinfinitive', verb.zuinfinitive, 'zu');
-  }
-
-  const numBaseWords = verb.separable ? (verb.superSeparable ? 3 : 2) : 1;
-
-  Pronouns.forEach((p) => {
-    validator.validateWord(`present.${p}`, verb.present[p], '/' + separableChar);
-    validator.validateWordCount(`present.${p}`, verb.present[p], numBaseWords);
-
-    validator.validateWord(`simple.${p}`, verb.simple[p], '/' + separableChar);
-    validator.validateWordCount(`simple.${p}`, verb.simple[p], numBaseWords);
-  });
-
-  if (!verb.modal) {
-    validator.validateWord('imperative.du', verb.imperative.du, ' ');
-    validator.validateWordCount('imperative.du', verb.imperative.du, numBaseWords);
-
-    validator.validateWord('imperative.ihr', verb.imperative.ihr, ' ');
-    validator.validateWordCount('imperative.ihr', verb.imperative.ihr, numBaseWords);
-  } else {
-    validator.validateFalse('reflexive', verb.reflexive, 'Modal verbs cannot be reflexive');
-  }
-
-  validator.validateWord('perfect', verb.perfect, ' ');
-  validator.validateWord('gerund', verb.gerund, ' ');
-  validator.validateWord('zuinfinitive', verb.zuinfinitive, ' ');
-
-  validator.assertValid(verb);
-};
-
-export const validateAdjective = (adjective: Adjective, language: LanguageCode) => {
-  const validator = new Validator(language);
-
-  validator.validateIsBoolean('predicativeOnly', adjective.predicativeOnly);
-
-  if (adjective.notDeclinable) {
-    validator.validateEqual(
-      'notDeclinable',
-      adjective.strong.nominative.p,
-      adjective.weak.genitive.p
-    );
-  }
-
-  if (!adjective.notDeclinable) {
-    Cases.forEach((c) => {
-      GenderedForms.forEach((g) => {
-        if (adjective.predicativeOnly || (adjective.singularOnly && g === 'p')) {
-          validator.validateIsNull(`strong.${c}.${g}`, adjective.strong[c][g]);
-          validator.validateIsNull(`weak.${c}.${g}`, adjective.weak[c][g]);
-          validator.validateIsNull(`mixed.${c}.${g}`, adjective.mixed[c][g]);
-        } else {
-          validator.validateWord(`strong.${c}.${g}`, adjective.strong[c][g]);
-          validator.validateWord(`weak.${c}.${g}`, adjective.weak[c][g]);
-          validator.validateWord(`mixed.${c}.${g}`, adjective.mixed[c][g]);
-        }
-      });
-    });
-  }
-
-  validator.assertValid(adjective);
 };

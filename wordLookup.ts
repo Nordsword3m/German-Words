@@ -1,105 +1,53 @@
-import { Adjective, Noun, Verb, Word, WordType } from './types';
+import { LanguageCode, LanguageWords, Word, WordType } from './types.ts';
+import {
+  getGermanNounLookups,
+  getGermanVerbLookups,
+  getGermanAdjectiveLookups
+} from './wordLookups/de-wordLookups.ts';
 
-export const getNounLookups = (noun: Noun): string[] => {
-  return [
-    noun.cases.nominative.singular,
-    noun.cases.genitive.singular,
-    noun.cases.dative.singular,
-    noun.cases.accusative.singular,
-    noun.cases.nominative.plural,
-    noun.cases.genitive.plural,
-    noun.cases.dative.plural,
-    noun.cases.accusative.plural
-  ].filter(Boolean) as string[];
+export type LookupGetter<L extends LanguageCode, T extends WordType> = (
+  word: LanguageWords[L][T]
+) => string[];
+
+const placeholderLookup: LookupGetter<LanguageCode, WordType> = (): string[] => [];
+const languageLookups: { [L in LanguageCode]: { [T in WordType]: LookupGetter<L, T> } } = {
+  [LanguageCode.German]: {
+    [WordType.Noun]: getGermanNounLookups,
+    [WordType.Verb]: getGermanVerbLookups,
+    [WordType.Adjective]: getGermanAdjectiveLookups
+  },
+  [LanguageCode.Spanish]: {
+    [WordType.Noun]: placeholderLookup,
+    [WordType.Verb]: placeholderLookup,
+    [WordType.Adjective]: placeholderLookup
+  },
+  [LanguageCode.English]: {
+    [WordType.Noun]: placeholderLookup,
+    [WordType.Verb]: placeholderLookup,
+    [WordType.Adjective]: placeholderLookup
+  }
 };
 
-const switchSeparable = (form: string) => {
-  const sf = form.split(' ');
-
-  if (sf.length === 1) return form;
-  return sf[1] + sf[0];
+export type LookupTables<L extends LanguageCode> = {
+  [T in WordType]: { [key: string]: LanguageWords[L][T] };
 };
 
-export const getVerbLookups = (verb: Verb): string[] => {
-  return [
-    switchSeparable(verb.present.ich),
-    switchSeparable(verb.present.du),
-    switchSeparable(verb.present.es),
-    switchSeparable(verb.present.ihr),
-    switchSeparable(verb.present.Sie),
-    switchSeparable(verb.simple.ich),
-    switchSeparable(verb.simple.du),
-    switchSeparable(verb.simple.es),
-    switchSeparable(verb.simple.ihr),
-    switchSeparable(verb.simple.Sie),
-    verb.imperative?.du ?? null,
-    verb.perfect,
-    verb.zuinfinitive,
-    verb.lemma.replace(/·/, '')
-  ].filter(Boolean) as string[];
-};
-
-export const getAdjectiveLookups = (adjective: Adjective): string[] => {
-  return [
-    adjective.lemma,
-
-    adjective.strong.accusative.m,
-    adjective.strong.dative.m,
-    adjective.strong.dative.f,
-    adjective.strong.dative.p,
-    adjective.strong.genitive.m,
-    adjective.strong.genitive.p,
-    adjective.strong.nominative.m,
-    adjective.strong.nominative.n,
-    adjective.strong.nominative.f,
-    adjective.strong.nominative.p,
-
-    adjective.mixed.accusative.m,
-    adjective.mixed.dative.m,
-    adjective.mixed.dative.p,
-    adjective.mixed.genitive.p,
-    adjective.mixed.nominative.m,
-    adjective.mixed.nominative.n,
-    adjective.mixed.nominative.f,
-    adjective.mixed.nominative.p,
-
-    adjective.weak.accusative.m,
-    adjective.weak.dative.m,
-    adjective.weak.dative.f,
-    adjective.weak.genitive.m,
-    adjective.weak.nominative.m
-  ].filter(Boolean) as string[];
-};
-
-export type LookupTables = {
-  nounLookupTable: { [key: string]: Noun };
-  verbLookupTable: { [key: string]: Verb };
-  adjectiveLookupTable: { [key: string]: Adjective };
-};
-
-export const getLookupTables = (words: Word[]): LookupTables => {
-  const nounLookupTable: { [key: string]: Noun } = {};
-  const verbLookupTable: { [key: string]: Verb } = {};
-  const adjectiveLookupTable: { [key: string]: Adjective } = {};
+export const getLookupTables = <L extends LanguageCode>(words: Word[]): LookupTables<L> => {
+  const lookupTables: LookupTables<L> = {
+    [WordType.Noun]: {},
+    [WordType.Verb]: {},
+    [WordType.Adjective]: {}
+  };
 
   words.forEach((w) => {
-    if (w.type === WordType.Noun) {
-      const n = w as Noun;
-      getNounLookups(n).forEach((r) => {
-        nounLookupTable[r.toLowerCase()] = n;
-      });
-    } else if (w.type === WordType.Verb) {
-      const v = w as Verb;
-      getVerbLookups(v).forEach((r) => {
-        verbLookupTable[r.toLowerCase()] = v;
-      });
-    } else if (w.type === WordType.Adjective) {
-      const a = w as Adjective;
-      getAdjectiveLookups(a).forEach((r) => {
-        adjectiveLookupTable[r.toLowerCase()] = a;
-      });
-    }
+    const lookupGetter = languageLookups[w.language][w.type] as LookupGetter<
+      typeof w.language,
+      typeof w.type
+    >;
+    lookupGetter(w as LanguageWords[typeof w.language][typeof w.type]).forEach((r) => {
+      lookupTables[w.type][r.toLowerCase()] = w as LanguageWords[L][typeof w.type];
+    });
   });
 
-  return { nounLookupTable, verbLookupTable, adjectiveLookupTable };
+  return lookupTables;
 };
