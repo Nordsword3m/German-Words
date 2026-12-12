@@ -48,8 +48,7 @@ export const LanguageCases = {
   [LanguageCode.Spanish]: [Case.NA],
   [LanguageCode.English]: [Case.NA]
 } as const;
-
-export type Cases<T extends LanguageCode = LanguageCode> = (typeof LanguageCases)[T][number];
+export type Cases<L extends LanguageCode = LanguageCode> = (typeof LanguageCases)[L][number];
 
 export const ShortCases = ['Nom.', 'Acc.', 'Dat.', 'Gen.'];
 export type ShortCase = (typeof ShortCases)[number];
@@ -68,18 +67,18 @@ export const toShortCase = (c: Case): ShortCase => {
   }
 };
 
-export enum Form {
+export enum SimpleForm {
   Singular = 'singular',
   Plural = 'plural'
 }
-export const Forms = Object.values(Form);
+export const SimpleForms = Object.values(SimpleForm);
 
 export type BaseNoun<L extends LanguageCode = LanguageCode> = WordBase & {
   gender: Gender | null;
   // Cases for the noun, keyed by the relevant grammatical case for the language
   cases: {
     [key in Cases<L>]: {
-      [f in Form]: string | null;
+      [f in SimpleForm]: string | null;
     };
   };
 };
@@ -140,7 +139,6 @@ export enum GenderedForm {
   Neuter = 'n',
   Plural = 'p'
 }
-export const GenderedForms = Object.values(GenderedForm);
 export const toShortGenderedForm = (g: GenderedForm) => {
   switch (g) {
     case GenderedForm.Masculine:
@@ -154,9 +152,22 @@ export const toShortGenderedForm = (g: GenderedForm) => {
   }
 };
 
-export type Declension<T extends LanguageCode = LanguageCode> = {
-  [key in Cases<T>]: {
-    [key in GenderedForm]: string | null;
+export const LanguageGenderedForms = {
+  [LanguageCode.German]: [
+    GenderedForm.Masculine,
+    GenderedForm.Feminine,
+    GenderedForm.Neuter,
+    GenderedForm.Plural
+  ],
+  [LanguageCode.Spanish]: [GenderedForm.Masculine, GenderedForm.Feminine, GenderedForm.Plural],
+  [LanguageCode.English]: []
+} as const;
+export type GenderedForms<L extends LanguageCode = LanguageCode> =
+  (typeof LanguageGenderedForms)[L][number];
+
+export type Declension<L extends LanguageCode = LanguageCode> = {
+  [key in Cases<L>]: {
+    [key in GenderedForms<L>]: string | null;
   };
 };
 

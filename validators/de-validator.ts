@@ -4,16 +4,16 @@ import {
   GermanAdjective,
   LanguageCode,
   Genders,
-  Forms,
   Pronouns,
-  GenderedForms,
   LanguageCases,
-  Pronoun
+  SimpleForms,
+  Pronoun,
+  LanguageGenderedForms
 } from '../types.ts';
 import { Validator } from '../validation.ts';
 
-export const validateGermanNoun = (noun: GermanNoun, language: LanguageCode) => {
-  const validator = new Validator(language);
+export const validateGermanNoun = (noun: GermanNoun) => {
+  const validator = new Validator(LanguageCode.German);
 
   validator.validateIsBoolean('singularOnly', noun.singularOnly);
   validator.validateIsBoolean('pluralOnly', noun.pluralOnly);
@@ -34,7 +34,7 @@ export const validateGermanNoun = (noun: GermanNoun, language: LanguageCode) => 
 
   LanguageCases[LanguageCode.German].forEach((c) => {
     if (!noun.singularOnly && !noun.pluralOnly) {
-      Forms.forEach((f) => {
+      SimpleForms.forEach((f) => {
         validator.validateWord(`${c}.${f}`, noun.cases[c][f]);
       });
     } else if (noun.singularOnly) {
@@ -49,8 +49,8 @@ export const validateGermanNoun = (noun: GermanNoun, language: LanguageCode) => 
   validator.assertValid(noun);
 };
 
-export const validateGermanVerb = (verb: GermanVerb, language: LanguageCode) => {
-  const validator = new Validator(language);
+export const validateGermanVerb = (verb: GermanVerb) => {
+  const validator = new Validator(LanguageCode.German);
 
   validator.validateIsBoolean('separable', verb.separable);
 
@@ -104,8 +104,8 @@ export const validateGermanVerb = (verb: GermanVerb, language: LanguageCode) => 
   validator.assertValid(verb);
 };
 
-export const validateGermanAdjective = (adjective: GermanAdjective, language: LanguageCode) => {
-  const validator = new Validator(language);
+export const validateGermanAdjective = (adjective: GermanAdjective) => {
+  const validator = new Validator(LanguageCode.German);
 
   validator.validateIsBoolean('predicativeOnly', adjective.predicativeOnly);
 
@@ -119,7 +119,7 @@ export const validateGermanAdjective = (adjective: GermanAdjective, language: La
 
   if (!adjective.notDeclinable) {
     LanguageCases[LanguageCode.German].forEach((c) => {
-      GenderedForms.forEach((g) => {
+      LanguageGenderedForms[LanguageCode.German].forEach((g) => {
         if (adjective.predicativeOnly || (adjective.singularOnly && g === 'p')) {
           validator.validateIsNull(`strong.${c}.${g}`, adjective.strong[c][g]);
           validator.validateIsNull(`weak.${c}.${g}`, adjective.weak[c][g]);
