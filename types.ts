@@ -5,8 +5,6 @@ export enum WordType {
 }
 export const WordTypes = Object.values(WordType);
 
-export type Word = Noun | Verb | Adjective;
-
 export type WordInfo = {
   searchWord: string;
   pageWord: string | null;
@@ -24,8 +22,9 @@ export const LanguageCodes = Object.values(LanguageCode);
 
 export type WordBase = {
   lemma: string;
+  language: LanguageCode;
   type: WordType;
-  translations: { [key in LanguageCode]: string[] };
+  translations: { [lang in LanguageCode]: string[] };
   frequency?: number;
 };
 
@@ -40,9 +39,17 @@ export enum Case {
   Nominative = 'nominative',
   Accusative = 'accusative',
   Dative = 'dative',
-  Genitive = 'genitive'
+  Genitive = 'genitive',
+  NA = 'na'
 }
-export const Cases = Object.values(Case);
+
+export const LanguageCases = {
+  [LanguageCode.German]: [Case.Nominative, Case.Accusative, Case.Dative, Case.Genitive],
+  [LanguageCode.Spanish]: [Case.NA],
+  [LanguageCode.English]: [Case.NA]
+} as const;
+
+export type Cases<T extends LanguageCode = LanguageCode> = (typeof LanguageCases)[T][number];
 
 export const ShortCases = ['Nom.', 'Acc.', 'Dat.', 'Gen.'];
 export type ShortCase = (typeof ShortCases)[number];
@@ -56,6 +63,8 @@ export const toShortCase = (c: Case): ShortCase => {
       return 'Dat.';
     case Case.Genitive:
       return 'Gen.';
+    case Case.NA:
+      return 'N/A';
   }
 };
 
@@ -65,50 +74,64 @@ export enum Form {
 }
 export const Forms = Object.values(Form);
 
-export type Noun = WordBase & {
-  type: WordType.Noun;
+export type BaseNoun<L extends LanguageCode = LanguageCode> = WordBase & {
   gender: Gender | null;
-  noArticle: boolean;
-  singularOnly: boolean;
-  pluralOnly: boolean;
+  // Cases for the noun, keyed by the relevant grammatical case for the language
   cases: {
-    [key in Case]: {
-      [key in Form]: string | null;
+    [key in Cases<L>]: {
+      [f in Form]: string | null;
     };
   };
 };
+export type GermanNoun = BaseNoun<LanguageCode.German> & {
+  // German-specific noun properties
+  noArticle: boolean;
+  singularOnly: boolean;
+  pluralOnly: boolean;
+};
+export type SpanishNoun = BaseNoun<LanguageCode.Spanish>;
 
 export enum Pronoun {
-  Ich = 'ich',
-  Du = 'du',
-  Es = 'es',
-  Ihr = 'ihr',
-  Sie = 'Sie'
+  FirstPersonSingular = 'fps',
+  SecondPersonSingular = 'sps',
+  ThirdPersonSingular = 'tps',
+  FirstPersonPlural = 'fpp',
+  SecondPersonPlural = 'spp',
+  ThirdPersonPlural = 'tpp',
+  FormalSecondPersonSingular = 'fsps',
+  FormalSecondPersonPlural = 'fspp'
 }
 export const Pronouns = Object.values(Pronoun);
 
 export type Conjugation = {
-  [key in Pronoun]: string;
+  [key in Pronoun]?: string;
 };
 
 export type Imperative = {
-  [Pronoun.Du]: string;
-  [Pronoun.Ihr]: string;
+  [Pronoun.SecondPersonSingular]: string;
+  [Pronoun.SecondPersonPlural]: string;
 };
 
-export type Verb = WordBase & {
-  type: WordType.Verb;
-  separable: boolean;
-  superSeparable: boolean;
+export type BaseVerb = WordBase & {
   modal: boolean;
   reflexive: boolean;
   present: Conjugation;
-  simple: Conjugation;
   imperative: Imperative;
-  perfect: string;
-  gerund: string;
-  zuinfinitive: string;
-  withSein: boolean;
+  gerund: string; // German: Partizip I (essend) | Spanish: Gerundio (comiendo)
+};
+export type GermanVerb = BaseVerb & {
+  separable: boolean;
+  superSeparable: boolean;
+  simple: Conjugation; // Präteritum
+  perfect: string; // Partizip II (gegessen)
+  zuinfinitive: string; // zu-Infinitiv (zu essen)
+  withSein: boolean; // Auxiliary flag (haben vs. sein)
+};
+export type SpanishVerb = BaseVerb & {
+  preterite: Conjugation; // Pretérito indefinido (comí)
+  imperfect: Conjugation; // Pretérito imperfecto (comía)
+  future: Conjugation; // Futuro simple (comeré)
+  participle: string; // Participio (comido) - used with 'haber' for perfect tenses
 };
 
 export enum GenderedForm {
@@ -131,8 +154,8 @@ export const toShortGenderedForm = (g: GenderedForm) => {
   }
 };
 
-export type Declension = {
-  [key in Case]: {
+export type Declension<T extends LanguageCode = LanguageCode> = {
+  [key in Cases<T>]: {
     [key in GenderedForm]: string | null;
   };
 };
@@ -153,15 +176,41 @@ export enum Ending {
 }
 export const Endings = Object.values(Ending);
 
-export type Adjective = WordBase & {
-  type: WordType.Adjective;
-  singularOnly: boolean;
-  predicativeOnly: boolean; // can die
-  notDeclinable: boolean; // can die
-  strong: Declension;
-  weak: Declension;
-  mixed: Declension;
-  comparative?: string;
-  superlative?: string;
+export type BaseAdjective = WordBase & {
+  comparative?: string; // DE: besser | ES: mejor (or omit if regular 'más + adj')
+  superlative?: string; // DE: am besten | ES: óptimo / el mejor
   commonNouns?: string[];
+};
+
+export type GermanAdjective = BaseAdjective & {
+  singularOnly: boolean;
+  predicativeOnly: boolean; // e.g., 'egal', 'fertig' (never placed before a noun)
+  notDeclinable: boolean; // e.g., 'lila', 'rosa' (no endings added)
+  strong: Declension<LanguageCode.German>;
+  weak: Declension<LanguageCode.German>;
+  mixed: Declension<LanguageCode.German>;
+};
+
+export type SpanishAdjective = BaseAdjective & {
+  invariable: boolean; // e.g., 'azul', 'inteligente' (same for masc/fem, or 'gratis' for all)
+  apocopated?: string; // Shortened form before masc. singular nouns (e.g., 'bueno' -> 'buen', 'grande' -> 'gran')
+  forms: Declension<LanguageCode.Spanish>;
+};
+
+export type LanguageWords = {
+  [LanguageCode.German]: {
+    [WordType.Noun]: GermanNoun;
+    [WordType.Verb]: GermanVerb;
+    [WordType.Adjective]: GermanAdjective;
+  };
+  [LanguageCode.Spanish]: {
+    [WordType.Noun]: SpanishNoun;
+    [WordType.Verb]: SpanishVerb;
+    [WordType.Adjective]: SpanishAdjective;
+  };
+  [LanguageCode.English]: {
+    [WordType.Noun]: BaseNoun<LanguageCode.English>;
+    [WordType.Verb]: BaseVerb;
+    [WordType.Adjective]: BaseAdjective;
+  };
 };
