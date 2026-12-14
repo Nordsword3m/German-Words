@@ -1,13 +1,20 @@
 import { WordBase, WordTypes, LanguageCode, LanguageCodes } from './types.ts';
 
+const allowedChars: { [key in LanguageCode]: string } = {
+  [LanguageCode.English]: 'a-zA-Zé',
+  [LanguageCode.German]: 'a-zA-ZäöüÄÖÜß\\-é',
+  [LanguageCode.Spanish]: 'a-zA-ZáéíóúÁÉÍÓÚñÑüÜ'
+};
+
+export const CharBlacklist: { [key in LanguageCode]: string } = {
+  [LanguageCode.English]: 'ä(λ/íóñèïüε',
+  [LanguageCode.German]: 'óêíúè',
+  [LanguageCode.Spanish]: ''
+};
+
 export class Validator {
   language: LanguageCode;
   errors: { [key: string]: string } = {};
-  allowedChars: { [key in LanguageCode]: string } = {
-    [LanguageCode.English]: 'a-zA-Z',
-    [LanguageCode.German]: 'a-zA-ZäöüÄÖÜß\\-',
-    [LanguageCode.Spanish]: 'a-zA-ZáéíóúÁÉÍÓÚñÑüÜ'
-  };
 
   constructor(language: LanguageCode) {
     this.language = language;
@@ -33,18 +40,13 @@ export class Validator {
   validateWord(
     fieldName: string,
     word: string | null | undefined,
-    extraAllowedChars = '',
-    numbersAllowed = false,
-    nullAllowed = false
+    extraAllowedChars = ''
   ): boolean {
-    if (word === null && nullAllowed) {
-      return true;
+    if (word === null) {
+      return false;
     }
 
-    const regex = new RegExp(
-      `^[${this.allowedChars[this.language]}${extraAllowedChars}${numbersAllowed ? '0-9' : ''}]+$`,
-      'g'
-    );
+    const regex = new RegExp(`^[${allowedChars[this.language]}${extraAllowedChars}]+$`, 'g');
 
     if (!word || !regex.test(word)) {
       this.errors[fieldName] = `Invalid '${word}'`;
@@ -52,6 +54,12 @@ export class Validator {
     }
 
     return true;
+  }
+
+  validateTranslation(fieldName: string, translation: string, lang: LanguageCode) {
+    if (!translation || !new RegExp(`^[${allowedChars[lang]}\\/ '-’]+$`, 'g').test(translation)) {
+      this.errors[fieldName] = `Invalid '${translation}'`;
+    }
   }
 
   validateRange(fieldName: string, field: number, min: number, max: number): boolean {
@@ -130,20 +138,15 @@ export class Validator {
   }
 }
 
-export const validateWordBase = (word: WordBase, language: LanguageCode) => {
-  const validator = new Validator(language);
+export const validateWordBase = (word: WordBase) => {
+  const validator = new Validator(word.language);
 
-  validator.validateWord('word', word.lemma, '·');
-  validator.validateCondition(
-    'word',
-    () => (word.lemma.match(/·/g) || []).length <= 1,
-    "Word must have at most one '·'"
-  );
+  validator.validateWord('lemma', word.lemma);
   validator.validateOneOfType('type', word.type, WordTypes);
 
   LanguageCodes.forEach((lang) => {
-    word.translations[lang].forEach((translations, i) => {
-      validator.validateWord(`translations.${lang}.[${i}]`, translations, '', true);
+    word.translations[lang].forEach((translation, i) => {
+      validator.validateTranslation(`translations.${lang}.[${i}]`, translation, lang);
     });
   });
 

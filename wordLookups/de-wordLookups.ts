@@ -12,6 +12,7 @@ export const getGermanNounLookups: LookupGetter<LanguageCode.German, WordType.No
   noun: GermanNoun
 ): string[] => {
   return [
+    noun.lemma,
     noun.cases.nominative.singular,
     noun.cases.genitive.singular,
     noun.cases.dative.singular,
@@ -34,12 +35,12 @@ export const getGermanVerbLookups: LookupGetter<LanguageCode.German, WordType.Ve
   verb: GermanVerb
 ): string[] => {
   return [
+    verb.lemma,
     ...(verb.present ? Object.values(verb.present).map(switchSeparable) : []),
     ...(verb.simple ? Object.values(verb.simple).map(switchSeparable) : []),
     verb.imperative?.[Pronoun.SecondPersonSingular] ?? null,
     verb.perfect,
-    verb.zuinfinitive,
-    verb.lemma.replace(/·/, '')
+    verb.zuinfinitive
   ].filter(Boolean) as string[];
 };
 

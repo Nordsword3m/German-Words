@@ -4,6 +4,11 @@ import {
   getGermanVerbLookups,
   getGermanAdjectiveLookups
 } from './wordLookups/de-wordLookups.ts';
+import {
+  getSpanishNounLookups,
+  getSpanishVerbLookups,
+  getSpanishAdjectiveLookups
+} from './wordLookups/es-wordLooupks.ts';
 
 export type LookupGetter<L extends LanguageCode, T extends WordType> = (
   word: LanguageWords[L][T]
@@ -17,9 +22,9 @@ const languageLookups: { [L in LanguageCode]: { [T in WordType]: LookupGetter<L,
     [WordType.Adjective]: getGermanAdjectiveLookups
   },
   [LanguageCode.Spanish]: {
-    [WordType.Noun]: placeholderLookup,
-    [WordType.Verb]: placeholderLookup,
-    [WordType.Adjective]: placeholderLookup
+    [WordType.Noun]: getSpanishNounLookups,
+    [WordType.Verb]: getSpanishVerbLookups,
+    [WordType.Adjective]: getSpanishAdjectiveLookups
   },
   [LanguageCode.English]: {
     [WordType.Noun]: placeholderLookup,

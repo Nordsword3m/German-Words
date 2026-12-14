@@ -65,7 +65,6 @@ export const validateGermanVerb = (verb: GermanVerb) => {
       "'zu' must be sandwiched"
     );
   } else {
-    validator.validateNotContains('lemma', verb.lemma, '·');
     validator.validateContains('zuinfinitive', verb.zuinfinitive, 'zu');
   }
 
