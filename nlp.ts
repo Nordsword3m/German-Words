@@ -1,105 +1,79 @@
+import { GermanPosTag, matchGermanSentence } from './matchers/de-matchers.ts';
+import { matchSpanishSentence, SpanishPosTag } from './matchers/es-matchers.ts';
 import { LanguageCode, Noun, Word, WordType } from './types.ts';
 import { filterFalsey, removeEmojis } from './utils.ts';
 import { LookupTables } from './wordLookup.ts';
 
-export enum Tag {
-  InternalPunct = '$(',
-  Comma = '$,',
-  SentenceFinalPunct = '$.',
-  WordRemnant = 'TRUNC',
-  NonWord = 'XY',
-  Whitespace = '_SP',
-  Number = 'CARD',
+export type Tag = GermanPosTag | SpanishPosTag;
 
-  AttributiveAdjective = 'ADJA',
-  AdverbialPredicateAdjective = 'ADJD',
+type TagGroup =
+  | 'noun'
+  | 'adjective'
+  | 'adverb'
+  | 'verb'
+  | 'punctuation'
+  | 'nonWord'
+  | 'separableParticle';
 
-  Adverb = 'ADV',
-  PronomialAdverb = 'PROAV',
+type LanguageTagGroups = Record<TagGroup, readonly Tag[]>;
 
-  PostPosition = 'APPO',
-  PrepositionLeft = 'APPR',
-  PrepositionArticle = 'APPRART',
-  PrepositionRight = 'APZR',
+const languageTagGroups: Partial<Record<LanguageCode, LanguageTagGroups>> = {
+  [LanguageCode.German]: {
+    noun: [GermanPosTag.Noun],
+    adjective: [GermanPosTag.AttributiveAdjective, GermanPosTag.AdverbialPredicateAdjective],
+    adverb: [GermanPosTag.Adverb],
+    verb: [
+      GermanPosTag.FiniteAuxiliaryVerb,
+      GermanPosTag.ImperativeAuxiliaryVerb,
+      GermanPosTag.InfinitiveAuxiliaryVerb,
+      GermanPosTag.PerfectAuxiliaryVerb,
+      GermanPosTag.FiniteModalVerb,
+      GermanPosTag.InfinitiveModalVerb,
+      GermanPosTag.PerfectModalVerb,
+      GermanPosTag.FiniteFullVerb,
+      GermanPosTag.ImperativeFullVerb,
+      GermanPosTag.InfinitiveFullVerb,
+      GermanPosTag.ZuInfinitiveFullVerb,
+      GermanPosTag.PerfectFullVerb
+    ],
+    punctuation: [GermanPosTag.InternalPunct, GermanPosTag.Comma, GermanPosTag.SentenceFinalPunct],
+    nonWord: [
+      GermanPosTag.InternalPunct,
+      GermanPosTag.Comma,
+      GermanPosTag.SentenceFinalPunct,
+      GermanPosTag.WordRemnant,
+      GermanPosTag.NonWord,
+      GermanPosTag.Whitespace,
+      GermanPosTag.Number
+    ],
+    separableParticle: [GermanPosTag.SeparableVerbalParticle]
+  },
+  [LanguageCode.Spanish]: {
+    noun: [SpanishPosTag.Noun],
+    adjective: [SpanishPosTag.Adjective],
+    adverb: [SpanishPosTag.Adverb],
+    verb: [SpanishPosTag.Verb, SpanishPosTag.Auxiliary],
+    punctuation: [SpanishPosTag.Punctuation],
+    nonWord: [
+      SpanishPosTag.Punctuation,
+      SpanishPosTag.Space,
+      SpanishPosTag.Numeral,
+      SpanishPosTag.Symbol,
+      SpanishPosTag.Other
+    ],
+    separableParticle: []
+  }
+};
 
-  Article = 'ART',
-  Foreign = 'FM',
-  Interjection = 'ITJ',
+export const isTagofType = (tag: Tag, lang: LanguageCode, group: TagGroup): boolean => {
+  const groups = languageTagGroups[lang];
+  return groups ? groups[group].includes(tag) : false;
+};
 
-  ComparativeConjunction = 'KOKOM',
-  CoordinateConjunction = 'KON',
-  SubordinateZuInfConjunction = 'KOUI',
-  SubordinateSentenceConjunction = 'KOUS',
-
-  ProperNoun = 'NE',
-  Noun = 'NN',
-  ProperNoun2 = 'NNE',
-
-  AttributiveDemonstrativePronoun = 'PDAT',
-  SubstitutingDemonstrativePronoun = 'PDS',
-  IndefinitePronounWithoutDeterminer = 'PIAT',
-  SubstitutingIndefinitePronoun = 'PIS',
-  NonReflexivePersonalPronoun = 'PPER',
-  AttributivePossessivePronoun = 'PPOSAT',
-  SubstitutingPossessivePronoun = 'PPOSS',
-  AttributiveRelativePronoun = 'PRELAT',
-  SubstitutingRelativePronoun = 'PRELS',
-  ReflexivePersonalPronoun = 'PRF',
-  AttributiveInterrogativePronoun = 'PWAT',
-  AdverbialInterrogativeOrRelativePronoun = 'PWAV',
-  SubstitutingInterrogativePronoun = 'PWS',
-
-  ParticleWithAdjectiveOrAdverb = 'PTKA',
-  AnswerParticle = 'PTKANT',
-  NegativeParticle = 'PTKNEG',
-  SeparableVerbalParticle = 'PTKVZ',
-  ZuBeforeInf = 'PTKZU',
-
-  FiniteAuxiliaryVerb = 'VAFIN',
-  ImperativeAuxiliaryVerb = 'VAIMP',
-  InfinitiveAuxiliaryVerb = 'VAINF',
-  PerfectAuxiliaryVerb = 'VAPP',
-  FiniteModalVerb = 'VMFIN',
-  InfinitiveModalVerb = 'VMINF',
-  PerfectModalVerb = 'VMPP',
-  FiniteFullVerb = 'VVFIN',
-  ImperativeFullVerb = 'VVIMP',
-  InfinitiveFullVerb = 'VVINF',
-  ZuInfinitiveFullVerb = 'VVIZU',
-  PerfectFullVerb = 'VVPP'
-}
-
-export const isNounTag = (tag: Tag) => tag === Tag.Noun;
-export const isAdjectiveTag = (tag: Tag) =>
-  [Tag.AttributiveAdjective, Tag.AdverbialPredicateAdjective].includes(tag);
-export const isVerbTag = (tag: Tag) =>
-  [
-    Tag.FiniteAuxiliaryVerb,
-    Tag.ImperativeAuxiliaryVerb,
-    Tag.InfinitiveAuxiliaryVerb,
-    Tag.PerfectAuxiliaryVerb,
-    Tag.FiniteModalVerb,
-    Tag.InfinitiveModalVerb,
-    Tag.PerfectModalVerb,
-    Tag.FiniteFullVerb,
-    Tag.ImperativeFullVerb,
-    Tag.InfinitiveFullVerb,
-    Tag.ZuInfinitiveFullVerb,
-    Tag.PerfectFullVerb
-  ].includes(tag);
-export const isWordTag = (tag: Tag) =>
-  ![
-    Tag.InternalPunct,
-    Tag.Comma,
-    Tag.SentenceFinalPunct,
-    Tag.WordRemnant,
-    Tag.NonWord,
-    Tag.Whitespace,
-    Tag.Number
-  ].includes(tag);
-export const isPunctuationTag = (tag: Tag) =>
-  [Tag.InternalPunct, Tag.SentenceFinalPunct, Tag.Comma].includes(tag);
-
+export const isWordTag = (tag: Tag, lang: LanguageCode): boolean => {
+  const groups = languageTagGroups[lang];
+  return groups ? !groups.nonWord.includes(tag) : false;
+};
 export enum SpacyCase {
   Nom = 'Nom',
   Acc = 'Acc',
@@ -111,6 +85,27 @@ export type SpacyToken = {
   text: string;
   case: SpacyCase;
   tag: Tag;
+};
+
+export type LanguageMatcher<L extends LanguageCode> = (
+  sentence: SpacyToken[],
+  lookupTables: LookupTables<L>
+) => (Word | undefined)[];
+
+const languageMatchers: {
+  [L in LanguageCode]?: LanguageMatcher<L>;
+} = {
+  [LanguageCode.German]: matchGermanSentence,
+  [LanguageCode.Spanish]: matchSpanishSentence
+};
+
+export const matchSentence = <L extends LanguageCode>(
+  lang: L,
+  sentence: SpacyToken[],
+  lookupTables: LookupTables<L>
+): (Word | undefined)[] => {
+  const matcher = languageMatchers[lang];
+  return matcher ? matcher(sentence, lookupTables) : sentence.map(() => undefined);
 };
 
 export class ApiCall {
@@ -237,69 +232,6 @@ export class ApiCall {
   }
 }
 
-export const matchSentence = <L extends LanguageCode>(
-  sentence: SpacyToken[],
-  lookupTables: LookupTables<L>
-): (Word | undefined)[] => {
-  const matched: (Word | undefined)[] = [];
-  let firstVerbMatchedIdx = -1;
-  let firstVerbSentenceIdx = -1;
-
-  for (let i = 0; i < sentence.length; i++) {
-    const token = sentence[i];
-
-    if (isPunctuationTag(token.tag)) {
-      firstVerbMatchedIdx = -1;
-      firstVerbSentenceIdx = -1;
-      continue;
-    }
-
-    if (isNounTag(token.tag)) {
-      matched.push(lookupTables[WordType.Noun][token.text.toLowerCase()]);
-    } else if (isAdjectiveTag(token.tag)) {
-      if (
-        firstVerbMatchedIdx !== -1 &&
-        (i === sentence.length - 1 || isPunctuationTag(sentence[i + 1].tag))
-      ) {
-        matched[firstVerbMatchedIdx] =
-          lookupTables[WordType.Verb][
-            token.text.toLowerCase() + sentence[firstVerbSentenceIdx].text.toLowerCase()
-          ] ?? matched[firstVerbMatchedIdx];
-        matched.push(undefined);
-      } else {
-        matched.push(lookupTables[WordType.Adjective][token.text.toLowerCase()]);
-      }
-    } else if (isVerbTag(token.tag)) {
-      if (firstVerbMatchedIdx === -1) {
-        firstVerbMatchedIdx = matched.length;
-        firstVerbSentenceIdx = i;
-      }
-      matched.push(lookupTables[WordType.Verb][token.text.toLowerCase()]);
-    } else if (firstVerbMatchedIdx !== -1 && token.tag === Tag.SeparableVerbalParticle) {
-      matched[firstVerbMatchedIdx] =
-        lookupTables[WordType.Verb][
-          token.text.toLowerCase() + sentence[firstVerbSentenceIdx].text.toLowerCase()
-        ] ?? matched[firstVerbMatchedIdx];
-      matched.push(undefined);
-    } else if (token.tag === Tag.Adverb) {
-      if (
-        firstVerbMatchedIdx !== -1 &&
-        (i === sentence.length - 1 || isPunctuationTag(sentence[i + 1].tag))
-      ) {
-        matched[firstVerbMatchedIdx] =
-          lookupTables[WordType.Verb][
-            token.text.toLowerCase() + sentence[firstVerbSentenceIdx].text.toLowerCase()
-          ] ?? matched[firstVerbMatchedIdx];
-      }
-      matched.push(undefined);
-    } else {
-      matched.push(undefined);
-    }
-  }
-
-  return matched;
-};
-
 export const getVocabWords = <L extends LanguageCode>(
   sentence: string,
   caller: ApiCall,
@@ -307,7 +239,7 @@ export const getVocabWords = <L extends LanguageCode>(
 ): Promise<(Word | undefined)[] | undefined> =>
   caller.tagSentence(sentence).then((tagged) => {
     if (!tagged) return undefined;
-    return matchSentence<L>(tagged, lookupTables);
+    return matchSentence(caller.lang, tagged, lookupTables);
   });
 
 export const getWordId = (word: Word) =>

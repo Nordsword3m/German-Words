@@ -175,6 +175,10 @@ This data is parsed and processed from `https://kaikki.org/dictionary/downloads/
 
 The spanish dataset was generated using the same method, but with the spanish version of the dataset: `https://kaikki.org/dictionary/downloads/es/es-extract.jsonl`.
 
+### German POS tags
+
+German part-of-speech tags used by the NLP utilities follow the Stuttgart-Tübingen Tagset (STTS). The tag values are defined by the `Tag` enum in [`nlp.ts`](./nlp.ts); for example, `PROAV` denotes a pronominal adverb.
+
 ## Ephesians 4:6
 
 Don’t use foul or abusive language. Let everything you say be good and helpful, so that your words will be an encouragement to those who hear them.
