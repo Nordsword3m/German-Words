@@ -1,5 +1,58 @@
 [
   {
+    "lemma": "lindo",
+    "language": "es",
+    "type": "adjective",
+    "translations": {
+      "en": [
+        "cute",
+        "pretty"
+      ],
+      "de": [
+        "hübsch",
+        "niedlich",
+        "schön"
+      ],
+      "es": []
+    },
+    "invariable": false,
+    "apocopated": "",
+    "forms": {
+      "na": {
+        "m": "",
+        "f": "",
+        "p": ""
+      }
+    },
+    "frequency": 0.00029267348220657883,
+    "commonNouns": [
+      "abrigo",
+      "auto",
+      "barco",
+      "bebé",
+      "caballo",
+      "coche",
+      "color",
+      "cuerpo",
+      "culo",
+      "departamento",
+      "día",
+      "escote",
+      "gatito",
+      "marco",
+      "nombre",
+      "obsequio",
+      "paisaje",
+      "paraíso",
+      "país",
+      "pelaje",
+      "regalo",
+      "reloj",
+      "sombrero",
+      "truco"
+    ]
+  },
+  {
     "lemma": "mierda",
     "language": "es",
     "type": "noun",
@@ -165,16 +218,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "caso",
+      "sps": "casas",
+      "tps": "casa",
+      "fpp": "casamos",
+      "spp": "casáis",
+      "tpp": "casan"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "casé",
+      "sps": "casaste",
+      "tps": "casó",
+      "fpp": "casamos",
+      "spp": "casasteis",
+      "tpp": "casaron"
+    },
+    "imperfect": {
+      "fps": "casaba",
+      "sps": "casabas",
+      "tps": "casaba",
+      "fpp": "casábamos",
+      "spp": "casabais",
+      "tpp": "casaban"
+    },
+    "imperative": {
+      "sps": "casa",
+      "spp": "casad"
+    },
+    "future": {
+      "fps": "casaré",
+      "sps": "casarás",
+      "tps": "casará",
+      "fpp": "casaremos",
+      "spp": "casaréis",
+      "tpp": "casarán"
+    },
+    "participle": "casado",
+    "gerund": "casando",
     "frequency": 0.00028817081324955453
   },
   {
@@ -579,16 +660,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "monto",
+      "sps": "montas",
+      "tps": "monta",
+      "fpp": "montamos",
+      "spp": "montáis",
+      "tpp": "montan"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "monté",
+      "sps": "montaste",
+      "tps": "montó",
+      "fpp": "montamos",
+      "spp": "montasteis",
+      "tpp": "montaron"
+    },
+    "imperfect": {
+      "fps": "montaba",
+      "sps": "montabas",
+      "tps": "montaba",
+      "fpp": "montábamos",
+      "spp": "montabais",
+      "tpp": "montaban"
+    },
+    "imperative": {
+      "sps": "monta",
+      "spp": "montad"
+    },
+    "future": {
+      "fps": "montaré",
+      "sps": "montarás",
+      "tps": "montará",
+      "fpp": "montaremos",
+      "spp": "montaréis",
+      "tpp": "montarán"
+    },
+    "participle": "montado",
+    "gerund": "montando",
     "frequency": 0.00028366814429253023
   },
   {
@@ -926,16 +1035,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "abandono",
+      "sps": "abandonas",
+      "tps": "abandona",
+      "fpp": "abandonamos",
+      "spp": "abandonáis",
+      "tpp": "abandonan"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "abandoné",
+      "sps": "abandonaste",
+      "tps": "abandonó",
+      "fpp": "abandonamos",
+      "spp": "abandonasteis",
+      "tpp": "abandonaron"
+    },
+    "imperfect": {
+      "fps": "abandonaba",
+      "sps": "abandonabas",
+      "tps": "abandonaba",
+      "fpp": "abandonábamos",
+      "spp": "abandonabais",
+      "tpp": "abandonaban"
+    },
+    "imperative": {
+      "sps": "abandona",
+      "spp": "abandonad"
+    },
+    "future": {
+      "fps": "abandonaré",
+      "sps": "abandonarás",
+      "tps": "abandonará",
+      "fpp": "abandonaremos",
+      "spp": "abandonaréis",
+      "tpp": "abandonarán"
+    },
+    "participle": "abandonado",
+    "gerund": "abandonando",
     "frequency": 0.00027916547533550593
   },
   {
@@ -1024,16 +1161,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "corto",
+      "sps": "cortas",
+      "tps": "corta",
+      "fpp": "cortamos",
+      "spp": "cortáis",
+      "tpp": "cortan"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "corté",
+      "sps": "cortaste",
+      "tps": "cortó",
+      "fpp": "cortamos",
+      "spp": "cortasteis",
+      "tpp": "cortaron"
+    },
+    "imperfect": {
+      "fps": "cortaba",
+      "sps": "cortabas",
+      "tps": "cortaba",
+      "fpp": "cortábamos",
+      "spp": "cortabais",
+      "tpp": "cortaban"
+    },
+    "imperative": {
+      "sps": "corta",
+      "spp": "cortad"
+    },
+    "future": {
+      "fps": "cortaré",
+      "sps": "cortarás",
+      "tps": "cortará",
+      "fpp": "cortaremos",
+      "spp": "cortaréis",
+      "tpp": "cortarán"
+    },
+    "participle": "cortado",
+    "gerund": "cortando",
     "frequency": 0.00027916547533550593
   },
   {
@@ -1478,16 +1643,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "pinto",
+      "sps": "pintas",
+      "tps": "pinta",
+      "fpp": "pintamos",
+      "spp": "pintáis",
+      "tpp": "pintan"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "pinté",
+      "sps": "pintaste",
+      "tps": "pintó",
+      "fpp": "pintamos",
+      "spp": "pintasteis",
+      "tpp": "pintaron"
+    },
+    "imperfect": {
+      "fps": "pintaba",
+      "sps": "pintabas",
+      "tps": "pintaba",
+      "fpp": "pintábamos",
+      "spp": "pintabais",
+      "tpp": "pintaban"
+    },
+    "imperative": {
+      "sps": "pinta",
+      "spp": "pintad"
+    },
+    "future": {
+      "fps": "pintaré",
+      "sps": "pintarás",
+      "tps": "pintará",
+      "fpp": "pintaremos",
+      "spp": "pintaréis",
+      "tpp": "pintarán"
+    },
+    "participle": "pintado",
+    "gerund": "pintando",
     "frequency": 0.00027466280637848163
   },
   {
@@ -1546,16 +1739,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "despierto",
+      "sps": "despiertas",
+      "tps": "despierta",
+      "fpp": "despertamos",
+      "spp": "despertáis",
+      "tpp": "despiertan"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "desperté",
+      "sps": "despertaste",
+      "tps": "despertó",
+      "fpp": "despertamos",
+      "spp": "despertasteis",
+      "tpp": "despertaron"
+    },
+    "imperfect": {
+      "fps": "despertaba",
+      "sps": "despertabas",
+      "tps": "despertaba",
+      "fpp": "despertábamos",
+      "spp": "despertabais",
+      "tpp": "despertaban"
+    },
+    "imperative": {
+      "sps": "despierta",
+      "spp": "despertad"
+    },
+    "future": {
+      "fps": "despertaré",
+      "sps": "despertarás",
+      "tps": "despertará",
+      "fpp": "despertaremos",
+      "spp": "despertaréis",
+      "tpp": "despertarán"
+    },
+    "participle": "despertado",
+    "gerund": "despertando",
     "frequency": 0.0002724114718999695
   },
   {
@@ -1571,16 +1792,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "distingo",
+      "sps": "distingues",
+      "tps": "distingue",
+      "fpp": "distinguimos",
+      "spp": "distinguís",
+      "tpp": "distinguen"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "distinguí",
+      "sps": "distinguiste",
+      "tps": "distinguió",
+      "fpp": "distinguimos",
+      "spp": "distinguisteis",
+      "tpp": "distinguieron"
+    },
+    "imperfect": {
+      "fps": "distinguía",
+      "sps": "distinguías",
+      "tps": "distinguía",
+      "fpp": "distinguíamos",
+      "spp": "distinguíais",
+      "tpp": "distinguían"
+    },
+    "imperative": {
+      "sps": "distingue",
+      "spp": "distinguid"
+    },
+    "future": {
+      "fps": "distinguiré",
+      "sps": "distinguirás",
+      "tps": "distinguirá",
+      "fpp": "distinguiremos",
+      "spp": "distinguiréis",
+      "tpp": "distinguirán"
+    },
+    "participle": "distinguido",
+    "gerund": "distinguiendo",
     "frequency": 0.0002724114718999695
   },
   {
@@ -1605,16 +1854,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "escapo",
+      "sps": "escapas",
+      "tps": "escapa",
+      "fpp": "escapamos",
+      "spp": "escapáis",
+      "tpp": "escapan"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "escapé",
+      "sps": "escapaste",
+      "tps": "escapó",
+      "fpp": "escapamos",
+      "spp": "escapasteis",
+      "tpp": "escaparon"
+    },
+    "imperfect": {
+      "fps": "escapaba",
+      "sps": "escapabas",
+      "tps": "escapaba",
+      "fpp": "escapábamos",
+      "spp": "escapabais",
+      "tpp": "escapaban"
+    },
+    "imperative": {
+      "sps": "escapa",
+      "spp": "escapad"
+    },
+    "future": {
+      "fps": "escaparé",
+      "sps": "escaparás",
+      "tps": "escapará",
+      "fpp": "escaparemos",
+      "spp": "escaparéis",
+      "tpp": "escaparán"
+    },
+    "participle": "escapado",
+    "gerund": "escapando",
     "frequency": 0.0002724114718999695
   },
   {
@@ -1775,16 +2052,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "recojo",
+      "sps": "recoges",
+      "tps": "recoge",
+      "fpp": "recogemos",
+      "spp": "recogéis",
+      "tpp": "recogen"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "recogí",
+      "sps": "recogiste",
+      "tps": "recogió",
+      "fpp": "recogimos",
+      "spp": "recogisteis",
+      "tpp": "recogieron"
+    },
+    "imperfect": {
+      "fps": "recogía",
+      "sps": "recogías",
+      "tps": "recogía",
+      "fpp": "recogíamos",
+      "spp": "recogíais",
+      "tpp": "recogían"
+    },
+    "imperative": {
+      "sps": "recoge",
+      "spp": "recoged"
+    },
+    "future": {
+      "fps": "recogeré",
+      "sps": "recogerás",
+      "tps": "recogerá",
+      "fpp": "recogeremos",
+      "spp": "recogeréis",
+      "tpp": "recogerán"
+    },
+    "participle": "recogido",
+    "gerund": "recogiendo",
     "frequency": 0.0002701601374214573
   },
   {
@@ -2085,17 +2390,45 @@
       "es": []
     },
     "modal": false,
-    "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "reflexive": true,
+    "present": {
+      "fps": "me levanto",
+      "sps": "te levantas",
+      "tps": "se levanta",
+      "fpp": "nos levantamos",
+      "spp": "os levantáis",
+      "tpp": "se levantan"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "me levanté",
+      "sps": "te levantaste",
+      "tps": "se levantó",
+      "fpp": "nos levantamos",
+      "spp": "os levantasteis",
+      "tpp": "se levantaron"
+    },
+    "imperfect": {
+      "fps": "me levantaba",
+      "sps": "te levantabas",
+      "tps": "se levantaba",
+      "fpp": "nos levantábamos",
+      "spp": "os levantabais",
+      "tpp": "se levantaban"
+    },
+    "imperative": {
+      "sps": "levántate",
+      "spp": "levantaos"
+    },
+    "future": {
+      "fps": "me levantaré",
+      "sps": "te levantarás",
+      "tps": "se levantará",
+      "fpp": "nos levantaremos",
+      "spp": "os levantaréis",
+      "tpp": "se levantarán"
+    },
+    "participle": "levantado",
+    "gerund": "levantándose",
     "frequency": 0.000265657468464433
   },
   {
@@ -2322,16 +2655,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "añado",
+      "sps": "añades",
+      "tps": "añade",
+      "fpp": "añadimos",
+      "spp": "añadís",
+      "tpp": "añaden"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "añadí",
+      "sps": "añadiste",
+      "tps": "añadió",
+      "fpp": "añadimos",
+      "spp": "añadisteis",
+      "tpp": "añadieron"
+    },
+    "imperfect": {
+      "fps": "añadía",
+      "sps": "añadías",
+      "tps": "añadía",
+      "fpp": "añadíamos",
+      "spp": "añadíais",
+      "tpp": "añadían"
+    },
+    "imperative": {
+      "sps": "añade",
+      "spp": "añadid"
+    },
+    "future": {
+      "fps": "añadiré",
+      "sps": "añadirás",
+      "tps": "añadirá",
+      "fpp": "añadiremos",
+      "spp": "añadiréis",
+      "tpp": "añadirán"
+    },
+    "participle": "añadido",
+    "gerund": "añadiendo",
     "frequency": 0.0002611547995074087
   },
   {
@@ -2495,17 +2856,45 @@
       "es": []
     },
     "modal": false,
-    "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
+    "reflexive": true,
+    "present": {
+      "fps": "me he",
+      "sps": "te has",
+      "tps": "se ha",
+      "fpp": "nos hemos",
+      "spp": "os habéis",
+      "tpp": "se han"
+    },
+    "preterite": {
+      "fps": "me hube",
+      "sps": "te hubiste",
+      "tps": "se hubo",
+      "fpp": "nos hubimos",
+      "spp": "os hubisteis",
+      "tpp": "se hubieron"
+    },
+    "imperfect": {
+      "fps": "me había",
+      "sps": "te habías",
+      "tps": "se había",
+      "fpp": "nos habíamos",
+      "spp": "os habíais",
+      "tpp": "se habían"
+    },
     "imperative": {
       "sps": "",
       "spp": ""
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "future": {
+      "fps": "me habré",
+      "sps": "te habrás",
+      "tps": "se habrá",
+      "fpp": "nos habremos",
+      "spp": "os habréis",
+      "tpp": "se habrán"
+    },
+    "participle": "habido",
+    "gerund": "habiéndose",
     "frequency": 0.0002611547995074087
   },
   {
@@ -2668,16 +3057,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "apago",
+      "sps": "apagas",
+      "tps": "apaga",
+      "fpp": "apagamos",
+      "spp": "apagáis",
+      "tpp": "apagan"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "apagué",
+      "sps": "apagaste",
+      "tps": "apagó",
+      "fpp": "apagamos",
+      "spp": "apagasteis",
+      "tpp": "apagaron"
+    },
+    "imperfect": {
+      "fps": "apagaba",
+      "sps": "apagabas",
+      "tps": "apagaba",
+      "fpp": "apagábamos",
+      "spp": "apagabais",
+      "tpp": "apagaban"
+    },
+    "imperative": {
+      "sps": "apaga",
+      "spp": "apagad"
+    },
+    "future": {
+      "fps": "apagaré",
+      "sps": "apagarás",
+      "tps": "apagará",
+      "fpp": "apagaremos",
+      "spp": "apagaréis",
+      "tpp": "apagarán"
+    },
+    "participle": "apagado",
+    "gerund": "apagando",
     "frequency": 0.00025890346502889657
   },
   {
@@ -3556,16 +3973,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "contesto",
+      "sps": "contestas",
+      "tps": "contesta",
+      "fpp": "contestamos",
+      "spp": "contestáis",
+      "tpp": "contestan"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "contesté",
+      "sps": "contestaste",
+      "tps": "contestó",
+      "fpp": "contestamos",
+      "spp": "contestasteis",
+      "tpp": "contestaron"
+    },
+    "imperfect": {
+      "fps": "contestaba",
+      "sps": "contestabas",
+      "tps": "contestaba",
+      "fpp": "contestábamos",
+      "spp": "contestabais",
+      "tpp": "contestaban"
+    },
+    "imperative": {
+      "sps": "contesta",
+      "spp": "contestad"
+    },
+    "future": {
+      "fps": "contestaré",
+      "sps": "contestarás",
+      "tps": "contestará",
+      "fpp": "contestaremos",
+      "spp": "contestaréis",
+      "tpp": "contestarán"
+    },
+    "participle": "contestado",
+    "gerund": "contestando",
     "frequency": 0.0002521494615933601
   },
   {
@@ -4375,16 +4820,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "decido",
+      "sps": "decides",
+      "tps": "decide",
+      "fpp": "decidimos",
+      "spp": "decidís",
+      "tpp": "deciden"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "decidí",
+      "sps": "decidiste",
+      "tps": "decidió",
+      "fpp": "decidimos",
+      "spp": "decidisteis",
+      "tpp": "decidieron"
+    },
+    "imperfect": {
+      "fps": "decidía",
+      "sps": "decidías",
+      "tps": "decidía",
+      "fpp": "decidíamos",
+      "spp": "decidíais",
+      "tpp": "decidían"
+    },
+    "imperative": {
+      "sps": "decide",
+      "spp": "decidid"
+    },
+    "future": {
+      "fps": "decidiré",
+      "sps": "decidirás",
+      "tps": "decidirá",
+      "fpp": "decidiremos",
+      "spp": "decidiréis",
+      "tpp": "decidirán"
+    },
+    "participle": "decidido",
+    "gerund": "decidiendo",
     "frequency": 0.00024314412367931154
   },
   {
@@ -4433,16 +4906,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "permito",
+      "sps": "permites",
+      "tps": "permite",
+      "fpp": "permitimos",
+      "spp": "permitís",
+      "tpp": "permiten"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "permití",
+      "sps": "permitiste",
+      "tps": "permitió",
+      "fpp": "permitimos",
+      "spp": "permitisteis",
+      "tpp": "permitieron"
+    },
+    "imperfect": {
+      "fps": "permitía",
+      "sps": "permitías",
+      "tps": "permitía",
+      "fpp": "permitíamos",
+      "spp": "permitíais",
+      "tpp": "permitían"
+    },
+    "imperative": {
+      "sps": "permite",
+      "spp": "permitid"
+    },
+    "future": {
+      "fps": "permitiré",
+      "sps": "permitirás",
+      "tps": "permitirá",
+      "fpp": "permitiremos",
+      "spp": "permitiréis",
+      "tpp": "permitirán"
+    },
+    "participle": "permitido",
+    "gerund": "permitiendo",
     "frequency": 0.00024314412367931154
   },
   {
@@ -4504,16 +5005,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "salvo",
+      "sps": "salvas",
+      "tps": "salva",
+      "fpp": "salvamos",
+      "spp": "salváis",
+      "tpp": "salvan"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "salvé",
+      "sps": "salvaste",
+      "tps": "salvó",
+      "fpp": "salvamos",
+      "spp": "salvasteis",
+      "tpp": "salvaron"
+    },
+    "imperfect": {
+      "fps": "salvaba",
+      "sps": "salvabas",
+      "tps": "salvaba",
+      "fpp": "salvábamos",
+      "spp": "salvabais",
+      "tpp": "salvaban"
+    },
+    "imperative": {
+      "sps": "salva",
+      "spp": "salvad"
+    },
+    "future": {
+      "fps": "salvaré",
+      "sps": "salvarás",
+      "tps": "salvará",
+      "fpp": "salvaremos",
+      "spp": "salvaréis",
+      "tpp": "salvarán"
+    },
+    "participle": "salvado",
+    "gerund": "salvando",
     "frequency": 0.00024314412367931154
   },
   {
@@ -4579,16 +5108,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "amo",
+      "sps": "amas",
+      "tps": "ama",
+      "fpp": "amamos",
+      "spp": "amáis",
+      "tpp": "aman"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "amé",
+      "sps": "amaste",
+      "tps": "amó",
+      "fpp": "amamos",
+      "spp": "amasteis",
+      "tpp": "amaron"
+    },
+    "imperfect": {
+      "fps": "amaba",
+      "sps": "amabas",
+      "tps": "amaba",
+      "fpp": "amábamos",
+      "spp": "amabais",
+      "tpp": "amaban"
+    },
+    "imperative": {
+      "sps": "ama",
+      "spp": "amad"
+    },
+    "future": {
+      "fps": "amaré",
+      "sps": "amarás",
+      "tps": "amará",
+      "fpp": "amaremos",
+      "spp": "amaréis",
+      "tpp": "amarán"
+    },
+    "participle": "amado",
+    "gerund": "amando",
     "frequency": 0.0002408927892007994
   },
   {
@@ -4648,16 +5205,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "comparto",
+      "sps": "compartes",
+      "tps": "comparte",
+      "fpp": "compartimos",
+      "spp": "compartís",
+      "tpp": "comparten"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "compartí",
+      "sps": "compartiste",
+      "tps": "compartió",
+      "fpp": "compartimos",
+      "spp": "compartisteis",
+      "tpp": "compartieron"
+    },
+    "imperfect": {
+      "fps": "compartía",
+      "sps": "compartías",
+      "tps": "compartía",
+      "fpp": "compartíamos",
+      "spp": "compartíais",
+      "tpp": "compartían"
+    },
+    "imperative": {
+      "sps": "comparte",
+      "spp": "compartid"
+    },
+    "future": {
+      "fps": "compartiré",
+      "sps": "compartirás",
+      "tps": "compartirá",
+      "fpp": "compartiremos",
+      "spp": "compartiréis",
+      "tpp": "compartirán"
+    },
+    "participle": "compartido",
+    "gerund": "compartiendo",
     "frequency": 0.0002408927892007994
   },
   {
@@ -4733,16 +5318,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "imagino",
+      "sps": "imaginas",
+      "tps": "imagina",
+      "fpp": "imaginamos",
+      "spp": "imagináis",
+      "tpp": "imaginan"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "imaginé",
+      "sps": "imaginaste",
+      "tps": "imaginó",
+      "fpp": "imaginamos",
+      "spp": "imaginasteis",
+      "tpp": "imaginaron"
+    },
+    "imperfect": {
+      "fps": "imaginaba",
+      "sps": "imaginabas",
+      "tps": "imaginaba",
+      "fpp": "imaginábamos",
+      "spp": "imaginabais",
+      "tpp": "imaginaban"
+    },
+    "imperative": {
+      "sps": "imagina",
+      "spp": "imaginad"
+    },
+    "future": {
+      "fps": "imaginaré",
+      "sps": "imaginarás",
+      "tps": "imaginará",
+      "fpp": "imaginaremos",
+      "spp": "imaginaréis",
+      "tpp": "imaginarán"
+    },
+    "participle": "imaginado",
+    "gerund": "imaginando",
     "frequency": 0.0002408927892007994
   },
   {
@@ -5166,16 +5779,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "miento",
+      "sps": "mientes",
+      "tps": "miente",
+      "fpp": "mentimos",
+      "spp": "mentís",
+      "tpp": "mienten"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "mentí",
+      "sps": "mentiste",
+      "tps": "mintió",
+      "fpp": "mentimos",
+      "spp": "mentisteis",
+      "tpp": "mintieron"
+    },
+    "imperfect": {
+      "fps": "mentía",
+      "sps": "mentías",
+      "tps": "mentía",
+      "fpp": "mentíamos",
+      "spp": "mentíais",
+      "tpp": "mentían"
+    },
+    "imperative": {
+      "sps": "miente",
+      "spp": "mentid"
+    },
+    "future": {
+      "fps": "mentiré",
+      "sps": "mentirás",
+      "tps": "mentirá",
+      "fpp": "mentiremos",
+      "spp": "mentiréis",
+      "tpp": "mentirán"
+    },
+    "participle": "mentido",
+    "gerund": "mintiendo",
     "frequency": 0.0002363901202437751
   },
   {
@@ -5241,16 +5882,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "ocurro",
+      "sps": "ocurres",
+      "tps": "ocurre",
+      "fpp": "ocurrimos",
+      "spp": "ocurrís",
+      "tpp": "ocurren"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "ocurrí",
+      "sps": "ocurriste",
+      "tps": "ocurrió",
+      "fpp": "ocurrimos",
+      "spp": "ocurristeis",
+      "tpp": "ocurrieron"
+    },
+    "imperfect": {
+      "fps": "ocurría",
+      "sps": "ocurrías",
+      "tps": "ocurría",
+      "fpp": "ocurríamos",
+      "spp": "ocurríais",
+      "tpp": "ocurrían"
+    },
+    "imperative": {
+      "sps": "ocurre",
+      "spp": "ocurrid"
+    },
+    "future": {
+      "fps": "ocurriré",
+      "sps": "ocurrirás",
+      "tps": "ocurrirá",
+      "fpp": "ocurriremos",
+      "spp": "ocurriréis",
+      "tpp": "ocurrirán"
+    },
+    "participle": "ocurrido",
+    "gerund": "ocurriendo",
     "frequency": 0.0002363901202437751
   },
   {
@@ -5271,16 +5940,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "salto",
+      "sps": "saltas",
+      "tps": "salta",
+      "fpp": "saltamos",
+      "spp": "saltáis",
+      "tpp": "saltan"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "salté",
+      "sps": "saltaste",
+      "tps": "saltó",
+      "fpp": "saltamos",
+      "spp": "saltasteis",
+      "tpp": "saltaron"
+    },
+    "imperfect": {
+      "fps": "saltaba",
+      "sps": "saltabas",
+      "tps": "saltaba",
+      "fpp": "saltábamos",
+      "spp": "saltabais",
+      "tpp": "saltaban"
+    },
+    "imperative": {
+      "sps": "salta",
+      "spp": "saltad"
+    },
+    "future": {
+      "fps": "saltaré",
+      "sps": "saltarás",
+      "tps": "saltará",
+      "fpp": "saltaremos",
+      "spp": "saltaréis",
+      "tpp": "saltarán"
+    },
+    "participle": "saltado",
+    "gerund": "saltando",
     "frequency": 0.0002363901202437751
   },
   {
@@ -5471,16 +6168,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "descubro",
+      "sps": "descubres",
+      "tps": "descubre",
+      "fpp": "descubrimos",
+      "spp": "descubrís",
+      "tpp": "descubren"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "descubrí",
+      "sps": "descubriste",
+      "tps": "descubrió",
+      "fpp": "descubrimos",
+      "spp": "descubristeis",
+      "tpp": "descubrieron"
+    },
+    "imperfect": {
+      "fps": "descubría",
+      "sps": "descubrías",
+      "tps": "descubría",
+      "fpp": "descubríamos",
+      "spp": "descubríais",
+      "tpp": "descubrían"
+    },
+    "imperative": {
+      "sps": "descubre",
+      "spp": "descubrid"
+    },
+    "future": {
+      "fps": "descubriré",
+      "sps": "descubrirás",
+      "tps": "descubrirá",
+      "fpp": "descubriremos",
+      "spp": "descubriréis",
+      "tpp": "descubrirán"
+    },
+    "participle": "descubierto",
+    "gerund": "descubriendo",
     "frequency": 0.0002318874512867508
   },
   {
@@ -5567,16 +6292,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "levanto",
+      "sps": "levantas",
+      "tps": "levanta",
+      "fpp": "levantamos",
+      "spp": "levantáis",
+      "tpp": "levantan"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "levanté",
+      "sps": "levantaste",
+      "tps": "levantó",
+      "fpp": "levantamos",
+      "spp": "levantasteis",
+      "tpp": "levantaron"
+    },
+    "imperfect": {
+      "fps": "levantaba",
+      "sps": "levantabas",
+      "tps": "levantaba",
+      "fpp": "levantábamos",
+      "spp": "levantabais",
+      "tpp": "levantaban"
+    },
+    "imperative": {
+      "sps": "levanta",
+      "spp": "levantad"
+    },
+    "future": {
+      "fps": "levantaré",
+      "sps": "levantarás",
+      "tps": "levantará",
+      "fpp": "levantaremos",
+      "spp": "levantaréis",
+      "tpp": "levantarán"
+    },
+    "participle": "levantado",
+    "gerund": "levantando",
     "frequency": 0.0002318874512867508
   },
   {
@@ -5757,16 +6510,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "robo",
+      "sps": "robas",
+      "tps": "roba",
+      "fpp": "robamos",
+      "spp": "robáis",
+      "tpp": "roban"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "robé",
+      "sps": "robaste",
+      "tps": "robó",
+      "fpp": "robamos",
+      "spp": "robasteis",
+      "tpp": "robaron"
+    },
+    "imperfect": {
+      "fps": "robaba",
+      "sps": "robabas",
+      "tps": "robaba",
+      "fpp": "robábamos",
+      "spp": "robabais",
+      "tpp": "robaban"
+    },
+    "imperative": {
+      "sps": "roba",
+      "spp": "robad"
+    },
+    "future": {
+      "fps": "robaré",
+      "sps": "robarás",
+      "tps": "robará",
+      "fpp": "robaremos",
+      "spp": "robaréis",
+      "tpp": "robarán"
+    },
+    "participle": "robado",
+    "gerund": "robando",
     "frequency": 0.00022963611680823864
   },
   {
@@ -5845,17 +6626,45 @@
       "es": []
     },
     "modal": false,
-    "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "reflexive": true,
+    "present": {
+      "fps": "me convierto",
+      "sps": "te conviertes",
+      "tps": "se convierte",
+      "fpp": "nos convertimos",
+      "spp": "os convertís",
+      "tpp": "se convierten"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "me convertí",
+      "sps": "te convertiste",
+      "tps": "se convirtió",
+      "fpp": "nos convertimos",
+      "spp": "os convertisteis",
+      "tpp": "se convirtieron"
+    },
+    "imperfect": {
+      "fps": "me convertía",
+      "sps": "te convertías",
+      "tps": "se convertía",
+      "fpp": "nos convertíamos",
+      "spp": "os convertíais",
+      "tpp": "se convertían"
+    },
+    "imperative": {
+      "sps": "conviértete",
+      "spp": "convertíos"
+    },
+    "future": {
+      "fps": "me convertiré",
+      "sps": "te convertirás",
+      "tps": "se convertirá",
+      "fpp": "nos convertiremos",
+      "spp": "os convertiréis",
+      "tpp": "se convertirán"
+    },
+    "participle": "convertido",
+    "gerund": "convirtiéndose",
     "frequency": 0.0002273847823297265
   },
   {
@@ -5963,16 +6772,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "utilizo",
+      "sps": "utilizas",
+      "tps": "utiliza",
+      "fpp": "utilizamos",
+      "spp": "utilizáis",
+      "tpp": "utilizan"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "utilicé",
+      "sps": "utilizaste",
+      "tps": "utilizó",
+      "fpp": "utilizamos",
+      "spp": "utilizasteis",
+      "tpp": "utilizaron"
+    },
+    "imperfect": {
+      "fps": "utilizaba",
+      "sps": "utilizabas",
+      "tps": "utilizaba",
+      "fpp": "utilizábamos",
+      "spp": "utilizabais",
+      "tpp": "utilizaban"
+    },
+    "imperative": {
+      "sps": "utiliza",
+      "spp": "utilizad"
+    },
+    "future": {
+      "fps": "utilizaré",
+      "sps": "utilizarás",
+      "tps": "utilizará",
+      "fpp": "utilizaremos",
+      "spp": "utilizaréis",
+      "tpp": "utilizarán"
+    },
+    "participle": "utilizado",
+    "gerund": "utilizando",
     "frequency": 0.0002273847823297265
   },
   {
@@ -6013,16 +6850,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "convenzo",
+      "sps": "convences",
+      "tps": "convence",
+      "fpp": "convencemos",
+      "spp": "convencéis",
+      "tpp": "convencen"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "convencí",
+      "sps": "convenciste",
+      "tps": "convenció",
+      "fpp": "convencimos",
+      "spp": "convencisteis",
+      "tpp": "convencieron"
+    },
+    "imperfect": {
+      "fps": "convencía",
+      "sps": "convencías",
+      "tps": "convencía",
+      "fpp": "convencíamos",
+      "spp": "convencíais",
+      "tpp": "convencían"
+    },
+    "imperative": {
+      "sps": "convence",
+      "spp": "convenced"
+    },
+    "future": {
+      "fps": "convenceré",
+      "sps": "convencerás",
+      "tps": "convencerá",
+      "fpp": "convenceremos",
+      "spp": "convenceréis",
+      "tpp": "convencerán"
+    },
+    "participle": "convencido",
+    "gerund": "convenciendo",
     "frequency": 0.00022513344785121434
   },
   {
@@ -6085,16 +6950,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "guardo",
+      "sps": "guardas",
+      "tps": "guarda",
+      "fpp": "guardamos",
+      "spp": "guardáis",
+      "tpp": "guardan"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "guardé",
+      "sps": "guardaste",
+      "tps": "guardó",
+      "fpp": "guardamos",
+      "spp": "guardasteis",
+      "tpp": "guardaron"
+    },
+    "imperfect": {
+      "fps": "guardaba",
+      "sps": "guardabas",
+      "tps": "guardaba",
+      "fpp": "guardábamos",
+      "spp": "guardabais",
+      "tpp": "guardaban"
+    },
+    "imperative": {
+      "sps": "guarda",
+      "spp": "guardad"
+    },
+    "future": {
+      "fps": "guardaré",
+      "sps": "guardarás",
+      "tps": "guardará",
+      "fpp": "guardaremos",
+      "spp": "guardaréis",
+      "tpp": "guardarán"
+    },
+    "participle": "guardado",
+    "gerund": "guardando",
     "frequency": 0.00022513344785121434
   },
   {
@@ -6112,16 +7005,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "huyo",
+      "sps": "huyes",
+      "tps": "huye",
+      "fpp": "huimos",
+      "spp": "huís",
+      "tpp": "huyen"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "huí",
+      "sps": "huiste",
+      "tps": "huyó",
+      "fpp": "huimos",
+      "spp": "huisteis",
+      "tpp": "huyeron"
+    },
+    "imperfect": {
+      "fps": "huía",
+      "sps": "huías",
+      "tps": "huía",
+      "fpp": "huíamos",
+      "spp": "huíais",
+      "tpp": "huían"
+    },
+    "imperative": {
+      "sps": "huye",
+      "spp": "huid"
+    },
+    "future": {
+      "fps": "huiré",
+      "sps": "huirás",
+      "tps": "huirá",
+      "fpp": "huiremos",
+      "spp": "huiréis",
+      "tpp": "huirán"
+    },
+    "participle": "huido",
+    "gerund": "huyendo",
     "frequency": 0.00022513344785121434
   },
   {
@@ -6143,16 +7064,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "importo",
+      "sps": "importas",
+      "tps": "importa",
+      "fpp": "importamos",
+      "spp": "importáis",
+      "tpp": "importan"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "importé",
+      "sps": "importaste",
+      "tps": "importó",
+      "fpp": "importamos",
+      "spp": "importasteis",
+      "tpp": "importaron"
+    },
+    "imperfect": {
+      "fps": "importaba",
+      "sps": "importabas",
+      "tps": "importaba",
+      "fpp": "importábamos",
+      "spp": "importabais",
+      "tpp": "importaban"
+    },
+    "imperative": {
+      "sps": "importa",
+      "spp": "importad"
+    },
+    "future": {
+      "fps": "importaré",
+      "sps": "importarás",
+      "tps": "importará",
+      "fpp": "importaremos",
+      "spp": "importaréis",
+      "tpp": "importarán"
+    },
+    "participle": "importado",
+    "gerund": "importando",
     "frequency": 0.00022513344785121434
   },
   {
@@ -6196,16 +7145,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "logro",
+      "sps": "logras",
+      "tps": "logra",
+      "fpp": "logramos",
+      "spp": "lográis",
+      "tpp": "logran"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "logré",
+      "sps": "lograste",
+      "tps": "logró",
+      "fpp": "logramos",
+      "spp": "lograsteis",
+      "tpp": "lograron"
+    },
+    "imperfect": {
+      "fps": "lograba",
+      "sps": "lograbas",
+      "tps": "lograba",
+      "fpp": "lográbamos",
+      "spp": "lograbais",
+      "tpp": "lograban"
+    },
+    "imperative": {
+      "sps": "logra",
+      "spp": "lograd"
+    },
+    "future": {
+      "fps": "lograré",
+      "sps": "lograrás",
+      "tps": "logrará",
+      "fpp": "lograremos",
+      "spp": "lograréis",
+      "tpp": "lograrán"
+    },
+    "participle": "logrado",
+    "gerund": "logrando",
     "frequency": 0.00022513344785121434
   },
   {
@@ -6229,16 +7206,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "muevo",
+      "sps": "mueves",
+      "tps": "mueve",
+      "fpp": "movemos",
+      "spp": "movéis",
+      "tpp": "mueven"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "moví",
+      "sps": "moviste",
+      "tps": "movió",
+      "fpp": "movimos",
+      "spp": "movisteis",
+      "tpp": "movieron"
+    },
+    "imperfect": {
+      "fps": "movía",
+      "sps": "movías",
+      "tps": "movía",
+      "fpp": "movíamos",
+      "spp": "movíais",
+      "tpp": "movían"
+    },
+    "imperative": {
+      "sps": "mueve",
+      "spp": "moved"
+    },
+    "future": {
+      "fps": "moveré",
+      "sps": "moverás",
+      "tps": "moverá",
+      "fpp": "moveremos",
+      "spp": "moveréis",
+      "tpp": "moverán"
+    },
+    "participle": "movido",
+    "gerund": "moviendo",
     "frequency": 0.00022513344785121434
   },
   {
@@ -6254,16 +7259,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "oculto",
+      "sps": "ocultas",
+      "tps": "oculta",
+      "fpp": "ocultamos",
+      "spp": "ocultáis",
+      "tpp": "ocultan"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "oculté",
+      "sps": "ocultaste",
+      "tps": "ocultó",
+      "fpp": "ocultamos",
+      "spp": "ocultasteis",
+      "tpp": "ocultaron"
+    },
+    "imperfect": {
+      "fps": "ocultaba",
+      "sps": "ocultabas",
+      "tps": "ocultaba",
+      "fpp": "ocultábamos",
+      "spp": "ocultabais",
+      "tpp": "ocultaban"
+    },
+    "imperative": {
+      "sps": "oculta",
+      "spp": "ocultad"
+    },
+    "future": {
+      "fps": "ocultaré",
+      "sps": "ocultarás",
+      "tps": "ocultará",
+      "fpp": "ocultaremos",
+      "spp": "ocultaréis",
+      "tpp": "ocultarán"
+    },
+    "participle": "ocultado",
+    "gerund": "ocultando",
     "frequency": 0.00022513344785121434
   },
   {
@@ -6362,16 +7395,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "admito",
+      "sps": "admites",
+      "tps": "admite",
+      "fpp": "admitimos",
+      "spp": "admitís",
+      "tpp": "admiten"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "admití",
+      "sps": "admitiste",
+      "tps": "admitió",
+      "fpp": "admitimos",
+      "spp": "admitisteis",
+      "tpp": "admitieron"
+    },
+    "imperfect": {
+      "fps": "admitía",
+      "sps": "admitías",
+      "tps": "admitía",
+      "fpp": "admitíamos",
+      "spp": "admitíais",
+      "tpp": "admitían"
+    },
+    "imperative": {
+      "sps": "admite",
+      "spp": "admitid"
+    },
+    "future": {
+      "fps": "admitiré",
+      "sps": "admitirás",
+      "tps": "admitirá",
+      "fpp": "admitiremos",
+      "spp": "admitiréis",
+      "tpp": "admitirán"
+    },
+    "participle": "admitido",
+    "gerund": "admitiendo",
     "frequency": 0.0002228821133727022
   },
   {
@@ -6545,16 +7606,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "averiguo",
+      "sps": "averiguas",
+      "tps": "averigua",
+      "fpp": "averiguamos",
+      "spp": "averiguáis",
+      "tpp": "averiguan"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "averigüé",
+      "sps": "averiguaste",
+      "tps": "averiguó",
+      "fpp": "averiguamos",
+      "spp": "averiguasteis",
+      "tpp": "averiguaron"
+    },
+    "imperfect": {
+      "fps": "averiguaba",
+      "sps": "averiguabas",
+      "tps": "averiguaba",
+      "fpp": "averiguábamos",
+      "spp": "averiguabais",
+      "tpp": "averiguaban"
+    },
+    "imperative": {
+      "sps": "averigua",
+      "spp": "averiguad"
+    },
+    "future": {
+      "fps": "averiguaré",
+      "sps": "averiguarás",
+      "tps": "averiguará",
+      "fpp": "averiguaremos",
+      "spp": "averiguaréis",
+      "tpp": "averiguarán"
+    },
+    "participle": "averiguado",
+    "gerund": "averiguando",
     "frequency": 0.00022063077889419004
   },
   {
@@ -6832,16 +7921,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "reconozco",
+      "sps": "reconoces",
+      "tps": "reconoce",
+      "fpp": "reconocemos",
+      "spp": "reconocéis",
+      "tpp": "reconocen"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "reconocí",
+      "sps": "reconociste",
+      "tps": "reconoció",
+      "fpp": "reconocimos",
+      "spp": "reconocisteis",
+      "tpp": "reconocieron"
+    },
+    "imperfect": {
+      "fps": "reconocía",
+      "sps": "reconocías",
+      "tps": "reconocía",
+      "fpp": "reconocíamos",
+      "spp": "reconocíais",
+      "tpp": "reconocían"
+    },
+    "imperative": {
+      "sps": "reconoce",
+      "spp": "reconoced"
+    },
+    "future": {
+      "fps": "reconoceré",
+      "sps": "reconocerás",
+      "tps": "reconocerá",
+      "fpp": "reconoceremos",
+      "spp": "reconoceréis",
+      "tpp": "reconocerán"
+    },
+    "participle": "reconocido",
+    "gerund": "reconociendo",
     "frequency": 0.00022063077889419004
   },
   {
@@ -6903,16 +8020,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "voto",
+      "sps": "votas",
+      "tps": "vota",
+      "fpp": "votamos",
+      "spp": "votáis",
+      "tpp": "votan"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "voté",
+      "sps": "votaste",
+      "tps": "votó",
+      "fpp": "votamos",
+      "spp": "votasteis",
+      "tpp": "votaron"
+    },
+    "imperfect": {
+      "fps": "votaba",
+      "sps": "votabas",
+      "tps": "votaba",
+      "fpp": "votábamos",
+      "spp": "votabais",
+      "tpp": "votaban"
+    },
+    "imperative": {
+      "sps": "vota",
+      "spp": "votad"
+    },
+    "future": {
+      "fps": "votaré",
+      "sps": "votarás",
+      "tps": "votará",
+      "fpp": "votaremos",
+      "spp": "votaréis",
+      "tpp": "votarán"
+    },
+    "participle": "votado",
+    "gerund": "votando",
     "frequency": 0.00022063077889419004
   },
   {
@@ -7068,16 +8213,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "grito",
+      "sps": "gritas",
+      "tps": "grita",
+      "fpp": "gritamos",
+      "spp": "gritáis",
+      "tpp": "gritan"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "grité",
+      "sps": "gritaste",
+      "tps": "gritó",
+      "fpp": "gritamos",
+      "spp": "gritasteis",
+      "tpp": "gritaron"
+    },
+    "imperfect": {
+      "fps": "gritaba",
+      "sps": "gritabas",
+      "tps": "gritaba",
+      "fpp": "gritábamos",
+      "spp": "gritabais",
+      "tpp": "gritaban"
+    },
+    "imperative": {
+      "sps": "grita",
+      "spp": "gritad"
+    },
+    "future": {
+      "fps": "gritaré",
+      "sps": "gritarás",
+      "tps": "gritará",
+      "fpp": "gritaremos",
+      "spp": "gritaréis",
+      "tpp": "gritarán"
+    },
+    "participle": "gritado",
+    "gerund": "gritando",
     "frequency": 0.0002183794444156779
   },
   {
@@ -7097,16 +8270,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "parezco",
+      "sps": "pareces",
+      "tps": "parece",
+      "fpp": "parecemos",
+      "spp": "parecéis",
+      "tpp": "parecen"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "parecí",
+      "sps": "pareciste",
+      "tps": "pareció",
+      "fpp": "parecimos",
+      "spp": "parecisteis",
+      "tpp": "parecieron"
+    },
+    "imperfect": {
+      "fps": "parecía",
+      "sps": "parecías",
+      "tps": "parecía",
+      "fpp": "parecíamos",
+      "spp": "parecíais",
+      "tpp": "parecían"
+    },
+    "imperative": {
+      "sps": "parece",
+      "spp": "pareced"
+    },
+    "future": {
+      "fps": "pareceré",
+      "sps": "parecerás",
+      "tps": "parecerá",
+      "fpp": "pareceremos",
+      "spp": "pareceréis",
+      "tpp": "parecerán"
+    },
+    "participle": "parecido",
+    "gerund": "pareciendo",
     "frequency": 0.0002183794444156779
   },
   {
@@ -7126,16 +8327,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "participo",
+      "sps": "participas",
+      "tps": "participa",
+      "fpp": "participamos",
+      "spp": "participáis",
+      "tpp": "participan"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "participé",
+      "sps": "participaste",
+      "tps": "participó",
+      "fpp": "participamos",
+      "spp": "participasteis",
+      "tpp": "participaron"
+    },
+    "imperfect": {
+      "fps": "participaba",
+      "sps": "participabas",
+      "tps": "participaba",
+      "fpp": "participábamos",
+      "spp": "participabais",
+      "tpp": "participaban"
+    },
+    "imperative": {
+      "sps": "participa",
+      "spp": "participad"
+    },
+    "future": {
+      "fps": "participaré",
+      "sps": "participarás",
+      "tps": "participará",
+      "fpp": "participaremos",
+      "spp": "participaréis",
+      "tpp": "participarán"
+    },
+    "participle": "participado",
+    "gerund": "participando",
     "frequency": 0.0002183794444156779
   },
   {
@@ -7452,16 +8681,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "realizo",
+      "sps": "realizas",
+      "tps": "realiza",
+      "fpp": "realizamos",
+      "spp": "realizáis",
+      "tpp": "realizan"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "realicé",
+      "sps": "realizaste",
+      "tps": "realizó",
+      "fpp": "realizamos",
+      "spp": "realizasteis",
+      "tpp": "realizaron"
+    },
+    "imperfect": {
+      "fps": "realizaba",
+      "sps": "realizabas",
+      "tps": "realizaba",
+      "fpp": "realizábamos",
+      "spp": "realizabais",
+      "tpp": "realizaban"
+    },
+    "imperative": {
+      "sps": "realiza",
+      "spp": "realizad"
+    },
+    "future": {
+      "fps": "realizaré",
+      "sps": "realizarás",
+      "tps": "realizará",
+      "fpp": "realizaremos",
+      "spp": "realizaréis",
+      "tpp": "realizarán"
+    },
+    "participle": "realizado",
+    "gerund": "realizando",
     "frequency": 0.00021612810993716574
   },
   {
@@ -7875,16 +9132,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "protejo",
+      "sps": "proteges",
+      "tps": "protege",
+      "fpp": "protegemos",
+      "spp": "protegéis",
+      "tpp": "protegen"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "protegí",
+      "sps": "protegiste",
+      "tps": "protegió",
+      "fpp": "protegimos",
+      "spp": "protegisteis",
+      "tpp": "protegieron"
+    },
+    "imperfect": {
+      "fps": "protegía",
+      "sps": "protegías",
+      "tps": "protegía",
+      "fpp": "protegíamos",
+      "spp": "protegíais",
+      "tpp": "protegían"
+    },
+    "imperative": {
+      "sps": "protege",
+      "spp": "proteged"
+    },
+    "future": {
+      "fps": "protegeré",
+      "sps": "protegerás",
+      "tps": "protegerá",
+      "fpp": "protegeremos",
+      "spp": "protegeréis",
+      "tpp": "protegerán"
+    },
+    "participle": "protegido",
+    "gerund": "protegiendo",
     "frequency": 0.00021162544098014143
   },
   {
@@ -8207,16 +9492,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "respiro",
+      "sps": "respiras",
+      "tps": "respira",
+      "fpp": "respiramos",
+      "spp": "respiráis",
+      "tpp": "respiran"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "respiré",
+      "sps": "respiraste",
+      "tps": "respiró",
+      "fpp": "respiramos",
+      "spp": "respirasteis",
+      "tpp": "respiraron"
+    },
+    "imperfect": {
+      "fps": "respiraba",
+      "sps": "respirabas",
+      "tps": "respiraba",
+      "fpp": "respirábamos",
+      "spp": "respirabais",
+      "tpp": "respiraban"
+    },
+    "imperative": {
+      "sps": "respira",
+      "spp": "respirad"
+    },
+    "future": {
+      "fps": "respiraré",
+      "sps": "respirarás",
+      "tps": "respirará",
+      "fpp": "respiraremos",
+      "spp": "respiraréis",
+      "tpp": "respirarán"
+    },
+    "participle": "respirado",
+    "gerund": "respirando",
     "frequency": 0.00020937410650162928
   },
   {
@@ -8443,16 +9756,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "muestro",
+      "sps": "muestras",
+      "tps": "muestra",
+      "fpp": "mostramos",
+      "spp": "mostráis",
+      "tpp": "muestran"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "mostré",
+      "sps": "mostraste",
+      "tps": "mostró",
+      "fpp": "mostramos",
+      "spp": "mostrasteis",
+      "tpp": "mostraron"
+    },
+    "imperfect": {
+      "fps": "mostraba",
+      "sps": "mostrabas",
+      "tps": "mostraba",
+      "fpp": "mostrábamos",
+      "spp": "mostrabais",
+      "tpp": "mostraban"
+    },
+    "imperative": {
+      "sps": "muestra",
+      "spp": "mostrad"
+    },
+    "future": {
+      "fps": "mostraré",
+      "sps": "mostrarás",
+      "tps": "mostrará",
+      "fpp": "mostraremos",
+      "spp": "mostraréis",
+      "tpp": "mostrarán"
+    },
+    "participle": "mostrado",
+    "gerund": "mostrando",
     "frequency": 0.00020712277202311713
   },
   {
@@ -8578,16 +9919,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "ahorro",
+      "sps": "ahorras",
+      "tps": "ahorra",
+      "fpp": "ahorramos",
+      "spp": "ahorráis",
+      "tpp": "ahorran"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "ahorré",
+      "sps": "ahorraste",
+      "tps": "ahorró",
+      "fpp": "ahorramos",
+      "spp": "ahorrasteis",
+      "tpp": "ahorraron"
+    },
+    "imperfect": {
+      "fps": "ahorraba",
+      "sps": "ahorrabas",
+      "tps": "ahorraba",
+      "fpp": "ahorrábamos",
+      "spp": "ahorrabais",
+      "tpp": "ahorraban"
+    },
+    "imperative": {
+      "sps": "ahorra",
+      "spp": "ahorrad"
+    },
+    "future": {
+      "fps": "ahorraré",
+      "sps": "ahorrarás",
+      "tps": "ahorrará",
+      "fpp": "ahorraremos",
+      "spp": "ahorraréis",
+      "tpp": "ahorrarán"
+    },
+    "participle": "ahorrado",
+    "gerund": "ahorrando",
     "frequency": 0.00020487143754460498
   },
   {
@@ -8662,16 +10031,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "envío",
+      "sps": "envías",
+      "tps": "envía",
+      "fpp": "enviamos",
+      "spp": "enviáis",
+      "tpp": "envían"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "envié",
+      "sps": "enviaste",
+      "tps": "envió",
+      "fpp": "enviamos",
+      "spp": "enviasteis",
+      "tpp": "enviaron"
+    },
+    "imperfect": {
+      "fps": "enviaba",
+      "sps": "enviabas",
+      "tps": "enviaba",
+      "fpp": "enviábamos",
+      "spp": "enviabais",
+      "tpp": "enviaban"
+    },
+    "imperative": {
+      "sps": "envía",
+      "spp": "enviad"
+    },
+    "future": {
+      "fps": "enviaré",
+      "sps": "enviarás",
+      "tps": "enviará",
+      "fpp": "enviaremos",
+      "spp": "enviaréis",
+      "tpp": "enviarán"
+    },
+    "participle": "enviado",
+    "gerund": "enviando",
     "frequency": 0.00020487143754460498
   },
   {
@@ -8822,16 +10219,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "sufro",
+      "sps": "sufres",
+      "tps": "sufre",
+      "fpp": "sufrimos",
+      "spp": "sufrís",
+      "tpp": "sufren"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "sufrí",
+      "sps": "sufriste",
+      "tps": "sufrió",
+      "fpp": "sufrimos",
+      "spp": "sufristeis",
+      "tpp": "sufrieron"
+    },
+    "imperfect": {
+      "fps": "sufría",
+      "sps": "sufrías",
+      "tps": "sufría",
+      "fpp": "sufríamos",
+      "spp": "sufríais",
+      "tpp": "sufrían"
+    },
+    "imperative": {
+      "sps": "sufre",
+      "spp": "sufrid"
+    },
+    "future": {
+      "fps": "sufriré",
+      "sps": "sufrirás",
+      "tps": "sufrirá",
+      "fpp": "sufriremos",
+      "spp": "sufriréis",
+      "tpp": "sufrirán"
+    },
+    "participle": "sufrido",
+    "gerund": "sufriendo",
     "frequency": 0.00020487143754460498
   },
   {
@@ -8952,16 +10377,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "expreso",
+      "sps": "expresas",
+      "tps": "expresa",
+      "fpp": "expresamos",
+      "spp": "expresáis",
+      "tpp": "expresan"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "expresé",
+      "sps": "expresaste",
+      "tps": "expresó",
+      "fpp": "expresamos",
+      "spp": "expresasteis",
+      "tpp": "expresaron"
+    },
+    "imperfect": {
+      "fps": "expresaba",
+      "sps": "expresabas",
+      "tps": "expresaba",
+      "fpp": "expresábamos",
+      "spp": "expresabais",
+      "tpp": "expresaban"
+    },
+    "imperative": {
+      "sps": "expresa",
+      "spp": "expresad"
+    },
+    "future": {
+      "fps": "expresaré",
+      "sps": "expresarás",
+      "tps": "expresará",
+      "fpp": "expresaremos",
+      "spp": "expresaréis",
+      "tpp": "expresarán"
+    },
+    "participle": "expresado",
+    "gerund": "expresando",
     "frequency": 0.00020262010306609283
   },
   {
@@ -9153,16 +10606,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "disfruto",
+      "sps": "disfrutas",
+      "tps": "disfruta",
+      "fpp": "disfrutamos",
+      "spp": "disfrutáis",
+      "tpp": "disfrutan"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "disfruté",
+      "sps": "disfrutaste",
+      "tps": "disfrutó",
+      "fpp": "disfrutamos",
+      "spp": "disfrutasteis",
+      "tpp": "disfrutaron"
+    },
+    "imperfect": {
+      "fps": "disfrutaba",
+      "sps": "disfrutabas",
+      "tps": "disfrutaba",
+      "fpp": "disfrutábamos",
+      "spp": "disfrutabais",
+      "tpp": "disfrutaban"
+    },
+    "imperative": {
+      "sps": "disfruta",
+      "spp": "disfrutad"
+    },
+    "future": {
+      "fps": "disfrutaré",
+      "sps": "disfrutarás",
+      "tps": "disfrutará",
+      "fpp": "disfrutaremos",
+      "spp": "disfrutaréis",
+      "tpp": "disfrutarán"
+    },
+    "participle": "disfrutado",
+    "gerund": "disfrutando",
     "frequency": 0.00020036876858758068
   },
   {
@@ -9300,16 +10781,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "parto",
+      "sps": "partes",
+      "tps": "parte",
+      "fpp": "partimos",
+      "spp": "partís",
+      "tpp": "parten"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "partí",
+      "sps": "partiste",
+      "tps": "partió",
+      "fpp": "partimos",
+      "spp": "partisteis",
+      "tpp": "partieron"
+    },
+    "imperfect": {
+      "fps": "partía",
+      "sps": "partías",
+      "tps": "partía",
+      "fpp": "partíamos",
+      "spp": "partíais",
+      "tpp": "partían"
+    },
+    "imperative": {
+      "sps": "parte",
+      "spp": "partid"
+    },
+    "future": {
+      "fps": "partiré",
+      "sps": "partirás",
+      "tps": "partirá",
+      "fpp": "partiremos",
+      "spp": "partiréis",
+      "tpp": "partirán"
+    },
+    "participle": "partido",
+    "gerund": "partiendo",
     "frequency": 0.00020036876858758068
   },
   {
@@ -9413,17 +10922,45 @@
       "es": []
     },
     "modal": false,
-    "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "reflexive": true,
+    "present": {
+      "fps": "me doy",
+      "sps": "te das",
+      "tps": "se da",
+      "fpp": "nos damos",
+      "spp": "os dais",
+      "tpp": "se dan"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "me di",
+      "sps": "te diste",
+      "tps": "se dio",
+      "fpp": "nos dimos",
+      "spp": "os disteis",
+      "tpp": "se dieron"
+    },
+    "imperfect": {
+      "fps": "me daba",
+      "sps": "te dabas",
+      "tps": "se daba",
+      "fpp": "nos dábamos",
+      "spp": "os dabais",
+      "tpp": "se daban"
+    },
+    "imperative": {
+      "sps": "date",
+      "spp": "daos"
+    },
+    "future": {
+      "fps": "me daré",
+      "sps": "te darás",
+      "tps": "se dará",
+      "fpp": "nos daremos",
+      "spp": "os daréis",
+      "tpp": "se darán"
+    },
+    "participle": "dado",
+    "gerund": "dándose",
     "frequency": 0.00019811743410906853
   },
   {
@@ -9521,16 +11058,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "meto",
+      "sps": "metes",
+      "tps": "mete",
+      "fpp": "metemos",
+      "spp": "metéis",
+      "tpp": "meten"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "metí",
+      "sps": "metiste",
+      "tps": "metió",
+      "fpp": "metimos",
+      "spp": "metisteis",
+      "tpp": "metieron"
+    },
+    "imperfect": {
+      "fps": "metía",
+      "sps": "metías",
+      "tps": "metía",
+      "fpp": "metíamos",
+      "spp": "metíais",
+      "tpp": "metían"
+    },
+    "imperative": {
+      "sps": "mete",
+      "spp": "meted"
+    },
+    "future": {
+      "fps": "meteré",
+      "sps": "meterás",
+      "tps": "meterá",
+      "fpp": "meteremos",
+      "spp": "meteréis",
+      "tpp": "meterán"
+    },
+    "participle": "metido",
+    "gerund": "metiendo",
     "frequency": 0.00019811743410906853
   },
   {
@@ -9546,16 +11111,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "practico",
+      "sps": "practicas",
+      "tps": "practica",
+      "fpp": "practicamos",
+      "spp": "practicáis",
+      "tpp": "practican"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "practiqué",
+      "sps": "practicaste",
+      "tps": "practicó",
+      "fpp": "practicamos",
+      "spp": "practicasteis",
+      "tpp": "practicaron"
+    },
+    "imperfect": {
+      "fps": "practicaba",
+      "sps": "practicabas",
+      "tps": "practicaba",
+      "fpp": "practicábamos",
+      "spp": "practicabais",
+      "tpp": "practicaban"
+    },
+    "imperative": {
+      "sps": "practica",
+      "spp": "practicad"
+    },
+    "future": {
+      "fps": "practicaré",
+      "sps": "practicarás",
+      "tps": "practicará",
+      "fpp": "practicaremos",
+      "spp": "practicaréis",
+      "tpp": "practicarán"
+    },
+    "participle": "practicado",
+    "gerund": "practicando",
     "frequency": 0.00019811743410906853
   },
   {
@@ -10197,16 +11790,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "gusto",
+      "sps": "gustas",
+      "tps": "gusta",
+      "fpp": "gustamos",
+      "spp": "gustáis",
+      "tpp": "gustan"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "gusté",
+      "sps": "gustaste",
+      "tps": "gustó",
+      "fpp": "gustamos",
+      "spp": "gustasteis",
+      "tpp": "gustaron"
+    },
+    "imperfect": {
+      "fps": "gustaba",
+      "sps": "gustabas",
+      "tps": "gustaba",
+      "fpp": "gustábamos",
+      "spp": "gustabais",
+      "tpp": "gustaban"
+    },
+    "imperative": {
+      "sps": "gusta",
+      "spp": "gustad"
+    },
+    "future": {
+      "fps": "gustaré",
+      "sps": "gustarás",
+      "tps": "gustará",
+      "fpp": "gustaremos",
+      "spp": "gustaréis",
+      "tpp": "gustarán"
+    },
+    "participle": "gustado",
+    "gerund": "gustando",
     "frequency": 0.00019361476515204423
   },
   {
@@ -10560,16 +12181,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "asisto",
+      "sps": "asistes",
+      "tps": "asiste",
+      "fpp": "asistimos",
+      "spp": "asistís",
+      "tpp": "asisten"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "asistí",
+      "sps": "asististe",
+      "tps": "asistió",
+      "fpp": "asistimos",
+      "spp": "asististeis",
+      "tpp": "asistieron"
+    },
+    "imperfect": {
+      "fps": "asistía",
+      "sps": "asistías",
+      "tps": "asistía",
+      "fpp": "asistíamos",
+      "spp": "asistíais",
+      "tpp": "asistían"
+    },
+    "imperative": {
+      "sps": "asiste",
+      "spp": "asistid"
+    },
+    "future": {
+      "fps": "asistiré",
+      "sps": "asistirás",
+      "tps": "asistirá",
+      "fpp": "asistiremos",
+      "spp": "asistiréis",
+      "tpp": "asistirán"
+    },
+    "participle": "asistido",
+    "gerund": "asistiendo",
     "frequency": 0.00018911209619501993
   },
   {
@@ -10862,16 +12511,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "aguanto",
+      "sps": "aguantas",
+      "tps": "aguanta",
+      "fpp": "aguantamos",
+      "spp": "aguantáis",
+      "tpp": "aguantan"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "aguanté",
+      "sps": "aguantaste",
+      "tps": "aguantó",
+      "fpp": "aguantamos",
+      "spp": "aguantasteis",
+      "tpp": "aguantaron"
+    },
+    "imperfect": {
+      "fps": "aguantaba",
+      "sps": "aguantabas",
+      "tps": "aguantaba",
+      "fpp": "aguantábamos",
+      "spp": "aguantabais",
+      "tpp": "aguantaban"
+    },
+    "imperative": {
+      "sps": "aguanta",
+      "spp": "aguantad"
+    },
+    "future": {
+      "fps": "aguantaré",
+      "sps": "aguantarás",
+      "tps": "aguantará",
+      "fpp": "aguantaremos",
+      "spp": "aguantaréis",
+      "tpp": "aguantarán"
+    },
+    "participle": "aguantado",
+    "gerund": "aguantando",
     "frequency": 0.00018686076171650778
   },
   {
@@ -11291,16 +12968,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "juzgo",
+      "sps": "juzgas",
+      "tps": "juzga",
+      "fpp": "juzgamos",
+      "spp": "juzgáis",
+      "tpp": "juzgan"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "juzgué",
+      "sps": "juzgaste",
+      "tps": "juzgó",
+      "fpp": "juzgamos",
+      "spp": "juzgasteis",
+      "tpp": "juzgaron"
+    },
+    "imperfect": {
+      "fps": "juzgaba",
+      "sps": "juzgabas",
+      "tps": "juzgaba",
+      "fpp": "juzgábamos",
+      "spp": "juzgabais",
+      "tpp": "juzgaban"
+    },
+    "imperative": {
+      "sps": "juzga",
+      "spp": "juzgad"
+    },
+    "future": {
+      "fps": "juzgaré",
+      "sps": "juzgarás",
+      "tps": "juzgará",
+      "fpp": "juzgaremos",
+      "spp": "juzgaréis",
+      "tpp": "juzgarán"
+    },
+    "participle": "juzgado",
+    "gerund": "juzgando",
     "frequency": 0.00018460942723799563
   },
   {
@@ -11314,16 +13019,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "lucho",
+      "sps": "luchas",
+      "tps": "lucha",
+      "fpp": "luchamos",
+      "spp": "lucháis",
+      "tpp": "luchan"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "luché",
+      "sps": "luchaste",
+      "tps": "luchó",
+      "fpp": "luchamos",
+      "spp": "luchasteis",
+      "tpp": "lucharon"
+    },
+    "imperfect": {
+      "fps": "luchaba",
+      "sps": "luchabas",
+      "tps": "luchaba",
+      "fpp": "luchábamos",
+      "spp": "luchabais",
+      "tpp": "luchaban"
+    },
+    "imperative": {
+      "sps": "lucha",
+      "spp": "luchad"
+    },
+    "future": {
+      "fps": "lucharé",
+      "sps": "lucharás",
+      "tps": "luchará",
+      "fpp": "lucharemos",
+      "spp": "lucharéis",
+      "tpp": "lucharán"
+    },
+    "participle": "luchado",
+    "gerund": "luchando",
     "frequency": 0.00018460942723799563
   },
   {
@@ -11679,16 +13412,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "lluevo",
+      "sps": "llueves",
+      "tps": "llueve",
+      "fpp": "llovemos",
+      "spp": "llovéis",
+      "tpp": "llueven"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "lloví",
+      "sps": "lloviste",
+      "tps": "llovió",
+      "fpp": "llovimos",
+      "spp": "llovisteis",
+      "tpp": "llovieron"
+    },
+    "imperfect": {
+      "fps": "llovía",
+      "sps": "llovías",
+      "tps": "llovía",
+      "fpp": "llovíamos",
+      "spp": "llovíais",
+      "tpp": "llovían"
+    },
+    "imperative": {
+      "sps": "llueve",
+      "spp": "lloved"
+    },
+    "future": {
+      "fps": "lloveré",
+      "sps": "lloverás",
+      "tps": "lloverá",
+      "fpp": "lloveremos",
+      "spp": "lloveréis",
+      "tpp": "lloverán"
+    },
+    "participle": "llovido",
+    "gerund": "lloviendo",
     "frequency": 0.00018235809275948348
   },
   {
@@ -11769,16 +13530,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "tiro",
+      "sps": "tiras",
+      "tps": "tira",
+      "fpp": "tiramos",
+      "spp": "tiráis",
+      "tpp": "tiran"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "tiré",
+      "sps": "tiraste",
+      "tps": "tiró",
+      "fpp": "tiramos",
+      "spp": "tirasteis",
+      "tpp": "tiraron"
+    },
+    "imperfect": {
+      "fps": "tiraba",
+      "sps": "tirabas",
+      "tps": "tiraba",
+      "fpp": "tirábamos",
+      "spp": "tirabais",
+      "tpp": "tiraban"
+    },
+    "imperative": {
+      "sps": "tira",
+      "spp": "tirad"
+    },
+    "future": {
+      "fps": "tiraré",
+      "sps": "tirarás",
+      "tps": "tirará",
+      "fpp": "tiraremos",
+      "spp": "tiraréis",
+      "tpp": "tirarán"
+    },
+    "participle": "tirado",
+    "gerund": "tirando",
     "frequency": 0.00018235809275948348
   },
   {
@@ -12049,16 +13838,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "sueño",
+      "sps": "sueñas",
+      "tps": "sueña",
+      "fpp": "soñamos",
+      "spp": "soñáis",
+      "tpp": "sueñan"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "soñé",
+      "sps": "soñaste",
+      "tps": "soñó",
+      "fpp": "soñamos",
+      "spp": "soñasteis",
+      "tpp": "soñaron"
+    },
+    "imperfect": {
+      "fps": "soñaba",
+      "sps": "soñabas",
+      "tps": "soñaba",
+      "fpp": "soñábamos",
+      "spp": "soñabais",
+      "tpp": "soñaban"
+    },
+    "imperative": {
+      "sps": "sueña",
+      "spp": "soñad"
+    },
+    "future": {
+      "fps": "soñaré",
+      "sps": "soñarás",
+      "tps": "soñará",
+      "fpp": "soñaremos",
+      "spp": "soñaréis",
+      "tpp": "soñarán"
+    },
+    "participle": "soñado",
+    "gerund": "soñando",
     "frequency": 0.00018010675828097133
   },
   {
@@ -12117,16 +13934,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "controlo",
+      "sps": "controlas",
+      "tps": "controla",
+      "fpp": "controlamos",
+      "spp": "controláis",
+      "tpp": "controlan"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "controlé",
+      "sps": "controlaste",
+      "tps": "controló",
+      "fpp": "controlamos",
+      "spp": "controlasteis",
+      "tpp": "controlaron"
+    },
+    "imperfect": {
+      "fps": "controlaba",
+      "sps": "controlabas",
+      "tps": "controlaba",
+      "fpp": "controlábamos",
+      "spp": "controlabais",
+      "tpp": "controlaban"
+    },
+    "imperative": {
+      "sps": "controla",
+      "spp": "controlad"
+    },
+    "future": {
+      "fps": "controlaré",
+      "sps": "controlarás",
+      "tps": "controlará",
+      "fpp": "controlaremos",
+      "spp": "controlaréis",
+      "tpp": "controlarán"
+    },
+    "participle": "controlado",
+    "gerund": "controlando",
     "frequency": 0.00017785542380245917
   },
   {
@@ -12191,16 +14036,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "engaño",
+      "sps": "engañas",
+      "tps": "engaña",
+      "fpp": "engañamos",
+      "spp": "engañáis",
+      "tpp": "engañan"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "engañé",
+      "sps": "engañaste",
+      "tps": "engañó",
+      "fpp": "engañamos",
+      "spp": "engañasteis",
+      "tpp": "engañaron"
+    },
+    "imperfect": {
+      "fps": "engañaba",
+      "sps": "engañabas",
+      "tps": "engañaba",
+      "fpp": "engañábamos",
+      "spp": "engañabais",
+      "tpp": "engañaban"
+    },
+    "imperative": {
+      "sps": "engaña",
+      "spp": "engañad"
+    },
+    "future": {
+      "fps": "engañaré",
+      "sps": "engañarás",
+      "tps": "engañará",
+      "fpp": "engañaremos",
+      "spp": "engañaréis",
+      "tpp": "engañarán"
+    },
+    "participle": "engañado",
+    "gerund": "engañando",
     "frequency": 0.00017785542380245917
   },
   {
@@ -12239,16 +14112,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "funciono",
+      "sps": "funcionas",
+      "tps": "funciona",
+      "fpp": "funcionamos",
+      "spp": "funcionáis",
+      "tpp": "funcionan"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "funcioné",
+      "sps": "funcionaste",
+      "tps": "funcionó",
+      "fpp": "funcionamos",
+      "spp": "funcionasteis",
+      "tpp": "funcionaron"
+    },
+    "imperfect": {
+      "fps": "funcionaba",
+      "sps": "funcionabas",
+      "tps": "funcionaba",
+      "fpp": "funcionábamos",
+      "spp": "funcionabais",
+      "tpp": "funcionaban"
+    },
+    "imperative": {
+      "sps": "funciona",
+      "spp": "funcionad"
+    },
+    "future": {
+      "fps": "funcionaré",
+      "sps": "funcionarás",
+      "tps": "funcionará",
+      "fpp": "funcionaremos",
+      "spp": "funcionaréis",
+      "tpp": "funcionarán"
+    },
+    "participle": "funcionado",
+    "gerund": "funcionando",
     "frequency": 0.00017785542380245917
   },
   {
@@ -12494,16 +14395,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "detengo",
+      "sps": "detienes",
+      "tps": "detiene",
+      "fpp": "detenemos",
+      "spp": "detenéis",
+      "tpp": "detienen"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "detuve",
+      "sps": "detuviste",
+      "tps": "detuvo",
+      "fpp": "detuvimos",
+      "spp": "detuvisteis",
+      "tpp": "detuvieron"
+    },
+    "imperfect": {
+      "fps": "detenía",
+      "sps": "detenías",
+      "tps": "detenía",
+      "fpp": "deteníamos",
+      "spp": "deteníais",
+      "tpp": "detenían"
+    },
+    "imperative": {
+      "sps": "detén",
+      "spp": "detened"
+    },
+    "future": {
+      "fps": "detendré",
+      "sps": "detendrás",
+      "tps": "detendrá",
+      "fpp": "detendremos",
+      "spp": "detendréis",
+      "tpp": "detendrán"
+    },
+    "participle": "detenido",
+    "gerund": "deteniendo",
     "frequency": 0.00017560408932394702
   },
   {
@@ -12567,16 +14496,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "enciendo",
+      "sps": "enciendes",
+      "tps": "enciende",
+      "fpp": "encendemos",
+      "spp": "encendéis",
+      "tpp": "encienden"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "encendí",
+      "sps": "encendiste",
+      "tps": "encendió",
+      "fpp": "encendimos",
+      "spp": "encendisteis",
+      "tpp": "encendieron"
+    },
+    "imperfect": {
+      "fps": "encendía",
+      "sps": "encendías",
+      "tps": "encendía",
+      "fpp": "encendíamos",
+      "spp": "encendíais",
+      "tpp": "encendían"
+    },
+    "imperative": {
+      "sps": "enciende",
+      "spp": "encended"
+    },
+    "future": {
+      "fps": "encenderé",
+      "sps": "encenderás",
+      "tps": "encenderá",
+      "fpp": "encenderemos",
+      "spp": "encenderéis",
+      "tpp": "encenderán"
+    },
+    "participle": "encendido",
+    "gerund": "encendiendo",
     "frequency": 0.00017560408932394702
   },
   {
@@ -12614,16 +14571,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "esquío",
+      "sps": "esquías",
+      "tps": "esquía",
+      "fpp": "esquiamos",
+      "spp": "esquiáis",
+      "tpp": "esquían"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "esquié",
+      "sps": "esquiaste",
+      "tps": "esquió",
+      "fpp": "esquiamos",
+      "spp": "esquiasteis",
+      "tpp": "esquiaron"
+    },
+    "imperfect": {
+      "fps": "esquiaba",
+      "sps": "esquiabas",
+      "tps": "esquiaba",
+      "fpp": "esquiábamos",
+      "spp": "esquiabais",
+      "tpp": "esquiaban"
+    },
+    "imperative": {
+      "sps": "esquía",
+      "spp": "esquiad"
+    },
+    "future": {
+      "fps": "esquiaré",
+      "sps": "esquiarás",
+      "tps": "esquiará",
+      "fpp": "esquiaremos",
+      "spp": "esquiaréis",
+      "tpp": "esquiarán"
+    },
+    "participle": "esquiado",
+    "gerund": "esquiando",
     "frequency": 0.00017560408932394702
   },
   {
@@ -12792,16 +14777,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "sobrevivo",
+      "sps": "sobrevives",
+      "tps": "sobrevive",
+      "fpp": "sobrevivimos",
+      "spp": "sobrevivís",
+      "tpp": "sobreviven"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "sobreviví",
+      "sps": "sobreviviste",
+      "tps": "sobrevivió",
+      "fpp": "sobrevivimos",
+      "spp": "sobrevivisteis",
+      "tpp": "sobrevivieron"
+    },
+    "imperfect": {
+      "fps": "sobrevivía",
+      "sps": "sobrevivías",
+      "tps": "sobrevivía",
+      "fpp": "sobrevivíamos",
+      "spp": "sobrevivíais",
+      "tpp": "sobrevivían"
+    },
+    "imperative": {
+      "sps": "sobrevive",
+      "spp": "sobrevivid"
+    },
+    "future": {
+      "fps": "sobreviviré",
+      "sps": "sobrevivirás",
+      "tps": "sobrevivirá",
+      "fpp": "sobreviviremos",
+      "spp": "sobreviviréis",
+      "tpp": "sobrevivirán"
+    },
+    "participle": "sobrevivido",
+    "gerund": "sobreviviendo",
     "frequency": 0.00017560408932394702
   },
   {
@@ -13124,16 +15137,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "necesito",
+      "sps": "necesitas",
+      "tps": "necesita",
+      "fpp": "necesitamos",
+      "spp": "necesitáis",
+      "tpp": "necesitan"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "necesité",
+      "sps": "necesitaste",
+      "tps": "necesitó",
+      "fpp": "necesitamos",
+      "spp": "necesitasteis",
+      "tpp": "necesitaron"
+    },
+    "imperfect": {
+      "fps": "necesitaba",
+      "sps": "necesitabas",
+      "tps": "necesitaba",
+      "fpp": "necesitábamos",
+      "spp": "necesitabais",
+      "tpp": "necesitaban"
+    },
+    "imperative": {
+      "sps": "necesita",
+      "spp": "necesitad"
+    },
+    "future": {
+      "fps": "necesitaré",
+      "sps": "necesitarás",
+      "tps": "necesitará",
+      "fpp": "necesitaremos",
+      "spp": "necesitaréis",
+      "tpp": "necesitarán"
+    },
+    "participle": "necesitado",
+    "gerund": "necesitando",
     "frequency": 0.00017335275484543487
   },
   {
@@ -13615,16 +15656,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "repito",
+      "sps": "repites",
+      "tps": "repite",
+      "fpp": "repetimos",
+      "spp": "repetís",
+      "tpp": "repiten"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "repetí",
+      "sps": "repetiste",
+      "tps": "repitió",
+      "fpp": "repetimos",
+      "spp": "repetisteis",
+      "tpp": "repitieron"
+    },
+    "imperfect": {
+      "fps": "repetía",
+      "sps": "repetías",
+      "tps": "repetía",
+      "fpp": "repetíamos",
+      "spp": "repetíais",
+      "tpp": "repetían"
+    },
+    "imperative": {
+      "sps": "repite",
+      "spp": "repetid"
+    },
+    "future": {
+      "fps": "repetiré",
+      "sps": "repetirás",
+      "tps": "repetirá",
+      "fpp": "repetiremos",
+      "spp": "repetiréis",
+      "tpp": "repetirán"
+    },
+    "participle": "repetido",
+    "gerund": "repitiendo",
     "frequency": 0.00017110142036692272
   },
   {
@@ -13706,16 +15775,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "sueno",
+      "sps": "suenas",
+      "tps": "suena",
+      "fpp": "sonamos",
+      "spp": "sonáis",
+      "tpp": "suenan"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "soné",
+      "sps": "sonaste",
+      "tps": "sonó",
+      "fpp": "sonamos",
+      "spp": "sonasteis",
+      "tpp": "sonaron"
+    },
+    "imperfect": {
+      "fps": "sonaba",
+      "sps": "sonabas",
+      "tps": "sonaba",
+      "fpp": "sonábamos",
+      "spp": "sonabais",
+      "tpp": "sonaban"
+    },
+    "imperative": {
+      "sps": "suena",
+      "spp": "sonad"
+    },
+    "future": {
+      "fps": "sonaré",
+      "sps": "sonarás",
+      "tps": "sonará",
+      "fpp": "sonaremos",
+      "spp": "sonaréis",
+      "tpp": "sonarán"
+    },
+    "participle": "sonado",
+    "gerund": "sonando",
     "frequency": 0.00017110142036692272
   },
   {
@@ -13729,16 +15826,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "supero",
+      "sps": "superas",
+      "tps": "supera",
+      "fpp": "superamos",
+      "spp": "superáis",
+      "tpp": "superan"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "superé",
+      "sps": "superaste",
+      "tps": "superó",
+      "fpp": "superamos",
+      "spp": "superasteis",
+      "tpp": "superaron"
+    },
+    "imperfect": {
+      "fps": "superaba",
+      "sps": "superabas",
+      "tps": "superaba",
+      "fpp": "superábamos",
+      "spp": "superabais",
+      "tpp": "superaban"
+    },
+    "imperative": {
+      "sps": "supera",
+      "spp": "superad"
+    },
+    "future": {
+      "fps": "superaré",
+      "sps": "superarás",
+      "tps": "superará",
+      "fpp": "superaremos",
+      "spp": "superaréis",
+      "tpp": "superarán"
+    },
+    "participle": "superado",
+    "gerund": "superando",
     "frequency": 0.00017110142036692272
   },
   {
@@ -13816,16 +15941,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "contengo",
+      "sps": "contienes",
+      "tps": "contiene",
+      "fpp": "contenemos",
+      "spp": "contenéis",
+      "tpp": "contienen"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "contuve",
+      "sps": "contuviste",
+      "tps": "contuvo",
+      "fpp": "contuvimos",
+      "spp": "contuvisteis",
+      "tpp": "contuvieron"
+    },
+    "imperfect": {
+      "fps": "contenía",
+      "sps": "contenías",
+      "tps": "contenía",
+      "fpp": "conteníamos",
+      "spp": "conteníais",
+      "tpp": "contenían"
+    },
+    "imperative": {
+      "sps": "contén",
+      "spp": "contened"
+    },
+    "future": {
+      "fps": "contendré",
+      "sps": "contendrás",
+      "tps": "contendrá",
+      "fpp": "contendremos",
+      "spp": "contendréis",
+      "tpp": "contendrán"
+    },
+    "participle": "contenido",
+    "gerund": "conteniendo",
     "frequency": 0.00016885008588841057
   },
   {
@@ -13944,16 +16097,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "permanezco",
+      "sps": "permaneces",
+      "tps": "permanece",
+      "fpp": "permanecemos",
+      "spp": "permanecéis",
+      "tpp": "permanecen"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "permanecí",
+      "sps": "permaneciste",
+      "tps": "permaneció",
+      "fpp": "permanecimos",
+      "spp": "permanecisteis",
+      "tpp": "permanecieron"
+    },
+    "imperfect": {
+      "fps": "permanecía",
+      "sps": "permanecías",
+      "tps": "permanecía",
+      "fpp": "permanecíamos",
+      "spp": "permanecíais",
+      "tpp": "permanecían"
+    },
+    "imperative": {
+      "sps": "permanece",
+      "spp": "permaneced"
+    },
+    "future": {
+      "fps": "permaneceré",
+      "sps": "permanecerás",
+      "tps": "permanecerá",
+      "fpp": "permaneceremos",
+      "spp": "permaneceréis",
+      "tpp": "permanecerán"
+    },
+    "participle": "permanecido",
+    "gerund": "permaneciendo",
     "frequency": 0.00016885008588841057
   },
   {
@@ -13973,16 +16154,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "reparo",
+      "sps": "reparas",
+      "tps": "repara",
+      "fpp": "reparamos",
+      "spp": "reparáis",
+      "tpp": "reparan"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "reparé",
+      "sps": "reparaste",
+      "tps": "reparó",
+      "fpp": "reparamos",
+      "spp": "reparasteis",
+      "tpp": "repararon"
+    },
+    "imperfect": {
+      "fps": "reparaba",
+      "sps": "reparabas",
+      "tps": "reparaba",
+      "fpp": "reparábamos",
+      "spp": "reparabais",
+      "tpp": "reparaban"
+    },
+    "imperative": {
+      "sps": "repara",
+      "spp": "reparad"
+    },
+    "future": {
+      "fps": "repararé",
+      "sps": "repararás",
+      "tps": "reparará",
+      "fpp": "repararemos",
+      "spp": "repararéis",
+      "tpp": "repararán"
+    },
+    "participle": "reparado",
+    "gerund": "reparando",
     "frequency": 0.00016885008588841057
   },
   {
@@ -14247,16 +16456,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "peleo",
+      "sps": "peleas",
+      "tps": "pelea",
+      "fpp": "peleamos",
+      "spp": "peleáis",
+      "tpp": "pelean"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "peleé",
+      "sps": "peleaste",
+      "tps": "peleó",
+      "fpp": "peleamos",
+      "spp": "peleasteis",
+      "tpp": "pelearon"
+    },
+    "imperfect": {
+      "fps": "peleaba",
+      "sps": "peleabas",
+      "tps": "peleaba",
+      "fpp": "peleábamos",
+      "spp": "peleabais",
+      "tpp": "peleaban"
+    },
+    "imperative": {
+      "sps": "pelea",
+      "spp": "pelead"
+    },
+    "future": {
+      "fps": "pelearé",
+      "sps": "pelearás",
+      "tps": "peleará",
+      "fpp": "pelearemos",
+      "spp": "pelearéis",
+      "tpp": "pelearán"
+    },
+    "participle": "peleado",
+    "gerund": "peleando",
     "frequency": 0.00016659875140989842
   },
   {
@@ -14530,16 +16767,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "quito",
+      "sps": "quitas",
+      "tps": "quita",
+      "fpp": "quitamos",
+      "spp": "quitáis",
+      "tpp": "quitan"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "quité",
+      "sps": "quitaste",
+      "tps": "quitó",
+      "fpp": "quitamos",
+      "spp": "quitasteis",
+      "tpp": "quitaron"
+    },
+    "imperfect": {
+      "fps": "quitaba",
+      "sps": "quitabas",
+      "tps": "quitaba",
+      "fpp": "quitábamos",
+      "spp": "quitabais",
+      "tpp": "quitaban"
+    },
+    "imperative": {
+      "sps": "quita",
+      "spp": "quitad"
+    },
+    "future": {
+      "fps": "quitaré",
+      "sps": "quitarás",
+      "tps": "quitará",
+      "fpp": "quitaremos",
+      "spp": "quitaréis",
+      "tpp": "quitarán"
+    },
+    "participle": "quitado",
+    "gerund": "quitando",
     "frequency": 0.00016434741693138627
   },
   {
@@ -14751,16 +17016,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "converso",
+      "sps": "conversas",
+      "tps": "conversa",
+      "fpp": "conversamos",
+      "spp": "conversáis",
+      "tpp": "conversan"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "conversé",
+      "sps": "conversaste",
+      "tps": "conversó",
+      "fpp": "conversamos",
+      "spp": "conversasteis",
+      "tpp": "conversaron"
+    },
+    "imperfect": {
+      "fps": "conversaba",
+      "sps": "conversabas",
+      "tps": "conversaba",
+      "fpp": "conversábamos",
+      "spp": "conversabais",
+      "tpp": "conversaban"
+    },
+    "imperative": {
+      "sps": "conversa",
+      "spp": "conversad"
+    },
+    "future": {
+      "fps": "conversaré",
+      "sps": "conversarás",
+      "tps": "conversará",
+      "fpp": "conversaremos",
+      "spp": "conversaréis",
+      "tpp": "conversarán"
+    },
+    "participle": "conversado",
+    "gerund": "conversando",
     "frequency": 0.00016209608245287412
   },
   {
@@ -14955,16 +17248,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "renuncio",
+      "sps": "renuncias",
+      "tps": "renuncia",
+      "fpp": "renunciamos",
+      "spp": "renunciáis",
+      "tpp": "renuncian"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "renuncié",
+      "sps": "renunciaste",
+      "tps": "renunció",
+      "fpp": "renunciamos",
+      "spp": "renunciasteis",
+      "tpp": "renunciaron"
+    },
+    "imperfect": {
+      "fps": "renunciaba",
+      "sps": "renunciabas",
+      "tps": "renunciaba",
+      "fpp": "renunciábamos",
+      "spp": "renunciabais",
+      "tpp": "renunciaban"
+    },
+    "imperative": {
+      "sps": "renuncia",
+      "spp": "renunciad"
+    },
+    "future": {
+      "fps": "renunciaré",
+      "sps": "renunciarás",
+      "tps": "renunciará",
+      "fpp": "renunciaremos",
+      "spp": "renunciaréis",
+      "tpp": "renunciarán"
+    },
+    "participle": "renunciado",
+    "gerund": "renunciando",
     "frequency": 0.00016209608245287412
   },
   {
@@ -15191,16 +17512,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "firmo",
+      "sps": "firmas",
+      "tps": "firma",
+      "fpp": "firmamos",
+      "spp": "firmáis",
+      "tpp": "firman"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "firmé",
+      "sps": "firmaste",
+      "tps": "firmó",
+      "fpp": "firmamos",
+      "spp": "firmasteis",
+      "tpp": "firmaron"
+    },
+    "imperfect": {
+      "fps": "firmaba",
+      "sps": "firmabas",
+      "tps": "firmaba",
+      "fpp": "firmábamos",
+      "spp": "firmabais",
+      "tpp": "firmaban"
+    },
+    "imperative": {
+      "sps": "firma",
+      "spp": "firmad"
+    },
+    "future": {
+      "fps": "firmaré",
+      "sps": "firmarás",
+      "tps": "firmará",
+      "fpp": "firmaremos",
+      "spp": "firmaréis",
+      "tpp": "firmarán"
+    },
+    "participle": "firmado",
+    "gerund": "firmando",
     "frequency": 0.00015984474797436197
   },
   {
@@ -15356,16 +17705,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "reduzco",
+      "sps": "reduces",
+      "tps": "reduce",
+      "fpp": "reducimos",
+      "spp": "reducís",
+      "tpp": "reducen"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "reduje",
+      "sps": "redujiste",
+      "tps": "redujo",
+      "fpp": "redujimos",
+      "spp": "redujisteis",
+      "tpp": "redujeron"
+    },
+    "imperfect": {
+      "fps": "reducía",
+      "sps": "reducías",
+      "tps": "reducía",
+      "fpp": "reducíamos",
+      "spp": "reducíais",
+      "tpp": "reducían"
+    },
+    "imperative": {
+      "sps": "reduce",
+      "spp": "reducid"
+    },
+    "future": {
+      "fps": "reduciré",
+      "sps": "reducirás",
+      "tps": "reducirá",
+      "fpp": "reduciremos",
+      "spp": "reduciréis",
+      "tpp": "reducirán"
+    },
+    "participle": "reducido",
+    "gerund": "reduciendo",
     "frequency": 0.00015984474797436197
   },
   {
@@ -15381,16 +17758,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "sirvo",
+      "sps": "sirves",
+      "tps": "sirve",
+      "fpp": "servimos",
+      "spp": "servís",
+      "tpp": "sirven"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "serví",
+      "sps": "serviste",
+      "tps": "sirvió",
+      "fpp": "servimos",
+      "spp": "servisteis",
+      "tpp": "sirvieron"
+    },
+    "imperfect": {
+      "fps": "servía",
+      "sps": "servías",
+      "tps": "servía",
+      "fpp": "servíamos",
+      "spp": "servíais",
+      "tpp": "servían"
+    },
+    "imperative": {
+      "sps": "sirve",
+      "spp": "servid"
+    },
+    "future": {
+      "fps": "serviré",
+      "sps": "servirás",
+      "tps": "servirá",
+      "fpp": "serviremos",
+      "spp": "serviréis",
+      "tpp": "servirán"
+    },
+    "participle": "servido",
+    "gerund": "sirviendo",
     "frequency": 0.00015984474797436197
   },
   {
@@ -16126,16 +18531,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "cargo",
+      "sps": "cargas",
+      "tps": "carga",
+      "fpp": "cargamos",
+      "spp": "cargáis",
+      "tpp": "cargan"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "cargué",
+      "sps": "cargaste",
+      "tps": "cargó",
+      "fpp": "cargamos",
+      "spp": "cargasteis",
+      "tpp": "cargaron"
+    },
+    "imperfect": {
+      "fps": "cargaba",
+      "sps": "cargabas",
+      "tps": "cargaba",
+      "fpp": "cargábamos",
+      "spp": "cargabais",
+      "tpp": "cargaban"
+    },
+    "imperative": {
+      "sps": "carga",
+      "spp": "cargad"
+    },
+    "future": {
+      "fps": "cargaré",
+      "sps": "cargarás",
+      "tps": "cargará",
+      "fpp": "cargaremos",
+      "spp": "cargaréis",
+      "tpp": "cargarán"
+    },
+    "participle": "cargado",
+    "gerund": "cargando",
     "frequency": 0.00015309074453882552
   },
   {
@@ -16242,16 +18675,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "existo",
+      "sps": "existes",
+      "tps": "existe",
+      "fpp": "existimos",
+      "spp": "existís",
+      "tpp": "existen"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "existí",
+      "sps": "exististe",
+      "tps": "existió",
+      "fpp": "existimos",
+      "spp": "exististeis",
+      "tpp": "existieron"
+    },
+    "imperfect": {
+      "fps": "existía",
+      "sps": "existías",
+      "tps": "existía",
+      "fpp": "existíamos",
+      "spp": "existíais",
+      "tpp": "existían"
+    },
+    "imperative": {
+      "sps": "existe",
+      "spp": "existid"
+    },
+    "future": {
+      "fps": "existiré",
+      "sps": "existirás",
+      "tps": "existirá",
+      "fpp": "existiremos",
+      "spp": "existiréis",
+      "tpp": "existirán"
+    },
+    "participle": "existido",
+    "gerund": "existiendo",
     "frequency": 0.00015309074453882552
   },
   {
@@ -16270,16 +18731,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "formo",
+      "sps": "formas",
+      "tps": "forma",
+      "fpp": "formamos",
+      "spp": "formáis",
+      "tpp": "forman"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "formé",
+      "sps": "formaste",
+      "tps": "formó",
+      "fpp": "formamos",
+      "spp": "formasteis",
+      "tpp": "formaron"
+    },
+    "imperfect": {
+      "fps": "formaba",
+      "sps": "formabas",
+      "tps": "formaba",
+      "fpp": "formábamos",
+      "spp": "formabais",
+      "tpp": "formaban"
+    },
+    "imperative": {
+      "sps": "forma",
+      "spp": "formad"
+    },
+    "future": {
+      "fps": "formaré",
+      "sps": "formarás",
+      "tps": "formará",
+      "fpp": "formaremos",
+      "spp": "formaréis",
+      "tpp": "formarán"
+    },
+    "participle": "formado",
+    "gerund": "formando",
     "frequency": 0.00015309074453882552
   },
   {
@@ -16738,16 +19227,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "crezco",
+      "sps": "creces",
+      "tps": "crece",
+      "fpp": "crecemos",
+      "spp": "crecéis",
+      "tpp": "crecen"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "crecí",
+      "sps": "creciste",
+      "tps": "creció",
+      "fpp": "crecimos",
+      "spp": "crecisteis",
+      "tpp": "crecieron"
+    },
+    "imperfect": {
+      "fps": "crecía",
+      "sps": "crecías",
+      "tps": "crecía",
+      "fpp": "crecíamos",
+      "spp": "crecíais",
+      "tpp": "crecían"
+    },
+    "imperative": {
+      "sps": "crece",
+      "spp": "creced"
+    },
+    "future": {
+      "fps": "creceré",
+      "sps": "crecerás",
+      "tps": "crecerá",
+      "fpp": "creceremos",
+      "spp": "creceréis",
+      "tpp": "crecerán"
+    },
+    "participle": "crecido",
+    "gerund": "creciendo",
     "frequency": 0.00015083941006031337
   },
   {
@@ -16766,16 +19283,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "dibujo",
+      "sps": "dibujas",
+      "tps": "dibuja",
+      "fpp": "dibujamos",
+      "spp": "dibujáis",
+      "tpp": "dibujan"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "dibujé",
+      "sps": "dibujaste",
+      "tps": "dibujó",
+      "fpp": "dibujamos",
+      "spp": "dibujasteis",
+      "tpp": "dibujaron"
+    },
+    "imperfect": {
+      "fps": "dibujaba",
+      "sps": "dibujabas",
+      "tps": "dibujaba",
+      "fpp": "dibujábamos",
+      "spp": "dibujabais",
+      "tpp": "dibujaban"
+    },
+    "imperative": {
+      "sps": "dibuja",
+      "spp": "dibujad"
+    },
+    "future": {
+      "fps": "dibujaré",
+      "sps": "dibujarás",
+      "tps": "dibujará",
+      "fpp": "dibujaremos",
+      "spp": "dibujaréis",
+      "tpp": "dibujarán"
+    },
+    "participle": "dibujado",
+    "gerund": "dibujando",
     "frequency": 0.00015083941006031337
   },
   {
@@ -16836,17 +19381,45 @@
       "es": []
     },
     "modal": false,
-    "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "reflexive": true,
+    "present": {
+      "fps": "me preocupo",
+      "sps": "te preocupas",
+      "tps": "se preocupa",
+      "fpp": "nos preocupamos",
+      "spp": "os preocupáis",
+      "tpp": "se preocupan"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "me preocupé",
+      "sps": "te preocupaste",
+      "tps": "se preocupó",
+      "fpp": "nos preocupamos",
+      "spp": "os preocupasteis",
+      "tpp": "se preocuparon"
+    },
+    "imperfect": {
+      "fps": "me preocupaba",
+      "sps": "te preocupabas",
+      "tps": "se preocupaba",
+      "fpp": "nos preocupábamos",
+      "spp": "os preocupabais",
+      "tpp": "se preocupaban"
+    },
+    "imperative": {
+      "sps": "preocúpate",
+      "spp": "preocupaos"
+    },
+    "future": {
+      "fps": "me preocuparé",
+      "sps": "te preocuparás",
+      "tps": "se preocupará",
+      "fpp": "nos preocuparemos",
+      "spp": "os preocuparéis",
+      "tpp": "se preocuparán"
+    },
+    "participle": "preocupado",
+    "gerund": "preocupándose",
     "frequency": 0.00015083941006031337
   },
   {
@@ -16907,16 +19480,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "soluciono",
+      "sps": "solucionas",
+      "tps": "soluciona",
+      "fpp": "solucionamos",
+      "spp": "solucionáis",
+      "tpp": "solucionan"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "solucioné",
+      "sps": "solucionaste",
+      "tps": "solucionó",
+      "fpp": "solucionamos",
+      "spp": "solucionasteis",
+      "tpp": "solucionaron"
+    },
+    "imperfect": {
+      "fps": "solucionaba",
+      "sps": "solucionabas",
+      "tps": "solucionaba",
+      "fpp": "solucionábamos",
+      "spp": "solucionabais",
+      "tpp": "solucionaban"
+    },
+    "imperative": {
+      "sps": "soluciona",
+      "spp": "solucionad"
+    },
+    "future": {
+      "fps": "solucionaré",
+      "sps": "solucionarás",
+      "tps": "solucionará",
+      "fpp": "solucionaremos",
+      "spp": "solucionaréis",
+      "tpp": "solucionarán"
+    },
+    "participle": "solucionado",
+    "gerund": "solucionando",
     "frequency": 0.00015083941006031337
   },
   {
@@ -17195,16 +19796,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "pronuncio",
+      "sps": "pronuncias",
+      "tps": "pronuncia",
+      "fpp": "pronunciamos",
+      "spp": "pronunciáis",
+      "tpp": "pronuncian"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "pronuncié",
+      "sps": "pronunciaste",
+      "tps": "pronunció",
+      "fpp": "pronunciamos",
+      "spp": "pronunciasteis",
+      "tpp": "pronunciaron"
+    },
+    "imperfect": {
+      "fps": "pronunciaba",
+      "sps": "pronunciabas",
+      "tps": "pronunciaba",
+      "fpp": "pronunciábamos",
+      "spp": "pronunciabais",
+      "tpp": "pronunciaban"
+    },
+    "imperative": {
+      "sps": "pronuncia",
+      "spp": "pronunciad"
+    },
+    "future": {
+      "fps": "pronunciaré",
+      "sps": "pronunciarás",
+      "tps": "pronunciará",
+      "fpp": "pronunciaremos",
+      "spp": "pronunciaréis",
+      "tpp": "pronunciarán"
+    },
+    "participle": "pronunciado",
+    "gerund": "pronunciando",
     "frequency": 0.00014858807558180122
   },
   {
@@ -18158,16 +20787,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "escondo",
+      "sps": "escondes",
+      "tps": "esconde",
+      "fpp": "escondemos",
+      "spp": "escondéis",
+      "tpp": "esconden"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "escondí",
+      "sps": "escondiste",
+      "tps": "escondió",
+      "fpp": "escondimos",
+      "spp": "escondisteis",
+      "tpp": "escondieron"
+    },
+    "imperfect": {
+      "fps": "escondía",
+      "sps": "escondías",
+      "tps": "escondía",
+      "fpp": "escondíamos",
+      "spp": "escondíais",
+      "tpp": "escondían"
+    },
+    "imperative": {
+      "sps": "esconde",
+      "spp": "esconded"
+    },
+    "future": {
+      "fps": "esconderé",
+      "sps": "esconderás",
+      "tps": "esconderá",
+      "fpp": "esconderemos",
+      "spp": "esconderéis",
+      "tpp": "esconderán"
+    },
+    "participle": "escondido",
+    "gerund": "escondiendo",
     "frequency": 0.00014408540662477691
   },
   {
@@ -18466,16 +21123,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "sucedo",
+      "sps": "sucedes",
+      "tps": "sucede",
+      "fpp": "sucedemos",
+      "spp": "sucedéis",
+      "tpp": "suceden"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "sucedí",
+      "sps": "sucediste",
+      "tps": "sucedió",
+      "fpp": "sucedimos",
+      "spp": "sucedisteis",
+      "tpp": "sucedieron"
+    },
+    "imperfect": {
+      "fps": "sucedía",
+      "sps": "sucedías",
+      "tps": "sucedía",
+      "fpp": "sucedíamos",
+      "spp": "sucedíais",
+      "tpp": "sucedían"
+    },
+    "imperative": {
+      "sps": "sucede",
+      "spp": "suceded"
+    },
+    "future": {
+      "fps": "sucederé",
+      "sps": "sucederás",
+      "tps": "sucederá",
+      "fpp": "sucederemos",
+      "spp": "sucederéis",
+      "tpp": "sucederán"
+    },
+    "participle": "sucedido",
+    "gerund": "sucediendo",
     "frequency": 0.00014408540662477691
   },
   {
@@ -18623,16 +21308,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "beso",
+      "sps": "besas",
+      "tps": "besa",
+      "fpp": "besamos",
+      "spp": "besáis",
+      "tpp": "besan"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "besé",
+      "sps": "besaste",
+      "tps": "besó",
+      "fpp": "besamos",
+      "spp": "besasteis",
+      "tpp": "besaron"
+    },
+    "imperfect": {
+      "fps": "besaba",
+      "sps": "besabas",
+      "tps": "besaba",
+      "fpp": "besábamos",
+      "spp": "besabais",
+      "tpp": "besaban"
+    },
+    "imperative": {
+      "sps": "besa",
+      "spp": "besad"
+    },
+    "future": {
+      "fps": "besaré",
+      "sps": "besarás",
+      "tps": "besará",
+      "fpp": "besaremos",
+      "spp": "besaréis",
+      "tpp": "besarán"
+    },
+    "participle": "besado",
+    "gerund": "besando",
     "frequency": 0.00014183407214626476
   },
   {
@@ -18812,16 +21525,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "domino",
+      "sps": "dominas",
+      "tps": "domina",
+      "fpp": "dominamos",
+      "spp": "domináis",
+      "tpp": "dominan"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "dominé",
+      "sps": "dominaste",
+      "tps": "dominó",
+      "fpp": "dominamos",
+      "spp": "dominasteis",
+      "tpp": "dominaron"
+    },
+    "imperfect": {
+      "fps": "dominaba",
+      "sps": "dominabas",
+      "tps": "dominaba",
+      "fpp": "dominábamos",
+      "spp": "dominabais",
+      "tpp": "dominaban"
+    },
+    "imperative": {
+      "sps": "domina",
+      "spp": "dominad"
+    },
+    "future": {
+      "fps": "dominaré",
+      "sps": "dominarás",
+      "tps": "dominará",
+      "fpp": "dominaremos",
+      "spp": "dominaréis",
+      "tpp": "dominarán"
+    },
+    "participle": "dominado",
+    "gerund": "dominando",
     "frequency": 0.00014183407214626476
   },
   {
@@ -19649,16 +22390,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "respeto",
+      "sps": "respetas",
+      "tps": "respeta",
+      "fpp": "respetamos",
+      "spp": "respetáis",
+      "tpp": "respetan"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "respeté",
+      "sps": "respetaste",
+      "tps": "respetó",
+      "fpp": "respetamos",
+      "spp": "respetasteis",
+      "tpp": "respetaron"
+    },
+    "imperfect": {
+      "fps": "respetaba",
+      "sps": "respetabas",
+      "tps": "respetaba",
+      "fpp": "respetábamos",
+      "spp": "respetabais",
+      "tpp": "respetaban"
+    },
+    "imperative": {
+      "sps": "respeta",
+      "spp": "respetad"
+    },
+    "future": {
+      "fps": "respetaré",
+      "sps": "respetarás",
+      "tps": "respetará",
+      "fpp": "respetaremos",
+      "spp": "respetaréis",
+      "tpp": "respetarán"
+    },
+    "participle": "respetado",
+    "gerund": "respetando",
     "frequency": 0.0001395827376677526
   },
   {
@@ -19823,16 +22592,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "escalo",
+      "sps": "escalas",
+      "tps": "escala",
+      "fpp": "escalamos",
+      "spp": "escaláis",
+      "tpp": "escalan"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "escalé",
+      "sps": "escalaste",
+      "tps": "escaló",
+      "fpp": "escalamos",
+      "spp": "escalasteis",
+      "tpp": "escalaron"
+    },
+    "imperfect": {
+      "fps": "escalaba",
+      "sps": "escalabas",
+      "tps": "escalaba",
+      "fpp": "escalábamos",
+      "spp": "escalabais",
+      "tpp": "escalaban"
+    },
+    "imperative": {
+      "sps": "escala",
+      "spp": "escalad"
+    },
+    "future": {
+      "fps": "escalaré",
+      "sps": "escalarás",
+      "tps": "escalará",
+      "fpp": "escalaremos",
+      "spp": "escalaréis",
+      "tpp": "escalarán"
+    },
+    "participle": "escalado",
+    "gerund": "escalando",
     "frequency": 0.00013733140318924046
   },
   {
@@ -20629,17 +23426,45 @@
       "es": []
     },
     "modal": false,
-    "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "reflexive": true,
+    "present": {
+      "fps": "me siento",
+      "sps": "te sientas",
+      "tps": "se sienta",
+      "fpp": "nos sentamos",
+      "spp": "os sentáis",
+      "tpp": "se sientan"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "me senté",
+      "sps": "te sentaste",
+      "tps": "se sentó",
+      "fpp": "nos sentamos",
+      "spp": "os sentasteis",
+      "tpp": "se sentaron"
+    },
+    "imperfect": {
+      "fps": "me sentaba",
+      "sps": "te sentabas",
+      "tps": "se sentaba",
+      "fpp": "nos sentábamos",
+      "spp": "os sentabais",
+      "tpp": "se sentaban"
+    },
+    "imperative": {
+      "sps": "siéntate",
+      "spp": "sentaos"
+    },
+    "future": {
+      "fps": "me sentaré",
+      "sps": "te sentarás",
+      "tps": "se sentará",
+      "fpp": "nos sentaremos",
+      "spp": "os sentaréis",
+      "tpp": "se sentarán"
+    },
+    "participle": "sentado",
+    "gerund": "sentándose",
     "frequency": 0.0001350800687107283
   },
   {
@@ -20730,16 +23555,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "temo",
+      "sps": "temes",
+      "tps": "teme",
+      "fpp": "tememos",
+      "spp": "teméis",
+      "tpp": "temen"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "temí",
+      "sps": "temiste",
+      "tps": "temió",
+      "fpp": "temimos",
+      "spp": "temisteis",
+      "tpp": "temieron"
+    },
+    "imperfect": {
+      "fps": "temía",
+      "sps": "temías",
+      "tps": "temía",
+      "fpp": "temíamos",
+      "spp": "temíais",
+      "tpp": "temían"
+    },
+    "imperative": {
+      "sps": "teme",
+      "spp": "temed"
+    },
+    "future": {
+      "fps": "temeré",
+      "sps": "temerás",
+      "tps": "temerá",
+      "fpp": "temeremos",
+      "spp": "temeréis",
+      "tpp": "temerán"
+    },
+    "participle": "temido",
+    "gerund": "temiendo",
     "frequency": 0.0001350800687107283
   },
   {
@@ -20910,16 +23763,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "cancelo",
+      "sps": "cancelas",
+      "tps": "cancela",
+      "fpp": "cancelamos",
+      "spp": "canceláis",
+      "tpp": "cancelan"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "cancelé",
+      "sps": "cancelaste",
+      "tps": "canceló",
+      "fpp": "cancelamos",
+      "spp": "cancelasteis",
+      "tpp": "cancelaron"
+    },
+    "imperfect": {
+      "fps": "cancelaba",
+      "sps": "cancelabas",
+      "tps": "cancelaba",
+      "fpp": "cancelábamos",
+      "spp": "cancelabais",
+      "tpp": "cancelaban"
+    },
+    "imperative": {
+      "sps": "cancela",
+      "spp": "cancelad"
+    },
+    "future": {
+      "fps": "cancelaré",
+      "sps": "cancelarás",
+      "tps": "cancelará",
+      "fpp": "cancelaremos",
+      "spp": "cancelaréis",
+      "tpp": "cancelarán"
+    },
+    "participle": "cancelado",
+    "gerund": "cancelando",
     "frequency": 0.00013282873423221616
   },
   {
@@ -21157,16 +24038,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "mando",
+      "sps": "mandas",
+      "tps": "manda",
+      "fpp": "mandamos",
+      "spp": "mandáis",
+      "tpp": "mandan"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "mandé",
+      "sps": "mandaste",
+      "tps": "mandó",
+      "fpp": "mandamos",
+      "spp": "mandasteis",
+      "tpp": "mandaron"
+    },
+    "imperfect": {
+      "fps": "mandaba",
+      "sps": "mandabas",
+      "tps": "mandaba",
+      "fpp": "mandábamos",
+      "spp": "mandabais",
+      "tpp": "mandaban"
+    },
+    "imperative": {
+      "sps": "manda",
+      "spp": "mandad"
+    },
+    "future": {
+      "fps": "mandaré",
+      "sps": "mandarás",
+      "tps": "mandará",
+      "fpp": "mandaremos",
+      "spp": "mandaréis",
+      "tpp": "mandarán"
+    },
+    "participle": "mandado",
+    "gerund": "mandando",
     "frequency": 0.00013282873423221616
   },
   {
@@ -21179,17 +24088,45 @@
       "es": []
     },
     "modal": false,
-    "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "reflexive": true,
+    "present": {
+      "fps": "me muevo",
+      "sps": "te mueves",
+      "tps": "se mueve",
+      "fpp": "nos movemos",
+      "spp": "os movéis",
+      "tpp": "se mueven"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "me moví",
+      "sps": "te moviste",
+      "tps": "se movió",
+      "fpp": "nos movimos",
+      "spp": "os movisteis",
+      "tpp": "se movieron"
+    },
+    "imperfect": {
+      "fps": "me movía",
+      "sps": "te movías",
+      "tps": "se movía",
+      "fpp": "nos movíamos",
+      "spp": "os movíais",
+      "tpp": "se movían"
+    },
+    "imperative": {
+      "sps": "muévete",
+      "spp": "moveos"
+    },
+    "future": {
+      "fps": "me moveré",
+      "sps": "te moverás",
+      "tps": "se moverá",
+      "fpp": "nos moveremos",
+      "spp": "os moveréis",
+      "tpp": "se moverán"
+    },
+    "participle": "movido",
+    "gerund": "moviéndose",
     "frequency": 0.00013282873423221616
   },
   {
@@ -21317,16 +24254,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "reviso",
+      "sps": "revisas",
+      "tps": "revisa",
+      "fpp": "revisamos",
+      "spp": "revisáis",
+      "tpp": "revisan"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "revisé",
+      "sps": "revisaste",
+      "tps": "revisó",
+      "fpp": "revisamos",
+      "spp": "revisasteis",
+      "tpp": "revisaron"
+    },
+    "imperfect": {
+      "fps": "revisaba",
+      "sps": "revisabas",
+      "tps": "revisaba",
+      "fpp": "revisábamos",
+      "spp": "revisabais",
+      "tpp": "revisaban"
+    },
+    "imperative": {
+      "sps": "revisa",
+      "spp": "revisad"
+    },
+    "future": {
+      "fps": "revisaré",
+      "sps": "revisarás",
+      "tps": "revisará",
+      "fpp": "revisaremos",
+      "spp": "revisaréis",
+      "tpp": "revisarán"
+    },
+    "participle": "revisado",
+    "gerund": "revisando",
     "frequency": 0.00013282873423221616
   },
   {
@@ -21363,16 +24328,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "sonrío",
+      "sps": "sonríes",
+      "tps": "sonríe",
+      "fpp": "sonreímos",
+      "spp": "sonreís",
+      "tpp": "sonríen"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "sonreí",
+      "sps": "sonreíste",
+      "tps": "sonrió",
+      "fpp": "sonreímos",
+      "spp": "sonreísteis",
+      "tpp": "sonrieron"
+    },
+    "imperfect": {
+      "fps": "sonreía",
+      "sps": "sonreías",
+      "tps": "sonreía",
+      "fpp": "sonreíamos",
+      "spp": "sonreíais",
+      "tpp": "sonreían"
+    },
+    "imperative": {
+      "sps": "sonríe",
+      "spp": "sonreíd"
+    },
+    "future": {
+      "fps": "sonreiré",
+      "sps": "sonreirás",
+      "tps": "sonreirá",
+      "fpp": "sonreiremos",
+      "spp": "sonreiréis",
+      "tpp": "sonreirán"
+    },
+    "participle": "sonreído",
+    "gerund": "sonriendo",
     "frequency": 0.00013282873423221616
   },
   {
@@ -21573,16 +24566,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "alquilo",
+      "sps": "alquilas",
+      "tps": "alquila",
+      "fpp": "alquilamos",
+      "spp": "alquiláis",
+      "tpp": "alquilan"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "alquilé",
+      "sps": "alquilaste",
+      "tps": "alquiló",
+      "fpp": "alquilamos",
+      "spp": "alquilasteis",
+      "tpp": "alquilaron"
+    },
+    "imperfect": {
+      "fps": "alquilaba",
+      "sps": "alquilabas",
+      "tps": "alquilaba",
+      "fpp": "alquilábamos",
+      "spp": "alquilabais",
+      "tpp": "alquilaban"
+    },
+    "imperative": {
+      "sps": "alquila",
+      "spp": "alquilad"
+    },
+    "future": {
+      "fps": "alquilaré",
+      "sps": "alquilarás",
+      "tps": "alquilará",
+      "fpp": "alquilaremos",
+      "spp": "alquilaréis",
+      "tpp": "alquilarán"
+    },
+    "participle": "alquilado",
+    "gerund": "alquilando",
     "frequency": 0.000130577399753704
   },
   {
@@ -21599,16 +24620,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "apruebo",
+      "sps": "apruebas",
+      "tps": "aprueba",
+      "fpp": "aprobamos",
+      "spp": "aprobáis",
+      "tpp": "aprueban"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "aprobé",
+      "sps": "aprobaste",
+      "tps": "aprobó",
+      "fpp": "aprobamos",
+      "spp": "aprobasteis",
+      "tpp": "aprobaron"
+    },
+    "imperfect": {
+      "fps": "aprobaba",
+      "sps": "aprobabas",
+      "tps": "aprobaba",
+      "fpp": "aprobábamos",
+      "spp": "aprobabais",
+      "tpp": "aprobaban"
+    },
+    "imperative": {
+      "sps": "aprueba",
+      "spp": "aprobad"
+    },
+    "future": {
+      "fps": "aprobaré",
+      "sps": "aprobarás",
+      "tps": "aprobará",
+      "fpp": "aprobaremos",
+      "spp": "aprobaréis",
+      "tpp": "aprobarán"
+    },
+    "participle": "aprobado",
+    "gerund": "aprobando",
     "frequency": 0.000130577399753704
   },
   {
@@ -21938,16 +24987,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "recupero",
+      "sps": "recuperas",
+      "tps": "recupera",
+      "fpp": "recuperamos",
+      "spp": "recuperáis",
+      "tpp": "recuperan"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "recuperé",
+      "sps": "recuperaste",
+      "tps": "recuperó",
+      "fpp": "recuperamos",
+      "spp": "recuperasteis",
+      "tpp": "recuperaron"
+    },
+    "imperfect": {
+      "fps": "recuperaba",
+      "sps": "recuperabas",
+      "tps": "recuperaba",
+      "fpp": "recuperábamos",
+      "spp": "recuperabais",
+      "tpp": "recuperaban"
+    },
+    "imperative": {
+      "sps": "recupera",
+      "spp": "recuperad"
+    },
+    "future": {
+      "fps": "recuperaré",
+      "sps": "recuperarás",
+      "tps": "recuperará",
+      "fpp": "recuperaremos",
+      "spp": "recuperaréis",
+      "tpp": "recuperarán"
+    },
+    "participle": "recuperado",
+    "gerund": "recuperando",
     "frequency": 0.000130577399753704
   },
   {
@@ -22426,16 +25503,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "obedezco",
+      "sps": "obedeces",
+      "tps": "obedece",
+      "fpp": "obedecemos",
+      "spp": "obedecéis",
+      "tpp": "obedecen"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "obedecí",
+      "sps": "obedeciste",
+      "tps": "obedeció",
+      "fpp": "obedecimos",
+      "spp": "obedecisteis",
+      "tpp": "obedecieron"
+    },
+    "imperfect": {
+      "fps": "obedecía",
+      "sps": "obedecías",
+      "tps": "obedecía",
+      "fpp": "obedecíamos",
+      "spp": "obedecíais",
+      "tpp": "obedecían"
+    },
+    "imperative": {
+      "sps": "obedece",
+      "spp": "obedeced"
+    },
+    "future": {
+      "fps": "obedeceré",
+      "sps": "obedecerás",
+      "tps": "obedecerá",
+      "fpp": "obedeceremos",
+      "spp": "obedeceréis",
+      "tpp": "obedecerán"
+    },
+    "participle": "obedecido",
+    "gerund": "obedeciendo",
     "frequency": 0.00012832606527519186
   },
   {
@@ -22490,16 +25595,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "perdono",
+      "sps": "perdonas",
+      "tps": "perdona",
+      "fpp": "perdonamos",
+      "spp": "perdonáis",
+      "tpp": "perdonan"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "perdoné",
+      "sps": "perdonaste",
+      "tps": "perdonó",
+      "fpp": "perdonamos",
+      "spp": "perdonasteis",
+      "tpp": "perdonaron"
+    },
+    "imperfect": {
+      "fps": "perdonaba",
+      "sps": "perdonabas",
+      "tps": "perdonaba",
+      "fpp": "perdonábamos",
+      "spp": "perdonabais",
+      "tpp": "perdonaban"
+    },
+    "imperative": {
+      "sps": "perdona",
+      "spp": "perdonad"
+    },
+    "future": {
+      "fps": "perdonaré",
+      "sps": "perdonarás",
+      "tps": "perdonará",
+      "fpp": "perdonaremos",
+      "spp": "perdonaréis",
+      "tpp": "perdonarán"
+    },
+    "participle": "perdonado",
+    "gerund": "perdonando",
     "frequency": 0.00012832606527519186
   },
   {
@@ -22976,16 +26109,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "resulto",
+      "sps": "resultas",
+      "tps": "resulta",
+      "fpp": "resultamos",
+      "spp": "resultáis",
+      "tpp": "resultan"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "resulté",
+      "sps": "resultaste",
+      "tps": "resultó",
+      "fpp": "resultamos",
+      "spp": "resultasteis",
+      "tpp": "resultaron"
+    },
+    "imperfect": {
+      "fps": "resultaba",
+      "sps": "resultabas",
+      "tps": "resultaba",
+      "fpp": "resultábamos",
+      "spp": "resultabais",
+      "tpp": "resultaban"
+    },
+    "imperative": {
+      "sps": "resulta",
+      "spp": "resultad"
+    },
+    "future": {
+      "fps": "resultaré",
+      "sps": "resultarás",
+      "tps": "resultará",
+      "fpp": "resultaremos",
+      "spp": "resultaréis",
+      "tpp": "resultarán"
+    },
+    "participle": "resultado",
+    "gerund": "resultando",
     "frequency": 0.0001260747307966797
   },
   {
@@ -23094,16 +26255,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "aparco",
+      "sps": "aparcas",
+      "tps": "aparca",
+      "fpp": "aparcamos",
+      "spp": "aparcáis",
+      "tpp": "aparcan"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "aparqué",
+      "sps": "aparcaste",
+      "tps": "aparcó",
+      "fpp": "aparcamos",
+      "spp": "aparcasteis",
+      "tpp": "aparcaron"
+    },
+    "imperfect": {
+      "fps": "aparcaba",
+      "sps": "aparcabas",
+      "tps": "aparcaba",
+      "fpp": "aparcábamos",
+      "spp": "aparcabais",
+      "tpp": "aparcaban"
+    },
+    "imperative": {
+      "sps": "aparca",
+      "spp": "aparcad"
+    },
+    "future": {
+      "fps": "aparcaré",
+      "sps": "aparcarás",
+      "tps": "aparcará",
+      "fpp": "aparcaremos",
+      "spp": "aparcaréis",
+      "tpp": "aparcarán"
+    },
+    "participle": "aparcado",
+    "gerund": "aparcando",
     "frequency": 0.00012382339631816756
   },
   {
@@ -23226,16 +26415,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "celebro",
+      "sps": "celebras",
+      "tps": "celebra",
+      "fpp": "celebramos",
+      "spp": "celebráis",
+      "tpp": "celebran"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "celebré",
+      "sps": "celebraste",
+      "tps": "celebró",
+      "fpp": "celebramos",
+      "spp": "celebrasteis",
+      "tpp": "celebraron"
+    },
+    "imperfect": {
+      "fps": "celebraba",
+      "sps": "celebrabas",
+      "tps": "celebraba",
+      "fpp": "celebrábamos",
+      "spp": "celebrabais",
+      "tpp": "celebraban"
+    },
+    "imperative": {
+      "sps": "celebra",
+      "spp": "celebrad"
+    },
+    "future": {
+      "fps": "celebraré",
+      "sps": "celebrarás",
+      "tps": "celebrará",
+      "fpp": "celebraremos",
+      "spp": "celebraréis",
+      "tpp": "celebrarán"
+    },
+    "participle": "celebrado",
+    "gerund": "celebrando",
     "frequency": 0.00012382339631816756
   },
   {
@@ -23364,16 +26581,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "coso",
+      "sps": "coses",
+      "tps": "cose",
+      "fpp": "cosemos",
+      "spp": "coséis",
+      "tpp": "cosen"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "cosí",
+      "sps": "cosiste",
+      "tps": "cosió",
+      "fpp": "cosimos",
+      "spp": "cosisteis",
+      "tpp": "cosieron"
+    },
+    "imperfect": {
+      "fps": "cosía",
+      "sps": "cosías",
+      "tps": "cosía",
+      "fpp": "cosíamos",
+      "spp": "cosíais",
+      "tpp": "cosían"
+    },
+    "imperative": {
+      "sps": "cose",
+      "spp": "cosed"
+    },
+    "future": {
+      "fps": "coseré",
+      "sps": "coserás",
+      "tps": "coserá",
+      "fpp": "coseremos",
+      "spp": "coseréis",
+      "tpp": "coserán"
+    },
+    "participle": "cosido",
+    "gerund": "cosiendo",
     "frequency": 0.00012382339631816756
   },
   {
@@ -23411,16 +26656,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "duro",
+      "sps": "duras",
+      "tps": "dura",
+      "fpp": "duramos",
+      "spp": "duráis",
+      "tpp": "duran"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "duré",
+      "sps": "duraste",
+      "tps": "duró",
+      "fpp": "duramos",
+      "spp": "durasteis",
+      "tpp": "duraron"
+    },
+    "imperfect": {
+      "fps": "duraba",
+      "sps": "durabas",
+      "tps": "duraba",
+      "fpp": "durábamos",
+      "spp": "durabais",
+      "tpp": "duraban"
+    },
+    "imperative": {
+      "sps": "dura",
+      "spp": "durad"
+    },
+    "future": {
+      "fps": "duraré",
+      "sps": "durarás",
+      "tps": "durará",
+      "fpp": "duraremos",
+      "spp": "duraréis",
+      "tpp": "durarán"
+    },
+    "participle": "durado",
+    "gerund": "durando",
     "frequency": 0.00012382339631816756
   },
   {
@@ -23565,16 +26838,44 @@
     },
     "modal": false,
     "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "present": {
+      "fps": "invito",
+      "sps": "invitas",
+      "tps": "invita",
+      "fpp": "invitamos",
+      "spp": "invitáis",
+      "tpp": "invitan"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "invité",
+      "sps": "invitaste",
+      "tps": "invitó",
+      "fpp": "invitamos",
+      "spp": "invitasteis",
+      "tpp": "invitaron"
+    },
+    "imperfect": {
+      "fps": "invitaba",
+      "sps": "invitabas",
+      "tps": "invitaba",
+      "fpp": "invitábamos",
+      "spp": "invitabais",
+      "tpp": "invitaban"
+    },
+    "imperative": {
+      "sps": "invita",
+      "spp": "invitad"
+    },
+    "future": {
+      "fps": "invitaré",
+      "sps": "invitarás",
+      "tps": "invitará",
+      "fpp": "invitaremos",
+      "spp": "invitaréis",
+      "tpp": "invitarán"
+    },
+    "participle": "invitado",
+    "gerund": "invitando",
     "frequency": 0.00012382339631816756
   },
   {
@@ -23693,17 +26994,45 @@
       "es": []
     },
     "modal": false,
-    "reflexive": false,
-    "present": {},
-    "preterite": {},
-    "imperfect": {},
-    "imperative": {
-      "sps": "",
-      "spp": ""
+    "reflexive": true,
+    "present": {
+      "fps": "me siento",
+      "sps": "te sientes",
+      "tps": "se siente",
+      "fpp": "nos sentimos",
+      "spp": "os sentís",
+      "tpp": "se sienten"
     },
-    "future": {},
-    "participle": "",
-    "gerund": "",
+    "preterite": {
+      "fps": "me sentí",
+      "sps": "te sentiste",
+      "tps": "se sintió",
+      "fpp": "nos sentimos",
+      "spp": "os sentisteis",
+      "tpp": "se sintieron"
+    },
+    "imperfect": {
+      "fps": "me sentía",
+      "sps": "te sentías",
+      "tps": "se sentía",
+      "fpp": "nos sentíamos",
+      "spp": "os sentíais",
+      "tpp": "se sentían"
+    },
+    "imperative": {
+      "sps": "siéntete",
+      "spp": "sentíos"
+    },
+    "future": {
+      "fps": "me sentiré",
+      "sps": "te sentirás",
+      "tps": "se sentirá",
+      "fpp": "nos sentiremos",
+      "spp": "os sentiréis",
+      "tpp": "se sentirán"
+    },
+    "participle": "sentido",
+    "gerund": "sintiéndose",
     "frequency": 0.00012382339631816756
   },
   {
@@ -23771,33 +27100,6 @@
       "na": {
         "singular": "vendedor",
         "plural": "vendedores"
-      }
-    },
-    "frequency": 0.00012382339631816756
-  },
-  {
-    "lemma": "vendedor",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "en": [
-        "salesman",
-        "seller",
-        "vendor"
-      ],
-      "de": [
-        "Geschäftsmann",
-        "Kaufmann",
-        "Ladengehilfe",
-        "Verkäufer"
-      ],
-      "es": []
-    },
-    "gender": "f",
-    "cases": {
-      "na": {
-        "singular": "vendedora",
-        "plural": "vendedoras"
       }
     },
     "frequency": 0.00012382339631816756
