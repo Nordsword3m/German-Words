@@ -137,7 +137,8 @@ export enum GenderedForm {
   Masculine = 'm',
   Feminine = 'f',
   Neuter = 'n',
-  Plural = 'p'
+  Plural = 'p',
+  FemininePlural = 'fp'
 }
 export const toShortGenderedForm = (g: GenderedForm) => {
   switch (g) {
@@ -149,6 +150,8 @@ export const toShortGenderedForm = (g: GenderedForm) => {
       return 'Neut';
     case GenderedForm.Plural:
       return 'Plural';
+    case GenderedForm.FemininePlural:
+      return 'Fem. Plural';
   }
 };
 
@@ -159,7 +162,12 @@ export const LanguageGenderedForms = {
     GenderedForm.Neuter,
     GenderedForm.Plural
   ],
-  [LanguageCode.Spanish]: [GenderedForm.Masculine, GenderedForm.Feminine, GenderedForm.Plural],
+  [LanguageCode.Spanish]: [
+    GenderedForm.Masculine,
+    GenderedForm.Feminine,
+    GenderedForm.Plural,
+    GenderedForm.FemininePlural
+  ],
   [LanguageCode.English]: []
 } as const;
 export type GenderedForms<L extends LanguageCode = LanguageCode> =

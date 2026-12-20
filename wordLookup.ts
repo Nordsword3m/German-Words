@@ -1,4 +1,4 @@
-import { LanguageCode, LanguageWords, Word, WordType } from './types.ts';
+import { LanguageCode, LanguageWords, SpanishVerb, Word, WordType } from './types.ts';
 import {
   getGermanNounLookups,
   getGermanVerbLookups,
@@ -35,7 +35,7 @@ const languageLookups: { [L in LanguageCode]: { [T in WordType]: LookupGetter<L,
 
 export type LookupTables<L extends LanguageCode> = {
   [T in WordType]: { [key: string]: LanguageWords[L][T] };
-};
+} & { spanishVerbCandidates?: { [key: string]: SpanishVerb[] } };
 
 export const getLookupTables = <L extends LanguageCode>(words: Word[]): LookupTables<L> => {
   const lookupTables: LookupTables<L> = {
@@ -50,7 +50,14 @@ export const getLookupTables = <L extends LanguageCode>(words: Word[]): LookupTa
       typeof w.type
     >;
     lookupGetter(w as LanguageWords[typeof w.language][typeof w.type]).forEach((r) => {
-      lookupTables[w.type][r.toLowerCase()] = w as LanguageWords[L][typeof w.type];
+      const key = r.toLowerCase();
+      if (w.language === LanguageCode.Spanish && 'preterite' in w && 'participle' in w) {
+        const candidates = (lookupTables.spanishVerbCandidates ??= Object.create(null));
+        (candidates[key] ??= []).push(w);
+        const existing = lookupTables[WordType.Verb][key];
+        if (existing && !existing.reflexive && w.reflexive) return;
+      }
+      lookupTables[w.type][key] = w as LanguageWords[L][typeof w.type];
     });
   });
 
