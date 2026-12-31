@@ -1,8 +1,18 @@
 [
   {
-    "commonNouns": [],
-    "frequency": 0.000001250001562501953,
     "lemma": "zwiespältig",
+    "type": "adjective",
+    "translations": {
+      "en": [
+        "ambivalent",
+        "conflicting"
+      ],
+      "fr": [
+        "ambivalent"
+      ]
+    },
+    "frequency": 0.000001250001562501953,
+    "commonNouns": [],
     "mixed": {
       "accusative": {
         "f": "zwiespältige",
@@ -58,16 +68,6 @@
         "p": "zwiespältige"
       }
     },
-    "translations": {
-      "en": [
-        "ambivalent",
-        "conflicting"
-      ],
-      "fr": [
-        "ambivalent"
-      ]
-    },
-    "type": "adjective",
     "weak": {
       "accusative": {
         "f": "zwiespältige",
@@ -96,6 +96,13 @@
     }
   },
   {
+    "lemma": "Zwiesprache",
+    "type": "noun",
+    "translations": {
+      "en": [],
+      "fr": []
+    },
+    "frequency": 0.000001250001562501953,
     "cases": {
       "accusative": {
         "plural": "Zwiesprachen",
@@ -114,19 +121,19 @@
         "singular": "Zwiesprache"
       }
     },
-    "frequency": 0.000001250001562501953,
     "gender": "f",
-    "lemma": "Zwiesprache",
     "noArticle": false,
     "pluralOnly": false,
-    "singularOnly": false,
+    "singularOnly": false
+  },
+  {
+    "lemma": "Zwillingsmädchen",
+    "type": "noun",
     "translations": {
       "en": [],
       "fr": []
     },
-    "type": "noun"
-  },
-  {
+    "frequency": 0.000001250001562501953,
     "cases": {
       "accusative": {
         "plural": "Zwillingsmädchen",
@@ -145,26 +152,29 @@
         "singular": "Zwillingsmädchen"
       }
     },
-    "frequency": 0.000001250001562501953,
     "gender": "n",
-    "lemma": "Zwillingsmädchen",
     "noArticle": false,
     "pluralOnly": false,
-    "singularOnly": false,
-    "translations": {
-      "en": [],
-      "fr": []
-    },
-    "type": "noun"
+    "singularOnly": false
   },
   {
+    "lemma": "zwirbeln",
+    "type": "verb",
+    "translations": {
+      "en": [
+        "twirl"
+      ],
+      "fr": [
+        "torsader",
+        "tortiller"
+      ]
+    },
     "frequency": 0.000001250001562501953,
     "gerund": "zwirbelnd",
     "imperative": {
       "du": "zwirbel",
       "ihr": "zwirbelt"
     },
-    "lemma": "zwirbeln",
     "modal": false,
     "perfect": "gezwirbelt",
     "present": {
@@ -184,20 +194,19 @@
       "ihr": "zwirbeltet"
     },
     "superSeparable": false,
-    "translations": {
-      "en": [
-        "twirl"
-      ],
-      "fr": [
-        "torsader",
-        "tortiller"
-      ]
-    },
-    "type": "verb",
     "withSein": false,
     "zuinfinitive": "zu zwirbeln"
   },
   {
+    "lemma": "Zwischenbereich",
+    "type": "noun",
+    "translations": {
+      "en": [
+        "intermediate area"
+      ],
+      "fr": []
+    },
+    "frequency": 0.000001250001562501953,
     "cases": {
       "accusative": {
         "plural": "Zwischenbereiche",
@@ -216,21 +225,23 @@
         "singular": "Zwischenbereich"
       }
     },
-    "frequency": 0.000001250001562501953,
     "gender": "m",
-    "lemma": "Zwischenbereich",
     "noArticle": false,
     "pluralOnly": false,
-    "singularOnly": false,
-    "translations": {
-      "en": [
-        "intermediate area"
-      ],
-      "fr": []
-    },
-    "type": "noun"
+    "singularOnly": false
   },
   {
+    "lemma": "Zwischenhirn",
+    "type": "noun",
+    "translations": {
+      "en": [
+        "diencephalon"
+      ],
+      "fr": [
+        "diencéphale"
+      ]
+    },
+    "frequency": 0.000001250001562501953,
     "cases": {
       "accusative": {
         "plural": "Zwischenhirne",
@@ -249,23 +260,21 @@
         "singular": "Zwischenhirn"
       }
     },
-    "frequency": 0.000001250001562501953,
     "gender": "n",
-    "lemma": "Zwischenhirn",
     "noArticle": false,
     "pluralOnly": false,
-    "singularOnly": false,
-    "translations": {
-      "en": [
-        "diencephalon"
-      ],
-      "fr": [
-        "diencéphale"
-      ]
-    },
-    "type": "noun"
+    "singularOnly": false
   },
   {
+    "lemma": "Zwischenname",
+    "type": "noun",
+    "translations": {
+      "en": [
+        "middle name"
+      ],
+      "fr": []
+    },
+    "frequency": 0.000001250001562501953,
     "cases": {
       "accusative": {
         "plural": "Zwischennamen",
@@ -284,21 +293,19 @@
         "singular": "Zwischenname"
       }
     },
-    "frequency": 0.000001250001562501953,
     "gender": "m",
-    "lemma": "Zwischenname",
     "noArticle": false,
     "pluralOnly": false,
-    "singularOnly": false,
-    "translations": {
-      "en": [
-        "middle name"
-      ],
-      "fr": []
-    },
-    "type": "noun"
+    "singularOnly": false
   },
   {
+    "lemma": "Zwischenrufer",
+    "type": "noun",
+    "translations": {
+      "en": [],
+      "fr": []
+    },
+    "frequency": 0.000001250001562501953,
     "cases": {
       "accusative": {
         "plural": "Zwischenrufer",
@@ -317,26 +324,24 @@
         "singular": "Zwischenrufer"
       }
     },
-    "frequency": 0.000001250001562501953,
     "gender": "m",
-    "lemma": "Zwischenrufer",
     "noArticle": false,
     "pluralOnly": false,
-    "singularOnly": false,
+    "singularOnly": false
+  },
+  {
+    "lemma": "zwischenschalten",
+    "type": "verb",
     "translations": {
       "en": [],
       "fr": []
     },
-    "type": "noun"
-  },
-  {
     "frequency": 0.000001250001562501953,
     "gerund": "zwischenschaltend",
     "imperative": {
       "du": "schalte zwischen",
       "ihr": "schaltet zwischen"
     },
-    "lemma": "zwischenschalten",
     "modal": false,
     "perfect": "zwischengeschaltet",
     "present": {
@@ -356,15 +361,19 @@
       "ihr": "schaltetet zwischen"
     },
     "superSeparable": false,
-    "translations": {
-      "en": [],
-      "fr": []
-    },
-    "type": "verb",
     "withSein": false,
     "zuinfinitive": "zwischenzuschalten"
   },
   {
+    "lemma": "Zwischenwand",
+    "type": "noun",
+    "translations": {
+      "en": [],
+      "fr": [
+        "cloison"
+      ]
+    },
+    "frequency": 0.000001250001562501953,
     "cases": {
       "accusative": {
         "plural": "Zwischenwände",
@@ -383,21 +392,19 @@
         "singular": "Zwischenwand"
       }
     },
-    "frequency": 0.000001250001562501953,
     "gender": "f",
-    "lemma": "Zwischenwand",
     "noArticle": false,
     "pluralOnly": false,
-    "singularOnly": false,
-    "translations": {
-      "en": [],
-      "fr": [
-        "cloison"
-      ]
-    },
-    "type": "noun"
+    "singularOnly": false
   },
   {
+    "lemma": "Zwischenwelt",
+    "type": "noun",
+    "translations": {
+      "en": [],
+      "fr": []
+    },
+    "frequency": 0.000001250001562501953,
     "cases": {
       "accusative": {
         "plural": "Zwischenwelten",
@@ -416,22 +423,20 @@
         "singular": "Zwischenwelt"
       }
     },
-    "frequency": 0.000001250001562501953,
     "gender": "f",
-    "lemma": "Zwischenwelt",
     "noArticle": false,
     "pluralOnly": false,
-    "singularOnly": false,
+    "singularOnly": false
+  },
+  {
+    "lemma": "zwittrig",
+    "type": "adjective",
     "translations": {
       "en": [],
       "fr": []
     },
-    "type": "noun"
-  },
-  {
-    "commonNouns": [],
     "frequency": 0.000001250001562501953,
-    "lemma": "zwittrig",
+    "commonNouns": [],
     "mixed": {
       "accusative": {
         "f": "zwittrige",
@@ -487,11 +492,6 @@
         "p": "zwittrige"
       }
     },
-    "translations": {
-      "en": [],
-      "fr": []
-    },
-    "type": "adjective",
     "weak": {
       "accusative": {
         "f": "zwittrige",
@@ -520,9 +520,14 @@
     }
   },
   {
-    "commonNouns": [],
-    "frequency": 0.000001250001562501953,
     "lemma": "zwölfbändig",
+    "type": "adjective",
+    "translations": {
+      "en": [],
+      "fr": []
+    },
+    "frequency": 0.000001250001562501953,
+    "commonNouns": [],
     "mixed": {
       "accusative": {
         "f": "zwölfbändige",
@@ -578,11 +583,6 @@
         "p": "zwölfbändige"
       }
     },
-    "translations": {
-      "en": [],
-      "fr": []
-    },
-    "type": "adjective",
     "weak": {
       "accusative": {
         "f": "zwölfbändige",
@@ -611,9 +611,18 @@
     }
   },
   {
-    "commonNouns": [],
-    "frequency": 0.000001250001562501953,
     "lemma": "zwölfeckig",
+    "type": "adjective",
+    "translations": {
+      "en": [
+        "dodecagonal"
+      ],
+      "fr": [
+        "dodécagonal"
+      ]
+    },
+    "frequency": 0.000001250001562501953,
+    "commonNouns": [],
     "mixed": {
       "accusative": {
         "f": "zwölfeckige",
@@ -669,15 +678,6 @@
         "p": "zwölfeckige"
       }
     },
-    "translations": {
-      "en": [
-        "dodecagonal"
-      ],
-      "fr": [
-        "dodécagonal"
-      ]
-    },
-    "type": "adjective",
     "weak": {
       "accusative": {
         "f": "zwölfeckige",
@@ -706,9 +706,16 @@
     }
   },
   {
-    "commonNouns": [],
-    "frequency": 0.000001250001562501953,
     "lemma": "zwölfseitig",
+    "type": "adjective",
+    "translations": {
+      "en": [
+        "dodecagonal"
+      ],
+      "fr": []
+    },
+    "frequency": 0.000001250001562501953,
+    "commonNouns": [],
     "mixed": {
       "accusative": {
         "f": "zwölfseitige",
@@ -764,13 +771,6 @@
         "p": "zwölfseitige"
       }
     },
-    "translations": {
-      "en": [
-        "dodecagonal"
-      ],
-      "fr": []
-    },
-    "type": "adjective",
     "weak": {
       "accusative": {
         "f": "zwölfseitige",
@@ -799,9 +799,16 @@
     }
   },
   {
-    "commonNouns": [],
-    "frequency": 0.000001250001562501953,
     "lemma": "zwölfstellig",
+    "type": "adjective",
+    "translations": {
+      "en": [],
+      "fr": [
+        "à douze chiffres"
+      ]
+    },
+    "frequency": 0.000001250001562501953,
+    "commonNouns": [],
     "mixed": {
       "accusative": {
         "f": "zwölfstellige",
@@ -857,13 +864,6 @@
         "p": "zwölfstellige"
       }
     },
-    "translations": {
-      "en": [],
-      "fr": [
-        "à douze chiffres"
-      ]
-    },
-    "type": "adjective",
     "weak": {
       "accusative": {
         "f": "zwölfstellige",
@@ -892,9 +892,14 @@
     }
   },
   {
-    "commonNouns": [],
-    "frequency": 0.000001250001562501953,
     "lemma": "zwölfwöchig",
+    "type": "adjective",
+    "translations": {
+      "en": [],
+      "fr": []
+    },
+    "frequency": 0.000001250001562501953,
+    "commonNouns": [],
     "mixed": {
       "accusative": {
         "f": "zwölfwöchige",
@@ -950,11 +955,6 @@
         "p": "zwölfwöchige"
       }
     },
-    "translations": {
-      "en": [],
-      "fr": []
-    },
-    "type": "adjective",
     "weak": {
       "accusative": {
         "f": "zwölfwöchige",
@@ -983,6 +983,13 @@
     }
   },
   {
+    "lemma": "Zwölfzahl",
+    "type": "noun",
+    "translations": {
+      "en": [],
+      "fr": []
+    },
+    "frequency": 0.000001250001562501953,
     "cases": {
       "accusative": {
         "plural": null,
@@ -1001,19 +1008,19 @@
         "singular": "Zwölfzahl"
       }
     },
-    "frequency": 0.000001250001562501953,
     "gender": "f",
-    "lemma": "Zwölfzahl",
     "noArticle": false,
     "pluralOnly": false,
-    "singularOnly": true,
+    "singularOnly": true
+  },
+  {
+    "lemma": "Zwölfzylinder",
+    "type": "noun",
     "translations": {
       "en": [],
       "fr": []
     },
-    "type": "noun"
-  },
-  {
+    "frequency": 0.000001250001562501953,
     "cases": {
       "accusative": {
         "plural": "Zwölfzylinder",
@@ -1032,19 +1039,19 @@
         "singular": "Zwölfzylinder"
       }
     },
-    "frequency": 0.000001250001562501953,
     "gender": "m",
-    "lemma": "Zwölfzylinder",
     "noArticle": false,
     "pluralOnly": false,
-    "singularOnly": false,
+    "singularOnly": false
+  },
+  {
+    "lemma": "Zwölfzylindermotor",
+    "type": "noun",
     "translations": {
       "en": [],
       "fr": []
     },
-    "type": "noun"
-  },
-  {
+    "frequency": 0.000001250001562501953,
     "cases": {
       "accusative": {
         "plural": "Zwölfzylindermotoren",
@@ -1063,19 +1070,23 @@
         "singular": "Zwölfzylindermotor"
       }
     },
-    "frequency": 0.000001250001562501953,
     "gender": "m",
-    "lemma": "Zwölfzylindermotor",
     "noArticle": false,
     "pluralOnly": false,
-    "singularOnly": false,
-    "translations": {
-      "en": [],
-      "fr": []
-    },
-    "type": "noun"
+    "singularOnly": false
   },
   {
+    "lemma": "Zyanid",
+    "type": "noun",
+    "translations": {
+      "en": [
+        "cyanide"
+      ],
+      "fr": [
+        "cyanure"
+      ]
+    },
+    "frequency": 0.000001250001562501953,
     "cases": {
       "accusative": {
         "plural": "Zyanide",
@@ -1094,23 +1105,23 @@
         "singular": "Zyanid"
       }
     },
-    "frequency": 0.000001250001562501953,
     "gender": "n",
-    "lemma": "Zyanid",
     "noArticle": false,
     "pluralOnly": false,
-    "singularOnly": false,
-    "translations": {
-      "en": [
-        "cyanide"
-      ],
-      "fr": [
-        "cyanure"
-      ]
-    },
-    "type": "noun"
+    "singularOnly": false
   },
   {
+    "lemma": "Zyklop",
+    "type": "noun",
+    "translations": {
+      "en": [
+        "cyclops"
+      ],
+      "fr": [
+        "cyclope"
+      ]
+    },
+    "frequency": 0.000001250001562501953,
     "cases": {
       "accusative": {
         "plural": "Zyklopen",
@@ -1129,23 +1140,25 @@
         "singular": "Zyklop"
       }
     },
-    "frequency": 0.000001250001562501953,
     "gender": "m",
-    "lemma": "Zyklop",
     "noArticle": false,
     "pluralOnly": false,
-    "singularOnly": false,
-    "translations": {
-      "en": [
-        "cyclops"
-      ],
-      "fr": [
-        "cyclope"
-      ]
-    },
-    "type": "noun"
+    "singularOnly": false
   },
   {
+    "lemma": "Zylinderschloss",
+    "type": "noun",
+    "translations": {
+      "en": [
+        "barrel-lock",
+        "cylinder lock",
+        "pin tumbler"
+      ],
+      "fr": [
+        "serrure à cylindre"
+      ]
+    },
+    "frequency": 0.000001250001562501953,
     "cases": {
       "accusative": {
         "plural": "Zylinderschlösser",
@@ -1164,25 +1177,23 @@
         "singular": "Zylinderschloss"
       }
     },
-    "frequency": 0.000001250001562501953,
     "gender": "n",
-    "lemma": "Zylinderschloss",
     "noArticle": false,
     "pluralOnly": false,
-    "singularOnly": false,
-    "translations": {
-      "en": [
-        "barrel-lock",
-        "cylinder lock",
-        "pin tumbler"
-      ],
-      "fr": [
-        "serrure à cylindre"
-      ]
-    },
-    "type": "noun"
+    "singularOnly": false
   },
   {
+    "lemma": "Zynikerin",
+    "type": "noun",
+    "translations": {
+      "en": [
+        "cynic"
+      ],
+      "fr": [
+        "cynique"
+      ]
+    },
+    "frequency": 0.000001250001562501953,
     "cases": {
       "accusative": {
         "plural": "Zynikerinnen",
@@ -1201,23 +1212,21 @@
         "singular": "Zynikerin"
       }
     },
-    "frequency": 0.000001250001562501953,
     "gender": "f",
-    "lemma": "Zynikerin",
     "noArticle": false,
     "pluralOnly": false,
-    "singularOnly": false,
-    "translations": {
-      "en": [
-        "cynic"
-      ],
-      "fr": [
-        "cynique"
-      ]
-    },
-    "type": "noun"
+    "singularOnly": false
   },
   {
+    "lemma": "Zypressenholz",
+    "type": "noun",
+    "translations": {
+      "en": [],
+      "fr": [
+        "bois de cyprès"
+      ]
+    },
+    "frequency": 0.000001250001562501953,
     "cases": {
       "accusative": {
         "plural": "Zypressenhölzer",
@@ -1236,21 +1245,24 @@
         "singular": "Zypressenholz"
       }
     },
-    "frequency": 0.000001250001562501953,
     "gender": "n",
-    "lemma": "Zypressenholz",
     "noArticle": false,
     "pluralOnly": false,
-    "singularOnly": false,
-    "translations": {
-      "en": [],
-      "fr": [
-        "bois de cyprès"
-      ]
-    },
-    "type": "noun"
+    "singularOnly": false
   },
   {
+    "lemma": "Zypriot",
+    "type": "noun",
+    "translations": {
+      "en": [
+        "Cypriot"
+      ],
+      "fr": [
+        "Chypriote",
+        "Cypriote"
+      ]
+    },
+    "frequency": 0.000001250001562501953,
     "cases": {
       "accusative": {
         "plural": "Zyprioten",
@@ -1269,48 +1281,14 @@
         "singular": "Zypriot"
       }
     },
-    "frequency": 0.000001250001562501953,
     "gender": "m",
-    "lemma": "Zypriot",
     "noArticle": false,
     "pluralOnly": false,
-    "singularOnly": false,
-    "translations": {
-      "en": [
-        "Cypriot"
-      ],
-      "fr": [
-        "Chypriote",
-        "Cypriote"
-      ]
-    },
-    "type": "noun"
+    "singularOnly": false
   },
   {
-    "cases": {
-      "accusative": {
-        "plural": "Zystektomien",
-        "singular": "Zystektomie"
-      },
-      "dative": {
-        "plural": "Zystektomien",
-        "singular": "Zystektomie"
-      },
-      "genitive": {
-        "plural": "Zystektomien",
-        "singular": "Zystektomie"
-      },
-      "nominative": {
-        "plural": "Zystektomien",
-        "singular": "Zystektomie"
-      }
-    },
-    "frequency": 0.000001250001562501953,
-    "gender": "f",
     "lemma": "Zystektomie",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": false,
+    "type": "noun",
     "translations": {
       "en": [
         "cystectomy"
@@ -1319,9 +1297,42 @@
         "cystectomie"
       ]
     },
-    "type": "noun"
+    "frequency": 0.000001250001562501953,
+    "cases": {
+      "accusative": {
+        "plural": "Zystektomien",
+        "singular": "Zystektomie"
+      },
+      "dative": {
+        "plural": "Zystektomien",
+        "singular": "Zystektomie"
+      },
+      "genitive": {
+        "plural": "Zystektomien",
+        "singular": "Zystektomie"
+      },
+      "nominative": {
+        "plural": "Zystektomien",
+        "singular": "Zystektomie"
+      }
+    },
+    "gender": "f",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false
   },
   {
+    "lemma": "Zystizerkose",
+    "type": "noun",
+    "translations": {
+      "en": [
+        "cysticercosis"
+      ],
+      "fr": [
+        "cysticercose"
+      ]
+    },
+    "frequency": 0.000001250001562501953,
     "cases": {
       "accusative": {
         "plural": "Zystizerkosen",
@@ -1340,23 +1351,21 @@
         "singular": "Zystizerkose"
       }
     },
-    "frequency": 0.000001250001562501953,
     "gender": "f",
-    "lemma": "Zystizerkose",
     "noArticle": false,
     "pluralOnly": false,
-    "singularOnly": false,
-    "translations": {
-      "en": [
-        "cysticercosis"
-      ],
-      "fr": [
-        "cysticercose"
-      ]
-    },
-    "type": "noun"
+    "singularOnly": false
   },
   {
+    "lemma": "Zystoskop",
+    "type": "noun",
+    "translations": {
+      "en": [
+        "cystoscope"
+      ],
+      "fr": []
+    },
+    "frequency": 0.000001250001562501953,
     "cases": {
       "accusative": {
         "plural": "Zystoskope",
@@ -1375,21 +1384,21 @@
         "singular": "Zystoskop"
       }
     },
-    "frequency": 0.000001250001562501953,
     "gender": "n",
-    "lemma": "Zystoskop",
     "noArticle": false,
     "pluralOnly": false,
-    "singularOnly": false,
+    "singularOnly": false
+  },
+  {
+    "lemma": "Zystoskopie",
+    "type": "noun",
     "translations": {
       "en": [
-        "cystoscope"
+        "cystoscopy"
       ],
       "fr": []
     },
-    "type": "noun"
-  },
-  {
+    "frequency": 0.000001250001562501953,
     "cases": {
       "accusative": {
         "plural": "Zystoskopien",
@@ -1408,21 +1417,23 @@
         "singular": "Zystoskopie"
       }
     },
-    "frequency": 0.000001250001562501953,
     "gender": "f",
-    "lemma": "Zystoskopie",
     "noArticle": false,
     "pluralOnly": false,
-    "singularOnly": false,
-    "translations": {
-      "en": [
-        "cystoscopy"
-      ],
-      "fr": []
-    },
-    "type": "noun"
+    "singularOnly": false
   },
   {
+    "lemma": "Zytologe",
+    "type": "noun",
+    "translations": {
+      "en": [
+        "cytologist"
+      ],
+      "fr": [
+        "cytologiste"
+      ]
+    },
+    "frequency": 0.000001250001562501953,
     "cases": {
       "accusative": {
         "plural": "Zytologen",
@@ -1441,23 +1452,23 @@
         "singular": "Zytologe"
       }
     },
-    "frequency": 0.000001250001562501953,
     "gender": "m",
-    "lemma": "Zytologe",
     "noArticle": false,
     "pluralOnly": false,
-    "singularOnly": false,
-    "translations": {
-      "en": [
-        "cytologist"
-      ],
-      "fr": [
-        "cytologiste"
-      ]
-    },
-    "type": "noun"
+    "singularOnly": false
   },
   {
+    "lemma": "Zytoskelett",
+    "type": "noun",
+    "translations": {
+      "en": [
+        "cytoskeleton"
+      ],
+      "fr": [
+        "cytosquelette"
+      ]
+    },
+    "frequency": 0.000001250001562501953,
     "cases": {
       "accusative": {
         "plural": "Zytoskelette",
@@ -1476,23 +1487,23 @@
         "singular": "Zytoskelett"
       }
     },
-    "frequency": 0.000001250001562501953,
     "gender": "n",
-    "lemma": "Zytoskelett",
     "noArticle": false,
     "pluralOnly": false,
-    "singularOnly": false,
-    "translations": {
-      "en": [
-        "cytoskeleton"
-      ],
-      "fr": [
-        "cytosquelette"
-      ]
-    },
-    "type": "noun"
+    "singularOnly": false
   },
   {
+    "lemma": "Zytotoxizität",
+    "type": "noun",
+    "translations": {
+      "en": [
+        "cytotoxicity"
+      ],
+      "fr": [
+        "cytotoxicité"
+      ]
+    },
+    "frequency": 0.000001250001562501953,
     "cases": {
       "accusative": {
         "plural": null,
@@ -1511,20 +1522,9 @@
         "singular": "Zytotoxizität"
       }
     },
-    "frequency": 0.000001250001562501953,
     "gender": "f",
-    "lemma": "Zytotoxizität",
     "noArticle": false,
     "pluralOnly": false,
-    "singularOnly": true,
-    "translations": {
-      "en": [
-        "cytotoxicity"
-      ],
-      "fr": [
-        "cytotoxicité"
-      ]
-    },
-    "type": "noun"
+    "singularOnly": true
   }
 ]
