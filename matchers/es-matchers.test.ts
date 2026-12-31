@@ -11,7 +11,7 @@ import {
   SpanishAdjective,
   SpanishNoun,
   SpanishVerb,
-  Word,
+  LanguageWord,
   WordBase,
   WordType
 } from '../types.ts';
@@ -169,7 +169,7 @@ const token = (text: string, tag: SpanishPosTag): SpacyToken => ({
 const cases: {
   name: string;
   sentence: SpacyToken[];
-  expected: (Word | undefined)[];
+  expected: (LanguageWord<LanguageCode.Spanish> | undefined)[];
   lookupTables?: LookupTables<LanguageCode.Spanish>;
 }[] = [
   {

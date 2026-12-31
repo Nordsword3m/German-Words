@@ -15,7 +15,7 @@ import {
   Pronoun,
   SimpleForm,
   WordBase,
-  Word,
+  LanguageWord,
   WordType
 } from '../types.ts';
 import type { LookupTables } from '../wordLookup.ts';
@@ -119,7 +119,7 @@ const anziehen = makeVerb('anziehen');
 const lookupTables: LookupTables<LanguageCode.German> = {
   [WordType.Noun]: {
     hund: noun,
-    haus
+    haus: haus
   },
   [WordType.Verb]: {
     ruf: rufen,
@@ -135,7 +135,7 @@ const lookupTables: LookupTables<LanguageCode.German> = {
     schnellfährt: schnellfahren,
     wird: werden,
     muss: muessen,
-    anrufen,
+    anrufen: anrufen,
     sieht: sehen,
     aussieht: aussehen,
     hat: haben,
@@ -166,12 +166,13 @@ const token = (text: string, tag: GermanPosTag): SpacyToken => ({
   case: SpacyCase.Nom
 });
 
-const matchedLemmas = (words: (Word | undefined)[]) => words.map((word) => word?.lemma);
+const matchedLemmas = (words: (LanguageWord<LanguageCode.German> | undefined)[]) =>
+  words.map((word) => word?.lemma);
 
 const cases: {
   name: string;
   sentence: SpacyToken[];
-  expected: (Word | undefined)[];
+  expected: (LanguageWord<LanguageCode.German> | undefined)[];
   lookupTables?: LookupTables<LanguageCode.German>;
 }[] = [
   {

@@ -237,4 +237,7 @@ export type LanguageWords = {
 export type Noun = LanguageWords[LanguageCode][WordType.Noun];
 export type Verb = LanguageWords[LanguageCode][WordType.Verb];
 export type Adjective = LanguageWords[LanguageCode][WordType.Adjective];
-export type Word = Noun | Verb | Adjective;
+export type LanguageWord<L extends LanguageCode = LanguageCode> =
+  | LanguageWords[L][WordType.Noun]
+  | LanguageWords[L][WordType.Verb]
+  | LanguageWords[L][WordType.Adjective];

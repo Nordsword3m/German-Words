@@ -1,4 +1,22 @@
-import { WordBase, WordTypes, LanguageCode, LanguageCodes } from './types.ts';
+import {
+  WordBase,
+  WordTypes,
+  LanguageCode,
+  LanguageCodes,
+  WordType,
+  LanguageWords,
+  LanguageWord
+} from './types.ts';
+import {
+  validateGermanNoun,
+  validateGermanVerb,
+  validateGermanAdjective
+} from './validators/de-validator.ts';
+import {
+  validateSpanishAdjective,
+  validateSpanishNoun,
+  validateSpanishVerb
+} from './validators/es-validators.ts';
 
 const allowedChars: { [key in LanguageCode]: string } = {
   [LanguageCode.English]: 'a-zA-Zé',
@@ -151,4 +169,50 @@ export const validateWordBase = (word: WordBase) => {
   });
 
   validator.assertValid(word);
+};
+
+export type WordValidator<L extends LanguageCode, T extends WordType> = (
+  word: LanguageWords[L][T]
+) => void;
+
+const placeholderValidator: WordValidator<LanguageCode, WordType> = () => {};
+
+export const languageValidators: {
+  [L in LanguageCode]: {
+    [T in WordType]: WordValidator<L, T>;
+  };
+} = {
+  [LanguageCode.German]: {
+    [WordType.Noun]: validateGermanNoun,
+    [WordType.Verb]: validateGermanVerb,
+    [WordType.Adjective]: validateGermanAdjective
+  },
+  [LanguageCode.Spanish]: {
+    [WordType.Noun]: validateSpanishNoun,
+    [WordType.Verb]: validateSpanishVerb,
+    [WordType.Adjective]: validateSpanishAdjective
+  },
+  [LanguageCode.English]: {
+    [WordType.Noun]: placeholderValidator,
+    [WordType.Verb]: placeholderValidator,
+    [WordType.Adjective]: placeholderValidator
+  }
+};
+
+export const validateWords = <L extends LanguageCode>(language: L, words: LanguageWord<L>[]) => {
+  words.forEach((word) => {
+    switch (word.type) {
+      case WordType.Noun:
+        languageValidators[language][WordType.Noun](word as LanguageWords[L][WordType.Noun]);
+        break;
+      case WordType.Verb:
+        languageValidators[language][WordType.Verb](word as LanguageWords[L][WordType.Verb]);
+        break;
+      case WordType.Adjective:
+        languageValidators[language][WordType.Adjective](
+          word as LanguageWords[L][WordType.Adjective]
+        );
+        break;
+    }
+  });
 };

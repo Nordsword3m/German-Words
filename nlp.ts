@@ -1,6 +1,6 @@
 import { GermanPosTag, matchGermanSentence } from './matchers/de-matchers.ts';
 import { matchSpanishSentence, SpanishPosTag } from './matchers/es-matchers.ts';
-import { LanguageCode, Noun, Word, WordType } from './types.ts';
+import { LanguageCode, Noun, LanguageWord, WordType } from './types.ts';
 import { filterFalsey, removeEmojis } from './utils.ts';
 import { LookupTables } from './wordLookup.ts';
 
@@ -90,7 +90,7 @@ export type SpacyToken = {
 export type LanguageMatcher<L extends LanguageCode> = (
   sentence: SpacyToken[],
   lookupTables: LookupTables<L>
-) => (Word | undefined)[];
+) => (LanguageWord<L> | undefined)[];
 
 const languageMatchers: {
   [L in LanguageCode]?: LanguageMatcher<L>;
@@ -103,7 +103,7 @@ export const matchSentence = <L extends LanguageCode>(
   lang: L,
   sentence: SpacyToken[],
   lookupTables: LookupTables<L>
-): (Word | undefined)[] => {
+): (LanguageWord<L> | undefined)[] => {
   const matcher = languageMatchers[lang];
   return matcher ? matcher(sentence, lookupTables) : sentence.map(() => undefined);
 };
@@ -217,14 +217,17 @@ export class ApiCall {
     return filterFalsey(taggedSentences);
   }
 
-  async getWordDataSection(section: number, version: string): Promise<Word[] | undefined> {
+  async getWordDataSection(
+    section: number,
+    version: string
+  ): Promise<LanguageWord<LanguageCode.German>[] | undefined> {
     const url = new URL(`${this.baseUrl}/data/${version}/${section}.json`);
     url.searchParams.append('key', this.apiAuthKey);
     return await fetch(url)
       .then(async (response) => {
         if (response.status === 200) {
           const data = await response.json();
-          return data as Word[];
+          return data as LanguageWord<LanguageCode.German>[];
         }
         return undefined;
       })
@@ -236,11 +239,11 @@ export const getVocabWords = <L extends LanguageCode>(
   sentence: string,
   caller: ApiCall,
   lookupTables: LookupTables<L>
-): Promise<(Word | undefined)[] | undefined> =>
+): Promise<(LanguageWord<L> | undefined)[] | undefined> =>
   caller.tagSentence(sentence).then((tagged) => {
     if (!tagged) return undefined;
     return matchSentence(caller.lang, tagged, lookupTables);
   });
 
-export const getWordId = (word: Word) =>
+export const getWordId = (word: LanguageWord<LanguageCode.German>) =>
   word.lemma + word.type + (word.type === WordType.Noun ? (word as Noun).gender : '');

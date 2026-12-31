@@ -1,7 +1,7 @@
 import type { SpacyToken } from '../nlp.ts';
 import type { LookupTables } from '../wordLookup.ts';
 import { WordType } from '../types.ts';
-import type { LanguageCode, Word } from '../types.ts';
+import type { LanguageCode, LanguageWord } from '../types.ts';
 
 export enum SpanishPosTag {
   Noun = 'NOUN',
@@ -27,7 +27,7 @@ export enum SpanishPosTag {
 export const matchSpanishSentence = (
   sentence: SpacyToken[],
   lookupTables: LookupTables<LanguageCode.Spanish>
-): (Word | undefined)[] =>
+): (LanguageWord<LanguageCode.Spanish> | undefined)[] =>
   sentence.map((token) => {
     const word = token.text.toLowerCase();
 

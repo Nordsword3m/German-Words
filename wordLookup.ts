@@ -1,4 +1,4 @@
-import { LanguageCode, LanguageWords, Word, WordType } from './types.ts';
+import { LanguageCode, LanguageWords, LanguageWord, WordType } from './types.ts';
 import {
   getGermanNounLookups,
   getGermanVerbLookups,
@@ -37,7 +37,9 @@ export type LookupTables<L extends LanguageCode> = {
   [T in WordType]: { [key: string]: LanguageWords[L][T] };
 };
 
-export const getLookupTables = <L extends LanguageCode>(words: Word[]): LookupTables<L> => {
+export const getLookupTables = <L extends LanguageCode>(
+  words: LanguageWord<L>[]
+): LookupTables<L> => {
   const lookupTables: LookupTables<L> = {
     [WordType.Noun]: {},
     [WordType.Verb]: {},

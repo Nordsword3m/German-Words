@@ -1,5 +1,5 @@
 import { SpacyToken, isTagofType } from '../nlp.ts';
-import { LanguageCode, Word, WordType } from '../types.ts';
+import { LanguageCode, LanguageWord, WordType } from '../types.ts';
 import { LookupTables } from '../wordLookup.ts';
 
 export enum GermanPosTag {
@@ -72,8 +72,8 @@ export enum GermanPosTag {
 export const matchGermanSentence = (
   sentence: SpacyToken[],
   lookupTables: LookupTables<LanguageCode.German>
-): (Word | undefined)[] => {
-  const matched: (Word | undefined)[] = [];
+): (LanguageWord<LanguageCode.German> | undefined)[] => {
+  const matched: (LanguageWord<LanguageCode.German> | undefined)[] = [];
   let pendingVerb:
     | {
         outputIndex: number;
