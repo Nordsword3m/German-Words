@@ -1,7 +1,63 @@
 [
   {
+    "commonNouns": [],
+    "frequency": 0.000001250001562501953,
     "lemma": "zwiespältig",
-    "type": "adjective",
+    "mixed": {
+      "accusative": {
+        "f": "zwiespältige",
+        "m": "zwiespältigen",
+        "n": "zwiespältiges",
+        "p": "zwiespältigen"
+      },
+      "dative": {
+        "f": "zwiespältigen",
+        "m": "zwiespältigen",
+        "n": "zwiespältigen",
+        "p": "zwiespältigen"
+      },
+      "genitive": {
+        "f": "zwiespältigen",
+        "m": "zwiespältigen",
+        "n": "zwiespältigen",
+        "p": "zwiespältigen"
+      },
+      "nominative": {
+        "f": "zwiespältige",
+        "m": "zwiespältiger",
+        "n": "zwiespältiges",
+        "p": "zwiespältigen"
+      }
+    },
+    "notDeclinable": false,
+    "predicativeOnly": false,
+    "singularOnly": false,
+    "strong": {
+      "accusative": {
+        "f": "zwiespältige",
+        "m": "zwiespältigen",
+        "n": "zwiespältiges",
+        "p": "zwiespältige"
+      },
+      "dative": {
+        "f": "zwiespältiger",
+        "m": "zwiespältigem",
+        "n": "zwiespältigem",
+        "p": "zwiespältigen"
+      },
+      "genitive": {
+        "f": "zwiespältiger",
+        "m": "zwiespältigen",
+        "n": "zwiespältigen",
+        "p": "zwiespältiger"
+      },
+      "nominative": {
+        "f": "zwiespältige",
+        "m": "zwiespältiger",
+        "n": "zwiespältiges",
+        "p": "zwiespältige"
+      }
+    },
     "translations": {
       "en": [
         "ambivalent",
@@ -11,155 +67,123 @@
         "ambivalent"
       ]
     },
-    "predicativeOnly": false,
-    "singularOnly": false,
-    "notDeclinable": false,
-    "strong": {
-      "nominative": {
-        "m": "zwiespältiger",
-        "f": "zwiespältige",
-        "n": "zwiespältiges",
-        "p": "zwiespältige"
-      },
-      "accusative": {
-        "m": "zwiespältigen",
-        "f": "zwiespältige",
-        "n": "zwiespältiges",
-        "p": "zwiespältige"
-      },
-      "dative": {
-        "m": "zwiespältigem",
-        "f": "zwiespältiger",
-        "n": "zwiespältigem",
-        "p": "zwiespältigen"
-      },
-      "genitive": {
-        "m": "zwiespältigen",
-        "f": "zwiespältiger",
-        "n": "zwiespältigen",
-        "p": "zwiespältiger"
-      }
-    },
+    "type": "adjective",
     "weak": {
-      "nominative": {
-        "m": "zwiespältige",
-        "f": "zwiespältige",
-        "n": "zwiespältige",
-        "p": "zwiespältigen"
-      },
       "accusative": {
-        "m": "zwiespältigen",
         "f": "zwiespältige",
+        "m": "zwiespältigen",
         "n": "zwiespältige",
         "p": "zwiespältigen"
       },
       "dative": {
-        "m": "zwiespältigen",
         "f": "zwiespältigen",
+        "m": "zwiespältigen",
         "n": "zwiespältigen",
         "p": "zwiespältigen"
       },
       "genitive": {
-        "m": "zwiespältigen",
         "f": "zwiespältigen",
+        "m": "zwiespältigen",
         "n": "zwiespältigen",
+        "p": "zwiespältigen"
+      },
+      "nominative": {
+        "f": "zwiespältige",
+        "m": "zwiespältige",
+        "n": "zwiespältige",
         "p": "zwiespältigen"
       }
-    },
-    "mixed": {
-      "nominative": {
-        "m": "zwiespältiger",
-        "f": "zwiespältige",
-        "n": "zwiespältiges",
-        "p": "zwiespältigen"
-      },
+    }
+  },
+  {
+    "cases": {
       "accusative": {
-        "m": "zwiespältigen",
-        "f": "zwiespältige",
-        "n": "zwiespältiges",
-        "p": "zwiespältigen"
+        "plural": "Zwiesprachen",
+        "singular": "Zwiesprache"
       },
       "dative": {
-        "m": "zwiespältigen",
-        "f": "zwiespältigen",
-        "n": "zwiespältigen",
-        "p": "zwiespältigen"
+        "plural": "Zwiesprachen",
+        "singular": "Zwiesprache"
       },
       "genitive": {
-        "m": "zwiespältigen",
-        "f": "zwiespältigen",
-        "n": "zwiespältigen",
-        "p": "zwiespältigen"
+        "plural": "Zwiesprachen",
+        "singular": "Zwiesprache"
+      },
+      "nominative": {
+        "plural": "Zwiesprachen",
+        "singular": "Zwiesprache"
       }
     },
     "frequency": 0.000001250001562501953,
-    "commonNouns": []
-  },
-  {
-    "lemma": "Zwiesprache",
-    "type": "noun",
-    "translations": {
-      "en": [],
-      "fr": []
-    },
     "gender": "f",
+    "lemma": "Zwiesprache",
     "noArticle": false,
-    "singularOnly": false,
     "pluralOnly": false,
-    "cases": {
-      "nominative": {
-        "singular": "Zwiesprache",
-        "plural": "Zwiesprachen"
-      },
-      "accusative": {
-        "singular": "Zwiesprache",
-        "plural": "Zwiesprachen"
-      },
-      "dative": {
-        "singular": "Zwiesprache",
-        "plural": "Zwiesprachen"
-      },
-      "genitive": {
-        "singular": "Zwiesprache",
-        "plural": "Zwiesprachen"
-      }
-    },
-    "frequency": 0.000001250001562501953
-  },
-  {
-    "lemma": "Zwillingsmädchen",
-    "type": "noun",
+    "singularOnly": false,
     "translations": {
       "en": [],
       "fr": []
     },
-    "gender": "n",
-    "noArticle": false,
-    "singularOnly": false,
-    "pluralOnly": false,
-    "cases": {
-      "nominative": {
-        "singular": "Zwillingsmädchen",
-        "plural": "Zwillingsmädchen"
-      },
-      "accusative": {
-        "singular": "Zwillingsmädchen",
-        "plural": "Zwillingsmädchen"
-      },
-      "dative": {
-        "singular": "Zwillingsmädchen",
-        "plural": "Zwillingsmädchen"
-      },
-      "genitive": {
-        "singular": "Zwillingsmädchens",
-        "plural": "Zwillingsmädchen"
-      }
-    },
-    "frequency": 0.000001250001562501953
+    "type": "noun"
   },
   {
+    "cases": {
+      "accusative": {
+        "plural": "Zwillingsmädchen",
+        "singular": "Zwillingsmädchen"
+      },
+      "dative": {
+        "plural": "Zwillingsmädchen",
+        "singular": "Zwillingsmädchen"
+      },
+      "genitive": {
+        "plural": "Zwillingsmädchen",
+        "singular": "Zwillingsmädchens"
+      },
+      "nominative": {
+        "plural": "Zwillingsmädchen",
+        "singular": "Zwillingsmädchen"
+      }
+    },
+    "frequency": 0.000001250001562501953,
+    "gender": "n",
+    "lemma": "Zwillingsmädchen",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false,
+    "translations": {
+      "en": [],
+      "fr": []
+    },
+    "type": "noun"
+  },
+  {
+    "frequency": 0.000001250001562501953,
+    "gerund": "zwirbelnd",
+    "imperative": {
+      "du": "zwirbel",
+      "ihr": "zwirbelt"
+    },
     "lemma": "zwirbeln",
-    "type": "verb",
+    "modal": false,
+    "perfect": "gezwirbelt",
+    "present": {
+      "Sie": "zwirbeln",
+      "du": "zwirbelst",
+      "es": "zwirbelt",
+      "ich": "zwirble",
+      "ihr": "zwirbelt"
+    },
+    "reflexive": false,
+    "separable": false,
+    "simple": {
+      "Sie": "zwirbelten",
+      "du": "zwirbeltest",
+      "es": "zwirbelte",
+      "ich": "zwirbelte",
+      "ihr": "zwirbeltet"
+    },
+    "superSeparable": false,
     "translations": {
       "en": [
         "twirl"
@@ -169,70 +193,68 @@
         "tortiller"
       ]
     },
-    "separable": false,
-    "superSeparable": false,
-    "modal": false,
-    "reflexive": false,
-    "present": {
-      "ich": "zwirble",
-      "du": "zwirbelst",
-      "es": "zwirbelt",
-      "ihr": "zwirbelt",
-      "Sie": "zwirbeln"
-    },
-    "simple": {
-      "ich": "zwirbelte",
-      "du": "zwirbeltest",
-      "es": "zwirbelte",
-      "ihr": "zwirbeltet",
-      "Sie": "zwirbelten"
-    },
-    "imperative": {
-      "du": "zwirbel",
-      "ihr": "zwirbelt"
-    },
-    "perfect": "gezwirbelt",
-    "gerund": "zwirbelnd",
-    "zuinfinitive": "zu zwirbeln",
+    "type": "verb",
     "withSein": false,
-    "frequency": 0.000001250001562501953
+    "zuinfinitive": "zu zwirbeln"
   },
   {
+    "cases": {
+      "accusative": {
+        "plural": "Zwischenbereiche",
+        "singular": "Zwischenbereich"
+      },
+      "dative": {
+        "plural": "Zwischenbereichen",
+        "singular": "Zwischenbereich"
+      },
+      "genitive": {
+        "plural": "Zwischenbereiche",
+        "singular": "Zwischenbereichs"
+      },
+      "nominative": {
+        "plural": "Zwischenbereiche",
+        "singular": "Zwischenbereich"
+      }
+    },
+    "frequency": 0.000001250001562501953,
+    "gender": "m",
     "lemma": "Zwischenbereich",
-    "type": "noun",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false,
     "translations": {
       "en": [
         "intermediate area"
       ],
       "fr": []
     },
-    "gender": "m",
-    "noArticle": false,
-    "singularOnly": false,
-    "pluralOnly": false,
-    "cases": {
-      "nominative": {
-        "singular": "Zwischenbereich",
-        "plural": "Zwischenbereiche"
-      },
-      "accusative": {
-        "singular": "Zwischenbereich",
-        "plural": "Zwischenbereiche"
-      },
-      "dative": {
-        "singular": "Zwischenbereich",
-        "plural": "Zwischenbereichen"
-      },
-      "genitive": {
-        "singular": "Zwischenbereichs",
-        "plural": "Zwischenbereiche"
-      }
-    },
-    "frequency": 0.000001250001562501953
+    "type": "noun"
   },
   {
+    "cases": {
+      "accusative": {
+        "plural": "Zwischenhirne",
+        "singular": "Zwischenhirn"
+      },
+      "dative": {
+        "plural": "Zwischenhirnen",
+        "singular": "Zwischenhirne"
+      },
+      "genitive": {
+        "plural": "Zwischenhirne",
+        "singular": "Zwischenhirnes"
+      },
+      "nominative": {
+        "plural": "Zwischenhirne",
+        "singular": "Zwischenhirn"
+      }
+    },
+    "frequency": 0.000001250001562501953,
+    "gender": "n",
     "lemma": "Zwischenhirn",
-    "type": "noun",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false,
     "translations": {
       "en": [
         "diencephalon"
@@ -241,378 +263,412 @@
         "diencéphale"
       ]
     },
-    "gender": "n",
-    "noArticle": false,
-    "singularOnly": false,
-    "pluralOnly": false,
-    "cases": {
-      "nominative": {
-        "singular": "Zwischenhirn",
-        "plural": "Zwischenhirne"
-      },
-      "accusative": {
-        "singular": "Zwischenhirn",
-        "plural": "Zwischenhirne"
-      },
-      "dative": {
-        "singular": "Zwischenhirne",
-        "plural": "Zwischenhirnen"
-      },
-      "genitive": {
-        "singular": "Zwischenhirnes",
-        "plural": "Zwischenhirne"
-      }
-    },
-    "frequency": 0.000001250001562501953
+    "type": "noun"
   },
   {
+    "cases": {
+      "accusative": {
+        "plural": "Zwischennamen",
+        "singular": "Zwischennamen"
+      },
+      "dative": {
+        "plural": "Zwischennamen",
+        "singular": "Zwischennamen"
+      },
+      "genitive": {
+        "plural": "Zwischennamen",
+        "singular": "Zwischennamens"
+      },
+      "nominative": {
+        "plural": "Zwischennamen",
+        "singular": "Zwischenname"
+      }
+    },
+    "frequency": 0.000001250001562501953,
+    "gender": "m",
     "lemma": "Zwischenname",
-    "type": "noun",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false,
     "translations": {
       "en": [
         "middle name"
       ],
       "fr": []
     },
-    "gender": "m",
-    "noArticle": false,
-    "singularOnly": false,
-    "pluralOnly": false,
-    "cases": {
-      "nominative": {
-        "singular": "Zwischenname",
-        "plural": "Zwischennamen"
-      },
-      "accusative": {
-        "singular": "Zwischennamen",
-        "plural": "Zwischennamen"
-      },
-      "dative": {
-        "singular": "Zwischennamen",
-        "plural": "Zwischennamen"
-      },
-      "genitive": {
-        "singular": "Zwischennamens",
-        "plural": "Zwischennamen"
-      }
-    },
-    "frequency": 0.000001250001562501953
+    "type": "noun"
   },
   {
+    "cases": {
+      "accusative": {
+        "plural": "Zwischenrufer",
+        "singular": "Zwischenrufer"
+      },
+      "dative": {
+        "plural": "Zwischenrufern",
+        "singular": "Zwischenrufer"
+      },
+      "genitive": {
+        "plural": "Zwischenrufer",
+        "singular": "Zwischenrufers"
+      },
+      "nominative": {
+        "plural": "Zwischenrufer",
+        "singular": "Zwischenrufer"
+      }
+    },
+    "frequency": 0.000001250001562501953,
+    "gender": "m",
     "lemma": "Zwischenrufer",
-    "type": "noun",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false,
     "translations": {
       "en": [],
       "fr": []
     },
-    "gender": "m",
-    "noArticle": false,
-    "singularOnly": false,
-    "pluralOnly": false,
-    "cases": {
-      "nominative": {
-        "singular": "Zwischenrufer",
-        "plural": "Zwischenrufer"
-      },
-      "accusative": {
-        "singular": "Zwischenrufer",
-        "plural": "Zwischenrufer"
-      },
-      "dative": {
-        "singular": "Zwischenrufer",
-        "plural": "Zwischenrufern"
-      },
-      "genitive": {
-        "singular": "Zwischenrufers",
-        "plural": "Zwischenrufer"
-      }
-    },
-    "frequency": 0.000001250001562501953
+    "type": "noun"
   },
   {
-    "lemma": "zwischenschalten",
-    "type": "verb",
-    "translations": {
-      "en": [],
-      "fr": []
-    },
-    "separable": true,
-    "superSeparable": false,
-    "modal": false,
-    "reflexive": false,
-    "present": {
-      "ich": "schalte zwischen",
-      "du": "schaltest zwischen",
-      "es": "schaltet zwischen",
-      "ihr": "schaltet zwischen",
-      "Sie": "schalten zwischen"
-    },
-    "simple": {
-      "ich": "schaltete zwischen",
-      "du": "schaltetest zwischen",
-      "es": "schaltete zwischen",
-      "ihr": "schaltetet zwischen",
-      "Sie": "schalteten zwischen"
-    },
+    "frequency": 0.000001250001562501953,
+    "gerund": "zwischenschaltend",
     "imperative": {
       "du": "schalte zwischen",
       "ihr": "schaltet zwischen"
     },
+    "lemma": "zwischenschalten",
+    "modal": false,
     "perfect": "zwischengeschaltet",
-    "gerund": "zwischenschaltend",
-    "zuinfinitive": "zwischenzuschalten",
+    "present": {
+      "Sie": "schalten zwischen",
+      "du": "schaltest zwischen",
+      "es": "schaltet zwischen",
+      "ich": "schalte zwischen",
+      "ihr": "schaltet zwischen"
+    },
+    "reflexive": false,
+    "separable": true,
+    "simple": {
+      "Sie": "schalteten zwischen",
+      "du": "schaltetest zwischen",
+      "es": "schaltete zwischen",
+      "ich": "schaltete zwischen",
+      "ihr": "schaltetet zwischen"
+    },
+    "superSeparable": false,
+    "translations": {
+      "en": [],
+      "fr": []
+    },
+    "type": "verb",
     "withSein": false,
-    "frequency": 0.000001250001562501953
+    "zuinfinitive": "zwischenzuschalten"
   },
   {
+    "cases": {
+      "accusative": {
+        "plural": "Zwischenwände",
+        "singular": "Zwischenwand"
+      },
+      "dative": {
+        "plural": "Zwischenwänden",
+        "singular": "Zwischenwand"
+      },
+      "genitive": {
+        "plural": "Zwischenwände",
+        "singular": "Zwischenwand"
+      },
+      "nominative": {
+        "plural": "Zwischenwände",
+        "singular": "Zwischenwand"
+      }
+    },
+    "frequency": 0.000001250001562501953,
+    "gender": "f",
     "lemma": "Zwischenwand",
-    "type": "noun",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false,
     "translations": {
       "en": [],
       "fr": [
         "cloison"
       ]
     },
-    "gender": "f",
-    "noArticle": false,
-    "singularOnly": false,
-    "pluralOnly": false,
-    "cases": {
-      "nominative": {
-        "singular": "Zwischenwand",
-        "plural": "Zwischenwände"
-      },
-      "accusative": {
-        "singular": "Zwischenwand",
-        "plural": "Zwischenwände"
-      },
-      "dative": {
-        "singular": "Zwischenwand",
-        "plural": "Zwischenwänden"
-      },
-      "genitive": {
-        "singular": "Zwischenwand",
-        "plural": "Zwischenwände"
-      }
-    },
-    "frequency": 0.000001250001562501953
+    "type": "noun"
   },
   {
+    "cases": {
+      "accusative": {
+        "plural": "Zwischenwelten",
+        "singular": "Zwischenwelt"
+      },
+      "dative": {
+        "plural": "Zwischenwelten",
+        "singular": "Zwischenwelt"
+      },
+      "genitive": {
+        "plural": "Zwischenwelten",
+        "singular": "Zwischenwelt"
+      },
+      "nominative": {
+        "plural": "Zwischenwelten",
+        "singular": "Zwischenwelt"
+      }
+    },
+    "frequency": 0.000001250001562501953,
+    "gender": "f",
     "lemma": "Zwischenwelt",
-    "type": "noun",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false,
     "translations": {
       "en": [],
       "fr": []
     },
-    "gender": "f",
-    "noArticle": false,
-    "singularOnly": false,
-    "pluralOnly": false,
-    "cases": {
-      "nominative": {
-        "singular": "Zwischenwelt",
-        "plural": "Zwischenwelten"
-      },
-      "accusative": {
-        "singular": "Zwischenwelt",
-        "plural": "Zwischenwelten"
-      },
-      "dative": {
-        "singular": "Zwischenwelt",
-        "plural": "Zwischenwelten"
-      },
-      "genitive": {
-        "singular": "Zwischenwelt",
-        "plural": "Zwischenwelten"
-      }
-    },
-    "frequency": 0.000001250001562501953
+    "type": "noun"
   },
   {
+    "commonNouns": [],
+    "frequency": 0.000001250001562501953,
     "lemma": "zwittrig",
-    "type": "adjective",
-    "translations": {
-      "en": [],
-      "fr": []
+    "mixed": {
+      "accusative": {
+        "f": "zwittrige",
+        "m": "zwittrigen",
+        "n": "zwittriges",
+        "p": "zwittrigen"
+      },
+      "dative": {
+        "f": "zwittrigen",
+        "m": "zwittrigen",
+        "n": "zwittrigen",
+        "p": "zwittrigen"
+      },
+      "genitive": {
+        "f": "zwittrigen",
+        "m": "zwittrigen",
+        "n": "zwittrigen",
+        "p": "zwittrigen"
+      },
+      "nominative": {
+        "f": "zwittrige",
+        "m": "zwittriger",
+        "n": "zwittriges",
+        "p": "zwittrigen"
+      }
     },
+    "notDeclinable": false,
     "predicativeOnly": false,
     "singularOnly": false,
-    "notDeclinable": false,
     "strong": {
-      "nominative": {
-        "m": "zwittriger",
-        "f": "zwittrige",
-        "n": "zwittriges",
-        "p": "zwittrige"
-      },
       "accusative": {
-        "m": "zwittrigen",
         "f": "zwittrige",
+        "m": "zwittrigen",
         "n": "zwittriges",
         "p": "zwittrige"
       },
       "dative": {
-        "m": "zwittrigem",
         "f": "zwittriger",
+        "m": "zwittrigem",
         "n": "zwittrigem",
         "p": "zwittrigen"
       },
       "genitive": {
-        "m": "zwittrigen",
         "f": "zwittriger",
+        "m": "zwittrigen",
         "n": "zwittrigen",
         "p": "zwittriger"
-      }
-    },
-    "weak": {
+      },
       "nominative": {
-        "m": "zwittrige",
         "f": "zwittrige",
-        "n": "zwittrige",
-        "p": "zwittrigen"
-      },
-      "accusative": {
-        "m": "zwittrigen",
-        "f": "zwittrige",
-        "n": "zwittrige",
-        "p": "zwittrigen"
-      },
-      "dative": {
-        "m": "zwittrigen",
-        "f": "zwittrigen",
-        "n": "zwittrigen",
-        "p": "zwittrigen"
-      },
-      "genitive": {
-        "m": "zwittrigen",
-        "f": "zwittrigen",
-        "n": "zwittrigen",
-        "p": "zwittrigen"
-      }
-    },
-    "mixed": {
-      "nominative": {
         "m": "zwittriger",
-        "f": "zwittrige",
         "n": "zwittriges",
-        "p": "zwittrigen"
-      },
-      "accusative": {
-        "m": "zwittrigen",
-        "f": "zwittrige",
-        "n": "zwittriges",
-        "p": "zwittrigen"
-      },
-      "dative": {
-        "m": "zwittrigen",
-        "f": "zwittrigen",
-        "n": "zwittrigen",
-        "p": "zwittrigen"
-      },
-      "genitive": {
-        "m": "zwittrigen",
-        "f": "zwittrigen",
-        "n": "zwittrigen",
-        "p": "zwittrigen"
+        "p": "zwittrige"
       }
     },
-    "frequency": 0.000001250001562501953,
-    "commonNouns": []
-  },
-  {
-    "lemma": "zwölfbändig",
-    "type": "adjective",
     "translations": {
       "en": [],
       "fr": []
     },
+    "type": "adjective",
+    "weak": {
+      "accusative": {
+        "f": "zwittrige",
+        "m": "zwittrigen",
+        "n": "zwittrige",
+        "p": "zwittrigen"
+      },
+      "dative": {
+        "f": "zwittrigen",
+        "m": "zwittrigen",
+        "n": "zwittrigen",
+        "p": "zwittrigen"
+      },
+      "genitive": {
+        "f": "zwittrigen",
+        "m": "zwittrigen",
+        "n": "zwittrigen",
+        "p": "zwittrigen"
+      },
+      "nominative": {
+        "f": "zwittrige",
+        "m": "zwittrige",
+        "n": "zwittrige",
+        "p": "zwittrigen"
+      }
+    }
+  },
+  {
+    "commonNouns": [],
+    "frequency": 0.000001250001562501953,
+    "lemma": "zwölfbändig",
+    "mixed": {
+      "accusative": {
+        "f": "zwölfbändige",
+        "m": "zwölfbändigen",
+        "n": "zwölfbändiges",
+        "p": "zwölfbändigen"
+      },
+      "dative": {
+        "f": "zwölfbändigen",
+        "m": "zwölfbändigen",
+        "n": "zwölfbändigen",
+        "p": "zwölfbändigen"
+      },
+      "genitive": {
+        "f": "zwölfbändigen",
+        "m": "zwölfbändigen",
+        "n": "zwölfbändigen",
+        "p": "zwölfbändigen"
+      },
+      "nominative": {
+        "f": "zwölfbändige",
+        "m": "zwölfbändiger",
+        "n": "zwölfbändiges",
+        "p": "zwölfbändigen"
+      }
+    },
+    "notDeclinable": false,
     "predicativeOnly": false,
     "singularOnly": false,
-    "notDeclinable": false,
     "strong": {
-      "nominative": {
-        "m": "zwölfbändiger",
-        "f": "zwölfbändige",
-        "n": "zwölfbändiges",
-        "p": "zwölfbändige"
-      },
       "accusative": {
-        "m": "zwölfbändigen",
         "f": "zwölfbändige",
+        "m": "zwölfbändigen",
         "n": "zwölfbändiges",
         "p": "zwölfbändige"
       },
       "dative": {
-        "m": "zwölfbändigem",
         "f": "zwölfbändiger",
+        "m": "zwölfbändigem",
         "n": "zwölfbändigem",
         "p": "zwölfbändigen"
       },
       "genitive": {
-        "m": "zwölfbändigen",
         "f": "zwölfbändiger",
+        "m": "zwölfbändigen",
         "n": "zwölfbändigen",
         "p": "zwölfbändiger"
-      }
-    },
-    "weak": {
+      },
       "nominative": {
-        "m": "zwölfbändige",
         "f": "zwölfbändige",
-        "n": "zwölfbändige",
-        "p": "zwölfbändigen"
-      },
-      "accusative": {
-        "m": "zwölfbändigen",
-        "f": "zwölfbändige",
-        "n": "zwölfbändige",
-        "p": "zwölfbändigen"
-      },
-      "dative": {
-        "m": "zwölfbändigen",
-        "f": "zwölfbändigen",
-        "n": "zwölfbändigen",
-        "p": "zwölfbändigen"
-      },
-      "genitive": {
-        "m": "zwölfbändigen",
-        "f": "zwölfbändigen",
-        "n": "zwölfbändigen",
-        "p": "zwölfbändigen"
-      }
-    },
-    "mixed": {
-      "nominative": {
         "m": "zwölfbändiger",
-        "f": "zwölfbändige",
         "n": "zwölfbändiges",
-        "p": "zwölfbändigen"
-      },
+        "p": "zwölfbändige"
+      }
+    },
+    "translations": {
+      "en": [],
+      "fr": []
+    },
+    "type": "adjective",
+    "weak": {
       "accusative": {
-        "m": "zwölfbändigen",
         "f": "zwölfbändige",
-        "n": "zwölfbändiges",
+        "m": "zwölfbändigen",
+        "n": "zwölfbändige",
         "p": "zwölfbändigen"
       },
       "dative": {
-        "m": "zwölfbändigen",
         "f": "zwölfbändigen",
+        "m": "zwölfbändigen",
         "n": "zwölfbändigen",
         "p": "zwölfbändigen"
       },
       "genitive": {
-        "m": "zwölfbändigen",
         "f": "zwölfbändigen",
+        "m": "zwölfbändigen",
         "n": "zwölfbändigen",
         "p": "zwölfbändigen"
+      },
+      "nominative": {
+        "f": "zwölfbändige",
+        "m": "zwölfbändige",
+        "n": "zwölfbändige",
+        "p": "zwölfbändigen"
       }
-    },
-    "frequency": 0.000001250001562501953,
-    "commonNouns": []
+    }
   },
   {
+    "commonNouns": [],
+    "frequency": 0.000001250001562501953,
     "lemma": "zwölfeckig",
-    "type": "adjective",
+    "mixed": {
+      "accusative": {
+        "f": "zwölfeckige",
+        "m": "zwölfeckigen",
+        "n": "zwölfeckiges",
+        "p": "zwölfeckigen"
+      },
+      "dative": {
+        "f": "zwölfeckigen",
+        "m": "zwölfeckigen",
+        "n": "zwölfeckigen",
+        "p": "zwölfeckigen"
+      },
+      "genitive": {
+        "f": "zwölfeckigen",
+        "m": "zwölfeckigen",
+        "n": "zwölfeckigen",
+        "p": "zwölfeckigen"
+      },
+      "nominative": {
+        "f": "zwölfeckige",
+        "m": "zwölfeckiger",
+        "n": "zwölfeckiges",
+        "p": "zwölfeckigen"
+      }
+    },
+    "notDeclinable": false,
+    "predicativeOnly": false,
+    "singularOnly": false,
+    "strong": {
+      "accusative": {
+        "f": "zwölfeckige",
+        "m": "zwölfeckigen",
+        "n": "zwölfeckiges",
+        "p": "zwölfeckige"
+      },
+      "dative": {
+        "f": "zwölfeckiger",
+        "m": "zwölfeckigem",
+        "n": "zwölfeckigem",
+        "p": "zwölfeckigen"
+      },
+      "genitive": {
+        "f": "zwölfeckiger",
+        "m": "zwölfeckigen",
+        "n": "zwölfeckigen",
+        "p": "zwölfeckiger"
+      },
+      "nominative": {
+        "f": "zwölfeckige",
+        "m": "zwölfeckiger",
+        "n": "zwölfeckiges",
+        "p": "zwölfeckige"
+      }
+    },
     "translations": {
       "en": [
         "dodecagonal"
@@ -621,463 +677,429 @@
         "dodécagonal"
       ]
     },
-    "predicativeOnly": false,
-    "singularOnly": false,
-    "notDeclinable": false,
-    "strong": {
-      "nominative": {
-        "m": "zwölfeckiger",
-        "f": "zwölfeckige",
-        "n": "zwölfeckiges",
-        "p": "zwölfeckige"
-      },
-      "accusative": {
-        "m": "zwölfeckigen",
-        "f": "zwölfeckige",
-        "n": "zwölfeckiges",
-        "p": "zwölfeckige"
-      },
-      "dative": {
-        "m": "zwölfeckigem",
-        "f": "zwölfeckiger",
-        "n": "zwölfeckigem",
-        "p": "zwölfeckigen"
-      },
-      "genitive": {
-        "m": "zwölfeckigen",
-        "f": "zwölfeckiger",
-        "n": "zwölfeckigen",
-        "p": "zwölfeckiger"
-      }
-    },
+    "type": "adjective",
     "weak": {
+      "accusative": {
+        "f": "zwölfeckige",
+        "m": "zwölfeckigen",
+        "n": "zwölfeckige",
+        "p": "zwölfeckigen"
+      },
+      "dative": {
+        "f": "zwölfeckigen",
+        "m": "zwölfeckigen",
+        "n": "zwölfeckigen",
+        "p": "zwölfeckigen"
+      },
+      "genitive": {
+        "f": "zwölfeckigen",
+        "m": "zwölfeckigen",
+        "n": "zwölfeckigen",
+        "p": "zwölfeckigen"
+      },
       "nominative": {
+        "f": "zwölfeckige",
         "m": "zwölfeckige",
-        "f": "zwölfeckige",
         "n": "zwölfeckige",
         "p": "zwölfeckigen"
-      },
-      "accusative": {
-        "m": "zwölfeckigen",
-        "f": "zwölfeckige",
-        "n": "zwölfeckige",
-        "p": "zwölfeckigen"
-      },
-      "dative": {
-        "m": "zwölfeckigen",
-        "f": "zwölfeckigen",
-        "n": "zwölfeckigen",
-        "p": "zwölfeckigen"
-      },
-      "genitive": {
-        "m": "zwölfeckigen",
-        "f": "zwölfeckigen",
-        "n": "zwölfeckigen",
-        "p": "zwölfeckigen"
       }
-    },
-    "mixed": {
-      "nominative": {
-        "m": "zwölfeckiger",
-        "f": "zwölfeckige",
-        "n": "zwölfeckiges",
-        "p": "zwölfeckigen"
-      },
-      "accusative": {
-        "m": "zwölfeckigen",
-        "f": "zwölfeckige",
-        "n": "zwölfeckiges",
-        "p": "zwölfeckigen"
-      },
-      "dative": {
-        "m": "zwölfeckigen",
-        "f": "zwölfeckigen",
-        "n": "zwölfeckigen",
-        "p": "zwölfeckigen"
-      },
-      "genitive": {
-        "m": "zwölfeckigen",
-        "f": "zwölfeckigen",
-        "n": "zwölfeckigen",
-        "p": "zwölfeckigen"
-      }
-    },
-    "frequency": 0.000001250001562501953,
-    "commonNouns": []
+    }
   },
   {
+    "commonNouns": [],
+    "frequency": 0.000001250001562501953,
     "lemma": "zwölfseitig",
-    "type": "adjective",
+    "mixed": {
+      "accusative": {
+        "f": "zwölfseitige",
+        "m": "zwölfseitigen",
+        "n": "zwölfseitiges",
+        "p": "zwölfseitigen"
+      },
+      "dative": {
+        "f": "zwölfseitigen",
+        "m": "zwölfseitigen",
+        "n": "zwölfseitigen",
+        "p": "zwölfseitigen"
+      },
+      "genitive": {
+        "f": "zwölfseitigen",
+        "m": "zwölfseitigen",
+        "n": "zwölfseitigen",
+        "p": "zwölfseitigen"
+      },
+      "nominative": {
+        "f": "zwölfseitige",
+        "m": "zwölfseitiger",
+        "n": "zwölfseitiges",
+        "p": "zwölfseitigen"
+      }
+    },
+    "notDeclinable": false,
+    "predicativeOnly": false,
+    "singularOnly": false,
+    "strong": {
+      "accusative": {
+        "f": "zwölfseitige",
+        "m": "zwölfseitigen",
+        "n": "zwölfseitiges",
+        "p": "zwölfseitige"
+      },
+      "dative": {
+        "f": "zwölfseitiger",
+        "m": "zwölfseitigem",
+        "n": "zwölfseitigem",
+        "p": "zwölfseitigen"
+      },
+      "genitive": {
+        "f": "zwölfseitiger",
+        "m": "zwölfseitigen",
+        "n": "zwölfseitigen",
+        "p": "zwölfseitiger"
+      },
+      "nominative": {
+        "f": "zwölfseitige",
+        "m": "zwölfseitiger",
+        "n": "zwölfseitiges",
+        "p": "zwölfseitige"
+      }
+    },
     "translations": {
       "en": [
         "dodecagonal"
       ],
       "fr": []
     },
-    "predicativeOnly": false,
-    "singularOnly": false,
-    "notDeclinable": false,
-    "strong": {
-      "nominative": {
-        "m": "zwölfseitiger",
-        "f": "zwölfseitige",
-        "n": "zwölfseitiges",
-        "p": "zwölfseitige"
-      },
-      "accusative": {
-        "m": "zwölfseitigen",
-        "f": "zwölfseitige",
-        "n": "zwölfseitiges",
-        "p": "zwölfseitige"
-      },
-      "dative": {
-        "m": "zwölfseitigem",
-        "f": "zwölfseitiger",
-        "n": "zwölfseitigem",
-        "p": "zwölfseitigen"
-      },
-      "genitive": {
-        "m": "zwölfseitigen",
-        "f": "zwölfseitiger",
-        "n": "zwölfseitigen",
-        "p": "zwölfseitiger"
-      }
-    },
+    "type": "adjective",
     "weak": {
+      "accusative": {
+        "f": "zwölfseitige",
+        "m": "zwölfseitigen",
+        "n": "zwölfseitige",
+        "p": "zwölfseitigen"
+      },
+      "dative": {
+        "f": "zwölfseitigen",
+        "m": "zwölfseitigen",
+        "n": "zwölfseitigen",
+        "p": "zwölfseitigen"
+      },
+      "genitive": {
+        "f": "zwölfseitigen",
+        "m": "zwölfseitigen",
+        "n": "zwölfseitigen",
+        "p": "zwölfseitigen"
+      },
       "nominative": {
+        "f": "zwölfseitige",
         "m": "zwölfseitige",
-        "f": "zwölfseitige",
         "n": "zwölfseitige",
         "p": "zwölfseitigen"
-      },
-      "accusative": {
-        "m": "zwölfseitigen",
-        "f": "zwölfseitige",
-        "n": "zwölfseitige",
-        "p": "zwölfseitigen"
-      },
-      "dative": {
-        "m": "zwölfseitigen",
-        "f": "zwölfseitigen",
-        "n": "zwölfseitigen",
-        "p": "zwölfseitigen"
-      },
-      "genitive": {
-        "m": "zwölfseitigen",
-        "f": "zwölfseitigen",
-        "n": "zwölfseitigen",
-        "p": "zwölfseitigen"
       }
-    },
-    "mixed": {
-      "nominative": {
-        "m": "zwölfseitiger",
-        "f": "zwölfseitige",
-        "n": "zwölfseitiges",
-        "p": "zwölfseitigen"
-      },
-      "accusative": {
-        "m": "zwölfseitigen",
-        "f": "zwölfseitige",
-        "n": "zwölfseitiges",
-        "p": "zwölfseitigen"
-      },
-      "dative": {
-        "m": "zwölfseitigen",
-        "f": "zwölfseitigen",
-        "n": "zwölfseitigen",
-        "p": "zwölfseitigen"
-      },
-      "genitive": {
-        "m": "zwölfseitigen",
-        "f": "zwölfseitigen",
-        "n": "zwölfseitigen",
-        "p": "zwölfseitigen"
-      }
-    },
-    "frequency": 0.000001250001562501953,
-    "commonNouns": []
+    }
   },
   {
+    "commonNouns": [],
+    "frequency": 0.000001250001562501953,
     "lemma": "zwölfstellig",
-    "type": "adjective",
+    "mixed": {
+      "accusative": {
+        "f": "zwölfstellige",
+        "m": "zwölfstelligen",
+        "n": "zwölfstelliges",
+        "p": "zwölfstelligen"
+      },
+      "dative": {
+        "f": "zwölfstelligen",
+        "m": "zwölfstelligen",
+        "n": "zwölfstelligen",
+        "p": "zwölfstelligen"
+      },
+      "genitive": {
+        "f": "zwölfstelligen",
+        "m": "zwölfstelligen",
+        "n": "zwölfstelligen",
+        "p": "zwölfstelligen"
+      },
+      "nominative": {
+        "f": "zwölfstellige",
+        "m": "zwölfstelliger",
+        "n": "zwölfstelliges",
+        "p": "zwölfstelligen"
+      }
+    },
+    "notDeclinable": false,
+    "predicativeOnly": false,
+    "singularOnly": false,
+    "strong": {
+      "accusative": {
+        "f": "zwölfstellige",
+        "m": "zwölfstelligen",
+        "n": "zwölfstelliges",
+        "p": "zwölfstellige"
+      },
+      "dative": {
+        "f": "zwölfstelliger",
+        "m": "zwölfstelligem",
+        "n": "zwölfstelligem",
+        "p": "zwölfstelligen"
+      },
+      "genitive": {
+        "f": "zwölfstelliger",
+        "m": "zwölfstelligen",
+        "n": "zwölfstelligen",
+        "p": "zwölfstelliger"
+      },
+      "nominative": {
+        "f": "zwölfstellige",
+        "m": "zwölfstelliger",
+        "n": "zwölfstelliges",
+        "p": "zwölfstellige"
+      }
+    },
     "translations": {
       "en": [],
       "fr": [
         "à douze chiffres"
       ]
     },
-    "predicativeOnly": false,
-    "singularOnly": false,
-    "notDeclinable": false,
-    "strong": {
-      "nominative": {
-        "m": "zwölfstelliger",
-        "f": "zwölfstellige",
-        "n": "zwölfstelliges",
-        "p": "zwölfstellige"
-      },
-      "accusative": {
-        "m": "zwölfstelligen",
-        "f": "zwölfstellige",
-        "n": "zwölfstelliges",
-        "p": "zwölfstellige"
-      },
-      "dative": {
-        "m": "zwölfstelligem",
-        "f": "zwölfstelliger",
-        "n": "zwölfstelligem",
-        "p": "zwölfstelligen"
-      },
-      "genitive": {
-        "m": "zwölfstelligen",
-        "f": "zwölfstelliger",
-        "n": "zwölfstelligen",
-        "p": "zwölfstelliger"
-      }
-    },
+    "type": "adjective",
     "weak": {
+      "accusative": {
+        "f": "zwölfstellige",
+        "m": "zwölfstelligen",
+        "n": "zwölfstellige",
+        "p": "zwölfstelligen"
+      },
+      "dative": {
+        "f": "zwölfstelligen",
+        "m": "zwölfstelligen",
+        "n": "zwölfstelligen",
+        "p": "zwölfstelligen"
+      },
+      "genitive": {
+        "f": "zwölfstelligen",
+        "m": "zwölfstelligen",
+        "n": "zwölfstelligen",
+        "p": "zwölfstelligen"
+      },
       "nominative": {
+        "f": "zwölfstellige",
         "m": "zwölfstellige",
-        "f": "zwölfstellige",
         "n": "zwölfstellige",
         "p": "zwölfstelligen"
-      },
-      "accusative": {
-        "m": "zwölfstelligen",
-        "f": "zwölfstellige",
-        "n": "zwölfstellige",
-        "p": "zwölfstelligen"
-      },
-      "dative": {
-        "m": "zwölfstelligen",
-        "f": "zwölfstelligen",
-        "n": "zwölfstelligen",
-        "p": "zwölfstelligen"
-      },
-      "genitive": {
-        "m": "zwölfstelligen",
-        "f": "zwölfstelligen",
-        "n": "zwölfstelligen",
-        "p": "zwölfstelligen"
       }
-    },
-    "mixed": {
-      "nominative": {
-        "m": "zwölfstelliger",
-        "f": "zwölfstellige",
-        "n": "zwölfstelliges",
-        "p": "zwölfstelligen"
-      },
-      "accusative": {
-        "m": "zwölfstelligen",
-        "f": "zwölfstellige",
-        "n": "zwölfstelliges",
-        "p": "zwölfstelligen"
-      },
-      "dative": {
-        "m": "zwölfstelligen",
-        "f": "zwölfstelligen",
-        "n": "zwölfstelligen",
-        "p": "zwölfstelligen"
-      },
-      "genitive": {
-        "m": "zwölfstelligen",
-        "f": "zwölfstelligen",
-        "n": "zwölfstelligen",
-        "p": "zwölfstelligen"
-      }
-    },
-    "frequency": 0.000001250001562501953,
-    "commonNouns": []
+    }
   },
   {
+    "commonNouns": [],
+    "frequency": 0.000001250001562501953,
     "lemma": "zwölfwöchig",
-    "type": "adjective",
-    "translations": {
-      "en": [],
-      "fr": []
+    "mixed": {
+      "accusative": {
+        "f": "zwölfwöchige",
+        "m": "zwölfwöchigen",
+        "n": "zwölfwöchiges",
+        "p": "zwölfwöchigen"
+      },
+      "dative": {
+        "f": "zwölfwöchigen",
+        "m": "zwölfwöchigen",
+        "n": "zwölfwöchigen",
+        "p": "zwölfwöchigen"
+      },
+      "genitive": {
+        "f": "zwölfwöchigen",
+        "m": "zwölfwöchigen",
+        "n": "zwölfwöchigen",
+        "p": "zwölfwöchigen"
+      },
+      "nominative": {
+        "f": "zwölfwöchige",
+        "m": "zwölfwöchiger",
+        "n": "zwölfwöchiges",
+        "p": "zwölfwöchigen"
+      }
     },
+    "notDeclinable": false,
     "predicativeOnly": false,
     "singularOnly": false,
-    "notDeclinable": false,
     "strong": {
-      "nominative": {
-        "m": "zwölfwöchiger",
-        "f": "zwölfwöchige",
-        "n": "zwölfwöchiges",
-        "p": "zwölfwöchige"
-      },
       "accusative": {
-        "m": "zwölfwöchigen",
         "f": "zwölfwöchige",
+        "m": "zwölfwöchigen",
         "n": "zwölfwöchiges",
         "p": "zwölfwöchige"
       },
       "dative": {
-        "m": "zwölfwöchigem",
         "f": "zwölfwöchiger",
+        "m": "zwölfwöchigem",
         "n": "zwölfwöchigem",
         "p": "zwölfwöchigen"
       },
       "genitive": {
-        "m": "zwölfwöchigen",
         "f": "zwölfwöchiger",
+        "m": "zwölfwöchigen",
         "n": "zwölfwöchigen",
         "p": "zwölfwöchiger"
-      }
-    },
-    "weak": {
+      },
       "nominative": {
-        "m": "zwölfwöchige",
         "f": "zwölfwöchige",
-        "n": "zwölfwöchige",
-        "p": "zwölfwöchigen"
-      },
-      "accusative": {
-        "m": "zwölfwöchigen",
-        "f": "zwölfwöchige",
-        "n": "zwölfwöchige",
-        "p": "zwölfwöchigen"
-      },
-      "dative": {
-        "m": "zwölfwöchigen",
-        "f": "zwölfwöchigen",
-        "n": "zwölfwöchigen",
-        "p": "zwölfwöchigen"
-      },
-      "genitive": {
-        "m": "zwölfwöchigen",
-        "f": "zwölfwöchigen",
-        "n": "zwölfwöchigen",
-        "p": "zwölfwöchigen"
-      }
-    },
-    "mixed": {
-      "nominative": {
         "m": "zwölfwöchiger",
-        "f": "zwölfwöchige",
         "n": "zwölfwöchiges",
-        "p": "zwölfwöchigen"
-      },
+        "p": "zwölfwöchige"
+      }
+    },
+    "translations": {
+      "en": [],
+      "fr": []
+    },
+    "type": "adjective",
+    "weak": {
       "accusative": {
-        "m": "zwölfwöchigen",
         "f": "zwölfwöchige",
-        "n": "zwölfwöchiges",
+        "m": "zwölfwöchigen",
+        "n": "zwölfwöchige",
         "p": "zwölfwöchigen"
       },
       "dative": {
-        "m": "zwölfwöchigen",
         "f": "zwölfwöchigen",
+        "m": "zwölfwöchigen",
         "n": "zwölfwöchigen",
         "p": "zwölfwöchigen"
       },
       "genitive": {
-        "m": "zwölfwöchigen",
         "f": "zwölfwöchigen",
+        "m": "zwölfwöchigen",
         "n": "zwölfwöchigen",
         "p": "zwölfwöchigen"
+      },
+      "nominative": {
+        "f": "zwölfwöchige",
+        "m": "zwölfwöchige",
+        "n": "zwölfwöchige",
+        "p": "zwölfwöchigen"
+      }
+    }
+  },
+  {
+    "cases": {
+      "accusative": {
+        "plural": null,
+        "singular": "Zwölfzahl"
+      },
+      "dative": {
+        "plural": null,
+        "singular": "Zwölfzahl"
+      },
+      "genitive": {
+        "plural": null,
+        "singular": "Zwölfzahl"
+      },
+      "nominative": {
+        "plural": null,
+        "singular": "Zwölfzahl"
       }
     },
     "frequency": 0.000001250001562501953,
-    "commonNouns": []
-  },
-  {
-    "lemma": "Zwölfzahl",
-    "type": "noun",
-    "translations": {
-      "en": [],
-      "fr": []
-    },
     "gender": "f",
+    "lemma": "Zwölfzahl",
     "noArticle": false,
+    "pluralOnly": false,
     "singularOnly": true,
-    "pluralOnly": false,
-    "cases": {
-      "nominative": {
-        "singular": "Zwölfzahl",
-        "plural": null
-      },
-      "accusative": {
-        "singular": "Zwölfzahl",
-        "plural": null
-      },
-      "dative": {
-        "singular": "Zwölfzahl",
-        "plural": null
-      },
-      "genitive": {
-        "singular": "Zwölfzahl",
-        "plural": null
-      }
+    "translations": {
+      "en": [],
+      "fr": []
     },
-    "frequency": 0.000001250001562501953
+    "type": "noun"
   },
   {
+    "cases": {
+      "accusative": {
+        "plural": "Zwölfzylinder",
+        "singular": "Zwölfzylinder"
+      },
+      "dative": {
+        "plural": "Zwölfzylindern",
+        "singular": "Zwölfzylinder"
+      },
+      "genitive": {
+        "plural": "Zwölfzylinder",
+        "singular": "Zwölfzylinders"
+      },
+      "nominative": {
+        "plural": "Zwölfzylinder",
+        "singular": "Zwölfzylinder"
+      }
+    },
+    "frequency": 0.000001250001562501953,
+    "gender": "m",
     "lemma": "Zwölfzylinder",
-    "type": "noun",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false,
     "translations": {
       "en": [],
       "fr": []
     },
-    "gender": "m",
-    "noArticle": false,
-    "singularOnly": false,
-    "pluralOnly": false,
-    "cases": {
-      "nominative": {
-        "singular": "Zwölfzylinder",
-        "plural": "Zwölfzylinder"
-      },
-      "accusative": {
-        "singular": "Zwölfzylinder",
-        "plural": "Zwölfzylinder"
-      },
-      "dative": {
-        "singular": "Zwölfzylinder",
-        "plural": "Zwölfzylindern"
-      },
-      "genitive": {
-        "singular": "Zwölfzylinders",
-        "plural": "Zwölfzylinder"
-      }
-    },
-    "frequency": 0.000001250001562501953
+    "type": "noun"
   },
   {
+    "cases": {
+      "accusative": {
+        "plural": "Zwölfzylindermotoren",
+        "singular": "Zwölfzylindermotor"
+      },
+      "dative": {
+        "plural": "Zwölfzylindermotoren",
+        "singular": "Zwölfzylindermotor"
+      },
+      "genitive": {
+        "plural": "Zwölfzylindermotoren",
+        "singular": "Zwölfzylindermotors"
+      },
+      "nominative": {
+        "plural": "Zwölfzylindermotoren",
+        "singular": "Zwölfzylindermotor"
+      }
+    },
+    "frequency": 0.000001250001562501953,
+    "gender": "m",
     "lemma": "Zwölfzylindermotor",
-    "type": "noun",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false,
     "translations": {
       "en": [],
       "fr": []
     },
-    "gender": "m",
-    "noArticle": false,
-    "singularOnly": false,
-    "pluralOnly": false,
-    "cases": {
-      "nominative": {
-        "singular": "Zwölfzylindermotor",
-        "plural": "Zwölfzylindermotoren"
-      },
-      "accusative": {
-        "singular": "Zwölfzylindermotor",
-        "plural": "Zwölfzylindermotoren"
-      },
-      "dative": {
-        "singular": "Zwölfzylindermotor",
-        "plural": "Zwölfzylindermotoren"
-      },
-      "genitive": {
-        "singular": "Zwölfzylindermotors",
-        "plural": "Zwölfzylindermotoren"
-      }
-    },
-    "frequency": 0.000001250001562501953
+    "type": "noun"
   },
   {
+    "cases": {
+      "accusative": {
+        "plural": "Zyanide",
+        "singular": "Zyanid"
+      },
+      "dative": {
+        "plural": "Zyaniden",
+        "singular": "Zyanid"
+      },
+      "genitive": {
+        "plural": "Zyanide",
+        "singular": "Zyanids"
+      },
+      "nominative": {
+        "plural": "Zyanide",
+        "singular": "Zyanid"
+      }
+    },
+    "frequency": 0.000001250001562501953,
+    "gender": "n",
     "lemma": "Zyanid",
-    "type": "noun",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false,
     "translations": {
       "en": [
         "cyanide"
@@ -1086,33 +1108,33 @@
         "cyanure"
       ]
     },
-    "gender": "n",
-    "noArticle": false,
-    "singularOnly": false,
-    "pluralOnly": false,
-    "cases": {
-      "nominative": {
-        "singular": "Zyanid",
-        "plural": "Zyanide"
-      },
-      "accusative": {
-        "singular": "Zyanid",
-        "plural": "Zyanide"
-      },
-      "dative": {
-        "singular": "Zyanid",
-        "plural": "Zyaniden"
-      },
-      "genitive": {
-        "singular": "Zyanids",
-        "plural": "Zyanide"
-      }
-    },
-    "frequency": 0.000001250001562501953
+    "type": "noun"
   },
   {
+    "cases": {
+      "accusative": {
+        "plural": "Zyklopen",
+        "singular": "Zyklopen"
+      },
+      "dative": {
+        "plural": "Zyklopen",
+        "singular": "Zyklopen"
+      },
+      "genitive": {
+        "plural": "Zyklopen",
+        "singular": "Zyklopen"
+      },
+      "nominative": {
+        "plural": "Zyklopen",
+        "singular": "Zyklop"
+      }
+    },
+    "frequency": 0.000001250001562501953,
+    "gender": "m",
     "lemma": "Zyklop",
-    "type": "noun",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false,
     "translations": {
       "en": [
         "cyclops"
@@ -1121,33 +1143,33 @@
         "cyclope"
       ]
     },
-    "gender": "m",
-    "noArticle": false,
-    "singularOnly": false,
-    "pluralOnly": false,
-    "cases": {
-      "nominative": {
-        "singular": "Zyklop",
-        "plural": "Zyklopen"
-      },
-      "accusative": {
-        "singular": "Zyklopen",
-        "plural": "Zyklopen"
-      },
-      "dative": {
-        "singular": "Zyklopen",
-        "plural": "Zyklopen"
-      },
-      "genitive": {
-        "singular": "Zyklopen",
-        "plural": "Zyklopen"
-      }
-    },
-    "frequency": 0.000001250001562501953
+    "type": "noun"
   },
   {
+    "cases": {
+      "accusative": {
+        "plural": "Zylinderschlösser",
+        "singular": "Zylinderschloss"
+      },
+      "dative": {
+        "plural": "Zylinderschlössern",
+        "singular": "Zylinderschloss"
+      },
+      "genitive": {
+        "plural": "Zylinderschlösser",
+        "singular": "Zylinderschlosses"
+      },
+      "nominative": {
+        "plural": "Zylinderschlösser",
+        "singular": "Zylinderschloss"
+      }
+    },
+    "frequency": 0.000001250001562501953,
+    "gender": "n",
     "lemma": "Zylinderschloss",
-    "type": "noun",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false,
     "translations": {
       "en": [
         "barrel-lock",
@@ -1158,33 +1180,33 @@
         "serrure à cylindre"
       ]
     },
-    "gender": "n",
-    "noArticle": false,
-    "singularOnly": false,
-    "pluralOnly": false,
-    "cases": {
-      "nominative": {
-        "singular": "Zylinderschloss",
-        "plural": "Zylinderschlösser"
-      },
-      "accusative": {
-        "singular": "Zylinderschloss",
-        "plural": "Zylinderschlösser"
-      },
-      "dative": {
-        "singular": "Zylinderschloss",
-        "plural": "Zylinderschlössern"
-      },
-      "genitive": {
-        "singular": "Zylinderschlosses",
-        "plural": "Zylinderschlösser"
-      }
-    },
-    "frequency": 0.000001250001562501953
+    "type": "noun"
   },
   {
+    "cases": {
+      "accusative": {
+        "plural": "Zynikerinnen",
+        "singular": "Zynikerin"
+      },
+      "dative": {
+        "plural": "Zynikerinnen",
+        "singular": "Zynikerin"
+      },
+      "genitive": {
+        "plural": "Zynikerinnen",
+        "singular": "Zynikerin"
+      },
+      "nominative": {
+        "plural": "Zynikerinnen",
+        "singular": "Zynikerin"
+      }
+    },
+    "frequency": 0.000001250001562501953,
+    "gender": "f",
     "lemma": "Zynikerin",
-    "type": "noun",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false,
     "translations": {
       "en": [
         "cynic"
@@ -1193,66 +1215,66 @@
         "cynique"
       ]
     },
-    "gender": "f",
-    "noArticle": false,
-    "singularOnly": false,
-    "pluralOnly": false,
-    "cases": {
-      "nominative": {
-        "singular": "Zynikerin",
-        "plural": "Zynikerinnen"
-      },
-      "accusative": {
-        "singular": "Zynikerin",
-        "plural": "Zynikerinnen"
-      },
-      "dative": {
-        "singular": "Zynikerin",
-        "plural": "Zynikerinnen"
-      },
-      "genitive": {
-        "singular": "Zynikerin",
-        "plural": "Zynikerinnen"
-      }
-    },
-    "frequency": 0.000001250001562501953
+    "type": "noun"
   },
   {
+    "cases": {
+      "accusative": {
+        "plural": "Zypressenhölzer",
+        "singular": "Zypressenholz"
+      },
+      "dative": {
+        "plural": "Zypressenhölzern",
+        "singular": "Zypressenholze"
+      },
+      "genitive": {
+        "plural": "Zypressenhölzer",
+        "singular": "Zypressenholzes"
+      },
+      "nominative": {
+        "plural": "Zypressenhölzer",
+        "singular": "Zypressenholz"
+      }
+    },
+    "frequency": 0.000001250001562501953,
+    "gender": "n",
     "lemma": "Zypressenholz",
-    "type": "noun",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false,
     "translations": {
       "en": [],
       "fr": [
         "bois de cyprès"
       ]
     },
-    "gender": "n",
-    "noArticle": false,
-    "singularOnly": false,
-    "pluralOnly": false,
-    "cases": {
-      "nominative": {
-        "singular": "Zypressenholz",
-        "plural": "Zypressenhölzer"
-      },
-      "accusative": {
-        "singular": "Zypressenholz",
-        "plural": "Zypressenhölzer"
-      },
-      "dative": {
-        "singular": "Zypressenholze",
-        "plural": "Zypressenhölzern"
-      },
-      "genitive": {
-        "singular": "Zypressenholzes",
-        "plural": "Zypressenhölzer"
-      }
-    },
-    "frequency": 0.000001250001562501953
+    "type": "noun"
   },
   {
+    "cases": {
+      "accusative": {
+        "plural": "Zyprioten",
+        "singular": "Zyprioten"
+      },
+      "dative": {
+        "plural": "Zyprioten",
+        "singular": "Zyprioten"
+      },
+      "genitive": {
+        "plural": "Zyprioten",
+        "singular": "Zyprioten"
+      },
+      "nominative": {
+        "plural": "Zyprioten",
+        "singular": "Zypriot"
+      }
+    },
+    "frequency": 0.000001250001562501953,
+    "gender": "m",
     "lemma": "Zypriot",
-    "type": "noun",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false,
     "translations": {
       "en": [
         "Cypriot"
@@ -1262,33 +1284,33 @@
         "Cypriote"
       ]
     },
-    "gender": "m",
-    "noArticle": false,
-    "singularOnly": false,
-    "pluralOnly": false,
-    "cases": {
-      "nominative": {
-        "singular": "Zypriot",
-        "plural": "Zyprioten"
-      },
-      "accusative": {
-        "singular": "Zyprioten",
-        "plural": "Zyprioten"
-      },
-      "dative": {
-        "singular": "Zyprioten",
-        "plural": "Zyprioten"
-      },
-      "genitive": {
-        "singular": "Zyprioten",
-        "plural": "Zyprioten"
-      }
-    },
-    "frequency": 0.000001250001562501953
+    "type": "noun"
   },
   {
+    "cases": {
+      "accusative": {
+        "plural": "Zystektomien",
+        "singular": "Zystektomie"
+      },
+      "dative": {
+        "plural": "Zystektomien",
+        "singular": "Zystektomie"
+      },
+      "genitive": {
+        "plural": "Zystektomien",
+        "singular": "Zystektomie"
+      },
+      "nominative": {
+        "plural": "Zystektomien",
+        "singular": "Zystektomie"
+      }
+    },
+    "frequency": 0.000001250001562501953,
+    "gender": "f",
     "lemma": "Zystektomie",
-    "type": "noun",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false,
     "translations": {
       "en": [
         "cystectomy"
@@ -1297,33 +1319,33 @@
         "cystectomie"
       ]
     },
-    "gender": "f",
-    "noArticle": false,
-    "singularOnly": false,
-    "pluralOnly": false,
-    "cases": {
-      "nominative": {
-        "singular": "Zystektomie",
-        "plural": "Zystektomien"
-      },
-      "accusative": {
-        "singular": "Zystektomie",
-        "plural": "Zystektomien"
-      },
-      "dative": {
-        "singular": "Zystektomie",
-        "plural": "Zystektomien"
-      },
-      "genitive": {
-        "singular": "Zystektomie",
-        "plural": "Zystektomien"
-      }
-    },
-    "frequency": 0.000001250001562501953
+    "type": "noun"
   },
   {
+    "cases": {
+      "accusative": {
+        "plural": "Zystizerkosen",
+        "singular": "Zystizerkose"
+      },
+      "dative": {
+        "plural": "Zystizerkosen",
+        "singular": "Zystizerkose"
+      },
+      "genitive": {
+        "plural": "Zystizerkosen",
+        "singular": "Zystizerkose"
+      },
+      "nominative": {
+        "plural": "Zystizerkosen",
+        "singular": "Zystizerkose"
+      }
+    },
+    "frequency": 0.000001250001562501953,
+    "gender": "f",
     "lemma": "Zystizerkose",
-    "type": "noun",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false,
     "translations": {
       "en": [
         "cysticercosis"
@@ -1332,99 +1354,99 @@
         "cysticercose"
       ]
     },
-    "gender": "f",
-    "noArticle": false,
-    "singularOnly": false,
-    "pluralOnly": false,
-    "cases": {
-      "nominative": {
-        "singular": "Zystizerkose",
-        "plural": "Zystizerkosen"
-      },
-      "accusative": {
-        "singular": "Zystizerkose",
-        "plural": "Zystizerkosen"
-      },
-      "dative": {
-        "singular": "Zystizerkose",
-        "plural": "Zystizerkosen"
-      },
-      "genitive": {
-        "singular": "Zystizerkose",
-        "plural": "Zystizerkosen"
-      }
-    },
-    "frequency": 0.000001250001562501953
+    "type": "noun"
   },
   {
+    "cases": {
+      "accusative": {
+        "plural": "Zystoskope",
+        "singular": "Zystoskop"
+      },
+      "dative": {
+        "plural": "Zystoskopen",
+        "singular": "Zystoskop"
+      },
+      "genitive": {
+        "plural": "Zystoskope",
+        "singular": "Zystoskops"
+      },
+      "nominative": {
+        "plural": "Zystoskope",
+        "singular": "Zystoskop"
+      }
+    },
+    "frequency": 0.000001250001562501953,
+    "gender": "n",
     "lemma": "Zystoskop",
-    "type": "noun",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false,
     "translations": {
       "en": [
         "cystoscope"
       ],
       "fr": []
     },
-    "gender": "n",
-    "noArticle": false,
-    "singularOnly": false,
-    "pluralOnly": false,
-    "cases": {
-      "nominative": {
-        "singular": "Zystoskop",
-        "plural": "Zystoskope"
-      },
-      "accusative": {
-        "singular": "Zystoskop",
-        "plural": "Zystoskope"
-      },
-      "dative": {
-        "singular": "Zystoskop",
-        "plural": "Zystoskopen"
-      },
-      "genitive": {
-        "singular": "Zystoskops",
-        "plural": "Zystoskope"
-      }
-    },
-    "frequency": 0.000001250001562501953
+    "type": "noun"
   },
   {
+    "cases": {
+      "accusative": {
+        "plural": "Zystoskopien",
+        "singular": "Zystoskopie"
+      },
+      "dative": {
+        "plural": "Zystoskopien",
+        "singular": "Zystoskopie"
+      },
+      "genitive": {
+        "plural": "Zystoskopien",
+        "singular": "Zystoskopie"
+      },
+      "nominative": {
+        "plural": "Zystoskopien",
+        "singular": "Zystoskopie"
+      }
+    },
+    "frequency": 0.000001250001562501953,
+    "gender": "f",
     "lemma": "Zystoskopie",
-    "type": "noun",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false,
     "translations": {
       "en": [
         "cystoscopy"
       ],
       "fr": []
     },
-    "gender": "f",
-    "noArticle": false,
-    "singularOnly": false,
-    "pluralOnly": false,
-    "cases": {
-      "nominative": {
-        "singular": "Zystoskopie",
-        "plural": "Zystoskopien"
-      },
-      "accusative": {
-        "singular": "Zystoskopie",
-        "plural": "Zystoskopien"
-      },
-      "dative": {
-        "singular": "Zystoskopie",
-        "plural": "Zystoskopien"
-      },
-      "genitive": {
-        "singular": "Zystoskopie",
-        "plural": "Zystoskopien"
-      }
-    },
-    "frequency": 0.000001250001562501953
+    "type": "noun"
   },
   {
+    "cases": {
+      "accusative": {
+        "plural": "Zytologen",
+        "singular": "Zytologen"
+      },
+      "dative": {
+        "plural": "Zytologen",
+        "singular": "Zytologen"
+      },
+      "genitive": {
+        "plural": "Zytologen",
+        "singular": "Zytologen"
+      },
+      "nominative": {
+        "plural": "Zytologen",
+        "singular": "Zytologe"
+      }
+    },
+    "frequency": 0.000001250001562501953,
+    "gender": "m",
     "lemma": "Zytologe",
-    "type": "noun",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false,
     "translations": {
       "en": [
         "cytologist"
@@ -1433,33 +1455,33 @@
         "cytologiste"
       ]
     },
-    "gender": "m",
-    "noArticle": false,
-    "singularOnly": false,
-    "pluralOnly": false,
-    "cases": {
-      "nominative": {
-        "singular": "Zytologe",
-        "plural": "Zytologen"
-      },
-      "accusative": {
-        "singular": "Zytologen",
-        "plural": "Zytologen"
-      },
-      "dative": {
-        "singular": "Zytologen",
-        "plural": "Zytologen"
-      },
-      "genitive": {
-        "singular": "Zytologen",
-        "plural": "Zytologen"
-      }
-    },
-    "frequency": 0.000001250001562501953
+    "type": "noun"
   },
   {
+    "cases": {
+      "accusative": {
+        "plural": "Zytoskelette",
+        "singular": "Zytoskelett"
+      },
+      "dative": {
+        "plural": "Zytoskeletten",
+        "singular": "Zytoskelett"
+      },
+      "genitive": {
+        "plural": "Zytoskelette",
+        "singular": "Zytoskelettes"
+      },
+      "nominative": {
+        "plural": "Zytoskelette",
+        "singular": "Zytoskelett"
+      }
+    },
+    "frequency": 0.000001250001562501953,
+    "gender": "n",
     "lemma": "Zytoskelett",
-    "type": "noun",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false,
     "translations": {
       "en": [
         "cytoskeleton"
@@ -1468,33 +1490,33 @@
         "cytosquelette"
       ]
     },
-    "gender": "n",
-    "noArticle": false,
-    "singularOnly": false,
-    "pluralOnly": false,
-    "cases": {
-      "nominative": {
-        "singular": "Zytoskelett",
-        "plural": "Zytoskelette"
-      },
-      "accusative": {
-        "singular": "Zytoskelett",
-        "plural": "Zytoskelette"
-      },
-      "dative": {
-        "singular": "Zytoskelett",
-        "plural": "Zytoskeletten"
-      },
-      "genitive": {
-        "singular": "Zytoskelettes",
-        "plural": "Zytoskelette"
-      }
-    },
-    "frequency": 0.000001250001562501953
+    "type": "noun"
   },
   {
+    "cases": {
+      "accusative": {
+        "plural": null,
+        "singular": "Zytotoxizität"
+      },
+      "dative": {
+        "plural": null,
+        "singular": "Zytotoxizität"
+      },
+      "genitive": {
+        "plural": null,
+        "singular": "Zytotoxizität"
+      },
+      "nominative": {
+        "plural": null,
+        "singular": "Zytotoxizität"
+      }
+    },
+    "frequency": 0.000001250001562501953,
+    "gender": "f",
     "lemma": "Zytotoxizität",
-    "type": "noun",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": true,
     "translations": {
       "en": [
         "cytotoxicity"
@@ -1503,28 +1525,6 @@
         "cytotoxicité"
       ]
     },
-    "gender": "f",
-    "noArticle": false,
-    "singularOnly": true,
-    "pluralOnly": false,
-    "cases": {
-      "nominative": {
-        "singular": "Zytotoxizität",
-        "plural": null
-      },
-      "accusative": {
-        "singular": "Zytotoxizität",
-        "plural": null
-      },
-      "dative": {
-        "singular": "Zytotoxizität",
-        "plural": null
-      },
-      "genitive": {
-        "singular": "Zytotoxizität",
-        "plural": null
-      }
-    },
-    "frequency": 0.000001250001562501953
+    "type": "noun"
   }
 ]
