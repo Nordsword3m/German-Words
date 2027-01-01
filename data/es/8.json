@@ -1,5 +1,137 @@
 [
   {
+    "lemma": "nasal",
+    "language": "es",
+    "type": "adjective",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000022513344785121375,
+    "commonNouns": [
+      "derecha"
+    ],
+    "forms": {
+      "na": {
+        "f": "nasal",
+        "fp": "nasales",
+        "m": "nasal",
+        "p": "nasales"
+      }
+    },
+    "invariable": true
+  },
+  {
+    "lemma": "necesitado",
+    "language": "es",
+    "type": "adjective",
+    "translations": {
+      "de": [
+        "Bedürftige"
+      ],
+      "en": [
+        "needy"
+      ],
+      "es": []
+    },
+    "frequency": 0.000022513344785121375,
+    "commonNouns": [],
+    "forms": {
+      "na": {
+        "f": "necesitada",
+        "fp": "necesitadas",
+        "m": "necesitado",
+        "p": "necesitados"
+      }
+    },
+    "invariable": false
+  },
+  {
+    "lemma": "neerlandés",
+    "language": "es",
+    "type": "adjective",
+    "translations": {
+      "de": [
+        "Niederländisch"
+      ],
+      "en": [
+        "Dutch",
+        "Dutchman"
+      ],
+      "es": []
+    },
+    "frequency": 0.000022513344785121375,
+    "commonNouns": [],
+    "forms": {
+      "na": {
+        "f": "neerlandesa",
+        "fp": "neerlandesas",
+        "m": "neerlandés",
+        "p": "neerlandeses"
+      }
+    },
+    "invariable": false
+  },
+  {
+    "lemma": "normalidad",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [
+        "normality"
+      ],
+      "es": []
+    },
+    "frequency": 0.000022513344785121375,
+    "cases": {
+      "na": {
+        "plural": "normalidades",
+        "singular": "normalidad"
+      }
+    },
+    "gender": "f"
+  },
+  {
+    "lemma": "okapi",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [
+        "okapi"
+      ],
+      "es": []
+    },
+    "frequency": 0.000022513344785121375,
+    "cases": {
+      "na": {
+        "plural": "okapis",
+        "singular": "okapi"
+      }
+    },
+    "gender": "m"
+  },
+  {
+    "lemma": "operador",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000022513344785121375,
+    "cases": {
+      "na": {
+        "plural": "operadores",
+        "singular": "operador"
+      }
+    },
+    "gender": "m"
+  },
+  {
     "lemma": "operador",
     "language": "es",
     "type": "noun",
@@ -1778,7 +1910,7 @@
       "fpp": "refunfuñamos",
       "fps": "refunfuño",
       "spp": "refunfuñáis",
-      "sps": "refunfuñás",
+      "sps": "refunfuñas",
       "tpp": "refunfuñan",
       "tps": "refunfuña"
     },
@@ -2435,7 +2567,7 @@
     "future": {
       "fpp": "sumergiremos",
       "fps": "sumergiré",
-      "spp": "sumergiereis",
+      "spp": "sumergiréis",
       "sps": "sumergirás",
       "tpp": "sumergirán",
       "tps": "sumergirá"
@@ -2458,7 +2590,7 @@
     "present": {
       "fpp": "sumergimos",
       "fps": "sumerjo",
-      "spp": "sumerjáis",
+      "spp": "sumergís",
       "sps": "sumerges",
       "tpp": "sumergen",
       "tps": "sumerge"
@@ -2529,7 +2661,7 @@
     "participle": "tallado",
     "present": {
       "fpp": "tallamos",
-      "fps": "talle",
+      "fps": "tallo",
       "spp": "talláis",
       "sps": "tallas",
       "tpp": "tallan",
@@ -4644,62 +4776,6 @@
     "gender": "m"
   },
   {
-    "lemma": "asfixiar",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [
-        "asphyxiate",
-        "choke",
-        "smother",
-        "suffocate"
-      ],
-      "es": []
-    },
-    "frequency": 0.000020262010306609238,
-    "future": {
-      "fpp": "asfixiaremos",
-      "fps": "asfixiaré",
-      "spp": "asfixiaréis",
-      "sps": "asfixiarás",
-      "tpp": "asfixiarán",
-      "tps": "asfixiará"
-    },
-    "gerund": "asfixiando",
-    "imperative": {
-      "spp": "asfixiad",
-      "sps": "asfixia"
-    },
-    "imperfect": {
-      "fpp": "asfixiábamos",
-      "fps": "asfixiaba",
-      "spp": "asfixiabais",
-      "sps": "asfixiabas",
-      "tpp": "asfixiaban",
-      "tps": "asfixiaba"
-    },
-    "modal": false,
-    "participle": "asfixiado",
-    "present": {
-      "fpp": "asfixiamos",
-      "fps": "asfixio",
-      "spp": "asfixiáis",
-      "sps": "asfixiás",
-      "tpp": "asfixian",
-      "tps": "asfixia"
-    },
-    "preterite": {
-      "fpp": "asfixiamos",
-      "fps": "asfixié",
-      "spp": "asfixiasteis",
-      "sps": "asfixiaste",
-      "tpp": "asfixiaron",
-      "tps": "asfixió"
-    },
-    "pronomial": false
-  },
-  {
     "lemma": "asno",
     "language": "es",
     "type": "noun",
@@ -4878,7 +4954,7 @@
     "present": {
       "fpp": "averiamos",
       "fps": "averío",
-      "spp": "averiéis",
+      "spp": "averiáis",
       "sps": "averías",
       "tpp": "averían",
       "tps": "avería"
@@ -5597,7 +5673,7 @@
       "sps": "carraspea"
     },
     "imperfect": {
-      "fpp": "carraspeáramos",
+      "fpp": "carraspeábamos",
       "fps": "carraspeaba",
       "spp": "carraspeabais",
       "sps": "carraspeabas",
@@ -5611,7 +5687,7 @@
       "fps": "carraspeo",
       "spp": "carraspeáis",
       "sps": "carraspeas",
-      "tpp": "carraspeen",
+      "tpp": "carraspean",
       "tps": "carraspea"
     },
     "preterite": {
@@ -6083,7 +6159,7 @@
       "fpp": "clausuramos",
       "fps": "clausuro",
       "spp": "clausuráis",
-      "sps": "clausurás",
+      "sps": "clausuras",
       "tpp": "clausuran",
       "tps": "clausura"
     },
@@ -6373,7 +6449,7 @@
     "future": {
       "fpp": "concertaremos",
       "fps": "concertaré",
-      "spp": "concertareis",
+      "spp": "concertaréis",
       "sps": "concertarás",
       "tpp": "concertarán",
       "tps": "concertará"
@@ -6384,11 +6460,11 @@
       "sps": "concierta"
     },
     "imperfect": {
-      "fpp": "concertáramos",
-      "fps": "concertara",
+      "fpp": "concertábamos",
+      "fps": "concertaba",
       "spp": "concertabais",
       "sps": "concertabas",
-      "tpp": "concertasen",
+      "tpp": "concertaban",
       "tps": "concertaba"
     },
     "modal": false,
@@ -6396,7 +6472,7 @@
     "present": {
       "fpp": "concertamos",
       "fps": "concierto",
-      "spp": "concertéis",
+      "spp": "concertáis",
       "sps": "conciertas",
       "tpp": "conciertan",
       "tps": "concierta"
@@ -6585,7 +6661,7 @@
       "fpp": "confrontamos",
       "fps": "confronto",
       "spp": "confrontáis",
-      "sps": "confrontás",
+      "sps": "confrontas",
       "tpp": "confrontan",
       "tps": "confronta"
     },
@@ -6852,8 +6928,8 @@
       "fpp": "corroeremos",
       "fps": "corroeré",
       "spp": "corroeréis",
-      "sps": "corroyeres",
-      "tpp": "corroyeren",
+      "sps": "corroerás",
+      "tpp": "corroerán",
       "tps": "corroerá"
     },
     "gerund": "corroyendo",
@@ -6865,7 +6941,7 @@
       "fpp": "corroíamos",
       "fps": "corroía",
       "spp": "corroíais",
-      "sps": "corroyeras",
+      "sps": "corroías",
       "tpp": "corroían",
       "tps": "corroía"
     },
@@ -6873,9 +6949,9 @@
     "participle": "corroído",
     "present": {
       "fpp": "corroemos",
-      "fps": "corroa",
+      "fps": "corroo",
       "spp": "corroéis",
-      "sps": "corroés",
+      "sps": "corroes",
       "tpp": "corroen",
       "tps": "corroe"
     },
@@ -7215,7 +7291,7 @@
     "participle": "desarmado",
     "present": {
       "fpp": "desarmamos",
-      "fps": "desarme",
+      "fps": "desarmo",
       "spp": "desarmáis",
       "sps": "desarmas",
       "tpp": "desarman",
@@ -7228,57 +7304,6 @@
       "sps": "desarmaste",
       "tpp": "desarmaron",
       "tps": "desarmó"
-    },
-    "pronomial": false
-  },
-  {
-    "lemma": "desbaratar",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000020262010306609238,
-    "future": {
-      "fpp": "desbarataremos",
-      "fps": "desbarataré",
-      "spp": "desbarataréis",
-      "sps": "desbaratarás",
-      "tpp": "desbaratarán",
-      "tps": "desbaratará"
-    },
-    "gerund": "desbaratando",
-    "imperative": {
-      "spp": "desbaratad",
-      "sps": "desbarata"
-    },
-    "imperfect": {
-      "fpp": "desbaratásemos",
-      "fps": "desbaratase",
-      "spp": "desbaratabais",
-      "sps": "desbaratabas",
-      "tpp": "desbaratasen",
-      "tps": "desbarataba"
-    },
-    "modal": false,
-    "participle": "desbaratado",
-    "present": {
-      "fpp": "desbaratemos",
-      "fps": "desbarate",
-      "spp": "desbaratéis",
-      "sps": "desbaratas",
-      "tpp": "desbaraten",
-      "tps": "desbarata"
-    },
-    "preterite": {
-      "fpp": "desbaratamos",
-      "fps": "desbaraté",
-      "spp": "desbaratasteis",
-      "sps": "desbarataste",
-      "tpp": "desbarataron",
-      "tps": "desbarató"
     },
     "pronomial": false
   },
@@ -7420,7 +7445,7 @@
       "fps": "desconcertaré",
       "spp": "desconcertaréis",
       "sps": "desconcertarás",
-      "tpp": "desconcertaren",
+      "tpp": "desconcertarán",
       "tps": "desconcertará"
     },
     "gerund": "desconcertando",
@@ -7430,10 +7455,10 @@
     },
     "imperfect": {
       "fpp": "desconcertábamos",
-      "fps": "desconcertase",
+      "fps": "desconcertaba",
       "spp": "desconcertabais",
       "sps": "desconcertabas",
-      "tpp": "desconcertaran",
+      "tpp": "desconcertaban",
       "tps": "desconcertaba"
     },
     "modal": false,
@@ -7471,7 +7496,7 @@
       "fps": "descontaré",
       "spp": "descontaréis",
       "sps": "descontarás",
-      "tpp": "descontaren",
+      "tpp": "descontarán",
       "tps": "descontará"
     },
     "gerund": "descontando",
@@ -7690,9 +7715,9 @@
     "future": {
       "fpp": "desmantelaremos",
       "fps": "desmantelaré",
-      "spp": "desmantelareis",
-      "sps": "desmantelares",
-      "tpp": "desmantelaren",
+      "spp": "desmantelaréis",
+      "sps": "desmantelarás",
+      "tpp": "desmantelarán",
       "tps": "desmantelará"
     },
     "gerund": "desmantelando",
@@ -7701,17 +7726,17 @@
       "sps": "desmantela"
     },
     "imperfect": {
-      "fpp": "desmanteláramos",
+      "fpp": "desmantelábamos",
       "fps": "desmantelaba",
       "spp": "desmantelabais",
-      "sps": "desmantelases",
-      "tpp": "desmantelaran",
+      "sps": "desmantelabas",
+      "tpp": "desmantelaban",
       "tps": "desmantelaba"
     },
     "modal": false,
     "participle": "desmantelado",
     "present": {
-      "fpp": "desmantelemos",
+      "fpp": "desmantelamos",
       "fps": "desmantelo",
       "spp": "desmanteláis",
       "sps": "desmantelas",
@@ -7765,7 +7790,7 @@
       "fpp": "desmoronamos",
       "fps": "desmorono",
       "spp": "desmoronáis",
-      "sps": "desmorones",
+      "sps": "desmoronas",
       "tpp": "desmoronan",
       "tps": "desmorona"
     },
@@ -7989,7 +8014,7 @@
     "frequency": 0.000020262010306609238,
     "future": {
       "fpp": "destinaremos",
-      "fps": "destinare",
+      "fps": "destinaré",
       "spp": "destinaréis",
       "sps": "destinarás",
       "tpp": "destinarán",
@@ -8065,7 +8090,7 @@
     "frequency": 0.000020262010306609238,
     "future": {
       "fpp": "devastaremos",
-      "fps": "devastare",
+      "fps": "devastaré",
       "spp": "devastaréis",
       "sps": "devastarás",
       "tpp": "devastarán",
@@ -8329,7 +8354,7 @@
     },
     "imperfect": {
       "fpp": "disolvíamos",
-      "fps": "disolviera",
+      "fps": "disolvía",
       "spp": "disolvíais",
       "sps": "disolvías",
       "tpp": "disolvían",
@@ -8689,7 +8714,7 @@
       "fpp": "encaramos",
       "fps": "encaro",
       "spp": "encaráis",
-      "sps": "encarás",
+      "sps": "encaras",
       "tpp": "encaran",
       "tps": "encara"
     },
@@ -9087,7 +9112,7 @@
     "participle": "esgrimido",
     "present": {
       "fpp": "esgrimimos",
-      "fps": "esgrima",
+      "fps": "esgrimo",
       "spp": "esgrimís",
       "sps": "esgrimes",
       "tpp": "esgrimen",
@@ -9564,7 +9589,7 @@
       "fpp": "feriamos",
       "fps": "ferio",
       "spp": "feriáis",
-      "sps": "feriás",
+      "sps": "ferias",
       "tpp": "ferian",
       "tps": "feria"
     },
@@ -9744,7 +9769,7 @@
       "fpp": "fulminamos",
       "fps": "fulmino",
       "spp": "fulmináis",
-      "sps": "fulminás",
+      "sps": "fulminas",
       "tpp": "fulminan",
       "tps": "fulmina"
     },
@@ -10003,57 +10028,6 @@
     "invariable": true
   },
   {
-    "lemma": "halagar",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000020262010306609238,
-    "future": {
-      "fpp": "halagaremos",
-      "fps": "halagaré",
-      "spp": "halagaréis",
-      "sps": "halagarás",
-      "tpp": "halagarán",
-      "tps": "halagará"
-    },
-    "gerund": "halagando",
-    "imperative": {
-      "spp": "halagad",
-      "sps": "halaga"
-    },
-    "imperfect": {
-      "fpp": "halagábamos",
-      "fps": "halagaba",
-      "spp": "halagabais",
-      "sps": "halagabas",
-      "tpp": "halagaban",
-      "tps": "halagaba"
-    },
-    "modal": false,
-    "participle": "halagado",
-    "present": {
-      "fpp": "halagamos",
-      "fps": "halago",
-      "spp": "halagáis",
-      "sps": "halagás",
-      "tpp": "halagan",
-      "tps": "halaga"
-    },
-    "preterite": {
-      "fpp": "halagamos",
-      "fps": "halagué",
-      "spp": "halagasteis",
-      "sps": "halagaste",
-      "tpp": "halagaron",
-      "tps": "halagó"
-    },
-    "pronomial": false
-  },
-  {
     "lemma": "heladería",
     "language": "es",
     "type": "noun",
@@ -10272,7 +10246,7 @@
       "fpp": "hurgamos",
       "fps": "hurgo",
       "spp": "hurgáis",
-      "sps": "hurgás",
+      "sps": "hurgas",
       "tpp": "hurgan",
       "tps": "hurga"
     },
@@ -12115,57 +12089,6 @@
     "pronomial": false
   },
   {
-    "lemma": "obstinar",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000020262010306609238,
-    "future": {
-      "fpp": "obstinaremos",
-      "fps": "obstinaré",
-      "spp": "obstinaréis",
-      "sps": "obstinarás",
-      "tpp": "obstinarán",
-      "tps": "obstinará"
-    },
-    "gerund": "obstinando",
-    "imperative": {
-      "spp": "obstinad",
-      "sps": "obstina"
-    },
-    "imperfect": {
-      "fpp": "obstinábamos",
-      "fps": "obstinaba",
-      "spp": "obstinabais",
-      "sps": "obstinabas",
-      "tpp": "obstinaban",
-      "tps": "obstinaba"
-    },
-    "modal": false,
-    "participle": "obstinado",
-    "present": {
-      "fpp": "obstinamos",
-      "fps": "obstine",
-      "spp": "obstináis",
-      "sps": "obstinés",
-      "tpp": "obstinan",
-      "tps": "obstina"
-    },
-    "preterite": {
-      "fpp": "obstinamos",
-      "fps": "obstiné",
-      "spp": "obstinasteis",
-      "sps": "obstinaste",
-      "tpp": "obstinaron",
-      "tps": "obstinó"
-    },
-    "pronomial": false
-  },
-  {
     "lemma": "ocioso",
     "language": "es",
     "type": "adjective",
@@ -13058,7 +12981,7 @@
     "participle": "premiado",
     "present": {
       "fpp": "premiamos",
-      "fps": "premie",
+      "fps": "premio",
       "spp": "premiáis",
       "sps": "premias",
       "tpp": "premian",
@@ -13613,7 +13536,7 @@
       "fpp": "rebasamos",
       "fps": "rebaso",
       "spp": "rebasáis",
-      "sps": "rebasás",
+      "sps": "rebasas",
       "tpp": "rebasan",
       "tps": "rebasa"
     },
@@ -13641,8 +13564,8 @@
       "fpp": "rechistaremos",
       "fps": "rechistaré",
       "spp": "rechistaréis",
-      "sps": "rechistares",
-      "tpp": "rechistaren",
+      "sps": "rechistarás",
+      "tpp": "rechistarán",
       "tps": "rechistará"
     },
     "gerund": "rechistando",
@@ -13654,8 +13577,8 @@
       "fpp": "rechistábamos",
       "fps": "rechistaba",
       "spp": "rechistabais",
-      "sps": "rechistases",
-      "tpp": "rechistaran",
+      "sps": "rechistabas",
+      "tpp": "rechistaban",
       "tps": "rechistaba"
     },
     "modal": false,
@@ -13665,7 +13588,7 @@
       "fps": "rechisto",
       "spp": "rechistáis",
       "sps": "rechistas",
-      "tpp": "rechisten",
+      "tpp": "rechistan",
       "tps": "rechista"
     },
     "preterite": {
@@ -13675,6 +13598,57 @@
       "sps": "rechistaste",
       "tpp": "rechistaron",
       "tps": "rechistó"
+    },
+    "pronomial": false
+  },
+  {
+    "lemma": "recobrar",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000020262010306609238,
+    "future": {
+      "fpp": "recobraremos",
+      "fps": "recobraré",
+      "spp": "recobraréis",
+      "sps": "recobrarás",
+      "tpp": "recobrarán",
+      "tps": "recobrará"
+    },
+    "gerund": "recobrando",
+    "imperative": {
+      "spp": "recobrad",
+      "sps": "recobra"
+    },
+    "imperfect": {
+      "fpp": "recobrábamos",
+      "fps": "recobraba",
+      "spp": "recobrabais",
+      "sps": "recobrabas",
+      "tpp": "recobraban",
+      "tps": "recobraba"
+    },
+    "modal": false,
+    "participle": "recobrado",
+    "present": {
+      "fpp": "recobramos",
+      "fps": "recobro",
+      "spp": "recobráis",
+      "sps": "recobras",
+      "tpp": "recobran",
+      "tps": "recobra"
+    },
+    "preterite": {
+      "fpp": "recobramos",
+      "fps": "recobré",
+      "spp": "recobrasteis",
+      "sps": "recobraste",
+      "tpp": "recobraron",
+      "tps": "recobró"
     },
     "pronomial": false
   },
@@ -14281,7 +14255,7 @@
     "future": {
       "fpp": "restituiremos",
       "fps": "restituiré",
-      "spp": "restituyereis",
+      "spp": "restituiréis",
       "sps": "restituirás",
       "tpp": "restituirán",
       "tps": "restituirá"
@@ -14304,7 +14278,7 @@
     "present": {
       "fpp": "restituimos",
       "fps": "restituyo",
-      "spp": "restituyáis",
+      "spp": "restituís",
       "sps": "restituyes",
       "tpp": "restituyen",
       "tps": "restituye"
@@ -14376,57 +14350,6 @@
     "pronomial": false
   },
   {
-    "lemma": "restringir",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000020262010306609238,
-    "future": {
-      "fpp": "restringiremos",
-      "fps": "restringiré",
-      "spp": "restringiréis",
-      "sps": "restringirás",
-      "tpp": "restringirán",
-      "tps": "restringirá"
-    },
-    "gerund": "restringiendo",
-    "imperative": {
-      "spp": "restringid",
-      "sps": "restringe"
-    },
-    "imperfect": {
-      "fpp": "restringíamos",
-      "fps": "restringía",
-      "spp": "restringíais",
-      "sps": "restringías",
-      "tpp": "restringían",
-      "tps": "restringía"
-    },
-    "modal": false,
-    "participle": "restringido",
-    "present": {
-      "fpp": "restrinjamos",
-      "fps": "restrinjo",
-      "spp": "restrinjáis",
-      "sps": "restringís",
-      "tpp": "restrinjan",
-      "tps": "restringe"
-    },
-    "preterite": {
-      "fpp": "restringimos",
-      "fps": "restringí",
-      "spp": "restringisteis",
-      "sps": "restringiste",
-      "tpp": "restringieron",
-      "tps": "restringió"
-    },
-    "pronomial": false
-  },
-  {
     "lemma": "retorcer",
     "language": "es",
     "type": "verb",
@@ -14439,9 +14362,9 @@
     "future": {
       "fpp": "retorceremos",
       "fps": "retorceré",
-      "spp": "retorciereis",
+      "spp": "retorceréis",
       "sps": "retorcerás",
-      "tpp": "retorcieren",
+      "tpp": "retorcerán",
       "tps": "retorcerá"
     },
     "gerund": "retorciendo",
@@ -14463,7 +14386,7 @@
       "fpp": "retorcemos",
       "fps": "retuerzo",
       "spp": "retorcéis",
-      "sps": "retorcés",
+      "sps": "retuerces",
       "tpp": "retuercen",
       "tps": "retuerce"
     },
@@ -14596,7 +14519,7 @@
     "future": {
       "fpp": "reveleremos",
       "fps": "reveleré",
-      "spp": "reveliereis",
+      "spp": "reveleréis",
       "sps": "revelerás",
       "tpp": "revelerán",
       "tps": "revelerá"
@@ -14725,7 +14648,7 @@
       "fps": "ridiculizaré",
       "spp": "ridiculizaréis",
       "sps": "ridiculizarás",
-      "tpp": "ridiculizaren",
+      "tpp": "ridiculizarán",
       "tps": "ridiculizará"
     },
     "gerund": "ridiculizando",
@@ -15123,61 +15046,6 @@
     "invariable": false
   },
   {
-    "lemma": "segar",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [
-        "mähen"
-      ],
-      "en": [
-        "reap"
-      ],
-      "es": []
-    },
-    "frequency": 0.000020262010306609238,
-    "future": {
-      "fpp": "segaremos",
-      "fps": "segaré",
-      "spp": "segaréis",
-      "sps": "segarás",
-      "tpp": "segarán",
-      "tps": "segará"
-    },
-    "gerund": "segando",
-    "imperative": {
-      "spp": "segad",
-      "sps": "siega"
-    },
-    "imperfect": {
-      "fpp": "segábamos",
-      "fps": "segara",
-      "spp": "segabais",
-      "sps": "segabas",
-      "tpp": "segaban",
-      "tps": "segaba"
-    },
-    "modal": false,
-    "participle": "segado",
-    "present": {
-      "fpp": "segamos",
-      "fps": "siego",
-      "spp": "segáis",
-      "sps": "siegas",
-      "tpp": "sieguen",
-      "tps": "siega"
-    },
-    "preterite": {
-      "fpp": "segamos",
-      "fps": "segué",
-      "spp": "segasteis",
-      "sps": "segaste",
-      "tpp": "segaron",
-      "tps": "segó"
-    },
-    "pronomial": false
-  },
-  {
     "lemma": "seleccionar",
     "language": "es",
     "type": "verb",
@@ -15191,9 +15059,9 @@
     },
     "frequency": 0.000020262010306609238,
     "future": {
-      "fpp": "seleccionáremos",
+      "fpp": "seleccionaremos",
       "fps": "seleccionaré",
-      "spp": "seleccionareis",
+      "spp": "seleccionaréis",
       "sps": "seleccionarás",
       "tpp": "seleccionarán",
       "tps": "seleccionará"
@@ -15216,8 +15084,8 @@
     "present": {
       "fpp": "seleccionamos",
       "fps": "selecciono",
-      "spp": "seleccionéis",
-      "sps": "selecciones",
+      "spp": "seleccionáis",
+      "sps": "seleccionas",
       "tpp": "seleccionan",
       "tps": "selecciona"
     },
@@ -15379,7 +15247,7 @@
     "frequency": 0.000020262010306609238,
     "future": {
       "fpp": "simularemos",
-      "fps": "simulare",
+      "fps": "simularé",
       "spp": "simularéis",
       "sps": "simularás",
       "tpp": "simularán",
@@ -15936,7 +15804,7 @@
     "present": {
       "fpp": "surtimos",
       "fps": "surto",
-      "spp": "surtáis",
+      "spp": "surtís",
       "sps": "surtes",
       "tpp": "surten",
       "tps": "surte"
@@ -16101,57 +15969,6 @@
       "sps": "tartamudeaste",
       "tpp": "tartamudearon",
       "tps": "tartamudeó"
-    },
-    "pronomial": false
-  },
-  {
-    "lemma": "temar",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000020262010306609238,
-    "future": {
-      "fpp": "temaremos",
-      "fps": "temaré",
-      "spp": "temaréis",
-      "sps": "temarás",
-      "tpp": "temarán",
-      "tps": "temará"
-    },
-    "gerund": "temando",
-    "imperative": {
-      "spp": "temad",
-      "sps": "tema"
-    },
-    "imperfect": {
-      "fpp": "temábamos",
-      "fps": "temaba",
-      "spp": "temabais",
-      "sps": "temabas",
-      "tpp": "temaban",
-      "tps": "temaba"
-    },
-    "modal": false,
-    "participle": "temado",
-    "present": {
-      "fpp": "tememos",
-      "fps": "teme",
-      "spp": "teméis",
-      "sps": "temas",
-      "tpp": "temen",
-      "tps": "tema"
-    },
-    "preterite": {
-      "fpp": "temamos",
-      "fps": "temé",
-      "spp": "temasteis",
-      "sps": "temaste",
-      "tpp": "temaron",
-      "tps": "temó"
     },
     "pronomial": false
   },
@@ -17445,7 +17262,7 @@
     "frequency": 0.0000180106758280971,
     "future": {
       "fpp": "adornaremos",
-      "fps": "adornare",
+      "fps": "adornaré",
       "spp": "adornaréis",
       "sps": "adornarás",
       "tpp": "adornarán",
@@ -18668,7 +18485,7 @@
     "gerund": "atentando",
     "imperative": {
       "spp": "atentad",
-      "sps": "atienta"
+      "sps": "atenta"
     },
     "imperfect": {
       "fpp": "atentábamos",
@@ -18710,7 +18527,7 @@
     "frequency": 0.0000180106758280971,
     "future": {
       "fpp": "auguraremos",
-      "fps": "augurare",
+      "fps": "auguraré",
       "spp": "auguraréis",
       "sps": "augurarás",
       "tpp": "augurarán",
@@ -19688,7 +19505,7 @@
       "fpp": "catapultamos",
       "fps": "catapulto",
       "spp": "catapultáis",
-      "sps": "catapultás",
+      "sps": "catapultas",
       "tpp": "catapultan",
       "tps": "catapulta"
     },
@@ -19972,7 +19789,7 @@
     "frequency": 0.0000180106758280971,
     "future": {
       "fpp": "clamaremos",
-      "fps": "clamare",
+      "fps": "clamaré",
       "spp": "clamaréis",
       "sps": "clamarás",
       "tpp": "clamarán",
@@ -20205,7 +20022,7 @@
     "frequency": 0.0000180106758280971,
     "future": {
       "fpp": "compaginaremos",
-      "fps": "compaginare",
+      "fps": "compaginaré",
       "spp": "compaginaréis",
       "sps": "compaginarás",
       "tpp": "compaginarán",
@@ -20803,7 +20620,7 @@
     "frequency": 0.0000180106758280971,
     "future": {
       "fpp": "denominaremos",
-      "fps": "denominare",
+      "fps": "denominaré",
       "spp": "denominaréis",
       "sps": "denominarás",
       "tpp": "denominarán",
@@ -20890,6 +20707,57 @@
       "sps": "desalojaste",
       "tpp": "desalojaron",
       "tps": "desalojó"
+    },
+    "pronomial": false
+  },
+  {
+    "lemma": "desbaratar",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.0000180106758280971,
+    "future": {
+      "fpp": "desbarataremos",
+      "fps": "desbarataré",
+      "spp": "desbarataréis",
+      "sps": "desbaratarás",
+      "tpp": "desbaratarán",
+      "tps": "desbaratará"
+    },
+    "gerund": "desbaratando",
+    "imperative": {
+      "spp": "desbaratad",
+      "sps": "desbarata"
+    },
+    "imperfect": {
+      "fpp": "desbaratábamos",
+      "fps": "desbarataba",
+      "spp": "desbaratabais",
+      "sps": "desbaratabas",
+      "tpp": "desbarataban",
+      "tps": "desbarataba"
+    },
+    "modal": false,
+    "participle": "desbaratado",
+    "present": {
+      "fpp": "desbaratamos",
+      "fps": "desbarato",
+      "spp": "desbaratáis",
+      "sps": "desbaratas",
+      "tpp": "desbaratan",
+      "tps": "desbarata"
+    },
+    "preterite": {
+      "fpp": "desbaratamos",
+      "fps": "desbaraté",
+      "spp": "desbaratasteis",
+      "sps": "desbarataste",
+      "tpp": "desbarataron",
+      "tps": "desbarató"
     },
     "pronomial": false
   },
@@ -21066,7 +20934,7 @@
     "frequency": 0.0000180106758280971,
     "future": {
       "fpp": "deslumbraremos",
-      "fps": "deslumbrare",
+      "fps": "deslumbraré",
       "spp": "deslumbraréis",
       "sps": "deslumbrarás",
       "tpp": "deslumbrarán",
@@ -21078,9 +20946,9 @@
       "sps": "deslumbra"
     },
     "imperfect": {
-      "fpp": "deslumbráramos",
+      "fpp": "deslumbrábamos",
       "fps": "deslumbraba",
-      "spp": "deslumbrarais",
+      "spp": "deslumbrabais",
       "sps": "deslumbrabas",
       "tpp": "deslumbraban",
       "tps": "deslumbraba"
@@ -22130,9 +21998,9 @@
     "future": {
       "fpp": "espabilaremos",
       "fps": "espabilaré",
-      "spp": "espabilareis",
+      "spp": "espabilaréis",
       "sps": "espabilarás",
-      "tpp": "espabilaren",
+      "tpp": "espabilarán",
       "tps": "espabilará"
     },
     "gerund": "espabilando",
@@ -22143,9 +22011,9 @@
     "imperfect": {
       "fpp": "espabilábamos",
       "fps": "espabilaba",
-      "spp": "espabilarais",
+      "spp": "espabilabais",
       "sps": "espabilabas",
-      "tpp": "espabilaran",
+      "tpp": "espabilaban",
       "tps": "espabilaba"
     },
     "modal": false,
@@ -22153,7 +22021,7 @@
     "present": {
       "fpp": "espabilamos",
       "fps": "espabilo",
-      "spp": "espabiléis",
+      "spp": "espabiláis",
       "sps": "espabilas",
       "tpp": "espabilan",
       "tps": "espabila"
@@ -23886,7 +23754,7 @@
     "participle": "halado",
     "present": {
       "fpp": "halamos",
-      "fps": "hale",
+      "fps": "halo",
       "spp": "haláis",
       "sps": "halas",
       "tpp": "halan",
@@ -24112,7 +23980,7 @@
       "fpp": "hospitalizamos",
       "fps": "hospitalizo",
       "spp": "hospitalizáis",
-      "sps": "hospitalizás",
+      "sps": "hospitalizas",
       "tpp": "hospitalizan",
       "tps": "hospitaliza"
     },
@@ -26467,9 +26335,9 @@
     "participle": "nublado",
     "present": {
       "fpp": "nublamos",
-      "fps": "nuble",
+      "fps": "nublo",
       "spp": "nubláis",
-      "sps": "nubles",
+      "sps": "nublas",
       "tpp": "nublan",
       "tps": "nubla"
     },
@@ -26533,6 +26401,57 @@
       "tps": "se observó"
     },
     "pronomial": true
+  },
+  {
+    "lemma": "obstinar",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.0000180106758280971,
+    "future": {
+      "fpp": "obstinaremos",
+      "fps": "obstinaré",
+      "spp": "obstinaréis",
+      "sps": "obstinarás",
+      "tpp": "obstinarán",
+      "tps": "obstinará"
+    },
+    "gerund": "obstinando",
+    "imperative": {
+      "spp": "obstinad",
+      "sps": "obstina"
+    },
+    "imperfect": {
+      "fpp": "obstinábamos",
+      "fps": "obstinaba",
+      "spp": "obstinabais",
+      "sps": "obstinabas",
+      "tpp": "obstinaban",
+      "tps": "obstinaba"
+    },
+    "modal": false,
+    "participle": "obstinado",
+    "present": {
+      "fpp": "obstinamos",
+      "fps": "obstino",
+      "spp": "obstináis",
+      "sps": "obstinas",
+      "tpp": "obstinan",
+      "tps": "obstina"
+    },
+    "preterite": {
+      "fpp": "obstinamos",
+      "fps": "obstiné",
+      "spp": "obstinasteis",
+      "sps": "obstinaste",
+      "tpp": "obstinaron",
+      "tps": "obstinó"
+    },
+    "pronomial": false
   },
   {
     "lemma": "obstruir",
@@ -27158,7 +27077,7 @@
     "frequency": 0.0000180106758280971,
     "future": {
       "fpp": "perturbaremos",
-      "fps": "perturbare",
+      "fps": "perturbaré",
       "spp": "perturbaréis",
       "sps": "perturbarás",
       "tpp": "perturbarán",
@@ -28061,7 +27980,7 @@
       "sps": "recapitula"
     },
     "imperfect": {
-      "fpp": "recapituláramos",
+      "fpp": "recapitulábamos",
       "fps": "recapitulaba",
       "spp": "recapitulabais",
       "sps": "recapitulabas",
@@ -28074,8 +27993,8 @@
       "fpp": "recapitulamos",
       "fps": "recapitulo",
       "spp": "recapituláis",
-      "sps": "recapitulás",
-      "tpp": "recapitulen",
+      "sps": "recapitulas",
+      "tpp": "recapitulan",
       "tps": "recapitula"
     },
     "preterite": {
@@ -28099,8 +28018,8 @@
     },
     "frequency": 0.0000180106758280971,
     "future": {
-      "fpp": "recargáremos",
-      "fps": "recargare",
+      "fpp": "recargaremos",
+      "fps": "recargaré",
       "spp": "recargaréis",
       "sps": "recargarás",
       "tpp": "recargarán",
@@ -28124,8 +28043,8 @@
     "present": {
       "fpp": "recargamos",
       "fps": "recargo",
-      "spp": "recarguéis",
-      "sps": "recargás",
+      "spp": "recargáis",
+      "sps": "recargas",
       "tpp": "recargan",
       "tps": "recarga"
     },
@@ -28156,57 +28075,6 @@
       }
     },
     "gender": "m"
-  },
-  {
-    "lemma": "recobrar",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.0000180106758280971,
-    "future": {
-      "fpp": "recobraremos",
-      "fps": "recobraré",
-      "spp": "recobraréis",
-      "sps": "recobrarás",
-      "tpp": "recobrarán",
-      "tps": "recobrará"
-    },
-    "gerund": "recobrando",
-    "imperative": {
-      "spp": "recobrad",
-      "sps": "recobra"
-    },
-    "imperfect": {
-      "fpp": "recobrábamos",
-      "fps": "recobraba",
-      "spp": "recobrabais",
-      "sps": "recobrases",
-      "tpp": "recobraban",
-      "tps": "recobraba"
-    },
-    "modal": false,
-    "participle": "recobrado",
-    "present": {
-      "fpp": "recobramos",
-      "fps": "recobre",
-      "spp": "recobráis",
-      "sps": "recobras",
-      "tpp": "recobren",
-      "tps": "recobra"
-    },
-    "preterite": {
-      "fpp": "recobramos",
-      "fps": "recobré",
-      "spp": "recobrasteis",
-      "sps": "recobraste",
-      "tpp": "recobraron",
-      "tps": "recobró"
-    },
-    "pronomial": false
   },
   {
     "lemma": "rectangular",
@@ -28409,7 +28277,7 @@
       "fpp": "remendamos",
       "fps": "remiendo",
       "spp": "remendáis",
-      "sps": "remendás",
+      "sps": "remiendas",
       "tpp": "remiendan",
       "tps": "remienda"
     },
@@ -28473,27 +28341,5 @@
       "tps": "se remontó"
     },
     "pronomial": true
-  },
-  {
-    "lemma": "renacimiento",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [
-        "Renaissance"
-      ],
-      "en": [
-        "revival"
-      ],
-      "es": []
-    },
-    "frequency": 0.0000180106758280971,
-    "cases": {
-      "na": {
-        "plural": "renacimientos",
-        "singular": "renacimiento"
-      }
-    },
-    "gender": "m"
   }
 ]

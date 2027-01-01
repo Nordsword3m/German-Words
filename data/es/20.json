@@ -1,5 +1,88 @@
 [
   {
+    "lemma": "librillo",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000002251334478512138,
+    "cases": {
+      "na": {
+        "plural": "librillos",
+        "singular": "librillo"
+      }
+    },
+    "gender": "m"
+  },
+  {
+    "lemma": "licántropo",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [
+        "Werwolf"
+      ],
+      "en": [
+        "lycanthrope",
+        "werewolf"
+      ],
+      "es": []
+    },
+    "frequency": 0.000002251334478512138,
+    "cases": {
+      "na": {
+        "plural": "licántropos",
+        "singular": "licántropo"
+      }
+    },
+    "gender": "m"
+  },
+  {
+    "lemma": "liceano",
+    "language": "es",
+    "type": "adjective",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000002251334478512138,
+    "commonNouns": [],
+    "forms": {
+      "na": {
+        "f": "liceana",
+        "fp": "liceanas",
+        "m": "liceano",
+        "p": "liceanos"
+      }
+    },
+    "invariable": false
+  },
+  {
+    "lemma": "licenciado",
+    "language": "es",
+    "type": "adjective",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000002251334478512138,
+    "commonNouns": [],
+    "forms": {
+      "na": {
+        "f": "licenciado",
+        "fp": "licenciados",
+        "m": "licenciado",
+        "p": "licenciados"
+      }
+    },
+    "invariable": true
+  },
+  {
     "lemma": "liche",
     "language": "es",
     "type": "noun",
@@ -437,7 +520,7 @@
       "fpp": "liquidamos",
       "fps": "liquido",
       "spp": "liquidáis",
-      "sps": "liquidás",
+      "sps": "liquidas",
       "tpp": "liquidan",
       "tps": "liquida"
     },
@@ -557,8 +640,8 @@
       "fpp": "litigamos",
       "fps": "litigo",
       "spp": "litigáis",
-      "sps": "litigás",
-      "tpp": "litiguen",
+      "sps": "litigas",
+      "tpp": "litigan",
       "tps": "litiga"
     },
     "preterite": {
@@ -1182,7 +1265,7 @@
     "frequency": 0.000002251334478512138,
     "future": {
       "fpp": "lucraremos",
-      "fps": "lucrare",
+      "fps": "lucraré",
       "spp": "lucraréis",
       "sps": "lucrarás",
       "tpp": "lucrarán",
@@ -2290,7 +2373,7 @@
       "fpp": "malvendemos",
       "fps": "malvendo",
       "spp": "malvendéis",
-      "sps": "malvendés",
+      "sps": "malvendes",
       "tpp": "malvenden",
       "tps": "malvende"
     },
@@ -2514,7 +2597,7 @@
       "fpp": "mancamos",
       "fps": "manco",
       "spp": "mancáis",
-      "sps": "mancás",
+      "sps": "mancas",
       "tpp": "mancan",
       "tps": "manca"
     },
@@ -3276,7 +3359,7 @@
       "fpp": "marinamos",
       "fps": "marino",
       "spp": "marináis",
-      "sps": "marinás",
+      "sps": "marinas",
       "tpp": "marinan",
       "tps": "marina"
     },
@@ -3832,7 +3915,7 @@
       "fpp": "matriculamos",
       "fps": "matriculo",
       "spp": "matriculáis",
-      "sps": "matriculás",
+      "sps": "matriculas",
       "tpp": "matriculan",
       "tps": "matricula"
     },
@@ -3926,7 +4009,7 @@
       "fpp": "maximizamos",
       "fps": "maximizo",
       "spp": "maximizáis",
-      "sps": "maximizás",
+      "sps": "maximizas",
       "tpp": "maximizan",
       "tps": "maximiza"
     },
@@ -4450,7 +4533,7 @@
     },
     "frequency": 0.000002251334478512138,
     "future": {
-      "fpp": "menoscabáremos",
+      "fpp": "menoscabaremos",
       "fps": "menoscabaré",
       "spp": "menoscabaréis",
       "sps": "menoscabarás",
@@ -4473,7 +4556,7 @@
     "modal": false,
     "participle": "menoscabado",
     "present": {
-      "fpp": "menoscabemos",
+      "fpp": "menoscabamos",
       "fps": "menoscabo",
       "spp": "menoscabáis",
       "sps": "menoscabas",
@@ -10242,7 +10325,7 @@
     "present": {
       "fpp": "olisqueamos",
       "fps": "olisqueo",
-      "spp": "olisqueéis",
+      "spp": "olisqueáis",
       "sps": "olisqueas",
       "tpp": "olisquean",
       "tps": "olisquea"
@@ -10529,7 +10612,7 @@
     "frequency": 0.000002251334478512138,
     "future": {
       "fpp": "ondularemos",
-      "fps": "ondulare",
+      "fps": "ondularé",
       "spp": "ondularéis",
       "sps": "ondularás",
       "tpp": "ondularán",
@@ -12049,7 +12132,7 @@
     "modal": false,
     "participle": "pajeado",
     "present": {
-      "fpp": "pajeemos",
+      "fpp": "pajeamos",
       "fps": "pajeo",
       "spp": "pajeáis",
       "sps": "pajeas",
@@ -12414,7 +12497,7 @@
       "fpp": "palmeamos",
       "fps": "palmeo",
       "spp": "palmeáis",
-      "sps": "palmeás",
+      "sps": "palmeas",
       "tpp": "palmean",
       "tps": "palmea"
     },
@@ -14001,7 +14084,7 @@
       "fpp": "patentamos",
       "fps": "patento",
       "spp": "patentáis",
-      "sps": "patentes",
+      "sps": "patentas",
       "tpp": "patentan",
       "tps": "patenta"
     },
@@ -14894,7 +14977,7 @@
       "sps": "pelotudea"
     },
     "imperfect": {
-      "fpp": "pelotudeáramos",
+      "fpp": "pelotudeábamos",
       "fps": "pelotudeaba",
       "spp": "pelotudeabais",
       "sps": "pelotudeabas",
@@ -14907,7 +14990,7 @@
       "fpp": "pelotudeamos",
       "fps": "pelotudeo",
       "spp": "pelotudeáis",
-      "sps": "pelotudeás",
+      "sps": "pelotudeas",
       "tpp": "pelotudean",
       "tps": "pelotudea"
     },
@@ -16011,7 +16094,7 @@
     "present": {
       "fpp": "pervertimos",
       "fps": "pervierto",
-      "spp": "pervirtáis",
+      "spp": "pervertís",
       "sps": "perviertes",
       "tpp": "pervierten",
       "tps": "pervierte"
@@ -16928,10 +17011,10 @@
     "frequency": 0.000002251334478512138,
     "future": {
       "fpp": "pilotearemos",
-      "fps": "piloteare",
-      "spp": "piloteareis",
+      "fps": "pilotearé",
+      "spp": "pilotearéis",
       "sps": "pilotearás",
-      "tpp": "pilotearen",
+      "tpp": "pilotearán",
       "tps": "piloteará"
     },
     "gerund": "piloteando",
@@ -16941,7 +17024,7 @@
     },
     "imperfect": {
       "fpp": "piloteábamos",
-      "fps": "piloteara",
+      "fps": "piloteaba",
       "spp": "piloteabais",
       "sps": "piloteabas",
       "tpp": "piloteaban",
@@ -16950,10 +17033,10 @@
     "modal": false,
     "participle": "piloteado",
     "present": {
-      "fpp": "piloteemos",
+      "fpp": "piloteamos",
       "fps": "piloteo",
       "spp": "piloteáis",
-      "sps": "piloteás",
+      "sps": "piloteas",
       "tpp": "pilotean",
       "tps": "pilotea"
     },
@@ -17757,7 +17840,7 @@
       "fpp": "plateamos",
       "fps": "plateo",
       "spp": "plateáis",
-      "sps": "plateás",
+      "sps": "plateas",
       "tpp": "platean",
       "tps": "platea"
     },
@@ -19074,8 +19157,8 @@
     },
     "imperfect": {
       "fpp": "posicionábamos",
-      "fps": "posicionara",
-      "spp": "posicionarais",
+      "fps": "posicionaba",
+      "spp": "posicionabais",
       "sps": "posicionabas",
       "tpp": "posicionaban",
       "tps": "posicionaba"
@@ -19086,8 +19169,8 @@
       "fpp": "posicionamos",
       "fps": "posiciono",
       "spp": "posicionáis",
-      "sps": "posiciones",
-      "tpp": "posicionen",
+      "sps": "posicionas",
+      "tpp": "posicionan",
       "tps": "posiciona"
     },
     "preterite": {
@@ -19416,7 +19499,7 @@
       "sps": "potabiliza"
     },
     "imperfect": {
-      "fpp": "potabilizáramos",
+      "fpp": "potabilizábamos",
       "fps": "potabilizaba",
       "spp": "potabilizabais",
       "sps": "potabilizabas",
@@ -19479,7 +19562,7 @@
     "frequency": 0.000002251334478512138,
     "future": {
       "fpp": "potaremos",
-      "fps": "potare",
+      "fps": "potaré",
       "spp": "potaréis",
       "sps": "potarás",
       "tpp": "potarán",
@@ -19986,9 +20069,9 @@
     "participle": "preludiado",
     "present": {
       "fpp": "preludiamos",
-      "fps": "preludie",
+      "fps": "preludio",
       "spp": "preludiáis",
-      "sps": "preludiás",
+      "sps": "preludias",
       "tpp": "preludian",
       "tps": "preludia"
     },
@@ -20876,7 +20959,7 @@
       "fpp": "prodigamos",
       "fps": "prodigo",
       "spp": "prodigáis",
-      "sps": "prodigás",
+      "sps": "prodigas",
       "tpp": "prodigan",
       "tps": "prodiga"
     },
@@ -20943,10 +21026,10 @@
     "frequency": 0.000002251334478512138,
     "future": {
       "fpp": "prologaremos",
-      "fps": "prologare",
+      "fps": "prologaré",
       "spp": "prologaréis",
       "sps": "prologarás",
-      "tpp": "prologaren",
+      "tpp": "prologarán",
       "tps": "prologará"
     },
     "gerund": "prologando",
@@ -20958,18 +21041,18 @@
       "fpp": "prologábamos",
       "fps": "prologaba",
       "spp": "prologabais",
-      "sps": "prologaras",
+      "sps": "prologabas",
       "tpp": "prologaban",
       "tps": "prologaba"
     },
     "modal": false,
     "participle": "prologado",
     "present": {
-      "fpp": "prologuemos",
+      "fpp": "prologamos",
       "fps": "prologo",
       "spp": "prologáis",
-      "sps": "prologás",
-      "tpp": "prologuen",
+      "sps": "prologas",
+      "tpp": "prologan",
       "tps": "prologa"
     },
     "preterite": {
@@ -21106,7 +21189,7 @@
       "fps": "propaso",
       "spp": "propasáis",
       "sps": "propasas",
-      "tpp": "propasen",
+      "tpp": "propasan",
       "tps": "propasa"
     },
     "preterite": {
@@ -21267,8 +21350,8 @@
     "imperfect": {
       "fpp": "prorrogábamos",
       "fps": "prorrogaba",
-      "spp": "prorrogarais",
-      "sps": "prorrogaras",
+      "spp": "prorrogabais",
+      "sps": "prorrogabas",
       "tpp": "prorrogaban",
       "tps": "prorrogaba"
     },
@@ -21276,9 +21359,9 @@
     "participle": "prorrogado",
     "present": {
       "fpp": "prorrogamos",
-      "fps": "prorrogue",
+      "fps": "prorrogo",
       "spp": "prorrogáis",
-      "sps": "prorrogás",
+      "sps": "prorrogas",
       "tpp": "prorrogan",
       "tps": "prorroga"
     },
@@ -21328,8 +21411,8 @@
     "present": {
       "fpp": "proscribimos",
       "fps": "proscribo",
-      "spp": "proscribáis",
-      "sps": "proscribís",
+      "spp": "proscribís",
+      "sps": "proscribes",
       "tpp": "proscriben",
       "tps": "proscribe"
     },
@@ -22258,10 +22341,10 @@
     "participle": "puntado",
     "present": {
       "fpp": "puntamos",
-      "fps": "punte",
+      "fps": "punto",
       "spp": "puntáis",
       "sps": "puntas",
-      "tpp": "punten",
+      "tpp": "puntan",
       "tps": "punta"
     },
     "preterite": {
@@ -22329,9 +22412,9 @@
     },
     "frequency": 0.000002251334478512138,
     "future": {
-      "fpp": "puntualizáremos",
+      "fpp": "puntualizaremos",
       "fps": "puntualizaré",
-      "spp": "puntualizareis",
+      "spp": "puntualizaréis",
       "sps": "puntualizarás",
       "tpp": "puntualizarán",
       "tps": "puntualizará"
@@ -22344,7 +22427,7 @@
     "imperfect": {
       "fpp": "puntualizábamos",
       "fps": "puntualizaba",
-      "spp": "puntualizarais",
+      "spp": "puntualizabais",
       "sps": "puntualizabas",
       "tpp": "puntualizaban",
       "tps": "puntualizaba"
@@ -22355,7 +22438,7 @@
       "fpp": "puntualizamos",
       "fps": "puntualizo",
       "spp": "puntualizáis",
-      "sps": "puntualizás",
+      "sps": "puntualizas",
       "tpp": "puntualizan",
       "tps": "puntualiza"
     },
@@ -22876,7 +22959,7 @@
       "fpp": "quietamos",
       "fps": "quieto",
       "spp": "quietáis",
-      "sps": "quietás",
+      "sps": "quietas",
       "tpp": "quietan",
       "tps": "quieta"
     },
@@ -23578,11 +23661,11 @@
     "modal": false,
     "participle": "raído",
     "present": {
-      "fpp": "raigamos",
-      "fps": "raigo",
-      "spp": "rayáis",
-      "sps": "rayas",
-      "tpp": "rayan",
+      "fpp": "raemos",
+      "fps": "rayo",
+      "spp": "raéis",
+      "sps": "raes",
+      "tpp": "raen",
       "tps": "rae"
     },
     "preterite": {
@@ -24128,176 +24211,5 @@
       }
     },
     "invariable": false
-  },
-  {
-    "lemma": "reactivación",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000002251334478512138,
-    "cases": {
-      "na": {
-        "plural": "reactivaciones",
-        "singular": "reactivación"
-      }
-    },
-    "gender": "f"
-  },
-  {
-    "lemma": "realzarse",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000002251334478512138,
-    "future": {
-      "fpp": "nos realzaremos",
-      "fps": "me realzaré",
-      "spp": "os realzaréis",
-      "sps": "te realzarás",
-      "tpp": "se realzarán",
-      "tps": "se realzará"
-    },
-    "gerund": "realzándose",
-    "imperative": {
-      "spp": "realzaos",
-      "sps": "reálzate"
-    },
-    "imperfect": {
-      "fpp": "nos realzábamos",
-      "fps": "me realzaba",
-      "spp": "os realzabais",
-      "sps": "te realzabas",
-      "tpp": "se realzaban",
-      "tps": "se realzaba"
-    },
-    "modal": false,
-    "participle": "realzado",
-    "present": {
-      "fpp": "nos realzamos",
-      "fps": "me realzo",
-      "spp": "os realzáis",
-      "sps": "te realzas",
-      "tpp": "se realzan",
-      "tps": "se realza"
-    },
-    "preterite": {
-      "fpp": "nos realzamos",
-      "fps": "me realcé",
-      "spp": "os realzasteis",
-      "sps": "te realzaste",
-      "tpp": "se realzaron",
-      "tps": "se realzó"
-    },
-    "pronomial": true
-  },
-  {
-    "lemma": "reanimarse",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000002251334478512138,
-    "future": {
-      "fpp": "nos reanimaremos",
-      "fps": "me reanimaré",
-      "spp": "os reanimaréis",
-      "sps": "te reanimarás",
-      "tpp": "se reanimarán",
-      "tps": "se reanimará"
-    },
-    "gerund": "reanimándose",
-    "imperative": {
-      "spp": "reanimaos",
-      "sps": "reanímate"
-    },
-    "imperfect": {
-      "fpp": "nos reanimábamos",
-      "fps": "me reanimaba",
-      "spp": "os reanimabais",
-      "sps": "te reanimabas",
-      "tpp": "se reanimaban",
-      "tps": "se reanimaba"
-    },
-    "modal": false,
-    "participle": "reanimado",
-    "present": {
-      "fpp": "nos reanimamos",
-      "fps": "me reanimo",
-      "spp": "os reanimáis",
-      "sps": "te reanimas",
-      "tpp": "se reaniman",
-      "tps": "se reanima"
-    },
-    "preterite": {
-      "fpp": "nos reanimamos",
-      "fps": "me reanimé",
-      "spp": "os reanimasteis",
-      "sps": "te reanimaste",
-      "tpp": "se reanimaron",
-      "tps": "se reanimó"
-    },
-    "pronomial": true
-  },
-  {
-    "lemma": "rebalsar",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000002251334478512138,
-    "future": {
-      "fpp": "rebalsaremos",
-      "fps": "rebalsaré",
-      "spp": "rebalsaréis",
-      "sps": "rebalsarás",
-      "tpp": "rebalsarán",
-      "tps": "rebalsará"
-    },
-    "gerund": "rebalsando",
-    "imperative": {
-      "spp": "rebalsad",
-      "sps": "rebalsa"
-    },
-    "imperfect": {
-      "fpp": "rebalsábamos",
-      "fps": "rebalsara",
-      "spp": "rebalsabais",
-      "sps": "rebalsaras",
-      "tpp": "rebalsaban",
-      "tps": "rebalsaba"
-    },
-    "modal": false,
-    "participle": "rebalsado",
-    "present": {
-      "fpp": "rebalsamos",
-      "fps": "rebalso",
-      "spp": "rebalsáis",
-      "sps": "rebalsas",
-      "tpp": "rebalsan",
-      "tps": "rebalsa"
-    },
-    "preterite": {
-      "fpp": "rebalsamos",
-      "fps": "rebalsé",
-      "spp": "rebalsasteis",
-      "sps": "rebalsaste",
-      "tpp": "rebalsaron",
-      "tps": "rebalsó"
-    },
-    "pronomial": false
   }
 ]

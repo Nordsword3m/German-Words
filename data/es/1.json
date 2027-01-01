@@ -1,5 +1,72 @@
 [
   {
+    "lemma": "señal",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [
+        "sign"
+      ],
+      "es": []
+    },
+    "frequency": 0.0004907909163156481,
+    "cases": {
+      "na": {
+        "plural": "señales",
+        "singular": "señal"
+      }
+    },
+    "gender": "f"
+  },
+  {
+    "lemma": "tarjeta",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [
+        "Karte"
+      ],
+      "en": [
+        "card"
+      ],
+      "es": []
+    },
+    "frequency": 0.0004907909163156481,
+    "cases": {
+      "na": {
+        "plural": "tarjetas",
+        "singular": "tarjeta"
+      }
+    },
+    "gender": "f"
+  },
+  {
+    "lemma": "cercano",
+    "language": "es",
+    "type": "adjective",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.0004885395818371359,
+    "commonNouns": [
+      "amigo",
+      "muro",
+      "similitud"
+    ],
+    "forms": {
+      "na": {
+        "f": "cercana",
+        "fp": "cercanas",
+        "m": "cercano",
+        "p": "cercanos"
+      }
+    },
+    "invariable": false
+  },
+  {
     "lemma": "efecto",
     "language": "es",
     "type": "noun",
@@ -457,59 +524,6 @@
       }
     },
     "gender": "m"
-  },
-  {
-    "lemma": "notar",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [
-        "note"
-      ],
-      "es": []
-    },
-    "frequency": 0.0004817855784015995,
-    "future": {
-      "fpp": "notaremos",
-      "fps": "notare",
-      "spp": "notaréis",
-      "sps": "notarás",
-      "tpp": "notarán",
-      "tps": "notará"
-    },
-    "gerund": "notando",
-    "imperative": {
-      "spp": "notad",
-      "sps": "nota"
-    },
-    "imperfect": {
-      "fpp": "notábamos",
-      "fps": "notaba",
-      "spp": "notabais",
-      "sps": "notabas",
-      "tpp": "notaban",
-      "tps": "notaba"
-    },
-    "modal": false,
-    "participle": "notado",
-    "present": {
-      "fpp": "notamos",
-      "fps": "note",
-      "spp": "notáis",
-      "sps": "notas",
-      "tpp": "notan",
-      "tps": "nota"
-    },
-    "preterite": {
-      "fpp": "notamos",
-      "fps": "noté",
-      "spp": "notasteis",
-      "sps": "notaste",
-      "tpp": "notaron",
-      "tps": "notó"
-    },
-    "pronomial": false
   },
   {
     "lemma": "pantalón",
@@ -2674,10 +2688,10 @@
       "en": [],
       "es": []
     },
-    "frequency": 0.00044801556122391723,
+    "frequency": 0.0004502668957024294,
     "future": {
       "fpp": "superaremos",
-      "fps": "superare",
+      "fps": "superaré",
       "spp": "superaréis",
       "sps": "superarás",
       "tpp": "superarán",
@@ -3252,6 +3266,57 @@
     "gender": "m"
   },
   {
+    "lemma": "pasear",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.00043901022330986863,
+    "future": {
+      "fpp": "pasearemos",
+      "fps": "pasearé",
+      "spp": "pasearéis",
+      "sps": "pasearás",
+      "tpp": "pasearán",
+      "tps": "paseará"
+    },
+    "gerund": "paseando",
+    "imperative": {
+      "spp": "pasead",
+      "sps": "pasea"
+    },
+    "imperfect": {
+      "fpp": "paseábamos",
+      "fps": "paseaba",
+      "spp": "paseabais",
+      "sps": "paseabas",
+      "tpp": "paseaban",
+      "tps": "paseaba"
+    },
+    "modal": false,
+    "participle": "paseado",
+    "present": {
+      "fpp": "paseamos",
+      "fps": "paseo",
+      "spp": "paseáis",
+      "sps": "paseas",
+      "tpp": "pasean",
+      "tps": "pasea"
+    },
+    "preterite": {
+      "fpp": "paseamos",
+      "fps": "paseé",
+      "spp": "paseasteis",
+      "sps": "paseaste",
+      "tpp": "pasearon",
+      "tps": "paseó"
+    },
+    "pronomial": false
+  },
+  {
     "lemma": "arrepentirse",
     "language": "es",
     "type": "verb",
@@ -3676,7 +3741,7 @@
     "frequency": 0.0004322562198743322,
     "future": {
       "fpp": "brillaremos",
-      "fps": "brillare",
+      "fps": "brillaré",
       "spp": "brillaréis",
       "sps": "brillarás",
       "tpp": "brillarán",
@@ -4233,57 +4298,6 @@
     "invariable": true
   },
   {
-    "lemma": "pasear",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.0004255022164387957,
-    "future": {
-      "fpp": "pasearemos",
-      "fps": "pasearé",
-      "spp": "pasearéis",
-      "sps": "pasearás",
-      "tpp": "pasearán",
-      "tps": "paseará"
-    },
-    "gerund": "paseando",
-    "imperative": {
-      "spp": "pasead",
-      "sps": "pasea"
-    },
-    "imperfect": {
-      "fpp": "paseábamos",
-      "fps": "paseaba",
-      "spp": "paseabais",
-      "sps": "paseabas",
-      "tpp": "paseaban",
-      "tps": "paseaba"
-    },
-    "modal": false,
-    "participle": "paseado",
-    "present": {
-      "fpp": "paseamos",
-      "fps": "pasee",
-      "spp": "paseáis",
-      "sps": "paseas",
-      "tpp": "pasean",
-      "tps": "pasea"
-    },
-    "preterite": {
-      "fpp": "paseamos",
-      "fps": "paseé",
-      "spp": "paseasteis",
-      "sps": "paseaste",
-      "tpp": "pasearon",
-      "tps": "paseó"
-    },
-    "pronomial": false
-  },
-  {
     "lemma": "cerebro",
     "language": "es",
     "type": "noun",
@@ -4375,57 +4389,6 @@
       }
     },
     "gender": "f"
-  },
-  {
-    "lemma": "imaginar",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.0004232508819602836,
-    "future": {
-      "fpp": "imaginaremos",
-      "fps": "imaginaré",
-      "spp": "imaginaréis",
-      "sps": "imaginarás",
-      "tpp": "imaginarán",
-      "tps": "imaginará"
-    },
-    "gerund": "imaginando",
-    "imperative": {
-      "spp": "imaginad",
-      "sps": "imagina"
-    },
-    "imperfect": {
-      "fpp": "imaginábamos",
-      "fps": "imaginaba",
-      "spp": "imaginabais",
-      "sps": "imaginabas",
-      "tpp": "imaginaban",
-      "tps": "imaginaba"
-    },
-    "modal": false,
-    "participle": "imaginado",
-    "present": {
-      "fpp": "imaginamos",
-      "fps": "imagine",
-      "spp": "imagináis",
-      "sps": "imaginas",
-      "tpp": "imaginan",
-      "tps": "imagina"
-    },
-    "preterite": {
-      "fpp": "imaginamos",
-      "fps": "imaginé",
-      "spp": "imaginasteis",
-      "sps": "imaginaste",
-      "tpp": "imaginaron",
-      "tps": "imaginó"
-    },
-    "pronomial": false
   },
   {
     "lemma": "negar",
@@ -5139,60 +5102,6 @@
       }
     },
     "gender": "f"
-  },
-  {
-    "lemma": "nevar",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [
-        "snow",
-        "to"
-      ],
-      "es": []
-    },
-    "frequency": 0.0004119942095677228,
-    "future": {
-      "fpp": "nevaremos",
-      "fps": "nevaré",
-      "spp": "nevaréis",
-      "sps": "nevarás",
-      "tpp": "nevarán",
-      "tps": "nevará"
-    },
-    "gerund": "nevando",
-    "imperative": {
-      "spp": "nevad",
-      "sps": "nieva"
-    },
-    "imperfect": {
-      "fpp": "nevábamos",
-      "fps": "nevaba",
-      "spp": "nevabais",
-      "sps": "nevabas",
-      "tpp": "nevaban",
-      "tps": "nevaba"
-    },
-    "modal": false,
-    "participle": "nevado",
-    "present": {
-      "fpp": "nevamos",
-      "fps": "nievo",
-      "spp": "neváis",
-      "sps": "nievas",
-      "tpp": "nievan",
-      "tps": "nieve"
-    },
-    "preterite": {
-      "fpp": "nevamos",
-      "fps": "nevé",
-      "spp": "nevasteis",
-      "sps": "nevaste",
-      "tpp": "nevaron",
-      "tps": "nevó"
-    },
-    "pronomial": false
   },
   {
     "lemma": "rechazar",
@@ -8541,7 +8450,7 @@
     "frequency": 0.00037372152343301626,
     "future": {
       "fpp": "inventaremos",
-      "fps": "inventare",
+      "fps": "inventaré",
       "spp": "inventaréis",
       "sps": "inventarás",
       "tpp": "inventarán",
@@ -8719,7 +8628,7 @@
     "participle": "alegrado",
     "present": {
       "fpp": "alegramos",
-      "fps": "alegre",
+      "fps": "alegro",
       "spp": "alegráis",
       "sps": "alegras",
       "tpp": "alegran",
@@ -8960,6 +8869,60 @@
       }
     },
     "gender": "f"
+  },
+  {
+    "lemma": "nevar",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [
+        "snow",
+        "to"
+      ],
+      "es": []
+    },
+    "frequency": 0.00036921885447599196,
+    "future": {
+      "fpp": "nevaremos",
+      "fps": "nevaré",
+      "spp": "nevaréis",
+      "sps": "nevarás",
+      "tpp": "nevarán",
+      "tps": "nevará"
+    },
+    "gerund": "nevando",
+    "imperative": {
+      "spp": "nevad",
+      "sps": "nieva"
+    },
+    "imperfect": {
+      "fpp": "nevábamos",
+      "fps": "nevaba",
+      "spp": "nevabais",
+      "sps": "nevabas",
+      "tpp": "nevaban",
+      "tps": "nevaba"
+    },
+    "modal": false,
+    "participle": "nevado",
+    "present": {
+      "fpp": "nevamos",
+      "fps": "nievo",
+      "spp": "neváis",
+      "sps": "nievas",
+      "tpp": "nievan",
+      "tps": "nieva"
+    },
+    "preterite": {
+      "fpp": "nevamos",
+      "fps": "nevé",
+      "spp": "nevasteis",
+      "sps": "nevaste",
+      "tpp": "nevaron",
+      "tps": "nevó"
+    },
+    "pronomial": false
   },
   {
     "lemma": "ocupar",
@@ -9645,6 +9608,60 @@
     "pronomial": true
   },
   {
+    "lemma": "adorar",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [
+        "adore",
+        "worship"
+      ],
+      "es": []
+    },
+    "frequency": 0.00036021351656194335,
+    "future": {
+      "fpp": "adoraremos",
+      "fps": "adoraré",
+      "spp": "adoraréis",
+      "sps": "adorarás",
+      "tpp": "adorarán",
+      "tps": "adorará"
+    },
+    "gerund": "adorando",
+    "imperative": {
+      "spp": "adorad",
+      "sps": "adora"
+    },
+    "imperfect": {
+      "fpp": "adorábamos",
+      "fps": "adoraba",
+      "spp": "adorabais",
+      "sps": "adorabas",
+      "tpp": "adoraban",
+      "tps": "adoraba"
+    },
+    "modal": false,
+    "participle": "adorado",
+    "present": {
+      "fpp": "adoramos",
+      "fps": "adoro",
+      "spp": "adoráis",
+      "sps": "adoras",
+      "tpp": "adoran",
+      "tps": "adora"
+    },
+    "preterite": {
+      "fpp": "adoramos",
+      "fps": "adoré",
+      "spp": "adorasteis",
+      "sps": "adoraste",
+      "tpp": "adoraron",
+      "tps": "adoró"
+    },
+    "pronomial": false
+  },
+  {
     "lemma": "distinguir",
     "language": "es",
     "type": "verb",
@@ -9840,60 +9857,6 @@
       "sps": "apuntaste",
       "tpp": "apuntaron",
       "tps": "apuntó"
-    },
-    "pronomial": false
-  },
-  {
-    "lemma": "contratar",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [
-        "deal",
-        "hire"
-      ],
-      "es": []
-    },
-    "frequency": 0.0003579621820834312,
-    "future": {
-      "fpp": "contrataremos",
-      "fps": "contrataré",
-      "spp": "contrataréis",
-      "sps": "contratarás",
-      "tpp": "contratarán",
-      "tps": "contratará"
-    },
-    "gerund": "contratando",
-    "imperative": {
-      "spp": "contratad",
-      "sps": "contrata"
-    },
-    "imperfect": {
-      "fpp": "contratábamos",
-      "fps": "contrataba",
-      "spp": "contratabais",
-      "sps": "contratabas",
-      "tpp": "contrataban",
-      "tps": "contrataba"
-    },
-    "modal": false,
-    "participle": "contratado",
-    "present": {
-      "fpp": "contratamos",
-      "fps": "contrate",
-      "spp": "contratáis",
-      "sps": "contratas",
-      "tpp": "contratan",
-      "tps": "contrata"
-    },
-    "preterite": {
-      "fpp": "contratamos",
-      "fps": "contraté",
-      "spp": "contratasteis",
-      "sps": "contrataste",
-      "tpp": "contrataron",
-      "tps": "contrató"
     },
     "pronomial": false
   },
@@ -10180,7 +10143,7 @@
       "fpp": "consistiremos",
       "fps": "consistiré",
       "spp": "consistiréis",
-      "sps": "consistieres",
+      "sps": "consistirás",
       "tpp": "consistirán",
       "tps": "consistirá"
     },
@@ -10202,7 +10165,7 @@
     "present": {
       "fpp": "consistimos",
       "fps": "consisto",
-      "spp": "consistáis",
+      "spp": "consistís",
       "sps": "consistes",
       "tpp": "consisten",
       "tps": "consiste"
@@ -10214,6 +10177,60 @@
       "sps": "consististe",
       "tpp": "consistieron",
       "tps": "consistió"
+    },
+    "pronomial": false
+  },
+  {
+    "lemma": "contratar",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [
+        "deal",
+        "hire"
+      ],
+      "es": []
+    },
+    "frequency": 0.0003534595131264069,
+    "future": {
+      "fpp": "contrataremos",
+      "fps": "contrataré",
+      "spp": "contrataréis",
+      "sps": "contratarás",
+      "tpp": "contratarán",
+      "tps": "contratará"
+    },
+    "gerund": "contratando",
+    "imperative": {
+      "spp": "contratad",
+      "sps": "contrata"
+    },
+    "imperfect": {
+      "fpp": "contratábamos",
+      "fps": "contrataba",
+      "spp": "contratabais",
+      "sps": "contratabas",
+      "tpp": "contrataban",
+      "tps": "contrataba"
+    },
+    "modal": false,
+    "participle": "contratado",
+    "present": {
+      "fpp": "contratamos",
+      "fps": "contrato",
+      "spp": "contratáis",
+      "sps": "contratas",
+      "tpp": "contratan",
+      "tps": "contrata"
+    },
+    "preterite": {
+      "fpp": "contratamos",
+      "fps": "contraté",
+      "spp": "contratasteis",
+      "sps": "contrataste",
+      "tpp": "contrataron",
+      "tps": "contrató"
     },
     "pronomial": false
   },
@@ -11483,6 +11500,63 @@
     "pronomial": true
   },
   {
+    "lemma": "reparar",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [
+        "amends",
+        "criticize",
+        "critique",
+        "make",
+        "repair"
+      ],
+      "es": []
+    },
+    "frequency": 0.000339951506255334,
+    "future": {
+      "fpp": "repararemos",
+      "fps": "repararé",
+      "spp": "repararéis",
+      "sps": "repararás",
+      "tpp": "repararán",
+      "tps": "reparará"
+    },
+    "gerund": "reparando",
+    "imperative": {
+      "spp": "reparad",
+      "sps": "repara"
+    },
+    "imperfect": {
+      "fpp": "reparábamos",
+      "fps": "reparaba",
+      "spp": "reparabais",
+      "sps": "reparabas",
+      "tpp": "reparaban",
+      "tps": "reparaba"
+    },
+    "modal": false,
+    "participle": "reparado",
+    "present": {
+      "fpp": "reparamos",
+      "fps": "reparo",
+      "spp": "reparáis",
+      "sps": "reparas",
+      "tpp": "reparan",
+      "tps": "repara"
+    },
+    "preterite": {
+      "fpp": "reparamos",
+      "fps": "reparé",
+      "spp": "reparasteis",
+      "sps": "reparaste",
+      "tpp": "repararon",
+      "tps": "reparó"
+    },
+    "pronomial": false
+  },
+  {
     "lemma": "similar",
     "language": "es",
     "type": "adjective",
@@ -11963,63 +12037,6 @@
       "sps": "mediste",
       "tpp": "midieron",
       "tps": "midió"
-    },
-    "pronomial": false
-  },
-  {
-    "lemma": "reparar",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [
-        "amends",
-        "criticize",
-        "critique",
-        "make",
-        "repair"
-      ],
-      "es": []
-    },
-    "frequency": 0.0003354488372983097,
-    "future": {
-      "fpp": "repararemos",
-      "fps": "reparare",
-      "spp": "repararéis",
-      "sps": "repararás",
-      "tpp": "repararán",
-      "tps": "reparará"
-    },
-    "gerund": "reparando",
-    "imperative": {
-      "spp": "reparad",
-      "sps": "repara"
-    },
-    "imperfect": {
-      "fpp": "reparábamos",
-      "fps": "reparaba",
-      "spp": "reparabais",
-      "sps": "reparabas",
-      "tpp": "reparaban",
-      "tps": "reparaba"
-    },
-    "modal": false,
-    "participle": "reparado",
-    "present": {
-      "fpp": "reparamos",
-      "fps": "reparo",
-      "spp": "reparáis",
-      "sps": "reparas",
-      "tpp": "reparan",
-      "tps": "repara"
-    },
-    "preterite": {
-      "fpp": "reparamos",
-      "fps": "reparé",
-      "spp": "reparasteis",
-      "sps": "reparaste",
-      "tpp": "repararon",
-      "tps": "reparó"
     },
     "pronomial": false
   },
@@ -13014,6 +13031,60 @@
       "sps": "preocupaste",
       "tpp": "preocuparon",
       "tps": "preocupó"
+    },
+    "pronomial": false
+  },
+  {
+    "lemma": "firmar",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [
+        "unterschreiben",
+        "unterzeichnen"
+      ],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.00032419216490574894,
+    "future": {
+      "fpp": "firmaremos",
+      "fps": "firmaré",
+      "spp": "firmaréis",
+      "sps": "firmarás",
+      "tpp": "firmarán",
+      "tps": "firmará"
+    },
+    "gerund": "firmando",
+    "imperative": {
+      "spp": "firmad",
+      "sps": "firma"
+    },
+    "imperfect": {
+      "fpp": "firmábamos",
+      "fps": "firmaba",
+      "spp": "firmabais",
+      "sps": "firmabas",
+      "tpp": "firmaban",
+      "tps": "firmaba"
+    },
+    "modal": false,
+    "participle": "firmado",
+    "present": {
+      "fpp": "firmamos",
+      "fps": "firmo",
+      "spp": "firmáis",
+      "sps": "firmas",
+      "tpp": "firman",
+      "tps": "firma"
+    },
+    "preterite": {
+      "fpp": "firmamos",
+      "fps": "firmé",
+      "spp": "firmasteis",
+      "sps": "firmaste",
+      "tpp": "firmaron",
+      "tps": "firmó"
     },
     "pronomial": false
   },
@@ -14159,60 +14230,6 @@
     "gender": "m"
   },
   {
-    "lemma": "firmar",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [
-        "unterschreiben",
-        "unterzeichnen"
-      ],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.00031518682699170034,
-    "future": {
-      "fpp": "firmaremos",
-      "fps": "firmare",
-      "spp": "firmaréis",
-      "sps": "firmarás",
-      "tpp": "firmarán",
-      "tps": "firmará"
-    },
-    "gerund": "firmando",
-    "imperative": {
-      "spp": "firmad",
-      "sps": "firma"
-    },
-    "imperfect": {
-      "fpp": "firmábamos",
-      "fps": "firmaba",
-      "spp": "firmabais",
-      "sps": "firmabas",
-      "tpp": "firmaban",
-      "tps": "firmaba"
-    },
-    "modal": false,
-    "participle": "firmado",
-    "present": {
-      "fpp": "firmamos",
-      "fps": "firmo",
-      "spp": "firmáis",
-      "sps": "firmas",
-      "tpp": "firman",
-      "tps": "firma"
-    },
-    "preterite": {
-      "fpp": "firmamos",
-      "fps": "firmé",
-      "spp": "firmasteis",
-      "sps": "firmaste",
-      "tpp": "firmaron",
-      "tps": "firmó"
-    },
-    "pronomial": false
-  },
-  {
     "lemma": "juventud",
     "language": "es",
     "type": "noun",
@@ -14258,67 +14275,6 @@
       }
     },
     "gender": "m"
-  },
-  {
-    "lemma": "picar",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [
-        "schnabulieren",
-        "schnausen"
-      ],
-      "en": [
-        "burn",
-        "itch",
-        "mince",
-        "prick",
-        "puncture",
-        "tease"
-      ],
-      "es": []
-    },
-    "frequency": 0.00031518682699170034,
-    "future": {
-      "fpp": "picaremos",
-      "fps": "picaré",
-      "spp": "picaréis",
-      "sps": "picarás",
-      "tpp": "picarán",
-      "tps": "picará"
-    },
-    "gerund": "picando",
-    "imperative": {
-      "spp": "picad",
-      "sps": "pica"
-    },
-    "imperfect": {
-      "fpp": "picábamos",
-      "fps": "picaba",
-      "spp": "picabais",
-      "sps": "picabas",
-      "tpp": "picaban",
-      "tps": "picaba"
-    },
-    "modal": false,
-    "participle": "picado",
-    "present": {
-      "fpp": "picamos",
-      "fps": "pique",
-      "spp": "picáis",
-      "sps": "picas",
-      "tpp": "pican",
-      "tps": "pica"
-    },
-    "preterite": {
-      "fpp": "picamos",
-      "fps": "piqué",
-      "spp": "picasteis",
-      "sps": "picaste",
-      "tpp": "picaron",
-      "tps": "picó"
-    },
-    "pronomial": false
   },
   {
     "lemma": "sospechoso",
@@ -14746,6 +14702,67 @@
     "gender": "f"
   },
   {
+    "lemma": "picar",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [
+        "schnabulieren",
+        "schnausen"
+      ],
+      "en": [
+        "burn",
+        "itch",
+        "mince",
+        "prick",
+        "puncture",
+        "tease"
+      ],
+      "es": []
+    },
+    "frequency": 0.00031068415803467604,
+    "future": {
+      "fpp": "picaremos",
+      "fps": "picaré",
+      "spp": "picaréis",
+      "sps": "picarás",
+      "tpp": "picarán",
+      "tps": "picará"
+    },
+    "gerund": "picando",
+    "imperative": {
+      "spp": "picad",
+      "sps": "pica"
+    },
+    "imperfect": {
+      "fpp": "picábamos",
+      "fps": "picaba",
+      "spp": "picabais",
+      "sps": "picabas",
+      "tpp": "picaban",
+      "tps": "picaba"
+    },
+    "modal": false,
+    "participle": "picado",
+    "present": {
+      "fpp": "picamos",
+      "fps": "pico",
+      "spp": "picáis",
+      "sps": "picas",
+      "tpp": "pican",
+      "tps": "pica"
+    },
+    "preterite": {
+      "fpp": "picamos",
+      "fps": "piqué",
+      "spp": "picasteis",
+      "sps": "picaste",
+      "tpp": "picaron",
+      "tps": "picó"
+    },
+    "pronomial": false
+  },
+  {
     "lemma": "término",
     "language": "es",
     "type": "noun",
@@ -15097,59 +15114,6 @@
       "sps": "culpaste",
       "tpp": "culparon",
       "tps": "culpó"
-    },
-    "pronomial": false
-  },
-  {
-    "lemma": "dudar",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [
-        "doubt"
-      ],
-      "es": []
-    },
-    "frequency": 0.00030618148907765174,
-    "future": {
-      "fpp": "dudaremos",
-      "fps": "dudaré",
-      "spp": "dudaréis",
-      "sps": "dudarás",
-      "tpp": "dudarán",
-      "tps": "dudará"
-    },
-    "gerund": "dudando",
-    "imperative": {
-      "spp": "dudad",
-      "sps": "duda"
-    },
-    "imperfect": {
-      "fpp": "dudábamos",
-      "fps": "dudaba",
-      "spp": "dudabais",
-      "sps": "dudabas",
-      "tpp": "dudaban",
-      "tps": "dudaba"
-    },
-    "modal": false,
-    "participle": "dudado",
-    "present": {
-      "fpp": "dudamos",
-      "fps": "dude",
-      "spp": "dudáis",
-      "sps": "dudas",
-      "tpp": "dudan",
-      "tps": "duda"
-    },
-    "preterite": {
-      "fpp": "dudamos",
-      "fps": "dudé",
-      "spp": "dudasteis",
-      "sps": "dudaste",
-      "tpp": "dudaron",
-      "tps": "dudó"
     },
     "pronomial": false
   },
@@ -16642,56 +16606,55 @@
     "gender": "f"
   },
   {
-    "lemma": "conversar",
+    "lemma": "dominar",
     "language": "es",
     "type": "verb",
     "translations": {
       "de": [],
       "en": [
-        "converse",
-        "talk"
+        "dominate"
       ],
       "es": []
     },
     "frequency": 0.00029717615116360313,
     "future": {
-      "fpp": "conversaremos",
-      "fps": "conversaré",
-      "spp": "conversaréis",
-      "sps": "conversarás",
-      "tpp": "conversarán",
-      "tps": "conversará"
+      "fpp": "dominaremos",
+      "fps": "dominaré",
+      "spp": "dominaréis",
+      "sps": "dominarás",
+      "tpp": "dominarán",
+      "tps": "dominará"
     },
-    "gerund": "conversando",
+    "gerund": "dominando",
     "imperative": {
-      "spp": "conversad",
-      "sps": "conversa"
+      "spp": "dominad",
+      "sps": "domina"
     },
     "imperfect": {
-      "fpp": "conversábamos",
-      "fps": "conversaba",
-      "spp": "conversabais",
-      "sps": "conversabas",
-      "tpp": "conversaban",
-      "tps": "conversaba"
+      "fpp": "dominábamos",
+      "fps": "dominaba",
+      "spp": "dominabais",
+      "sps": "dominabas",
+      "tpp": "dominaban",
+      "tps": "dominaba"
     },
     "modal": false,
-    "participle": "conversado",
+    "participle": "dominado",
     "present": {
-      "fpp": "conversamos",
-      "fps": "converse",
-      "spp": "conversáis",
-      "sps": "conversas",
-      "tpp": "conversan",
-      "tps": "conversa"
+      "fpp": "dominamos",
+      "fps": "domino",
+      "spp": "domináis",
+      "sps": "dominas",
+      "tpp": "dominan",
+      "tps": "domina"
     },
     "preterite": {
-      "fpp": "conversamos",
-      "fps": "conversé",
-      "spp": "conversasteis",
-      "sps": "conversaste",
-      "tpp": "conversaron",
-      "tps": "conversó"
+      "fpp": "dominamos",
+      "fps": "dominé",
+      "spp": "dominasteis",
+      "sps": "dominaste",
+      "tpp": "dominaron",
+      "tps": "dominó"
     },
     "pronomial": false
   },
@@ -17284,6 +17247,60 @@
     "invariable": false
   },
   {
+    "lemma": "conversar",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [
+        "converse",
+        "talk"
+      ],
+      "es": []
+    },
+    "frequency": 0.000294924816685091,
+    "future": {
+      "fpp": "conversaremos",
+      "fps": "conversaré",
+      "spp": "conversaréis",
+      "sps": "conversarás",
+      "tpp": "conversarán",
+      "tps": "conversará"
+    },
+    "gerund": "conversando",
+    "imperative": {
+      "spp": "conversad",
+      "sps": "conversa"
+    },
+    "imperfect": {
+      "fpp": "conversábamos",
+      "fps": "conversaba",
+      "spp": "conversabais",
+      "sps": "conversabas",
+      "tpp": "conversaban",
+      "tps": "conversaba"
+    },
+    "modal": false,
+    "participle": "conversado",
+    "present": {
+      "fpp": "conversamos",
+      "fps": "converso",
+      "spp": "conversáis",
+      "sps": "conversas",
+      "tpp": "conversan",
+      "tps": "conversa"
+    },
+    "preterite": {
+      "fpp": "conversamos",
+      "fps": "conversé",
+      "spp": "conversasteis",
+      "sps": "conversaste",
+      "tpp": "conversaron",
+      "tps": "conversó"
+    },
+    "pronomial": false
+  },
+  {
     "lemma": "departamento",
     "language": "es",
     "type": "noun",
@@ -17439,59 +17456,6 @@
       }
     },
     "invariable": false
-  },
-  {
-    "lemma": "dominar",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [
-        "dominate"
-      ],
-      "es": []
-    },
-    "frequency": 0.00029267348220657883,
-    "future": {
-      "fpp": "dominaremos",
-      "fps": "dominare",
-      "spp": "dominaréis",
-      "sps": "dominarás",
-      "tpp": "dominarán",
-      "tps": "dominará"
-    },
-    "gerund": "dominando",
-    "imperative": {
-      "spp": "dominad",
-      "sps": "domina"
-    },
-    "imperfect": {
-      "fpp": "dominábamos",
-      "fps": "dominaba",
-      "spp": "dominabais",
-      "sps": "dominabas",
-      "tpp": "dominaban",
-      "tps": "dominaba"
-    },
-    "modal": false,
-    "participle": "dominado",
-    "present": {
-      "fpp": "dominamos",
-      "fps": "domino",
-      "spp": "domináis",
-      "sps": "dominas",
-      "tpp": "dominan",
-      "tps": "domina"
-    },
-    "preterite": {
-      "fpp": "dominamos",
-      "fps": "dominé",
-      "spp": "dominasteis",
-      "sps": "dominaste",
-      "tpp": "dominaron",
-      "tps": "dominó"
-    },
-    "pronomial": false
   },
   {
     "lemma": "dormitorio",
@@ -17809,61 +17773,6 @@
       }
     },
     "gender": "f"
-  },
-  {
-    "lemma": "publicar",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [
-        "veröffentlichen"
-      ],
-      "en": [
-        "publish"
-      ],
-      "es": []
-    },
-    "frequency": 0.0002904221477280667,
-    "future": {
-      "fpp": "publicaremos",
-      "fps": "publicaré",
-      "spp": "publicaréis",
-      "sps": "publicarás",
-      "tpp": "publicarán",
-      "tps": "publicará"
-    },
-    "gerund": "publicando",
-    "imperative": {
-      "spp": "publicad",
-      "sps": "publica"
-    },
-    "imperfect": {
-      "fpp": "publicábamos",
-      "fps": "publicaba",
-      "spp": "publicabais",
-      "sps": "publicabas",
-      "tpp": "publicaban",
-      "tps": "publicaba"
-    },
-    "modal": false,
-    "participle": "publicado",
-    "present": {
-      "fpp": "publicamos",
-      "fps": "publique",
-      "spp": "publicáis",
-      "sps": "publicas",
-      "tpp": "publican",
-      "tps": "publica"
-    },
-    "preterite": {
-      "fpp": "publicamos",
-      "fps": "publiqué",
-      "spp": "publicasteis",
-      "sps": "publicaste",
-      "tpp": "publicaron",
-      "tps": "publicó"
-    },
-    "pronomial": false
   },
   {
     "lemma": "responsable",
@@ -18770,6 +18679,59 @@
     "gender": "m"
   },
   {
+    "lemma": "proponer",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [
+        "propose"
+      ],
+      "es": []
+    },
+    "frequency": 0.0002859194787710424,
+    "future": {
+      "fpp": "propondremos",
+      "fps": "propondré",
+      "spp": "propondréis",
+      "sps": "propondrás",
+      "tpp": "propondrán",
+      "tps": "propondrá"
+    },
+    "gerund": "proponiendo",
+    "imperative": {
+      "spp": "proponed",
+      "sps": "propone"
+    },
+    "imperfect": {
+      "fpp": "proponíamos",
+      "fps": "proponía",
+      "spp": "proponíais",
+      "sps": "proponías",
+      "tpp": "proponían",
+      "tps": "proponía"
+    },
+    "modal": false,
+    "participle": "propuesto",
+    "present": {
+      "fpp": "proponemos",
+      "fps": "propongo",
+      "spp": "proponéis",
+      "sps": "propones",
+      "tpp": "proponen",
+      "tps": "propone"
+    },
+    "preterite": {
+      "fpp": "propusimos",
+      "fps": "propuse",
+      "spp": "propusisteis",
+      "sps": "propusiste",
+      "tpp": "propusieron",
+      "tps": "propuso"
+    },
+    "pronomial": false
+  },
+  {
     "lemma": "solar",
     "language": "es",
     "type": "adjective",
@@ -18982,6 +18944,57 @@
     "gender": "m"
   },
   {
+    "lemma": "fallar",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.00028366814429253023,
+    "future": {
+      "fpp": "fallaremos",
+      "fps": "fallaré",
+      "spp": "fallaréis",
+      "sps": "fallarás",
+      "tpp": "fallarán",
+      "tps": "fallará"
+    },
+    "gerund": "fallando",
+    "imperative": {
+      "spp": "fallad",
+      "sps": "falla"
+    },
+    "imperfect": {
+      "fpp": "fallábamos",
+      "fps": "fallaba",
+      "spp": "fallabais",
+      "sps": "fallabas",
+      "tpp": "fallaban",
+      "tps": "fallaba"
+    },
+    "modal": false,
+    "participle": "fallado",
+    "present": {
+      "fpp": "fallamos",
+      "fps": "fallo",
+      "spp": "falláis",
+      "sps": "fallas",
+      "tpp": "fallan",
+      "tps": "falla"
+    },
+    "preterite": {
+      "fpp": "fallamos",
+      "fps": "fallé",
+      "spp": "fallasteis",
+      "sps": "fallaste",
+      "tpp": "fallaron",
+      "tps": "falló"
+    },
+    "pronomial": false
+  },
+  {
     "lemma": "generación",
     "language": "es",
     "type": "noun",
@@ -19092,6 +19105,61 @@
       }
     },
     "invariable": false
+  },
+  {
+    "lemma": "publicar",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [
+        "veröffentlichen"
+      ],
+      "en": [
+        "publish"
+      ],
+      "es": []
+    },
+    "frequency": 0.00028366814429253023,
+    "future": {
+      "fpp": "publicaremos",
+      "fps": "publicaré",
+      "spp": "publicaréis",
+      "sps": "publicarás",
+      "tpp": "publicarán",
+      "tps": "publicará"
+    },
+    "gerund": "publicando",
+    "imperative": {
+      "spp": "publicad",
+      "sps": "publica"
+    },
+    "imperfect": {
+      "fpp": "publicábamos",
+      "fps": "publicaba",
+      "spp": "publicabais",
+      "sps": "publicabas",
+      "tpp": "publicaban",
+      "tps": "publicaba"
+    },
+    "modal": false,
+    "participle": "publicado",
+    "present": {
+      "fpp": "publicamos",
+      "fps": "publico",
+      "spp": "publicáis",
+      "sps": "publicas",
+      "tpp": "publican",
+      "tps": "publica"
+    },
+    "preterite": {
+      "fpp": "publicamos",
+      "fps": "publiqué",
+      "spp": "publicasteis",
+      "sps": "publicaste",
+      "tpp": "publicaron",
+      "tps": "publicó"
+    },
+    "pronomial": false
   },
   {
     "lemma": "salario",
@@ -20423,57 +20491,6 @@
     "pronomial": false
   },
   {
-    "lemma": "fallar",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.0002724114718999695,
-    "future": {
-      "fpp": "fallaremos",
-      "fps": "fallaré",
-      "spp": "fallaréis",
-      "sps": "fallarás",
-      "tpp": "fallarán",
-      "tps": "fallará"
-    },
-    "gerund": "fallando",
-    "imperative": {
-      "spp": "fallad",
-      "sps": "falla"
-    },
-    "imperfect": {
-      "fpp": "fallábamos",
-      "fps": "fallaba",
-      "spp": "fallabais",
-      "sps": "fallabas",
-      "tpp": "fallaban",
-      "tps": "fallaba"
-    },
-    "modal": false,
-    "participle": "fallado",
-    "present": {
-      "fpp": "fallamos",
-      "fps": "falle",
-      "spp": "falláis",
-      "sps": "fallas",
-      "tpp": "fallen",
-      "tps": "falla"
-    },
-    "preterite": {
-      "fpp": "fallamos",
-      "fps": "fallé",
-      "spp": "fallasteis",
-      "sps": "fallaste",
-      "tpp": "fallaron",
-      "tps": "falló"
-    },
-    "pronomial": false
-  },
-  {
     "lemma": "músico",
     "language": "es",
     "type": "noun",
@@ -20557,59 +20574,6 @@
       }
     },
     "gender": "f"
-  },
-  {
-    "lemma": "proponer",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [
-        "propose"
-      ],
-      "es": []
-    },
-    "frequency": 0.0002701601374214573,
-    "future": {
-      "fpp": "propondremos",
-      "fps": "propondré",
-      "spp": "propondréis",
-      "sps": "propondrás",
-      "tpp": "propondrán",
-      "tps": "propondrá"
-    },
-    "gerund": "proponiendo",
-    "imperative": {
-      "spp": "proponed",
-      "sps": "propón"
-    },
-    "imperfect": {
-      "fpp": "proponíamos",
-      "fps": "proponía",
-      "spp": "proponíais",
-      "sps": "proponías",
-      "tpp": "proponían",
-      "tps": "proponía"
-    },
-    "modal": false,
-    "participle": "propuesto",
-    "present": {
-      "fpp": "proponemos",
-      "fps": "propongo",
-      "spp": "proponéis",
-      "sps": "proponés",
-      "tpp": "proponen",
-      "tps": "propone"
-    },
-    "preterite": {
-      "fpp": "propusimos",
-      "fps": "propuse",
-      "spp": "propusisteis",
-      "sps": "propusiste",
-      "tpp": "propusieron",
-      "tps": "propuso"
-    },
-    "pronomial": false
   },
   {
     "lemma": "arruinar",
@@ -22447,7 +22411,7 @@
     "frequency": 0.0002566521305503844,
     "future": {
       "fpp": "detestaremos",
-      "fps": "detestare",
+      "fps": "detestaré",
       "spp": "detestaréis",
       "sps": "detestarás",
       "tpp": "detestarán",
@@ -22611,6 +22575,57 @@
       }
     },
     "gender": "m"
+  },
+  {
+    "lemma": "recuperar",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.0002566521305503844,
+    "future": {
+      "fpp": "recuperaremos",
+      "fps": "recuperaré",
+      "spp": "recuperaréis",
+      "sps": "recuperarás",
+      "tpp": "recuperarán",
+      "tps": "recuperará"
+    },
+    "gerund": "recuperando",
+    "imperative": {
+      "spp": "recuperad",
+      "sps": "recupera"
+    },
+    "imperfect": {
+      "fpp": "recuperábamos",
+      "fps": "recuperaba",
+      "spp": "recuperabais",
+      "sps": "recuperabas",
+      "tpp": "recuperaban",
+      "tps": "recuperaba"
+    },
+    "modal": false,
+    "participle": "recuperado",
+    "present": {
+      "fpp": "recuperamos",
+      "fps": "recupero",
+      "spp": "recuperáis",
+      "sps": "recuperas",
+      "tpp": "recuperan",
+      "tps": "recupera"
+    },
+    "preterite": {
+      "fpp": "recuperamos",
+      "fps": "recuperé",
+      "spp": "recuperasteis",
+      "sps": "recuperaste",
+      "tpp": "recuperaron",
+      "tps": "recuperó"
+    },
+    "pronomial": false
   },
   {
     "lemma": "verbo",
@@ -23290,57 +23305,6 @@
     "gender": "f"
   },
   {
-    "lemma": "recuperar",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.0002521494615933601,
-    "future": {
-      "fpp": "recuperaremos",
-      "fps": "recuperare",
-      "spp": "recuperaréis",
-      "sps": "recuperarás",
-      "tpp": "recuperarán",
-      "tps": "recuperará"
-    },
-    "gerund": "recuperando",
-    "imperative": {
-      "spp": "recuperad",
-      "sps": "recupera"
-    },
-    "imperfect": {
-      "fpp": "recuperábamos",
-      "fps": "recuperaba",
-      "spp": "recuperabais",
-      "sps": "recuperabas",
-      "tpp": "recuperaban",
-      "tps": "recuperaba"
-    },
-    "modal": false,
-    "participle": "recuperado",
-    "present": {
-      "fpp": "recuperamos",
-      "fps": "recupero",
-      "spp": "recuperáis",
-      "sps": "recuperas",
-      "tpp": "recuperan",
-      "tps": "recupera"
-    },
-    "preterite": {
-      "fpp": "recuperamos",
-      "fps": "recuperé",
-      "spp": "recuperasteis",
-      "sps": "recuperaste",
-      "tpp": "recuperaron",
-      "tps": "recuperó"
-    },
-    "pronomial": false
-  },
-  {
     "lemma": "vano",
     "language": "es",
     "type": "noun",
@@ -23687,11 +23651,11 @@
     },
     "frequency": 0.00024989812711484797,
     "future": {
-      "fpp": "dimiéremos",
-      "fps": "dimiere",
-      "spp": "dimiereis",
-      "sps": "dimieres",
-      "tpp": "dimieren",
+      "fpp": "dimiremos",
+      "fps": "dimiré",
+      "spp": "dimiréis",
+      "sps": "dimirás",
+      "tpp": "dimirán",
       "tps": "dimirá"
     },
     "gerund": "dimiendo",
@@ -23710,11 +23674,11 @@
     "modal": false,
     "participle": "dimido",
     "present": {
-      "fpp": "dimamos",
-      "fps": "dima",
-      "spp": "dimáis",
-      "sps": "dimas",
-      "tpp": "diman",
+      "fpp": "dimimos",
+      "fps": "dimo",
+      "spp": "dimís",
+      "sps": "dimes",
+      "tpp": "dimen",
       "tps": "dime"
     },
     "preterite": {
@@ -26011,7 +25975,7 @@
       "fpp": "empeoramos",
       "fps": "empeoro",
       "spp": "empeoráis",
-      "sps": "empeorás",
+      "sps": "empeoras",
       "tpp": "empeoran",
       "tps": "empeora"
     },
@@ -27045,6 +27009,62 @@
     "gender": "f"
   },
   {
+    "lemma": "rezar",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [
+        "beten"
+      ],
+      "en": [
+        "pray",
+        "read"
+      ],
+      "es": []
+    },
+    "frequency": 0.0002318874512867508,
+    "future": {
+      "fpp": "rezaremos",
+      "fps": "rezaré",
+      "spp": "rezaréis",
+      "sps": "rezarás",
+      "tpp": "rezarán",
+      "tps": "rezará"
+    },
+    "gerund": "rezando",
+    "imperative": {
+      "spp": "rezad",
+      "sps": "reza"
+    },
+    "imperfect": {
+      "fpp": "rezábamos",
+      "fps": "rezaba",
+      "spp": "rezabais",
+      "sps": "rezabas",
+      "tpp": "rezaban",
+      "tps": "rezaba"
+    },
+    "modal": false,
+    "participle": "rezado",
+    "present": {
+      "fpp": "rezamos",
+      "fps": "rezo",
+      "spp": "rezáis",
+      "sps": "rezas",
+      "tpp": "rezan",
+      "tps": "reza"
+    },
+    "preterite": {
+      "fpp": "rezamos",
+      "fps": "recé",
+      "spp": "rezasteis",
+      "sps": "rezaste",
+      "tpp": "rezaron",
+      "tps": "rezó"
+    },
+    "pronomial": false
+  },
+  {
     "lemma": "rogar",
     "language": "es",
     "type": "verb",
@@ -27428,62 +27448,6 @@
     "gender": "m"
   },
   {
-    "lemma": "rezar",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [
-        "beten"
-      ],
-      "en": [
-        "pray",
-        "read"
-      ],
-      "es": []
-    },
-    "frequency": 0.00022963611680823864,
-    "future": {
-      "fpp": "rezaremos",
-      "fps": "rezaré",
-      "spp": "rezaréis",
-      "sps": "rezarás",
-      "tpp": "rezarán",
-      "tps": "rezará"
-    },
-    "gerund": "rezando",
-    "imperative": {
-      "spp": "rezad",
-      "sps": "reza"
-    },
-    "imperfect": {
-      "fpp": "rezábamos",
-      "fps": "rezaba",
-      "spp": "rezabais",
-      "sps": "rezabas",
-      "tpp": "rezaban",
-      "tps": "rezaba"
-    },
-    "modal": false,
-    "participle": "rezado",
-    "present": {
-      "fpp": "rezamos",
-      "fps": "rece",
-      "spp": "rezáis",
-      "sps": "rezas",
-      "tpp": "rezan",
-      "tps": "reza"
-    },
-    "preterite": {
-      "fpp": "rezamos",
-      "fps": "recé",
-      "spp": "rezasteis",
-      "sps": "rezaste",
-      "tpp": "rezaron",
-      "tps": "rezó"
-    },
-    "pronomial": false
-  },
-  {
     "lemma": "testigo",
     "language": "es",
     "type": "noun",
@@ -27865,7 +27829,7 @@
     "frequency": 0.0002273847823297265,
     "future": {
       "fpp": "opinaremos",
-      "fps": "opinare",
+      "fps": "opinaré",
       "spp": "opinaréis",
       "sps": "opinarás",
       "tpp": "opinarán",
@@ -28067,7 +28031,7 @@
     "frequency": 0.00022513344785121434,
     "future": {
       "fpp": "arrestaremos",
-      "fps": "arrestare",
+      "fps": "arrestaré",
       "spp": "arrestaréis",
       "sps": "arrestarás",
       "tpp": "arrestarán",
@@ -28921,6 +28885,61 @@
       }
     },
     "gender": "m"
+  },
+  {
+    "lemma": "cobrar",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [
+        "Einkassiren"
+      ],
+      "en": [
+        "collect"
+      ],
+      "es": []
+    },
+    "frequency": 0.00022063077889419004,
+    "future": {
+      "fpp": "cobraremos",
+      "fps": "cobraré",
+      "spp": "cobraréis",
+      "sps": "cobrarás",
+      "tpp": "cobrarán",
+      "tps": "cobrará"
+    },
+    "gerund": "cobrando",
+    "imperative": {
+      "spp": "cobrad",
+      "sps": "cobra"
+    },
+    "imperfect": {
+      "fpp": "cobrábamos",
+      "fps": "cobraba",
+      "spp": "cobrabais",
+      "sps": "cobrabas",
+      "tpp": "cobraban",
+      "tps": "cobraba"
+    },
+    "modal": false,
+    "participle": "cobrado",
+    "present": {
+      "fpp": "cobramos",
+      "fps": "cobro",
+      "spp": "cobráis",
+      "sps": "cobras",
+      "tpp": "cobran",
+      "tps": "cobra"
+    },
+    "preterite": {
+      "fpp": "cobramos",
+      "fps": "cobré",
+      "spp": "cobrasteis",
+      "sps": "cobraste",
+      "tpp": "cobraron",
+      "tps": "cobró"
+    },
+    "pronomial": false
   },
   {
     "lemma": "filosofía",
@@ -30137,6 +30156,57 @@
     "invariable": false
   },
   {
+    "lemma": "provenir",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.00021612810993716574,
+    "future": {
+      "fpp": "provendremos",
+      "fps": "provendré",
+      "spp": "provendréis",
+      "sps": "provendrás",
+      "tpp": "provendrán",
+      "tps": "provendrá"
+    },
+    "gerund": "proviniendo",
+    "imperative": {
+      "spp": "provenid",
+      "sps": "proviene"
+    },
+    "imperfect": {
+      "fpp": "proveníamos",
+      "fps": "provenía",
+      "spp": "proveníais",
+      "sps": "provenías",
+      "tpp": "provenían",
+      "tps": "provenía"
+    },
+    "modal": false,
+    "participle": "provenido",
+    "present": {
+      "fpp": "provenimos",
+      "fps": "provengo",
+      "spp": "provenís",
+      "sps": "provienes",
+      "tpp": "provienen",
+      "tps": "proviene"
+    },
+    "preterite": {
+      "fpp": "provinimos",
+      "fps": "provine",
+      "spp": "provinisteis",
+      "sps": "proviniste",
+      "tpp": "provinieron",
+      "tps": "provino"
+    },
+    "pronomial": false
+  },
+  {
     "lemma": "receta",
     "language": "es",
     "type": "noun",
@@ -30515,7 +30585,7 @@
     "participle": "sobrado",
     "present": {
       "fpp": "sobramos",
-      "fps": "sobre",
+      "fps": "sobro",
       "spp": "sobráis",
       "sps": "sobras",
       "tpp": "sobran",
@@ -30576,60 +30646,6 @@
       }
     },
     "gender": "m"
-  },
-  {
-    "lemma": "adorar",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [
-        "adore",
-        "worship"
-      ],
-      "es": []
-    },
-    "frequency": 0.00021162544098014143,
-    "future": {
-      "fpp": "adoraremos",
-      "fps": "adorare",
-      "spp": "adoraréis",
-      "sps": "adorarás",
-      "tpp": "adorarán",
-      "tps": "adorará"
-    },
-    "gerund": "adorando",
-    "imperative": {
-      "spp": "adorad",
-      "sps": "adora"
-    },
-    "imperfect": {
-      "fpp": "adorábamos",
-      "fps": "adoraba",
-      "spp": "adorabais",
-      "sps": "adorabas",
-      "tpp": "adoraban",
-      "tps": "adoraba"
-    },
-    "modal": false,
-    "participle": "adorado",
-    "present": {
-      "fpp": "adoramos",
-      "fps": "adore",
-      "spp": "adoráis",
-      "sps": "adoras",
-      "tpp": "adoran",
-      "tps": "adora"
-    },
-    "preterite": {
-      "fpp": "adoramos",
-      "fps": "adoré",
-      "spp": "adorasteis",
-      "sps": "adoraste",
-      "tpp": "adoraron",
-      "tps": "adoró"
-    },
-    "pronomial": false
   },
   {
     "lemma": "amenaza",
@@ -30864,58 +30880,5 @@
       }
     },
     "gender": "m"
-  },
-  {
-    "lemma": "químico",
-    "language": "es",
-    "type": "adjective",
-    "translations": {
-      "de": [
-        "chemisch"
-      ],
-      "en": [
-        "chemical",
-        "chemist"
-      ],
-      "es": []
-    },
-    "frequency": 0.00021162544098014143,
-    "commonNouns": [],
-    "forms": {
-      "na": {
-        "f": "química",
-        "fp": "químicas",
-        "m": "químico",
-        "p": "químicos"
-      }
-    },
-    "invariable": false
-  },
-  {
-    "lemma": "responsable",
-    "language": "es",
-    "type": "adjective",
-    "translations": {
-      "de": [
-        "Verantwortliche",
-        "Verantwortlicher",
-        "verantwortlich"
-      ],
-      "en": [
-        "responsible"
-      ],
-      "es": []
-    },
-    "frequency": 0.00021162544098014143,
-    "commonNouns": [],
-    "forms": {
-      "na": {
-        "f": "responsable",
-        "fp": "responsables",
-        "m": "responsable",
-        "p": "responsables"
-      }
-    },
-    "invariable": true
   }
 ]

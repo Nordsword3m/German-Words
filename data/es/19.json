@@ -1,5 +1,97 @@
 [
   {
+    "lemma": "engrudo",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [
+        "Geschlagener Eierteig",
+        "Kleister"
+      ],
+      "en": [
+        "batter"
+      ],
+      "es": []
+    },
+    "frequency": 0.000002251334478512138,
+    "cases": {
+      "na": {
+        "plural": "engrudos",
+        "singular": "engrudo"
+      }
+    },
+    "gender": "m"
+  },
+  {
+    "lemma": "enharinar",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000002251334478512138,
+    "future": {
+      "fpp": "enharinaremos",
+      "fps": "enharinaré",
+      "spp": "enharinaréis",
+      "sps": "enharinarás",
+      "tpp": "enharinarán",
+      "tps": "enharinará"
+    },
+    "gerund": "enharinando",
+    "imperative": {
+      "spp": "enharinad",
+      "sps": "enharina"
+    },
+    "imperfect": {
+      "fpp": "enharinábamos",
+      "fps": "enharinaba",
+      "spp": "enharinabais",
+      "sps": "enharinabas",
+      "tpp": "enharinaban",
+      "tps": "enharinaba"
+    },
+    "modal": false,
+    "participle": "enharinado",
+    "present": {
+      "fpp": "enharinamos",
+      "fps": "enharino",
+      "spp": "enharináis",
+      "sps": "enharinas",
+      "tpp": "enharinan",
+      "tps": "enharina"
+    },
+    "preterite": {
+      "fpp": "enharinamos",
+      "fps": "enhariné",
+      "spp": "enharinasteis",
+      "sps": "enharinaste",
+      "tpp": "enharinaron",
+      "tps": "enharinó"
+    },
+    "pronomial": false
+  },
+  {
+    "lemma": "enhorabuena",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000002251334478512138,
+    "cases": {
+      "na": {
+        "plural": "enhorabuenas",
+        "singular": "enhorabuena"
+      }
+    },
+    "gender": "f"
+  },
+  {
     "lemma": "enlatado",
     "language": "es",
     "type": "noun",
@@ -31,7 +123,7 @@
       "fpp": "enlataremos",
       "fps": "enlataré",
       "spp": "enlataréis",
-      "sps": "enlatares",
+      "sps": "enlatarás",
       "tpp": "enlatarán",
       "tps": "enlatará"
     },
@@ -52,9 +144,9 @@
     "participle": "enlatado",
     "present": {
       "fpp": "enlatamos",
-      "fps": "enlate",
+      "fps": "enlato",
       "spp": "enlatáis",
-      "sps": "enlatás",
+      "sps": "enlatas",
       "tpp": "enlatan",
       "tps": "enlata"
     },
@@ -96,7 +188,7 @@
       "fps": "enlodaba",
       "spp": "enlodabais",
       "sps": "enlodabas",
-      "tpp": "enlodaran",
+      "tpp": "enlodaban",
       "tps": "enlodaba"
     },
     "modal": false,
@@ -726,7 +818,7 @@
       "fpp": "enriscamos",
       "fps": "enrisco",
       "spp": "enriscáis",
-      "sps": "enriscás",
+      "sps": "enriscas",
       "tpp": "enriscan",
       "tps": "enrisca"
     },
@@ -756,7 +848,7 @@
       "fpp": "enrocaremos",
       "fps": "enrocaré",
       "spp": "enrocaréis",
-      "sps": "enrocares",
+      "sps": "enrocarás",
       "tpp": "enrocarán",
       "tps": "enrocará"
     },
@@ -770,7 +862,7 @@
       "fps": "enrocaba",
       "spp": "enrocabais",
       "sps": "enrocabas",
-      "tpp": "enrocaran",
+      "tpp": "enrocaban",
       "tps": "enrocaba"
     },
     "modal": false,
@@ -1785,14 +1877,14 @@
       "fpp": "entretejíamos",
       "fps": "entretejía",
       "spp": "entretejíais",
-      "sps": "entretejieras",
+      "sps": "entretejías",
       "tpp": "entretejían",
       "tps": "entretejía"
     },
     "modal": false,
     "participle": "entretejido",
     "present": {
-      "fpp": "entretejamos",
+      "fpp": "entretejemos",
       "fps": "entretejo",
       "spp": "entretejéis",
       "sps": "entretejes",
@@ -1992,7 +2084,7 @@
       "fpp": "envainamos",
       "fps": "envaino",
       "spp": "envaináis",
-      "sps": "envainás",
+      "sps": "envainas",
       "tpp": "envainan",
       "tps": "envaina"
     },
@@ -2336,7 +2428,7 @@
     "future": {
       "fpp": "equilibraremos",
       "fps": "equilibraré",
-      "spp": "equilibrareis",
+      "spp": "equilibraréis",
       "sps": "equilibrarás",
       "tpp": "equilibrarán",
       "tps": "equilibrará"
@@ -2570,6 +2662,57 @@
     "gender": "m"
   },
   {
+    "lemma": "escabullar",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000002251334478512138,
+    "future": {
+      "fpp": "escabullaremos",
+      "fps": "escabullaré",
+      "spp": "escabullaréis",
+      "sps": "escabullarás",
+      "tpp": "escabullarán",
+      "tps": "escabullará"
+    },
+    "gerund": "escabullando",
+    "imperative": {
+      "spp": "escabullad",
+      "sps": "escabulla"
+    },
+    "imperfect": {
+      "fpp": "escabullábamos",
+      "fps": "escabullaba",
+      "spp": "escabullabais",
+      "sps": "escabullabas",
+      "tpp": "escabullaban",
+      "tps": "escabullaba"
+    },
+    "modal": false,
+    "participle": "escabullado",
+    "present": {
+      "fpp": "escabullamos",
+      "fps": "escabullo",
+      "spp": "escabulláis",
+      "sps": "escabullas",
+      "tpp": "escabullan",
+      "tps": "escabulla"
+    },
+    "preterite": {
+      "fpp": "escabullamos",
+      "fps": "escabullé",
+      "spp": "escabullasteis",
+      "sps": "escabullaste",
+      "tpp": "escabullaron",
+      "tps": "escabulló"
+    },
+    "pronomial": false
+  },
+  {
     "lemma": "escalador",
     "language": "es",
     "type": "noun",
@@ -2711,7 +2854,7 @@
     "frequency": 0.000002251334478512138,
     "future": {
       "fpp": "escavaremos",
-      "fps": "escavare",
+      "fps": "escavaré",
       "spp": "escavaréis",
       "sps": "escavarás",
       "tpp": "escavarán",
@@ -3705,7 +3848,7 @@
     "participle": "espaciado",
     "present": {
       "fpp": "espaciamos",
-      "fps": "espacie",
+      "fps": "espacio",
       "spp": "espaciáis",
       "sps": "espacias",
       "tpp": "espacian",
@@ -4285,6 +4428,57 @@
     "pronomial": false
   },
   {
+    "lemma": "esposar",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000002251334478512138,
+    "future": {
+      "fpp": "esposaremos",
+      "fps": "esposaré",
+      "spp": "esposaréis",
+      "sps": "esposarás",
+      "tpp": "esposarán",
+      "tps": "esposará"
+    },
+    "gerund": "esposando",
+    "imperative": {
+      "spp": "esposad",
+      "sps": "esposa"
+    },
+    "imperfect": {
+      "fpp": "esposábamos",
+      "fps": "esposaba",
+      "spp": "esposabais",
+      "sps": "esposabas",
+      "tpp": "esposaban",
+      "tps": "esposaba"
+    },
+    "modal": false,
+    "participle": "esposado",
+    "present": {
+      "fpp": "esposamos",
+      "fps": "esposo",
+      "spp": "esposáis",
+      "sps": "esposas",
+      "tpp": "esposan",
+      "tps": "esposa"
+    },
+    "preterite": {
+      "fpp": "esposamos",
+      "fps": "esposé",
+      "spp": "esposasteis",
+      "sps": "esposaste",
+      "tpp": "esposaron",
+      "tps": "esposó"
+    },
+    "pronomial": false
+  },
+  {
     "lemma": "esprintar",
     "language": "es",
     "type": "verb",
@@ -4692,7 +4886,7 @@
       "fpp": "estamparemos",
       "fps": "estamparé",
       "spp": "estamparéis",
-      "sps": "estampares",
+      "sps": "estamparás",
       "tpp": "estamparán",
       "tps": "estampará"
     },
@@ -4706,7 +4900,7 @@
       "fps": "estampaba",
       "spp": "estampabais",
       "sps": "estampabas",
-      "tpp": "estampasen",
+      "tpp": "estampaban",
       "tps": "estampaba"
     },
     "modal": false,
@@ -4714,7 +4908,7 @@
     "present": {
       "fpp": "estampamos",
       "fps": "estampo",
-      "spp": "estampéis",
+      "spp": "estampáis",
       "sps": "estampas",
       "tpp": "estampan",
       "tps": "estampa"
@@ -4959,14 +5153,14 @@
       "fps": "estereotipaba",
       "spp": "estereotipabais",
       "sps": "estereotipabas",
-      "tpp": "estereotiparan",
+      "tpp": "estereotipaban",
       "tps": "estereotipaba"
     },
     "modal": false,
     "participle": "estereotipado",
     "present": {
       "fpp": "estereotipamos",
-      "fps": "estereotipe",
+      "fps": "estereotipo",
       "spp": "estereotipáis",
       "sps": "estereotipas",
       "tpp": "estereotipan",
@@ -5658,7 +5852,7 @@
       "fpp": "eternizamos",
       "fps": "eternizo",
       "spp": "eternizáis",
-      "sps": "eternizás",
+      "sps": "eternizas",
       "tpp": "eternizan",
       "tps": "eterniza"
     },
@@ -6679,7 +6873,7 @@
       "fpp": "explicoteamos",
       "fps": "explicoteo",
       "spp": "explicoteáis",
-      "sps": "explicoteás",
+      "sps": "explicoteas",
       "tpp": "explicotean",
       "tps": "explicotea"
     },
@@ -7432,7 +7626,7 @@
       "fps": "fajaba",
       "spp": "fajabais",
       "sps": "fajabas",
-      "tpp": "fajaran",
+      "tpp": "fajaban",
       "tps": "fajaba"
     },
     "modal": false,
@@ -7441,7 +7635,7 @@
       "fpp": "fajamos",
       "fps": "fajo",
       "spp": "fajáis",
-      "sps": "fajás",
+      "sps": "fajas",
       "tpp": "fajan",
       "tps": "faja"
     },
@@ -7614,7 +7808,7 @@
       "fpp": "falseamos",
       "fps": "falseo",
       "spp": "falseáis",
-      "sps": "falseás",
+      "sps": "falseas",
       "tpp": "falsean",
       "tps": "falsea"
     },
@@ -8237,7 +8431,7 @@
     "frequency": 0.000002251334478512138,
     "future": {
       "fpp": "fermentaremos",
-      "fps": "fermentare",
+      "fps": "fermentaré",
       "spp": "fermentaréis",
       "sps": "fermentarás",
       "tpp": "fermentarán",
@@ -10551,7 +10745,7 @@
       "fpp": "frisábamos",
       "fps": "frisaba",
       "spp": "frisabais",
-      "sps": "frisaras",
+      "sps": "frisabas",
       "tpp": "frisaban",
       "tps": "frisaba"
     },
@@ -10559,7 +10753,7 @@
     "participle": "frisado",
     "present": {
       "fpp": "frisamos",
-      "fps": "frise",
+      "fps": "friso",
       "spp": "frisáis",
       "sps": "frisas",
       "tpp": "frisan",
@@ -10961,8 +11155,8 @@
     "present": {
       "fpp": "fungimos",
       "fps": "funjo",
-      "spp": "funjáis",
-      "sps": "funjás",
+      "spp": "fungís",
+      "sps": "funges",
       "tpp": "fungen",
       "tps": "funge"
     },
@@ -11063,11 +11257,11 @@
     },
     "frequency": 0.000002251334478512138,
     "future": {
-      "fpp": "fusionáremos",
+      "fpp": "fusionaremos",
       "fps": "fusionaré",
       "spp": "fusionaréis",
       "sps": "fusionarás",
-      "tpp": "fusionaren",
+      "tpp": "fusionarán",
       "tps": "fusionará"
     },
     "gerund": "fusionando",
@@ -11078,9 +11272,9 @@
     "imperfect": {
       "fpp": "fusionábamos",
       "fps": "fusionaba",
-      "spp": "fusionaseis",
+      "spp": "fusionabais",
       "sps": "fusionabas",
-      "tpp": "fusionasen",
+      "tpp": "fusionaban",
       "tps": "fusionaba"
     },
     "modal": false,
@@ -11089,8 +11283,8 @@
       "fpp": "fusionamos",
       "fps": "fusiono",
       "spp": "fusionáis",
-      "sps": "fusiones",
-      "tpp": "fusionen",
+      "sps": "fusionas",
+      "tpp": "fusionan",
       "tps": "fusiona"
     },
     "preterite": {
@@ -11659,7 +11853,7 @@
       "fpp": "galvanizamos",
       "fps": "galvanizo",
       "spp": "galvanizáis",
-      "sps": "galvanizás",
+      "sps": "galvanizas",
       "tpp": "galvanizan",
       "tps": "galvaniza"
     },
@@ -13265,7 +13459,7 @@
     "participle": "gorgoteado",
     "present": {
       "fpp": "gorgoteamos",
-      "fps": "gorgotee",
+      "fps": "gorgoteo",
       "spp": "gorgoteáis",
       "sps": "gorgoteas",
       "tpp": "gorgotean",
@@ -14559,7 +14753,7 @@
     "participle": "guindado",
     "present": {
       "fpp": "guindamos",
-      "fps": "guinde",
+      "fps": "guindo",
       "spp": "guindáis",
       "sps": "guindas",
       "tpp": "guindan",
@@ -15971,7 +16165,7 @@
       "fpp": "hesitamos",
       "fps": "hesito",
       "spp": "hesitáis",
-      "sps": "hesitás",
+      "sps": "hesitas",
       "tpp": "hesitan",
       "tps": "hesita"
     },
@@ -16374,7 +16568,7 @@
       "fpp": "hinchimos",
       "fps": "hincho",
       "spp": "hinchís",
-      "sps": "hinchís",
+      "sps": "hinches",
       "tpp": "hinchen",
       "tps": "hinche"
     },
@@ -18043,7 +18237,7 @@
       "fpp": "ilusionamos",
       "fps": "ilusiono",
       "spp": "ilusionáis",
-      "sps": "ilusiones",
+      "sps": "ilusionas",
       "tpp": "ilusionan",
       "tps": "ilusiona"
     },
@@ -18200,8 +18394,8 @@
     "frequency": 0.000002251334478512138,
     "future": {
       "fpp": "impacientaremos",
-      "fps": "impacientare",
-      "spp": "impacientareis",
+      "fps": "impacientaré",
+      "spp": "impacientaréis",
       "sps": "impacientarás",
       "tpp": "impacientarán",
       "tps": "impacientará"
@@ -18225,7 +18419,7 @@
       "fpp": "impacientamos",
       "fps": "impaciento",
       "spp": "impacientáis",
-      "sps": "impacientes",
+      "sps": "impacientas",
       "tpp": "impacientan",
       "tps": "impacienta"
     },
@@ -19481,7 +19675,7 @@
       "fpp": "inculpamos",
       "fps": "inculpo",
       "spp": "inculpáis",
-      "sps": "inculpás",
+      "sps": "inculpas",
       "tpp": "inculpan",
       "tps": "inculpa"
     },
@@ -19532,7 +19726,7 @@
       "fpp": "incursionamos",
       "fps": "incursiono",
       "spp": "incursionáis",
-      "sps": "incursiones",
+      "sps": "incursionas",
       "tpp": "incursionan",
       "tps": "incursiona"
     },
@@ -20112,7 +20306,7 @@
       "fpp": "infantilizamos",
       "fps": "infantilizo",
       "spp": "infantilizáis",
-      "sps": "infantilizás",
+      "sps": "infantilizas",
       "tpp": "infantilizan",
       "tps": "infantiliza"
     },
@@ -20196,57 +20390,6 @@
       }
     },
     "gender": "f"
-  },
-  {
-    "lemma": "infestar",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000002251334478512138,
-    "future": {
-      "fpp": "infestaremos",
-      "fps": "infestare",
-      "spp": "infestaréis",
-      "sps": "infestarás",
-      "tpp": "infestarán",
-      "tps": "infestará"
-    },
-    "gerund": "infestando",
-    "imperative": {
-      "spp": "infestad",
-      "sps": "infesta"
-    },
-    "imperfect": {
-      "fpp": "infestábamos",
-      "fps": "infestaba",
-      "spp": "infestabais",
-      "sps": "infestabas",
-      "tpp": "infestaban",
-      "tps": "infestaba"
-    },
-    "modal": false,
-    "participle": "infestado",
-    "present": {
-      "fpp": "infestamos",
-      "fps": "infesto",
-      "spp": "infestáis",
-      "sps": "infestas",
-      "tpp": "infestan",
-      "tps": "infesta"
-    },
-    "preterite": {
-      "fpp": "infestamos",
-      "fps": "infesté",
-      "spp": "infestasteis",
-      "sps": "infestaste",
-      "tpp": "infestaron",
-      "tps": "infestó"
-    },
-    "pronomial": false
   },
   {
     "lemma": "infiernillo",
@@ -21673,7 +21816,7 @@
     "future": {
       "fpp": "instigaremos",
       "fps": "instigaré",
-      "spp": "instigareis",
+      "spp": "instigaréis",
       "sps": "instigarás",
       "tpp": "instigarán",
       "tps": "instigará"
@@ -21697,7 +21840,7 @@
       "fpp": "instigamos",
       "fps": "instigo",
       "spp": "instigáis",
-      "sps": "instigás",
+      "sps": "instigas",
       "tpp": "instigan",
       "tps": "instiga"
     },
@@ -21966,7 +22109,7 @@
       "fpp": "interaccionamos",
       "fps": "interacciono",
       "spp": "interaccionáis",
-      "sps": "interacciones",
+      "sps": "interaccionas",
       "tpp": "interaccionan",
       "tps": "interacciona"
     },
@@ -22056,10 +22199,10 @@
     },
     "imperfect": {
       "fpp": "intercedíamos",
-      "fps": "intercediera",
+      "fps": "intercedía",
       "spp": "intercedíais",
       "sps": "intercedías",
-      "tpp": "intercediesen",
+      "tpp": "intercedían",
       "tps": "intercedía"
     },
     "modal": false,
@@ -22068,7 +22211,7 @@
       "fpp": "intercedemos",
       "fps": "intercedo",
       "spp": "intercedéis",
-      "sps": "intercedés",
+      "sps": "intercedes",
       "tpp": "interceden",
       "tps": "intercede"
     },
@@ -22377,7 +22520,7 @@
     "gerund": "interponiendo",
     "imperative": {
       "spp": "interponed",
-      "sps": "interpón"
+      "sps": "interpone"
     },
     "imperfect": {
       "fpp": "interponíamos",
@@ -22393,7 +22536,7 @@
       "fpp": "interponemos",
       "fps": "interpongo",
       "spp": "interponéis",
-      "sps": "interponés",
+      "sps": "interpones",
       "tpp": "interponen",
       "tps": "interpone"
     },
@@ -22626,7 +22769,7 @@
       "fpp": "intranquilizamos",
       "fps": "intranquilizo",
       "spp": "intranquilizáis",
-      "sps": "intranquilizás",
+      "sps": "intranquilizas",
       "tpp": "intranquilizan",
       "tps": "intranquiliza"
     },
@@ -22850,7 +22993,7 @@
       "fpp": "inventariaremos",
       "fps": "inventariaré",
       "spp": "inventariaréis",
-      "sps": "inventariares",
+      "sps": "inventariarás",
       "tpp": "inventariarán",
       "tps": "inventariará"
     },
@@ -22860,9 +23003,9 @@
       "sps": "inventaría"
     },
     "imperfect": {
-      "fpp": "inventariáramos",
-      "fps": "inventariara",
-      "spp": "inventariarais",
+      "fpp": "inventariábamos",
+      "fps": "inventariaba",
+      "spp": "inventariabais",
       "sps": "inventariabas",
       "tpp": "inventariaban",
       "tps": "inventariaba"
@@ -22872,9 +23015,9 @@
     "present": {
       "fpp": "inventariamos",
       "fps": "inventarío",
-      "spp": "inventariéis",
-      "sps": "inventariás",
-      "tpp": "inventaríen",
+      "spp": "inventariáis",
+      "sps": "inventarías",
+      "tpp": "inventarían",
       "tps": "inventaría"
     },
     "preterite": {
@@ -22982,8 +23125,8 @@
     "present": {
       "fpp": "involucionamos",
       "fps": "involuciono",
-      "spp": "involucionéis",
-      "sps": "involuciones",
+      "spp": "involucionáis",
+      "sps": "involucionas",
       "tpp": "involucionan",
       "tps": "involuciona"
     },
@@ -25114,7 +25257,7 @@
       "fpp": "legislamos",
       "fps": "legislo",
       "spp": "legisláis",
-      "sps": "legislás",
+      "sps": "legislas",
       "tpp": "legislan",
       "tps": "legisla"
     },
@@ -25599,7 +25742,7 @@
     "frequency": 0.000002251334478512138,
     "future": {
       "fpp": "levaremos",
-      "fps": "levare",
+      "fps": "levaré",
       "spp": "levaréis",
       "sps": "levarás",
       "tpp": "levarán",
@@ -25832,7 +25975,7 @@
       "fpp": "libamos",
       "fps": "libo",
       "spp": "libáis",
-      "sps": "libes",
+      "sps": "libas",
       "tpp": "liban",
       "tps": "liba"
     },
@@ -26005,88 +26148,5 @@
       }
     },
     "gender": "m"
-  },
-  {
-    "lemma": "librillo",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000002251334478512138,
-    "cases": {
-      "na": {
-        "plural": "librillos",
-        "singular": "librillo"
-      }
-    },
-    "gender": "m"
-  },
-  {
-    "lemma": "licántropo",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [
-        "Werwolf"
-      ],
-      "en": [
-        "lycanthrope",
-        "werewolf"
-      ],
-      "es": []
-    },
-    "frequency": 0.000002251334478512138,
-    "cases": {
-      "na": {
-        "plural": "licántropos",
-        "singular": "licántropo"
-      }
-    },
-    "gender": "m"
-  },
-  {
-    "lemma": "liceano",
-    "language": "es",
-    "type": "adjective",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000002251334478512138,
-    "commonNouns": [],
-    "forms": {
-      "na": {
-        "f": "liceana",
-        "fp": "liceanas",
-        "m": "liceano",
-        "p": "liceanos"
-      }
-    },
-    "invariable": false
-  },
-  {
-    "lemma": "licenciado",
-    "language": "es",
-    "type": "adjective",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000002251334478512138,
-    "commonNouns": [],
-    "forms": {
-      "na": {
-        "f": "licenciado",
-        "fp": "licenciados",
-        "m": "licenciado",
-        "p": "licenciados"
-      }
-    },
-    "invariable": true
   }
 ]
