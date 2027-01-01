@@ -1,5 +1,674 @@
 [
   {
+    "lemma": "streuen",
+    "language": "de",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [
+        "scatter",
+        "sprinkle"
+      ],
+      "es": [
+        "desviar",
+        "dispersar",
+        "esparcir"
+      ]
+    },
+    "frequency": 0.00005452687160316613,
+    "gerund": "streuend",
+    "imperative": {
+      "spp": "streut",
+      "sps": "streue"
+    },
+    "modal": false,
+    "perfect": "gestreut",
+    "present": {
+      "fps": "streue",
+      "spp": "streut",
+      "sps": "streust",
+      "tpp": "streuen",
+      "tps": "streut"
+    },
+    "reflexive": false,
+    "separable": false,
+    "simple": {
+      "fps": "streute",
+      "spp": "streutet",
+      "sps": "streutest",
+      "tpp": "streuten",
+      "tps": "streute"
+    },
+    "superSeparable": false,
+    "withSein": false,
+    "zuinfinitive": "zu streuen"
+  },
+  {
+    "lemma": "Tatort",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [
+        "crime scene"
+      ],
+      "es": [
+        "escena del crimen",
+        "lugar de los hechos",
+        "lugar del crimen",
+        "lugar del suceso"
+      ]
+    },
+    "frequency": 0.00005452687160316613,
+    "cases": {
+      "accusative": {
+        "plural": "Tatorte",
+        "singular": "Tatort"
+      },
+      "dative": {
+        "plural": "Tatorten",
+        "singular": "Tatorte"
+      },
+      "genitive": {
+        "plural": "Tatorte",
+        "singular": "Tatorts"
+      },
+      "nominative": {
+        "plural": "Tatorte",
+        "singular": "Tatort"
+      }
+    },
+    "gender": "m",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false
+  },
+  {
+    "lemma": "Tipp",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [
+        "clue",
+        "hint",
+        "pick"
+      ],
+      "es": [
+        "consejo",
+        "sugerencia"
+      ]
+    },
+    "frequency": 0.00005452687160316613,
+    "cases": {
+      "accusative": {
+        "plural": "Tipps",
+        "singular": "Tipp"
+      },
+      "dative": {
+        "plural": "Tipps",
+        "singular": "Tipp"
+      },
+      "genitive": {
+        "plural": "Tipps",
+        "singular": "Tipps"
+      },
+      "nominative": {
+        "plural": "Tipps",
+        "singular": "Tipp"
+      }
+    },
+    "gender": "m",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false
+  },
+  {
+    "lemma": "unablässig",
+    "language": "de",
+    "type": "adjective",
+    "translations": {
+      "de": [],
+      "en": [
+        "incessant",
+        "relentless",
+        "unremitting"
+      ],
+      "es": [
+        "constante",
+        "incesante"
+      ]
+    },
+    "frequency": 0.00005452687160316613,
+    "commonNouns": [
+      "Biene",
+      "Buch",
+      "Regen",
+      "Steigerung",
+      "Studium",
+      "Unwahrheit",
+      "Vermehrung",
+      "Wachsamkeit",
+      "Windstoß"
+    ],
+    "mixed": {
+      "accusative": {
+        "f": "unablässige",
+        "m": "unablässigen",
+        "n": "unablässiges",
+        "p": "unablässigen"
+      },
+      "dative": {
+        "f": "unablässigen",
+        "m": "unablässigen",
+        "n": "unablässigen",
+        "p": "unablässigen"
+      },
+      "genitive": {
+        "f": "unablässigen",
+        "m": "unablässigen",
+        "n": "unablässigen",
+        "p": "unablässigen"
+      },
+      "nominative": {
+        "f": "unablässige",
+        "m": "unablässiger",
+        "n": "unablässiges",
+        "p": "unablässigen"
+      }
+    },
+    "notDeclinable": false,
+    "predicativeOnly": false,
+    "singularOnly": false,
+    "strong": {
+      "accusative": {
+        "f": "unablässige",
+        "m": "unablässigen",
+        "n": "unablässiges",
+        "p": "unablässige"
+      },
+      "dative": {
+        "f": "unablässiger",
+        "m": "unablässigem",
+        "n": "unablässigem",
+        "p": "unablässigen"
+      },
+      "genitive": {
+        "f": "unablässiger",
+        "m": "unablässigen",
+        "n": "unablässigen",
+        "p": "unablässiger"
+      },
+      "nominative": {
+        "f": "unablässige",
+        "m": "unablässiger",
+        "n": "unablässiges",
+        "p": "unablässige"
+      }
+    },
+    "weak": {
+      "accusative": {
+        "f": "unablässige",
+        "m": "unablässigen",
+        "n": "unablässige",
+        "p": "unablässigen"
+      },
+      "dative": {
+        "f": "unablässigen",
+        "m": "unablässigen",
+        "n": "unablässigen",
+        "p": "unablässigen"
+      },
+      "genitive": {
+        "f": "unablässigen",
+        "m": "unablässigen",
+        "n": "unablässigen",
+        "p": "unablässigen"
+      },
+      "nominative": {
+        "f": "unablässige",
+        "m": "unablässige",
+        "n": "unablässige",
+        "p": "unablässigen"
+      }
+    }
+  },
+  {
+    "lemma": "untersagen",
+    "language": "de",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [
+        "ban"
+      ],
+      "es": [
+        "inhibir",
+        "prohibir"
+      ]
+    },
+    "frequency": 0.00005452687160316613,
+    "gerund": "untersagend",
+    "imperative": {
+      "spp": "untersagt",
+      "sps": "untersag"
+    },
+    "modal": false,
+    "perfect": "untersagt",
+    "present": {
+      "fps": "untersage",
+      "spp": "untersagt",
+      "sps": "untersagst",
+      "tpp": "untersagen",
+      "tps": "untersagt"
+    },
+    "reflexive": false,
+    "separable": false,
+    "simple": {
+      "fps": "untersagte",
+      "spp": "untersagtet",
+      "sps": "untersagtest",
+      "tpp": "untersagten",
+      "tps": "untersagte"
+    },
+    "superSeparable": false,
+    "withSein": false,
+    "zuinfinitive": "zu untersagen"
+  },
+  {
+    "lemma": "Vetter",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [
+        "cousin",
+        "father's brother",
+        "kissing cousin"
+      ],
+      "es": [
+        "primo"
+      ]
+    },
+    "frequency": 0.00005452687160316613,
+    "cases": {
+      "accusative": {
+        "plural": "Vettern",
+        "singular": "Vetter"
+      },
+      "dative": {
+        "plural": "Vettern",
+        "singular": "Vetter"
+      },
+      "genitive": {
+        "plural": "Vettern",
+        "singular": "Vetters"
+      },
+      "nominative": {
+        "plural": "Vettern",
+        "singular": "Vetter"
+      }
+    },
+    "gender": "m",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false
+  },
+  {
+    "lemma": "vierte",
+    "language": "de",
+    "type": "adjective",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": [
+        "cuarto"
+      ]
+    },
+    "frequency": 0.00005452687160316613,
+    "commonNouns": [
+      "Aggregatzustand",
+      "Amerikaner",
+      "Erdbeere",
+      "Flasche",
+      "Frage",
+      "Glied",
+      "Impfung",
+      "Jahr",
+      "Kanne",
+      "Kapitel",
+      "Kerze",
+      "Monat",
+      "Parlamentswahl",
+      "Partie",
+      "Quartal",
+      "Samstag",
+      "Spiel",
+      "Stunde",
+      "Tag",
+      "Unentschieden",
+      "Wand",
+      "Welle",
+      "Wochenende",
+      "Wurzel",
+      "Zeile"
+    ],
+    "mixed": {
+      "accusative": {
+        "f": null,
+        "m": null,
+        "n": null,
+        "p": null
+      },
+      "dative": {
+        "f": null,
+        "m": null,
+        "n": null,
+        "p": null
+      },
+      "genitive": {
+        "f": null,
+        "m": null,
+        "n": null,
+        "p": null
+      },
+      "nominative": {
+        "f": null,
+        "m": null,
+        "n": null,
+        "p": null
+      }
+    },
+    "notDeclinable": true,
+    "predicativeOnly": false,
+    "singularOnly": false,
+    "strong": {
+      "accusative": {
+        "f": null,
+        "m": null,
+        "n": null,
+        "p": null
+      },
+      "dative": {
+        "f": null,
+        "m": null,
+        "n": null,
+        "p": null
+      },
+      "genitive": {
+        "f": null,
+        "m": null,
+        "n": null,
+        "p": null
+      },
+      "nominative": {
+        "f": null,
+        "m": null,
+        "n": null,
+        "p": null
+      }
+    },
+    "weak": {
+      "accusative": {
+        "f": null,
+        "m": null,
+        "n": null,
+        "p": null
+      },
+      "dative": {
+        "f": null,
+        "m": null,
+        "n": null,
+        "p": null
+      },
+      "genitive": {
+        "f": null,
+        "m": null,
+        "n": null,
+        "p": null
+      },
+      "nominative": {
+        "f": null,
+        "m": null,
+        "n": null,
+        "p": null
+      }
+    }
+  },
+  {
+    "lemma": "vorbeugen",
+    "language": "de",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [
+        "lean forward"
+      ],
+      "es": [
+        "inclinarse hacia adelante",
+        "prevenir"
+      ]
+    },
+    "frequency": 0.00005452687160316613,
+    "gerund": "vorbeugend",
+    "imperative": {
+      "spp": "beugt vor",
+      "sps": "beug vor"
+    },
+    "modal": false,
+    "perfect": "vorgebeugt",
+    "present": {
+      "fps": "beuge vor",
+      "spp": "beugt vor",
+      "sps": "beugst vor",
+      "tpp": "beugen vor",
+      "tps": "beugt vor"
+    },
+    "reflexive": false,
+    "separable": true,
+    "simple": {
+      "fps": "beugte vor",
+      "spp": "beugtet vor",
+      "sps": "beugtest vor",
+      "tpp": "beugten vor",
+      "tps": "beugte vor"
+    },
+    "superSeparable": false,
+    "withSein": false,
+    "zuinfinitive": "vorzubeugen"
+  },
+  {
+    "lemma": "Vorzug",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [
+        "advantage",
+        "excellence",
+        "precedence",
+        "priority"
+      ],
+      "es": [
+        "mérito",
+        "preeminencia",
+        "privilegio"
+      ]
+    },
+    "frequency": 0.00005452687160316613,
+    "cases": {
+      "accusative": {
+        "plural": "Vorzüge",
+        "singular": "Vorzug"
+      },
+      "dative": {
+        "plural": "Vorzügen",
+        "singular": "Vorzuge"
+      },
+      "genitive": {
+        "plural": "Vorzüge",
+        "singular": "Vorzuges"
+      },
+      "nominative": {
+        "plural": "Vorzüge",
+        "singular": "Vorzug"
+      }
+    },
+    "gender": "m",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false
+  },
+  {
+    "lemma": "wahren",
+    "language": "de",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [
+        "maintain",
+        "preserve"
+      ],
+      "es": [
+        "mantener",
+        "preservar"
+      ]
+    },
+    "frequency": 0.00005452687160316613,
+    "gerund": "wahrend",
+    "imperative": {
+      "spp": "wahrt",
+      "sps": "wahre"
+    },
+    "modal": false,
+    "perfect": "gewahrt",
+    "present": {
+      "fps": "wahre",
+      "spp": "wahrt",
+      "sps": "wahrst",
+      "tpp": "wahren",
+      "tps": "wahrt"
+    },
+    "reflexive": false,
+    "separable": false,
+    "simple": {
+      "fps": "wahrte",
+      "spp": "wahrtet",
+      "sps": "wahrtest",
+      "tpp": "wahrten",
+      "tps": "wahrte"
+    },
+    "superSeparable": false,
+    "withSein": false,
+    "zuinfinitive": "zu wahren"
+  },
+  {
+    "lemma": "wertlos",
+    "language": "de",
+    "type": "adjective",
+    "translations": {
+      "de": [],
+      "en": [
+        "worthless"
+      ],
+      "es": [
+        "fútil",
+        "nulo",
+        "sin valor"
+      ]
+    },
+    "frequency": 0.00005452687160316613,
+    "commonNouns": [
+      "Aktie",
+      "Gerümpel",
+      "Mensch",
+      "Müll",
+      "Rechtfertigung",
+      "Zahl"
+    ],
+    "mixed": {
+      "accusative": {
+        "f": "wertlose",
+        "m": "wertlosen",
+        "n": "wertloses",
+        "p": "wertlosen"
+      },
+      "dative": {
+        "f": "wertlosen",
+        "m": "wertlosen",
+        "n": "wertlosen",
+        "p": "wertlosen"
+      },
+      "genitive": {
+        "f": "wertlosen",
+        "m": "wertlosen",
+        "n": "wertlosen",
+        "p": "wertlosen"
+      },
+      "nominative": {
+        "f": "wertlose",
+        "m": "wertloser",
+        "n": "wertloses",
+        "p": "wertlosen"
+      }
+    },
+    "notDeclinable": false,
+    "predicativeOnly": false,
+    "singularOnly": false,
+    "strong": {
+      "accusative": {
+        "f": "wertlose",
+        "m": "wertlosen",
+        "n": "wertloses",
+        "p": "wertlose"
+      },
+      "dative": {
+        "f": "wertloser",
+        "m": "wertlosem",
+        "n": "wertlosem",
+        "p": "wertlosen"
+      },
+      "genitive": {
+        "f": "wertloser",
+        "m": "wertlosen",
+        "n": "wertlosen",
+        "p": "wertloser"
+      },
+      "nominative": {
+        "f": "wertlose",
+        "m": "wertloser",
+        "n": "wertloses",
+        "p": "wertlose"
+      }
+    },
+    "weak": {
+      "accusative": {
+        "f": "wertlose",
+        "m": "wertlosen",
+        "n": "wertlose",
+        "p": "wertlosen"
+      },
+      "dative": {
+        "f": "wertlosen",
+        "m": "wertlosen",
+        "n": "wertlosen",
+        "p": "wertlosen"
+      },
+      "genitive": {
+        "f": "wertlosen",
+        "m": "wertlosen",
+        "n": "wertlosen",
+        "p": "wertlosen"
+      },
+      "nominative": {
+        "f": "wertlose",
+        "m": "wertlose",
+        "n": "wertlose",
+        "p": "wertlosen"
+      }
+    }
+  },
+  {
     "lemma": "Wettkampf",
     "language": "de",
     "type": "noun",
@@ -339,7 +1008,7 @@
       "tps": "zuckte"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu zucken"
   },
   {
@@ -966,7 +1635,7 @@
       "tps": "belief"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu belaufen"
   },
   {
@@ -2010,7 +2679,7 @@
       "tps": "zog heraus"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "herauszuziehen"
   },
   {
@@ -3916,7 +4585,7 @@
       "tps": "strömte"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu strömen"
   },
   {
@@ -5104,7 +5773,7 @@
       "tps": "kam weiter"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "weiterzukommen"
   },
   {
@@ -5822,7 +6491,7 @@
       "tps": "löschte aus"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "auszulöschen"
   },
   {
@@ -7895,6 +8564,43 @@
     "zuinfinitive": "zu überspringen"
   },
   {
+    "lemma": "überspringen",
+    "language": "de",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.00005199073804022817,
+    "gerund": "überspringend",
+    "imperative": {
+      "spp": "überspringt",
+      "sps": "überspring"
+    },
+    "modal": false,
+    "perfect": "übersprungen",
+    "present": {
+      "fps": "überspringe",
+      "spp": "überspringt",
+      "sps": "überspringst",
+      "tpp": "überspringen",
+      "tps": "überspringt"
+    },
+    "reflexive": false,
+    "separable": false,
+    "simple": {
+      "fps": "übersprang",
+      "spp": "übersprangt",
+      "sps": "übersprangst",
+      "tpp": "übersprangen",
+      "tps": "übersprang"
+    },
+    "superSeparable": false,
+    "withSein": true,
+    "zuinfinitive": "zu überspringen"
+  },
+  {
     "lemma": "Übertreibung",
     "language": "de",
     "type": "noun",
@@ -8088,7 +8794,7 @@
       "tps": "kehrte um"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "umzukehren"
   },
   {
@@ -8934,7 +9640,7 @@
       "tps": "fiel ab"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "abzufallen"
   },
   {
@@ -9225,7 +9931,7 @@
       "tps": "langte an"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "anzulangen"
   },
   {
@@ -10534,7 +11240,7 @@
       "tps": "saß herum"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "herumzusitzen"
   },
   {
@@ -11388,7 +12094,7 @@
       "tps": "rutschte"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu rutschen"
   },
   {
@@ -12336,6 +13042,43 @@
     "zuinfinitive": "zu verfahren"
   },
   {
+    "lemma": "verfahren",
+    "language": "de",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.00005072267125875919,
+    "gerund": "verfahrend",
+    "imperative": {
+      "spp": "verfahrt",
+      "sps": "verfahre"
+    },
+    "modal": false,
+    "perfect": "verfahren",
+    "present": {
+      "fps": "verfahre",
+      "spp": "verfahrt",
+      "sps": "verfährst",
+      "tpp": "verfahren",
+      "tps": "verfährt"
+    },
+    "reflexive": false,
+    "separable": false,
+    "simple": {
+      "fps": "verfuhr",
+      "spp": "verfuhrt",
+      "sps": "verfuhrst",
+      "tpp": "verfuhren",
+      "tps": "verfuhr"
+    },
+    "superSeparable": false,
+    "withSein": true,
+    "zuinfinitive": "zu verfahren"
+  },
+  {
     "lemma": "Vergebung",
     "language": "de",
     "type": "noun",
@@ -12962,7 +13705,7 @@
       "tps": "kam ab"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "abzukommen"
   },
   {
@@ -13265,7 +14008,7 @@
       "tps": "riss auf"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "aufzureißen"
   },
   {
@@ -13665,7 +14408,7 @@
       "tps": "stand bei"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "beizustehen"
   },
   {
@@ -14939,7 +15682,7 @@
       "tps": "gelangte"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu gelangen"
   },
   {
@@ -15670,7 +16413,7 @@
       "tps": "lief nach"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "nachzulaufen"
   },
   {
@@ -16358,7 +17101,7 @@
       "tps": "schwand"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu schwinden"
   },
   {
@@ -17297,7 +18040,7 @@
       "tps": "schritt voran"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "voranzuschreiten"
   },
   {
@@ -17574,7 +18317,7 @@
       "tps": "stand zu"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zuzustehen"
   },
   {
@@ -18576,9 +19319,7 @@
     "translations": {
       "de": [],
       "en": [
-        "appear",
-        "break in two",
-        "break through"
+        "break in two"
       ],
       "es": []
     },
@@ -18608,6 +19349,46 @@
     },
     "superSeparable": false,
     "withSein": false,
+    "zuinfinitive": "durchzubrechen"
+  },
+  {
+    "lemma": "durchbrechen",
+    "language": "de",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [
+        "appear",
+        "break through"
+      ],
+      "es": []
+    },
+    "frequency": 0.00004818653769582123,
+    "gerund": "durchbrechend",
+    "imperative": {
+      "spp": "brecht durch",
+      "sps": "breche durch"
+    },
+    "modal": false,
+    "perfect": "durchgebrochen",
+    "present": {
+      "fps": "breche durch",
+      "spp": "brecht durch",
+      "sps": "brichst durch",
+      "tpp": "brechen durch",
+      "tps": "bricht durch"
+    },
+    "reflexive": false,
+    "separable": true,
+    "simple": {
+      "fps": "brach durch",
+      "spp": "bracht durch",
+      "sps": "brachst durch",
+      "tpp": "brachen durch",
+      "tps": "brach durch"
+    },
+    "superSeparable": false,
+    "withSein": true,
     "zuinfinitive": "durchzubrechen"
   },
   {
@@ -18905,7 +19686,7 @@
       "tps": "erlosch"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu erlöschen"
   },
   {
@@ -18944,7 +19725,7 @@
       "tps": "erstand"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu erstehen"
   },
   {
@@ -21167,7 +21948,7 @@
       "tps": "streifte"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu streifen"
   },
   {
@@ -22022,7 +22803,7 @@
       "tps": "ging vorüber"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "vorüberzugehen"
   },
   {
@@ -22106,7 +22887,7 @@
       "tps": "blieb weg"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "wegzubleiben"
   },
   {
@@ -22686,7 +23467,7 @@
       "tps": "sprang auf"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "aufzuspringen"
   },
   {
@@ -23870,7 +24651,7 @@
       "tps": "fiel herein"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "hereinzufallen"
   },
   {
@@ -24674,7 +25455,7 @@
       "tps": "fuhr mit"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "mitzufahren"
   },
   {
@@ -26629,7 +27410,7 @@
       "tps": "veraltete"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu veralten"
   },
   {
@@ -27445,7 +28226,7 @@
       "tps": "stieß an"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "anzustoßen"
   },
   {
@@ -28437,7 +29218,7 @@
       "tps": "kam entgegen"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "entgegenzukommen"
   },
   {
@@ -29018,7 +29799,7 @@
       "tps": "kam heran"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "heranzukommen"
   },
   {
@@ -29098,7 +29879,7 @@
       "tps": "ging hinauf"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "hinaufzugehen"
   },
   {
@@ -32417,7 +33198,7 @@
       "tps": "frischte auf"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "aufzufrischen"
   },
   {
@@ -32542,7 +33323,7 @@
       "tps": "starb aus"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "auszusterben"
   },
   {
@@ -32583,7 +33364,7 @@
       "tps": "wanderte aus"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "auszuwandern"
   },
   {
@@ -33456,7 +34237,7 @@
       "tps": "erstarrte"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu erstarren"
   },
   {
@@ -33498,7 +34279,7 @@
       "tps": "ertönte"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu ertönen"
   },
   {
@@ -34071,7 +34852,7 @@
       "tps": "heizte"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu heizen"
   },
   {
@@ -34113,6 +34894,43 @@
     },
     "superSeparable": false,
     "withSein": false,
+    "zuinfinitive": "zu hintergehen"
+  },
+  {
+    "lemma": "hintergehen",
+    "language": "de",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.00004438233735141428,
+    "gerund": "hintergehend",
+    "imperative": {
+      "spp": "hintergeht",
+      "sps": "hintergeh"
+    },
+    "modal": false,
+    "perfect": "hintergangen",
+    "present": {
+      "fps": "hintergehe",
+      "spp": "hintergeht",
+      "sps": "hintergehst",
+      "tpp": "hintergehen",
+      "tps": "hintergeht"
+    },
+    "reflexive": false,
+    "separable": false,
+    "simple": {
+      "fps": "hinterging",
+      "spp": "hintergingt",
+      "sps": "hintergingst",
+      "tpp": "hintergingen",
+      "tps": "hinterging"
+    },
+    "superSeparable": false,
+    "withSein": true,
     "zuinfinitive": "zu hintergehen"
   },
   {
@@ -34971,12 +35789,50 @@
     "translations": {
       "de": [],
       "en": [
-        "cover with frost",
         "ripen"
       ],
       "es": [
         "madurar"
       ]
+    },
+    "frequency": 0.00004438233735141428,
+    "gerund": "reifend",
+    "imperative": {
+      "spp": "reift",
+      "sps": "reif"
+    },
+    "modal": false,
+    "perfect": "gereift",
+    "present": {
+      "fps": "reife",
+      "spp": "reift",
+      "sps": "reifst",
+      "tpp": "reifen",
+      "tps": "reift"
+    },
+    "reflexive": false,
+    "separable": false,
+    "simple": {
+      "fps": "reifte",
+      "spp": "reiftet",
+      "sps": "reiftest",
+      "tpp": "reiften",
+      "tps": "reifte"
+    },
+    "superSeparable": false,
+    "withSein": true,
+    "zuinfinitive": "zu reifen"
+  },
+  {
+    "lemma": "reifen",
+    "language": "de",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [
+        "cover with frost"
+      ],
+      "es": []
     },
     "frequency": 0.00004438233735141428,
     "gerund": "reifend",
@@ -35123,7 +35979,7 @@
       "tps": "schlich"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu schleichen"
   },
   {
@@ -35290,7 +36146,7 @@
       "tps": "schwankte"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu schwanken"
   },
   {
@@ -38442,7 +39298,7 @@
       "tps": "erlag"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu erliegen"
   },
   {
@@ -39122,7 +39978,7 @@
       "tps": "kam hervor"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "hervorzukommen"
   },
   {
@@ -41086,7 +41942,7 @@
       "tps": "surfte"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu surfen"
   },
   {
@@ -42089,7 +42945,7 @@
       "tps": "zog weg"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "wegzuziehen"
   },
   {
@@ -44070,7 +44926,7 @@
       "tps": "erklang"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu erklingen"
   },
   {
@@ -48566,7 +49422,7 @@
       "tps": "zerfiel"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu zerfallen"
   },
   {
@@ -50460,6 +51316,45 @@
     "zuinfinitive": "zu flattern"
   },
   {
+    "lemma": "flattern",
+    "language": "de",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [
+        "flutter"
+      ],
+      "es": []
+    },
+    "frequency": 0.00004057813700700734,
+    "gerund": "flatternd",
+    "imperative": {
+      "spp": "flattert",
+      "sps": "flattere"
+    },
+    "modal": false,
+    "perfect": "geflattert",
+    "present": {
+      "fps": "flatter",
+      "spp": "flattert",
+      "sps": "flatterst",
+      "tpp": "flattern",
+      "tps": "flattert"
+    },
+    "reflexive": false,
+    "separable": false,
+    "simple": {
+      "fps": "flatterte",
+      "spp": "flattertet",
+      "sps": "flattertest",
+      "tpp": "flatterten",
+      "tps": "flatterte"
+    },
+    "superSeparable": false,
+    "withSein": true,
+    "zuinfinitive": "zu flattern"
+  },
+  {
     "lemma": "Fotografie",
     "language": "de",
     "type": "noun",
@@ -50915,1109 +51810,5 @@
     "noArticle": false,
     "pluralOnly": false,
     "singularOnly": true
-  },
-  {
-    "lemma": "gleichmäßig",
-    "language": "de",
-    "type": "adjective",
-    "translations": {
-      "de": [],
-      "en": [
-        "consistent",
-        "even",
-        "regular",
-        "uniform"
-      ],
-      "es": []
-    },
-    "frequency": 0.00004057813700700734,
-    "commonNouns": [
-      "Atem",
-      "Gesichtszug",
-      "Rhythmus",
-      "Takt",
-      "Trimmen",
-      "Verteilung",
-      "Zahn"
-    ],
-    "comparative": "gleichmäßiger",
-    "mixed": {
-      "accusative": {
-        "f": "gleichmäßige",
-        "m": "gleichmäßigen",
-        "n": "gleichmäßiges",
-        "p": "gleichmäßigen"
-      },
-      "dative": {
-        "f": "gleichmäßigen",
-        "m": "gleichmäßigen",
-        "n": "gleichmäßigen",
-        "p": "gleichmäßigen"
-      },
-      "genitive": {
-        "f": "gleichmäßigen",
-        "m": "gleichmäßigen",
-        "n": "gleichmäßigen",
-        "p": "gleichmäßigen"
-      },
-      "nominative": {
-        "f": "gleichmäßige",
-        "m": "gleichmäßiger",
-        "n": "gleichmäßiges",
-        "p": "gleichmäßigen"
-      }
-    },
-    "notDeclinable": false,
-    "predicativeOnly": false,
-    "singularOnly": false,
-    "strong": {
-      "accusative": {
-        "f": "gleichmäßige",
-        "m": "gleichmäßigen",
-        "n": "gleichmäßiges",
-        "p": "gleichmäßige"
-      },
-      "dative": {
-        "f": "gleichmäßiger",
-        "m": "gleichmäßigem",
-        "n": "gleichmäßigem",
-        "p": "gleichmäßigen"
-      },
-      "genitive": {
-        "f": "gleichmäßiger",
-        "m": "gleichmäßigen",
-        "n": "gleichmäßigen",
-        "p": "gleichmäßiger"
-      },
-      "nominative": {
-        "f": "gleichmäßige",
-        "m": "gleichmäßiger",
-        "n": "gleichmäßiges",
-        "p": "gleichmäßige"
-      }
-    },
-    "superlative": "gleichmäßigsten",
-    "weak": {
-      "accusative": {
-        "f": "gleichmäßige",
-        "m": "gleichmäßigen",
-        "n": "gleichmäßige",
-        "p": "gleichmäßigen"
-      },
-      "dative": {
-        "f": "gleichmäßigen",
-        "m": "gleichmäßigen",
-        "n": "gleichmäßigen",
-        "p": "gleichmäßigen"
-      },
-      "genitive": {
-        "f": "gleichmäßigen",
-        "m": "gleichmäßigen",
-        "n": "gleichmäßigen",
-        "p": "gleichmäßigen"
-      },
-      "nominative": {
-        "f": "gleichmäßige",
-        "m": "gleichmäßige",
-        "n": "gleichmäßige",
-        "p": "gleichmäßigen"
-      }
-    }
-  },
-  {
-    "lemma": "Gorilla",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [
-        "gorilla"
-      ],
-      "es": [
-        "gorila"
-      ]
-    },
-    "frequency": 0.00004057813700700734,
-    "cases": {
-      "accusative": {
-        "plural": "Gorillas",
-        "singular": "Gorilla"
-      },
-      "dative": {
-        "plural": "Gorillas",
-        "singular": "Gorilla"
-      },
-      "genitive": {
-        "plural": "Gorillas",
-        "singular": "Gorillas"
-      },
-      "nominative": {
-        "plural": "Gorillas",
-        "singular": "Gorilla"
-      }
-    },
-    "gender": "m",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": false
-  },
-  {
-    "lemma": "grillen",
-    "language": "de",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [
-        "barbecue",
-        "grill",
-        "roast in the sun"
-      ],
-      "es": [
-        "asar a la parrilla",
-        "quemarse",
-        "sofocar"
-      ]
-    },
-    "frequency": 0.00004057813700700734,
-    "gerund": "grillend",
-    "imperative": {
-      "spp": "grillt",
-      "sps": "grille"
-    },
-    "modal": false,
-    "perfect": "gegrillt",
-    "present": {
-      "fps": "grille",
-      "spp": "grillt",
-      "sps": "grillst",
-      "tpp": "grillen",
-      "tps": "grillt"
-    },
-    "reflexive": false,
-    "separable": false,
-    "simple": {
-      "fps": "grillte",
-      "spp": "grilltet",
-      "sps": "grilltest",
-      "tpp": "grillten",
-      "tps": "grillte"
-    },
-    "superSeparable": false,
-    "withSein": false,
-    "zuinfinitive": "zu grillen"
-  },
-  {
-    "lemma": "gütig",
-    "language": "de",
-    "type": "adjective",
-    "translations": {
-      "de": [],
-      "en": [
-        "affectionate",
-        "benevolent",
-        "gracious"
-      ],
-      "es": [
-        "amable",
-        "benigno",
-        "benévolo",
-        "bondadoso",
-        "indulgente"
-      ]
-    },
-    "frequency": 0.00004057813700700734,
-    "commonNouns": [
-      "Auge",
-      "Eindruck",
-      "Gott",
-      "Herz",
-      "Himmel",
-      "Mann",
-      "Mensch",
-      "Wesen"
-    ],
-    "mixed": {
-      "accusative": {
-        "f": "gütige",
-        "m": "gütigen",
-        "n": "gütiges",
-        "p": "gütigen"
-      },
-      "dative": {
-        "f": "gütigen",
-        "m": "gütigen",
-        "n": "gütigen",
-        "p": "gütigen"
-      },
-      "genitive": {
-        "f": "gütigen",
-        "m": "gütigen",
-        "n": "gütigen",
-        "p": "gütigen"
-      },
-      "nominative": {
-        "f": "gütige",
-        "m": "gütiger",
-        "n": "gütiges",
-        "p": "gütigen"
-      }
-    },
-    "notDeclinable": false,
-    "predicativeOnly": false,
-    "singularOnly": false,
-    "strong": {
-      "accusative": {
-        "f": "gütige",
-        "m": "gütigen",
-        "n": "gütiges",
-        "p": "gütige"
-      },
-      "dative": {
-        "f": "gütiger",
-        "m": "gütigem",
-        "n": "gütigem",
-        "p": "gütigen"
-      },
-      "genitive": {
-        "f": "gütiger",
-        "m": "gütigen",
-        "n": "gütigen",
-        "p": "gütiger"
-      },
-      "nominative": {
-        "f": "gütige",
-        "m": "gütiger",
-        "n": "gütiges",
-        "p": "gütige"
-      }
-    },
-    "weak": {
-      "accusative": {
-        "f": "gütige",
-        "m": "gütigen",
-        "n": "gütige",
-        "p": "gütigen"
-      },
-      "dative": {
-        "f": "gütigen",
-        "m": "gütigen",
-        "n": "gütigen",
-        "p": "gütigen"
-      },
-      "genitive": {
-        "f": "gütigen",
-        "m": "gütigen",
-        "n": "gütigen",
-        "p": "gütigen"
-      },
-      "nominative": {
-        "f": "gütige",
-        "m": "gütige",
-        "n": "gütige",
-        "p": "gütigen"
-      }
-    }
-  },
-  {
-    "lemma": "Hauptstraße",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": [
-        "calle principal"
-      ]
-    },
-    "frequency": 0.00004057813700700734,
-    "cases": {
-      "accusative": {
-        "plural": "Hauptstraßen",
-        "singular": "Hauptstraße"
-      },
-      "dative": {
-        "plural": "Hauptstraßen",
-        "singular": "Hauptstraße"
-      },
-      "genitive": {
-        "plural": "Hauptstraßen",
-        "singular": "Hauptstraße"
-      },
-      "nominative": {
-        "plural": "Hauptstraßen",
-        "singular": "Hauptstraße"
-      }
-    },
-    "gender": "f",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": false
-  },
-  {
-    "lemma": "hervorgehen",
-    "language": "de",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [
-        "result"
-      ],
-      "es": [
-        "resultar"
-      ]
-    },
-    "frequency": 0.00004057813700700734,
-    "gerund": "hervorgehend",
-    "imperative": {
-      "spp": "geht hervor",
-      "sps": "gehe hervor"
-    },
-    "modal": false,
-    "perfect": "hervorgegangen",
-    "present": {
-      "fps": "gehe hervor",
-      "spp": "geht hervor",
-      "sps": "gehst hervor",
-      "tpp": "gehen hervor",
-      "tps": "geht hervor"
-    },
-    "reflexive": false,
-    "separable": true,
-    "simple": {
-      "fps": "ging hervor",
-      "spp": "gingt hervor",
-      "sps": "gingst hervor",
-      "tpp": "gingen hervor",
-      "tps": "ging hervor"
-    },
-    "superSeparable": false,
-    "withSein": false,
-    "zuinfinitive": "hervorzugehen"
-  },
-  {
-    "lemma": "hinschauen",
-    "language": "de",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": [
-        "mirar",
-        "mirar hacia"
-      ]
-    },
-    "frequency": 0.00004057813700700734,
-    "gerund": "hinschauend",
-    "imperative": {
-      "spp": "schaut hin",
-      "sps": "schaue hin"
-    },
-    "modal": false,
-    "perfect": "hingeschaut",
-    "present": {
-      "fps": "schaue hin",
-      "spp": "schaut hin",
-      "sps": "schaust hin",
-      "tpp": "schauen hin",
-      "tps": "schaut hin"
-    },
-    "reflexive": false,
-    "separable": true,
-    "simple": {
-      "fps": "schaute hin",
-      "spp": "schautet hin",
-      "sps": "schautest hin",
-      "tpp": "schauten hin",
-      "tps": "schaute hin"
-    },
-    "superSeparable": false,
-    "withSein": false,
-    "zuinfinitive": "hinzuschauen"
-  },
-  {
-    "lemma": "hinuntergehen",
-    "language": "de",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [
-        "decrease",
-        "go down",
-        "lead down",
-        "walk down"
-      ],
-      "es": [
-        "bajar"
-      ]
-    },
-    "frequency": 0.00004057813700700734,
-    "gerund": "hinuntergehend",
-    "imperative": {
-      "spp": "geht hinunter",
-      "sps": "geh hinunter"
-    },
-    "modal": false,
-    "perfect": "hinuntergegangen",
-    "present": {
-      "fps": "gehe hinunter",
-      "spp": "geht hinunter",
-      "sps": "gehst hinunter",
-      "tpp": "gehen hinunter",
-      "tps": "geht hinunter"
-    },
-    "reflexive": false,
-    "separable": true,
-    "simple": {
-      "fps": "ging hinunter",
-      "spp": "gingt hinunter",
-      "sps": "gingst hinunter",
-      "tpp": "gingen hinunter",
-      "tps": "ging hinunter"
-    },
-    "superSeparable": false,
-    "withSein": false,
-    "zuinfinitive": "hinunterzugehen"
-  },
-  {
-    "lemma": "Historiker",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [
-        "historian"
-      ],
-      "es": [
-        "historiador"
-      ]
-    },
-    "frequency": 0.00004057813700700734,
-    "cases": {
-      "accusative": {
-        "plural": "Historiker",
-        "singular": "Historiker"
-      },
-      "dative": {
-        "plural": "Historikern",
-        "singular": "Historiker"
-      },
-      "genitive": {
-        "plural": "Historiker",
-        "singular": "Historikers"
-      },
-      "nominative": {
-        "plural": "Historiker",
-        "singular": "Historiker"
-      }
-    },
-    "gender": "m",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": false
-  },
-  {
-    "lemma": "identisch",
-    "language": "de",
-    "type": "adjective",
-    "translations": {
-      "de": [],
-      "en": [
-        "identic",
-        "identical"
-      ],
-      "es": [
-        "idéntico"
-      ]
-    },
-    "frequency": 0.00004057813700700734,
-    "commonNouns": [
-      "Fingerabdruck",
-      "Kleid",
-      "Klon",
-      "Kunststück",
-      "Reihenhaus",
-      "Satz",
-      "Vergnügen"
-    ],
-    "mixed": {
-      "accusative": {
-        "f": "identische",
-        "m": "identischen",
-        "n": "identisches",
-        "p": "identischen"
-      },
-      "dative": {
-        "f": "identischen",
-        "m": "identischen",
-        "n": "identischen",
-        "p": "identischen"
-      },
-      "genitive": {
-        "f": "identischen",
-        "m": "identischen",
-        "n": "identischen",
-        "p": "identischen"
-      },
-      "nominative": {
-        "f": "identische",
-        "m": "identischer",
-        "n": "identisches",
-        "p": "identischen"
-      }
-    },
-    "notDeclinable": false,
-    "predicativeOnly": false,
-    "singularOnly": false,
-    "strong": {
-      "accusative": {
-        "f": "identische",
-        "m": "identischen",
-        "n": "identisches",
-        "p": "identische"
-      },
-      "dative": {
-        "f": "identischer",
-        "m": "identischem",
-        "n": "identischem",
-        "p": "identischen"
-      },
-      "genitive": {
-        "f": "identischer",
-        "m": "identischen",
-        "n": "identischen",
-        "p": "identischer"
-      },
-      "nominative": {
-        "f": "identische",
-        "m": "identischer",
-        "n": "identisches",
-        "p": "identische"
-      }
-    },
-    "weak": {
-      "accusative": {
-        "f": "identische",
-        "m": "identischen",
-        "n": "identische",
-        "p": "identischen"
-      },
-      "dative": {
-        "f": "identischen",
-        "m": "identischen",
-        "n": "identischen",
-        "p": "identischen"
-      },
-      "genitive": {
-        "f": "identischen",
-        "m": "identischen",
-        "n": "identischen",
-        "p": "identischen"
-      },
-      "nominative": {
-        "f": "identische",
-        "m": "identische",
-        "n": "identische",
-        "p": "identischen"
-      }
-    }
-  },
-  {
-    "lemma": "irdisch",
-    "language": "de",
-    "type": "adjective",
-    "translations": {
-      "de": [],
-      "en": [
-        "earthly",
-        "terrestrial"
-      ],
-      "es": [
-        "terrenal",
-        "terrestre"
-      ]
-    },
-    "frequency": 0.00004057813700700734,
-    "commonNouns": [
-      "Atmosphäre",
-      "Begebenheit",
-      "Besitztum",
-      "Dasein",
-      "Ding",
-      "Erfolg",
-      "Fauna",
-      "Freude",
-      "Gewand",
-      "Glück",
-      "Glückseligkeit",
-      "Gut",
-      "Leben",
-      "Lebewesen",
-      "Leib",
-      "Leiden",
-      "Mensch",
-      "Paradies",
-      "Schwerkraft",
-      "Tag",
-      "Ursache",
-      "Welt"
-    ],
-    "mixed": {
-      "accusative": {
-        "f": "irdische",
-        "m": "irdischen",
-        "n": "irdisches",
-        "p": "irdischen"
-      },
-      "dative": {
-        "f": "irdischen",
-        "m": "irdischen",
-        "n": "irdischen",
-        "p": "irdischen"
-      },
-      "genitive": {
-        "f": "irdischen",
-        "m": "irdischen",
-        "n": "irdischen",
-        "p": "irdischen"
-      },
-      "nominative": {
-        "f": "irdische",
-        "m": "irdischer",
-        "n": "irdisches",
-        "p": "irdischen"
-      }
-    },
-    "notDeclinable": false,
-    "predicativeOnly": false,
-    "singularOnly": false,
-    "strong": {
-      "accusative": {
-        "f": "irdische",
-        "m": "irdischen",
-        "n": "irdisches",
-        "p": "irdische"
-      },
-      "dative": {
-        "f": "irdischer",
-        "m": "irdischem",
-        "n": "irdischem",
-        "p": "irdischen"
-      },
-      "genitive": {
-        "f": "irdischer",
-        "m": "irdischen",
-        "n": "irdischen",
-        "p": "irdischer"
-      },
-      "nominative": {
-        "f": "irdische",
-        "m": "irdischer",
-        "n": "irdisches",
-        "p": "irdische"
-      }
-    },
-    "weak": {
-      "accusative": {
-        "f": "irdische",
-        "m": "irdischen",
-        "n": "irdische",
-        "p": "irdischen"
-      },
-      "dative": {
-        "f": "irdischen",
-        "m": "irdischen",
-        "n": "irdischen",
-        "p": "irdischen"
-      },
-      "genitive": {
-        "f": "irdischen",
-        "m": "irdischen",
-        "n": "irdischen",
-        "p": "irdischen"
-      },
-      "nominative": {
-        "f": "irdische",
-        "m": "irdische",
-        "n": "irdische",
-        "p": "irdischen"
-      }
-    }
-  },
-  {
-    "lemma": "kahl",
-    "language": "de",
-    "type": "adjective",
-    "translations": {
-      "de": [],
-      "en": [
-        "bald",
-        "bare",
-        "barren",
-        "bleak",
-        "empty",
-        "leafless",
-        "plain"
-      ],
-      "es": [
-        "glabro"
-      ]
-    },
-    "frequency": 0.00004057813700700734,
-    "commonNouns": [
-      "Berg",
-      "Brett",
-      "Hinterkopf",
-      "Stelle",
-      "Wald",
-      "Wand"
-    ],
-    "mixed": {
-      "accusative": {
-        "f": "kahle",
-        "m": "kahlen",
-        "n": "kahles",
-        "p": "kahlen"
-      },
-      "dative": {
-        "f": "kahlen",
-        "m": "kahlen",
-        "n": "kahlen",
-        "p": "kahlen"
-      },
-      "genitive": {
-        "f": "kahlen",
-        "m": "kahlen",
-        "n": "kahlen",
-        "p": "kahlen"
-      },
-      "nominative": {
-        "f": "kahle",
-        "m": "kahler",
-        "n": "kahles",
-        "p": "kahlen"
-      }
-    },
-    "notDeclinable": false,
-    "predicativeOnly": false,
-    "singularOnly": false,
-    "strong": {
-      "accusative": {
-        "f": "kahle",
-        "m": "kahlen",
-        "n": "kahles",
-        "p": "kahle"
-      },
-      "dative": {
-        "f": "kahler",
-        "m": "kahlem",
-        "n": "kahlem",
-        "p": "kahlen"
-      },
-      "genitive": {
-        "f": "kahler",
-        "m": "kahlen",
-        "n": "kahlen",
-        "p": "kahler"
-      },
-      "nominative": {
-        "f": "kahle",
-        "m": "kahler",
-        "n": "kahles",
-        "p": "kahle"
-      }
-    },
-    "weak": {
-      "accusative": {
-        "f": "kahle",
-        "m": "kahlen",
-        "n": "kahle",
-        "p": "kahlen"
-      },
-      "dative": {
-        "f": "kahlen",
-        "m": "kahlen",
-        "n": "kahlen",
-        "p": "kahlen"
-      },
-      "genitive": {
-        "f": "kahlen",
-        "m": "kahlen",
-        "n": "kahlen",
-        "p": "kahlen"
-      },
-      "nominative": {
-        "f": "kahle",
-        "m": "kahle",
-        "n": "kahle",
-        "p": "kahlen"
-      }
-    }
-  },
-  {
-    "lemma": "Kakerlake",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [
-        "cockroach roach"
-      ],
-      "es": [
-        "cucaracha"
-      ]
-    },
-    "frequency": 0.00004057813700700734,
-    "cases": {
-      "accusative": {
-        "plural": "Kakerlaken",
-        "singular": "Kakerlake"
-      },
-      "dative": {
-        "plural": "Kakerlaken",
-        "singular": "Kakerlake"
-      },
-      "genitive": {
-        "plural": "Kakerlaken",
-        "singular": "Kakerlake"
-      },
-      "nominative": {
-        "plural": "Kakerlaken",
-        "singular": "Kakerlake"
-      }
-    },
-    "gender": "f",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": false
-  },
-  {
-    "lemma": "Keim",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [
-        "germ",
-        "seed",
-        "shoot",
-        "sprout"
-      ],
-      "es": [
-        "embrión",
-        "germen",
-        "núcleo de cristalización"
-      ]
-    },
-    "frequency": 0.00004057813700700734,
-    "cases": {
-      "accusative": {
-        "plural": "Keime",
-        "singular": "Keim"
-      },
-      "dative": {
-        "plural": "Keimen",
-        "singular": "Keime"
-      },
-      "genitive": {
-        "plural": "Keime",
-        "singular": "Keimes"
-      },
-      "nominative": {
-        "plural": "Keime",
-        "singular": "Keim"
-      }
-    },
-    "gender": "m",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": false
-  },
-  {
-    "lemma": "Knall",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [
-        "bang",
-        "crack"
-      ],
-      "es": [
-        "estallido",
-        "trueno"
-      ]
-    },
-    "frequency": 0.00004057813700700734,
-    "cases": {
-      "accusative": {
-        "plural": "Knalle",
-        "singular": "Knall"
-      },
-      "dative": {
-        "plural": "Knallen",
-        "singular": "Knalle"
-      },
-      "genitive": {
-        "plural": "Knalle",
-        "singular": "Knalles"
-      },
-      "nominative": {
-        "plural": "Knalle",
-        "singular": "Knall"
-      }
-    },
-    "gender": "m",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": false
-  },
-  {
-    "lemma": "konfrontieren",
-    "language": "de",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.00004057813700700734,
-    "gerund": "konfrontierend",
-    "imperative": {
-      "spp": "konfrontiert",
-      "sps": "konfrontiere"
-    },
-    "modal": false,
-    "perfect": "konfrontiert",
-    "present": {
-      "fps": "konfrontiere",
-      "spp": "konfrontiert",
-      "sps": "konfrontierst",
-      "tpp": "konfrontieren",
-      "tps": "konfrontiert"
-    },
-    "reflexive": false,
-    "separable": false,
-    "simple": {
-      "fps": "konfrontierte",
-      "spp": "konfrontiertet",
-      "sps": "konfrontiertest",
-      "tpp": "konfrontierten",
-      "tps": "konfrontierte"
-    },
-    "superSeparable": false,
-    "withSein": false,
-    "zuinfinitive": "zu konfrontieren"
-  },
-  {
-    "lemma": "kriminell",
-    "language": "de",
-    "type": "adjective",
-    "translations": {
-      "de": [],
-      "en": [
-        "criminal"
-      ],
-      "es": [
-        "criminal"
-      ]
-    },
-    "frequency": 0.00004057813700700734,
-    "commonNouns": [
-      "Akt",
-      "Beschäftigung",
-      "Energie",
-      "Gestalten",
-      "Handlung",
-      "Kasse",
-      "Machenschaft",
-      "Milieu",
-      "Motiv",
-      "Organisation",
-      "Plan",
-      "Politiker",
-      "Vereinigung",
-      "Vergangenheit"
-    ],
-    "mixed": {
-      "accusative": {
-        "f": "kriminelle",
-        "m": "kriminellen",
-        "n": "kriminelles",
-        "p": "kriminellen"
-      },
-      "dative": {
-        "f": "kriminellen",
-        "m": "kriminellen",
-        "n": "kriminellen",
-        "p": "kriminellen"
-      },
-      "genitive": {
-        "f": "kriminellen",
-        "m": "kriminellen",
-        "n": "kriminellen",
-        "p": "kriminellen"
-      },
-      "nominative": {
-        "f": "kriminelle",
-        "m": "krimineller",
-        "n": "kriminelles",
-        "p": "kriminellen"
-      }
-    },
-    "notDeclinable": false,
-    "predicativeOnly": false,
-    "singularOnly": false,
-    "strong": {
-      "accusative": {
-        "f": "kriminelle",
-        "m": "kriminellen",
-        "n": "kriminelles",
-        "p": "kriminelle"
-      },
-      "dative": {
-        "f": "krimineller",
-        "m": "kriminellem",
-        "n": "kriminellem",
-        "p": "kriminellen"
-      },
-      "genitive": {
-        "f": "krimineller",
-        "m": "kriminellen",
-        "n": "kriminellen",
-        "p": "krimineller"
-      },
-      "nominative": {
-        "f": "kriminelle",
-        "m": "krimineller",
-        "n": "kriminelles",
-        "p": "kriminelle"
-      }
-    },
-    "weak": {
-      "accusative": {
-        "f": "kriminelle",
-        "m": "kriminellen",
-        "n": "kriminelle",
-        "p": "kriminellen"
-      },
-      "dative": {
-        "f": "kriminellen",
-        "m": "kriminellen",
-        "n": "kriminellen",
-        "p": "kriminellen"
-      },
-      "genitive": {
-        "f": "kriminellen",
-        "m": "kriminellen",
-        "n": "kriminellen",
-        "p": "kriminellen"
-      },
-      "nominative": {
-        "f": "kriminelle",
-        "m": "kriminelle",
-        "n": "kriminelle",
-        "p": "kriminellen"
-      }
-    }
   }
 ]

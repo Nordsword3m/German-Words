@@ -1,5 +1,134 @@
 [
   {
+    "lemma": "zweifeln",
+    "language": "de",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [
+        "doubt"
+      ],
+      "es": [
+        "dudar"
+      ]
+    },
+    "frequency": 0.00019655035112769211,
+    "gerund": "zweifelnd",
+    "imperative": {
+      "spp": "zweifelt",
+      "sps": "zweifle"
+    },
+    "modal": false,
+    "perfect": "gezweifelt",
+    "present": {
+      "fps": "zweifle",
+      "spp": "zweifelt",
+      "sps": "zweifelst",
+      "tpp": "zweifeln",
+      "tps": "zweifelt"
+    },
+    "reflexive": false,
+    "separable": false,
+    "simple": {
+      "fps": "zweifelte",
+      "spp": "zweifeltet",
+      "sps": "zweifeltest",
+      "tpp": "zweifelten",
+      "tps": "zweifelte"
+    },
+    "superSeparable": false,
+    "withSein": false,
+    "zuinfinitive": "zu zweifeln"
+  },
+  {
+    "lemma": "bestreiten",
+    "language": "de",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [
+        "challenge",
+        "deny",
+        "finance",
+        "pay for"
+      ],
+      "es": [
+        "financiar",
+        "negar",
+        "pagar",
+        "refutar"
+      ]
+    },
+    "frequency": 0.00019528228434622313,
+    "gerund": "bestreitend",
+    "imperative": {
+      "spp": "bestreitet",
+      "sps": "bestreite"
+    },
+    "modal": false,
+    "perfect": "bestritten",
+    "present": {
+      "fps": "bestreite",
+      "spp": "bestreitet",
+      "sps": "bestreitest",
+      "tpp": "bestreiten",
+      "tps": "bestreitet"
+    },
+    "reflexive": false,
+    "separable": false,
+    "simple": {
+      "fps": "bestritt",
+      "spp": "bestrittet",
+      "sps": "bestrittest",
+      "tpp": "bestritten",
+      "tps": "bestritt"
+    },
+    "superSeparable": false,
+    "withSein": false,
+    "zuinfinitive": "zu bestreiten"
+  },
+  {
+    "lemma": "Ernst",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [
+        "austerity",
+        "earnestness",
+        "seriousness"
+      ],
+      "es": [
+        "rigor",
+        "seriedad",
+        "severidad"
+      ]
+    },
+    "frequency": 0.00019528228434622313,
+    "cases": {
+      "accusative": {
+        "plural": null,
+        "singular": "Ernst"
+      },
+      "dative": {
+        "plural": null,
+        "singular": "Ernste"
+      },
+      "genitive": {
+        "plural": null,
+        "singular": "Ernstes"
+      },
+      "nominative": {
+        "plural": null,
+        "singular": "Ernst"
+      }
+    },
+    "gender": "m",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": true
+  },
+  {
     "lemma": "Journalist",
     "language": "de",
     "type": "noun",
@@ -2986,7 +3115,7 @@
       "tps": "ging hinaus"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "hinauszugehen"
   },
   {
@@ -4565,7 +4694,7 @@
       "tps": "ertrank"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu ertrinken"
   },
   {
@@ -6283,7 +6412,7 @@
       "tps": "bog ab"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "abzubiegen"
   },
   {
@@ -6768,7 +6897,7 @@
       "tps": "schritt"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu schreiten"
   },
   {
@@ -7815,7 +7944,7 @@
       "tps": "trat zurück"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zurückzutreten"
   },
   {
@@ -8627,7 +8756,7 @@
       "tps": "fuhr los"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "loszufahren"
   },
   {
@@ -11530,7 +11659,7 @@
       "tps": "erwachte"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu erwachen"
   },
   {
@@ -11985,7 +12114,7 @@
       "tps": "schmolz"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu schmelzen"
   },
   {
@@ -12997,7 +13126,7 @@
       "tps": "zog auf"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "aufzuziehen"
   },
   {
@@ -14055,13 +14184,53 @@
     "translations": {
       "de": [],
       "en": [
-        "be frightened",
-        "get scared",
         "startle"
       ],
       "es": [
         "asustarse",
         "espantarse"
+      ]
+    },
+    "frequency": 0.00016865288193537438,
+    "gerund": "erschreckend",
+    "imperative": {
+      "spp": "erschreckt",
+      "sps": "erschrick"
+    },
+    "modal": false,
+    "perfect": "erschreckt",
+    "present": {
+      "fps": "erschrecke",
+      "spp": "erschreckt",
+      "sps": "erschreckst",
+      "tpp": "erschrecken",
+      "tps": "erschreckt"
+    },
+    "reflexive": false,
+    "separable": false,
+    "simple": {
+      "fps": "erschreckte",
+      "spp": "erschrecktet",
+      "sps": "erschrecktest",
+      "tpp": "erschreckten",
+      "tps": "erschreckte"
+    },
+    "superSeparable": false,
+    "withSein": true,
+    "zuinfinitive": "zu erschrecken"
+  },
+  {
+    "lemma": "erschrecken",
+    "language": "de",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [
+        "be frightened",
+        "get scared"
+      ],
+      "es": [
+        "asustarse"
       ]
     },
     "frequency": 0.00016865288193537438,
@@ -14209,7 +14378,7 @@
       "tps": "ging hinein"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "hineinzugehen"
   },
   {
@@ -15496,7 +15665,7 @@
       "tps": "eilte"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu eilen"
   },
   {
@@ -16422,7 +16591,7 @@
       "tps": "ging kaputt"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "kaputtzugehen"
   },
   {
@@ -18089,7 +18258,7 @@
       "tps": "stieg ein"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "einzusteigen"
   },
   {
@@ -19952,7 +20121,7 @@
       "tps": "schnappte"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu schnappen"
   },
   {
@@ -25101,7 +25270,7 @@
       "tps": "ging vorbei"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "vorbeizugehen"
   },
   {
@@ -26199,7 +26368,7 @@
       "tps": "verstarb"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu versterben"
   },
   {
@@ -27676,7 +27845,7 @@
       "tps": "kam zu"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zuzukommen"
   },
   {
@@ -30033,7 +30202,7 @@
       "tps": "traf ein"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "einzutreffen"
   },
   {
@@ -30517,7 +30686,7 @@
       "tps": "ging zu"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zuzugehen"
   },
   {
@@ -34523,7 +34692,7 @@
       "tps": "stolperte"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu stolpern"
   },
   {
@@ -35928,7 +36097,7 @@
       "tps": "trat bei"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "beizutreten"
   },
   {
@@ -36270,7 +36439,7 @@
       "tps": "brach ein"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "einzubrechen"
   },
   {
@@ -38103,7 +38272,7 @@
       "tps": "fiel aus"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "auszufallen"
   },
   {
@@ -39218,7 +39387,7 @@
       "tps": "fiel durch"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "durchzufallen"
   },
   {
@@ -40613,7 +40782,7 @@
       "tps": "fuhr hin"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "hinzufahren"
   },
   {
@@ -42262,7 +42431,7 @@
       "tps": "fuhr über"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "überzufahren"
   },
   {
@@ -42352,7 +42521,7 @@
       "tps": "fuhr weg"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "wegzufahren"
   },
   {
@@ -42926,7 +43095,7 @@
       "tps": "fiel hin"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "hinzufallen"
   },
   {
@@ -44378,7 +44547,7 @@
       "tps": "versank"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu versinken"
   },
   {
@@ -44583,7 +44752,7 @@
       "tps": "zog zu"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zuzuziehen"
   },
   {
@@ -45237,6 +45406,43 @@
       "tps": "platzte"
     },
     "superSeparable": false,
+    "withSein": true,
+    "zuinfinitive": "zu platzen"
+  },
+  {
+    "lemma": "platzen",
+    "language": "de",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.00012553861136542878,
+    "gerund": "platzend",
+    "imperative": {
+      "spp": "platzt",
+      "sps": "platze"
+    },
+    "modal": false,
+    "perfect": "geplatzt",
+    "present": {
+      "fps": "platze",
+      "spp": "platzt",
+      "sps": "platzt",
+      "tpp": "platzen",
+      "tps": "platzt"
+    },
+    "reflexive": false,
+    "separable": false,
+    "simple": {
+      "fps": "platzte",
+      "spp": "platztet",
+      "sps": "platztest",
+      "tpp": "platzten",
+      "tps": "platzte"
+    },
+    "superSeparable": false,
     "withSein": false,
     "zuinfinitive": "zu platzen"
   },
@@ -45435,7 +45641,7 @@
       "tps": "schliefte"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu schliefen"
   },
   {
@@ -45676,7 +45882,7 @@
       "tps": "blieb auf"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "aufzubleiben"
   },
   {
@@ -46383,7 +46589,7 @@
       "tps": "verfiel"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu verfallen"
   },
   {
@@ -46732,7 +46938,7 @@
       "tps": "schlug auf"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "aufzuschlagen"
   },
   {
@@ -48675,7 +48881,7 @@
       "tps": "schlug zu"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zuzuschlagen"
   },
   {
@@ -51577,7 +51783,7 @@
       "tps": "errötete"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu erröten"
   },
   {
@@ -52699,7 +52905,7 @@
       "tps": "schwebte"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu schweben"
   },
   {
@@ -55171,205 +55377,6 @@
       "nominative": {
         "plural": "Bars",
         "singular": "Bar"
-      }
-    },
-    "gender": "f",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": false
-  },
-  {
-    "lemma": "besaufen",
-    "language": "de",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [
-        "get drunk"
-      ],
-      "es": [
-        "embriagarse"
-      ]
-    },
-    "frequency": 0.00011539407711367695,
-    "gerund": "besaufend",
-    "imperative": {
-      "spp": "besauft",
-      "sps": "besauf"
-    },
-    "modal": false,
-    "perfect": "besoffen",
-    "present": {
-      "fps": "besaufe",
-      "spp": "besauft",
-      "sps": "besäufst",
-      "tpp": "besaufen",
-      "tps": "besäuft"
-    },
-    "reflexive": true,
-    "separable": false,
-    "simple": {
-      "fps": "besoff",
-      "spp": "besofft",
-      "sps": "besoffst",
-      "tpp": "besoffen",
-      "tps": "besoff"
-    },
-    "superSeparable": false,
-    "withSein": false,
-    "zuinfinitive": "zu besaufen"
-  },
-  {
-    "lemma": "Dauer",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [
-        "duration",
-        "permanence"
-      ],
-      "es": [
-        "duración",
-        "período"
-      ]
-    },
-    "frequency": 0.00011539407711367695,
-    "cases": {
-      "accusative": {
-        "plural": "Dauern",
-        "singular": "Dauer"
-      },
-      "dative": {
-        "plural": "Dauern",
-        "singular": "Dauer"
-      },
-      "genitive": {
-        "plural": "Dauern",
-        "singular": "Dauer"
-      },
-      "nominative": {
-        "plural": "Dauern",
-        "singular": "Dauer"
-      }
-    },
-    "gender": "f",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": false
-  },
-  {
-    "lemma": "durchgehen",
-    "language": "de",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [
-        "go through",
-        "pass"
-      ],
-      "es": []
-    },
-    "frequency": 0.00011539407711367695,
-    "gerund": "durchgehend",
-    "imperative": {
-      "spp": "geht durch",
-      "sps": "geh durch"
-    },
-    "modal": false,
-    "perfect": "durchgegangen",
-    "present": {
-      "fps": "gehe durch",
-      "spp": "geht durch",
-      "sps": "gehst durch",
-      "tpp": "gehen durch",
-      "tps": "geht durch"
-    },
-    "reflexive": false,
-    "separable": true,
-    "simple": {
-      "fps": "ging durch",
-      "spp": "gingt durch",
-      "sps": "gingst durch",
-      "tpp": "gingen durch",
-      "tps": "ging durch"
-    },
-    "superSeparable": false,
-    "withSein": false,
-    "zuinfinitive": "durchzugehen"
-  },
-  {
-    "lemma": "Elend",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [
-        "calamity",
-        "hardship",
-        "misery"
-      ],
-      "es": [
-        "indigencia",
-        "miseria"
-      ]
-    },
-    "frequency": 0.00011539407711367695,
-    "cases": {
-      "accusative": {
-        "plural": null,
-        "singular": "Elend"
-      },
-      "dative": {
-        "plural": null,
-        "singular": "Elende"
-      },
-      "genitive": {
-        "plural": null,
-        "singular": "Elends"
-      },
-      "nominative": {
-        "plural": null,
-        "singular": "Elend"
-      }
-    },
-    "gender": "n",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": true
-  },
-  {
-    "lemma": "Ente",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [
-        "canard",
-        "hoax"
-      ],
-      "es": [
-        "pata",
-        "pato"
-      ]
-    },
-    "frequency": 0.00011539407711367695,
-    "cases": {
-      "accusative": {
-        "plural": "Enten",
-        "singular": "Ente"
-      },
-      "dative": {
-        "plural": "Enten",
-        "singular": "Ente"
-      },
-      "genitive": {
-        "plural": "Enten",
-        "singular": "Ente"
-      },
-      "nominative": {
-        "plural": "Enten",
-        "singular": "Ente"
       }
     },
     "gender": "f",

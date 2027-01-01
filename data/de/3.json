@@ -1,5 +1,241 @@
 [
   {
+    "lemma": "besaufen",
+    "language": "de",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [
+        "get drunk"
+      ],
+      "es": [
+        "embriagarse"
+      ]
+    },
+    "frequency": 0.00011539407711367695,
+    "gerund": "besaufend",
+    "imperative": {
+      "spp": "besauft",
+      "sps": "besauf"
+    },
+    "modal": false,
+    "perfect": "besoffen",
+    "present": {
+      "fps": "besaufe",
+      "spp": "besauft",
+      "sps": "besäufst",
+      "tpp": "besaufen",
+      "tps": "besäuft"
+    },
+    "reflexive": true,
+    "separable": false,
+    "simple": {
+      "fps": "besoff",
+      "spp": "besofft",
+      "sps": "besoffst",
+      "tpp": "besoffen",
+      "tps": "besoff"
+    },
+    "superSeparable": false,
+    "withSein": false,
+    "zuinfinitive": "zu besaufen"
+  },
+  {
+    "lemma": "Dauer",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [
+        "duration",
+        "permanence"
+      ],
+      "es": [
+        "duración",
+        "período"
+      ]
+    },
+    "frequency": 0.00011539407711367695,
+    "cases": {
+      "accusative": {
+        "plural": "Dauern",
+        "singular": "Dauer"
+      },
+      "dative": {
+        "plural": "Dauern",
+        "singular": "Dauer"
+      },
+      "genitive": {
+        "plural": "Dauern",
+        "singular": "Dauer"
+      },
+      "nominative": {
+        "plural": "Dauern",
+        "singular": "Dauer"
+      }
+    },
+    "gender": "f",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false
+  },
+  {
+    "lemma": "durchgehen",
+    "language": "de",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [
+        "go through",
+        "pass"
+      ],
+      "es": []
+    },
+    "frequency": 0.00011539407711367695,
+    "gerund": "durchgehend",
+    "imperative": {
+      "spp": "geht durch",
+      "sps": "geh durch"
+    },
+    "modal": false,
+    "perfect": "durchgegangen",
+    "present": {
+      "fps": "gehe durch",
+      "spp": "geht durch",
+      "sps": "gehst durch",
+      "tpp": "gehen durch",
+      "tps": "geht durch"
+    },
+    "reflexive": false,
+    "separable": true,
+    "simple": {
+      "fps": "ging durch",
+      "spp": "gingt durch",
+      "sps": "gingst durch",
+      "tpp": "gingen durch",
+      "tps": "ging durch"
+    },
+    "superSeparable": false,
+    "withSein": true,
+    "zuinfinitive": "durchzugehen"
+  },
+  {
+    "lemma": "durchgehen",
+    "language": "de",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.00011539407711367695,
+    "gerund": "durchgehend",
+    "imperative": {
+      "spp": "geht durch",
+      "sps": "geh durch"
+    },
+    "modal": false,
+    "perfect": "durchgegangen",
+    "present": {
+      "fps": "gehe durch",
+      "spp": "geht durch",
+      "sps": "gehst durch",
+      "tpp": "gehen durch",
+      "tps": "geht durch"
+    },
+    "reflexive": false,
+    "separable": true,
+    "simple": {
+      "fps": "ging durch",
+      "spp": "gingt durch",
+      "sps": "gingst durch",
+      "tpp": "gingen durch",
+      "tps": "ging durch"
+    },
+    "superSeparable": false,
+    "withSein": false,
+    "zuinfinitive": "durchzugehen"
+  },
+  {
+    "lemma": "Elend",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [
+        "calamity",
+        "hardship",
+        "misery"
+      ],
+      "es": [
+        "indigencia",
+        "miseria"
+      ]
+    },
+    "frequency": 0.00011539407711367695,
+    "cases": {
+      "accusative": {
+        "plural": null,
+        "singular": "Elend"
+      },
+      "dative": {
+        "plural": null,
+        "singular": "Elende"
+      },
+      "genitive": {
+        "plural": null,
+        "singular": "Elends"
+      },
+      "nominative": {
+        "plural": null,
+        "singular": "Elend"
+      }
+    },
+    "gender": "n",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": true
+  },
+  {
+    "lemma": "Ente",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [
+        "canard",
+        "hoax"
+      ],
+      "es": [
+        "pata",
+        "pato"
+      ]
+    },
+    "frequency": 0.00011539407711367695,
+    "cases": {
+      "accusative": {
+        "plural": "Enten",
+        "singular": "Ente"
+      },
+      "dative": {
+        "plural": "Enten",
+        "singular": "Ente"
+      },
+      "genitive": {
+        "plural": "Enten",
+        "singular": "Ente"
+      },
+      "nominative": {
+        "plural": "Enten",
+        "singular": "Ente"
+      }
+    },
+    "gender": "f",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false
+  },
+  {
     "lemma": "erraten",
     "language": "de",
     "type": "verb",
@@ -284,7 +520,7 @@
       "tps": "kroch"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu kriechen"
   },
   {
@@ -800,7 +1036,7 @@
       "tps": "trat an"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "anzutreten"
   },
   {
@@ -2607,7 +2843,7 @@
       "tps": "ging nach"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "nachzugehen"
   },
   {
@@ -3920,7 +4156,7 @@
       "tps": "segelte"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu segeln"
   },
   {
@@ -4254,7 +4490,7 @@
       "tps": "tauchte"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu tauchen"
   },
   {
@@ -4296,7 +4532,7 @@
       "tps": "kam um"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "umzukommen"
   },
   {
@@ -4501,7 +4737,7 @@
       "tps": "ging ab"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "abzugehen"
   },
   {
@@ -6329,7 +6565,7 @@
       "tps": "kam nach"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "nachzukommen"
   },
   {
@@ -6800,7 +7036,7 @@
       "tps": "stieß zu"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zuzustoßen"
   },
   {
@@ -8001,7 +8237,7 @@
       "tps": "verhungerte"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu verhungern"
   },
   {
@@ -9124,7 +9360,7 @@
       "tps": "blieb übrig"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "übrigzubleiben"
   },
   {
@@ -9474,7 +9710,7 @@
       "tps": "brach zusammen"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zusammenzubrechen"
   },
   {
@@ -10632,7 +10868,7 @@
       "tps": "ging über"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "überzugehen"
   },
   {
@@ -12155,7 +12391,7 @@
       "tps": "trocknete"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu trocknen"
   },
   {
@@ -12321,7 +12557,7 @@
       "tps": "verkehrte"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu verkehren"
   },
   {
@@ -13553,7 +13789,7 @@
       "tps": "rutschte aus"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "auszurutschen"
   },
   {
@@ -13950,7 +14186,7 @@
       "tps": "flüchtete"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu flüchten"
   },
   {
@@ -13993,7 +14229,7 @@
       "tps": "fuhr fort"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "fortzufahren"
   },
   {
@@ -14075,7 +14311,7 @@
       "tps": "gefror"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu gefrieren"
   },
   {
@@ -15167,7 +15403,7 @@
       "tps": "kam voran"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "voranzukommen"
   },
   {
@@ -15287,7 +15523,7 @@
       "tps": "kam zusammen"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zusammenzukommen"
   },
   {
@@ -15862,7 +16098,7 @@
       "tps": "erstickte"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu ersticken"
   },
   {
@@ -15903,7 +16139,7 @@
       "tps": "explodierte"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu explodieren"
   },
   {
@@ -17237,7 +17473,7 @@
       "tps": "drang ein"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "einzudringen"
   },
   {
@@ -19862,7 +20098,7 @@
       "tps": "steuerte"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu steuern"
   },
   {
@@ -22859,7 +23095,7 @@
       "tps": "summte"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu summen"
   },
   {
@@ -23812,7 +24048,7 @@
       "tps": "kam davon"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "davonzukommen"
   },
   {
@@ -27933,7 +28169,7 @@
       "tps": "fuhr an"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "anzufahren"
   },
   {
@@ -30510,7 +30746,7 @@
       "tps": "lief herum"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "herumzulaufen"
   },
   {
@@ -32116,7 +32352,7 @@
       "tps": "kam heim"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "heimzukommen"
   },
   {
@@ -39327,7 +39563,7 @@
       "tps": "kam auf"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "aufzukommen"
   },
   {
@@ -39584,7 +39820,7 @@
       "tps": "stand da"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "dazustehen"
   },
   {
@@ -45093,7 +45329,7 @@
       "tps": "joggte"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu joggen"
   },
   {
@@ -45567,7 +45803,7 @@
       "tps": "rollte"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu rollen"
   },
   {
@@ -45613,7 +45849,7 @@
       "tps": "rückte"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu rücken"
   },
   {
@@ -46649,7 +46885,7 @@
       "tps": "stieg auf"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "aufzusteigen"
   },
   {
@@ -47307,6 +47543,43 @@
       "tps": "zog hin"
     },
     "superSeparable": false,
+    "withSein": true,
+    "zuinfinitive": "hinzuziehen"
+  },
+  {
+    "lemma": "hinziehen",
+    "language": "de",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.00007862014045107669,
+    "gerund": "hinziehend",
+    "imperative": {
+      "spp": "zieht hin",
+      "sps": "ziehe hin"
+    },
+    "modal": false,
+    "perfect": "hingezogen",
+    "present": {
+      "fps": "ziehe hin",
+      "spp": "zieht hin",
+      "sps": "ziehst hin",
+      "tpp": "ziehen hin",
+      "tps": "zieht hin"
+    },
+    "reflexive": false,
+    "separable": true,
+    "simple": {
+      "fps": "zog hin",
+      "spp": "zogt hin",
+      "sps": "zogst hin",
+      "tpp": "zogen hin",
+      "tps": "zog hin"
+    },
+    "superSeparable": false,
     "withSein": false,
     "zuinfinitive": "hinzuziehen"
   },
@@ -47903,7 +48176,7 @@
       "tps": "stürmte"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu stürmen"
   },
   {
@@ -48792,7 +49065,7 @@
       "tps": "ging heim"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "heimzugehen"
   },
   {
@@ -49280,7 +49553,7 @@
       "tps": "schlüpfte"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu schlüpfen"
   },
   {
@@ -50094,7 +50367,7 @@
       "tps": "haute ab"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "abzuhauen"
   },
   {
@@ -51466,7 +51739,7 @@
       "tps": "stand offen"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "offenzustehen"
   },
   {
@@ -51949,7 +52222,7 @@
       "tps": "unterlag"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu unterliegen"
   },
   {
@@ -51986,7 +52259,7 @@
       "tps": "lag unter"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "unterzuliegen"
   },
   {
@@ -53127,269 +53400,6 @@
       }
     },
     "gender": "f",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": false
-  },
-  {
-    "lemma": "Heu",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [
-        "hay"
-      ],
-      "es": [
-        "heno"
-      ]
-    },
-    "frequency": 0.00007481594010666977,
-    "cases": {
-      "accusative": {
-        "plural": null,
-        "singular": "Heu"
-      },
-      "dative": {
-        "plural": null,
-        "singular": "Heu"
-      },
-      "genitive": {
-        "plural": null,
-        "singular": "Heues"
-      },
-      "nominative": {
-        "plural": null,
-        "singular": "Heu"
-      }
-    },
-    "gender": "n",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": true
-  },
-  {
-    "lemma": "Kommen",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.00007481594010666977,
-    "cases": {
-      "accusative": {
-        "plural": null,
-        "singular": "Kommen"
-      },
-      "dative": {
-        "plural": null,
-        "singular": "Kommen"
-      },
-      "genitive": {
-        "plural": null,
-        "singular": "Kommens"
-      },
-      "nominative": {
-        "plural": null,
-        "singular": "Kommen"
-      }
-    },
-    "gender": "n",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": true
-  },
-  {
-    "lemma": "Kurve",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [
-        "bend",
-        "curve"
-      ],
-      "es": [
-        "barra de hinchas",
-        "curva",
-        "curvas"
-      ]
-    },
-    "frequency": 0.00007481594010666977,
-    "cases": {
-      "accusative": {
-        "plural": "Kurven",
-        "singular": "Kurve"
-      },
-      "dative": {
-        "plural": "Kurven",
-        "singular": "Kurve"
-      },
-      "genitive": {
-        "plural": "Kurven",
-        "singular": "Kurve"
-      },
-      "nominative": {
-        "plural": "Kurven",
-        "singular": "Kurve"
-      }
-    },
-    "gender": "f",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": false
-  },
-  {
-    "lemma": "Mischung",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [
-        "mix",
-        "mixture"
-      ],
-      "es": []
-    },
-    "frequency": 0.00007481594010666977,
-    "cases": {
-      "accusative": {
-        "plural": "Mischungen",
-        "singular": "Mischung"
-      },
-      "dative": {
-        "plural": "Mischungen",
-        "singular": "Mischung"
-      },
-      "genitive": {
-        "plural": "Mischungen",
-        "singular": "Mischung"
-      },
-      "nominative": {
-        "plural": "Mischungen",
-        "singular": "Mischung"
-      }
-    },
-    "gender": "f",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": false
-  },
-  {
-    "lemma": "mitgehen",
-    "language": "de",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [
-        "accompany",
-        "go along"
-      ],
-      "es": [
-        "acompañar a",
-        "ir con"
-      ]
-    },
-    "frequency": 0.00007481594010666977,
-    "gerund": "mitgehend",
-    "imperative": {
-      "spp": "geht mit",
-      "sps": "geh mit"
-    },
-    "modal": false,
-    "perfect": "mitgegangen",
-    "present": {
-      "fps": "gehe mit",
-      "spp": "geht mit",
-      "sps": "gehst mit",
-      "tpp": "gehen mit",
-      "tps": "geht mit"
-    },
-    "reflexive": false,
-    "separable": true,
-    "simple": {
-      "fps": "ging mit",
-      "spp": "gingt mit",
-      "sps": "gingst mit",
-      "tpp": "gingen mit",
-      "tps": "ging mit"
-    },
-    "superSeparable": false,
-    "withSein": false,
-    "zuinfinitive": "mitzugehen"
-  },
-  {
-    "lemma": "Moslem",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [
-        "Moslem",
-        "Muslem",
-        "Muslim"
-      ],
-      "es": [
-        "musulmán"
-      ]
-    },
-    "frequency": 0.00007481594010666977,
-    "cases": {
-      "accusative": {
-        "plural": "Moslems",
-        "singular": "Moslem"
-      },
-      "dative": {
-        "plural": "Moslems",
-        "singular": "Moslem"
-      },
-      "genitive": {
-        "plural": "Moslems",
-        "singular": "Moslems"
-      },
-      "nominative": {
-        "plural": "Moslems",
-        "singular": "Moslem"
-      }
-    },
-    "gender": "m",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": false
-  },
-  {
-    "lemma": "Nachthimmel",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [
-        "night sky"
-      ],
-      "es": []
-    },
-    "frequency": 0.00007481594010666977,
-    "cases": {
-      "accusative": {
-        "plural": "Nachthimmel",
-        "singular": "Nachthimmel"
-      },
-      "dative": {
-        "plural": "Nachthimmeln",
-        "singular": "Nachthimmel"
-      },
-      "genitive": {
-        "plural": "Nachthimmel",
-        "singular": "Nachthimmels"
-      },
-      "nominative": {
-        "plural": "Nachthimmel",
-        "singular": "Nachthimmel"
-      }
-    },
-    "gender": "m",
     "noArticle": false,
     "pluralOnly": false,
     "singularOnly": false

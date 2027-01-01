@@ -1,5 +1,1613 @@
 [
   {
+    "lemma": "gestikulieren",
+    "language": "de",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [
+        "gesticulate"
+      ],
+      "es": []
+    },
+    "frequency": 0.000006340333907344897,
+    "gerund": "gestikulierend",
+    "imperative": {
+      "spp": "gestikuliert",
+      "sps": "gestikulier"
+    },
+    "modal": false,
+    "perfect": "gestikuliert",
+    "present": {
+      "fps": "gestikuliere",
+      "spp": "gestikuliert",
+      "sps": "gestikulierst",
+      "tpp": "gestikulieren",
+      "tps": "gestikuliert"
+    },
+    "reflexive": false,
+    "separable": false,
+    "simple": {
+      "fps": "gestikulierte",
+      "spp": "gestikuliertet",
+      "sps": "gestikuliertest",
+      "tpp": "gestikulierten",
+      "tps": "gestikulierte"
+    },
+    "superSeparable": false,
+    "withSein": false,
+    "zuinfinitive": "zu gestikulieren"
+  },
+  {
+    "lemma": "gestrandet",
+    "language": "de",
+    "type": "adjective",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000006340333907344897,
+    "commonNouns": [
+      "Delphin",
+      "Passagier",
+      "Schiffer",
+      "Wal"
+    ],
+    "mixed": {
+      "accusative": {
+        "f": "gestrandete",
+        "m": "gestrandeten",
+        "n": "gestrandetes",
+        "p": "gestrandeten"
+      },
+      "dative": {
+        "f": "gestrandeten",
+        "m": "gestrandeten",
+        "n": "gestrandeten",
+        "p": "gestrandeten"
+      },
+      "genitive": {
+        "f": "gestrandeten",
+        "m": "gestrandeten",
+        "n": "gestrandeten",
+        "p": "gestrandeten"
+      },
+      "nominative": {
+        "f": "gestrandete",
+        "m": "gestrandeter",
+        "n": "gestrandetes",
+        "p": "gestrandeten"
+      }
+    },
+    "notDeclinable": false,
+    "predicativeOnly": false,
+    "singularOnly": false,
+    "strong": {
+      "accusative": {
+        "f": "gestrandete",
+        "m": "gestrandeten",
+        "n": "gestrandetes",
+        "p": "gestrandete"
+      },
+      "dative": {
+        "f": "gestrandeter",
+        "m": "gestrandetem",
+        "n": "gestrandetem",
+        "p": "gestrandeten"
+      },
+      "genitive": {
+        "f": "gestrandeter",
+        "m": "gestrandeten",
+        "n": "gestrandeten",
+        "p": "gestrandeter"
+      },
+      "nominative": {
+        "f": "gestrandete",
+        "m": "gestrandeter",
+        "n": "gestrandetes",
+        "p": "gestrandete"
+      }
+    },
+    "weak": {
+      "accusative": {
+        "f": "gestrandete",
+        "m": "gestrandeten",
+        "n": "gestrandete",
+        "p": "gestrandeten"
+      },
+      "dative": {
+        "f": "gestrandeten",
+        "m": "gestrandeten",
+        "n": "gestrandeten",
+        "p": "gestrandeten"
+      },
+      "genitive": {
+        "f": "gestrandeten",
+        "m": "gestrandeten",
+        "n": "gestrandeten",
+        "p": "gestrandeten"
+      },
+      "nominative": {
+        "f": "gestrandete",
+        "m": "gestrandete",
+        "n": "gestrandete",
+        "p": "gestrandeten"
+      }
+    }
+  },
+  {
+    "lemma": "Gestrüpp",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [
+        "brushwood"
+      ],
+      "es": []
+    },
+    "frequency": 0.000006340333907344897,
+    "cases": {
+      "accusative": {
+        "plural": "Gestrüppe",
+        "singular": "Gestrüpp"
+      },
+      "dative": {
+        "plural": "Gestrüppen",
+        "singular": "Gestrüpp"
+      },
+      "genitive": {
+        "plural": "Gestrüppe",
+        "singular": "Gestrüppes"
+      },
+      "nominative": {
+        "plural": "Gestrüppe",
+        "singular": "Gestrüpp"
+      }
+    },
+    "gender": "n",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false
+  },
+  {
+    "lemma": "Gesundheitsproblem",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000006340333907344897,
+    "cases": {
+      "accusative": {
+        "plural": "Gesundheitsprobleme",
+        "singular": "Gesundheitsproblem"
+      },
+      "dative": {
+        "plural": "Gesundheitsproblemen",
+        "singular": "Gesundheitsproblem"
+      },
+      "genitive": {
+        "plural": "Gesundheitsprobleme",
+        "singular": "Gesundheitsproblems"
+      },
+      "nominative": {
+        "plural": "Gesundheitsprobleme",
+        "singular": "Gesundheitsproblem"
+      }
+    },
+    "gender": "n",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false
+  },
+  {
+    "lemma": "Getriebe",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [
+        "gear",
+        "gearbox",
+        "transmission"
+      ],
+      "es": [
+        "cambio"
+      ]
+    },
+    "frequency": 0.000006340333907344897,
+    "cases": {
+      "accusative": {
+        "plural": "Getriebe",
+        "singular": "Getriebe"
+      },
+      "dative": {
+        "plural": "Getrieben",
+        "singular": "Getriebe"
+      },
+      "genitive": {
+        "plural": "Getriebe",
+        "singular": "Getriebes"
+      },
+      "nominative": {
+        "plural": "Getriebe",
+        "singular": "Getriebe"
+      }
+    },
+    "gender": "n",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false
+  },
+  {
+    "lemma": "geübt",
+    "language": "de",
+    "type": "adjective",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000006340333907344897,
+    "commonNouns": [
+      "Auge",
+      "Hand",
+      "Tugend"
+    ],
+    "mixed": {
+      "accusative": {
+        "f": "geübte",
+        "m": "geübten",
+        "n": "geübtes",
+        "p": "geübten"
+      },
+      "dative": {
+        "f": "geübten",
+        "m": "geübten",
+        "n": "geübten",
+        "p": "geübten"
+      },
+      "genitive": {
+        "f": "geübten",
+        "m": "geübten",
+        "n": "geübten",
+        "p": "geübten"
+      },
+      "nominative": {
+        "f": "geübte",
+        "m": "geübter",
+        "n": "geübtes",
+        "p": "geübten"
+      }
+    },
+    "notDeclinable": false,
+    "predicativeOnly": false,
+    "singularOnly": false,
+    "strong": {
+      "accusative": {
+        "f": "geübte",
+        "m": "geübten",
+        "n": "geübtes",
+        "p": "geübte"
+      },
+      "dative": {
+        "f": "geübter",
+        "m": "geübtem",
+        "n": "geübtem",
+        "p": "geübten"
+      },
+      "genitive": {
+        "f": "geübter",
+        "m": "geübten",
+        "n": "geübten",
+        "p": "geübter"
+      },
+      "nominative": {
+        "f": "geübte",
+        "m": "geübter",
+        "n": "geübtes",
+        "p": "geübte"
+      }
+    },
+    "weak": {
+      "accusative": {
+        "f": "geübte",
+        "m": "geübten",
+        "n": "geübte",
+        "p": "geübten"
+      },
+      "dative": {
+        "f": "geübten",
+        "m": "geübten",
+        "n": "geübten",
+        "p": "geübten"
+      },
+      "genitive": {
+        "f": "geübten",
+        "m": "geübten",
+        "n": "geübten",
+        "p": "geübten"
+      },
+      "nominative": {
+        "f": "geübte",
+        "m": "geübte",
+        "n": "geübte",
+        "p": "geübten"
+      }
+    }
+  },
+  {
+    "lemma": "Gewaltenteilung",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [
+        "checks and balances",
+        "separation of powers"
+      ],
+      "es": [
+        "división de poderes",
+        "separación de poderes"
+      ]
+    },
+    "frequency": 0.000006340333907344897,
+    "cases": {
+      "accusative": {
+        "plural": null,
+        "singular": "Gewaltenteilung"
+      },
+      "dative": {
+        "plural": null,
+        "singular": "Gewaltenteilung"
+      },
+      "genitive": {
+        "plural": null,
+        "singular": "Gewaltenteilung"
+      },
+      "nominative": {
+        "plural": null,
+        "singular": "Gewaltenteilung"
+      }
+    },
+    "gender": "f",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": true
+  },
+  {
+    "lemma": "Gewalttat",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000006340333907344897,
+    "cases": {
+      "accusative": {
+        "plural": "Gewalttaten",
+        "singular": "Gewalttat"
+      },
+      "dative": {
+        "plural": "Gewalttaten",
+        "singular": "Gewalttat"
+      },
+      "genitive": {
+        "plural": "Gewalttaten",
+        "singular": "Gewalttat"
+      },
+      "nominative": {
+        "plural": "Gewalttaten",
+        "singular": "Gewalttat"
+      }
+    },
+    "gender": "f",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false
+  },
+  {
+    "lemma": "gewerblich",
+    "language": "de",
+    "type": "adjective",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000006340333907344897,
+    "commonNouns": [
+      "Bereich",
+      "Berufspilot",
+      "Waschmaschine"
+    ],
+    "mixed": {
+      "accusative": {
+        "f": "gewerbliche",
+        "m": "gewerblichen",
+        "n": "gewerbliches",
+        "p": "gewerblichen"
+      },
+      "dative": {
+        "f": "gewerblichen",
+        "m": "gewerblichen",
+        "n": "gewerblichen",
+        "p": "gewerblichen"
+      },
+      "genitive": {
+        "f": "gewerblichen",
+        "m": "gewerblichen",
+        "n": "gewerblichen",
+        "p": "gewerblichen"
+      },
+      "nominative": {
+        "f": "gewerbliche",
+        "m": "gewerblicher",
+        "n": "gewerbliches",
+        "p": "gewerblichen"
+      }
+    },
+    "notDeclinable": false,
+    "predicativeOnly": false,
+    "singularOnly": false,
+    "strong": {
+      "accusative": {
+        "f": "gewerbliche",
+        "m": "gewerblichen",
+        "n": "gewerbliches",
+        "p": "gewerbliche"
+      },
+      "dative": {
+        "f": "gewerblicher",
+        "m": "gewerblichem",
+        "n": "gewerblichem",
+        "p": "gewerblichen"
+      },
+      "genitive": {
+        "f": "gewerblicher",
+        "m": "gewerblichen",
+        "n": "gewerblichen",
+        "p": "gewerblicher"
+      },
+      "nominative": {
+        "f": "gewerbliche",
+        "m": "gewerblicher",
+        "n": "gewerbliches",
+        "p": "gewerbliche"
+      }
+    },
+    "weak": {
+      "accusative": {
+        "f": "gewerbliche",
+        "m": "gewerblichen",
+        "n": "gewerbliche",
+        "p": "gewerblichen"
+      },
+      "dative": {
+        "f": "gewerblichen",
+        "m": "gewerblichen",
+        "n": "gewerblichen",
+        "p": "gewerblichen"
+      },
+      "genitive": {
+        "f": "gewerblichen",
+        "m": "gewerblichen",
+        "n": "gewerblichen",
+        "p": "gewerblichen"
+      },
+      "nominative": {
+        "f": "gewerbliche",
+        "m": "gewerbliche",
+        "n": "gewerbliche",
+        "p": "gewerblichen"
+      }
+    }
+  },
+  {
+    "lemma": "Gewerkschafter",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [
+        "trade unionist",
+        "unionist"
+      ],
+      "es": [
+        "sindicalista"
+      ]
+    },
+    "frequency": 0.000006340333907344897,
+    "cases": {
+      "accusative": {
+        "plural": "Gewerkschafter",
+        "singular": "Gewerkschafter"
+      },
+      "dative": {
+        "plural": "Gewerkschaftern",
+        "singular": "Gewerkschafter"
+      },
+      "genitive": {
+        "plural": "Gewerkschafter",
+        "singular": "Gewerkschafters"
+      },
+      "nominative": {
+        "plural": "Gewerkschafter",
+        "singular": "Gewerkschafter"
+      }
+    },
+    "gender": "m",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false
+  },
+  {
+    "lemma": "gewichtig",
+    "language": "de",
+    "type": "adjective",
+    "translations": {
+      "de": [],
+      "en": [
+        "grave",
+        "ponderous"
+      ],
+      "es": []
+    },
+    "frequency": 0.000006340333907344897,
+    "commonNouns": [
+      "Anlass",
+      "Argument",
+      "Entscheidung",
+      "Miene"
+    ],
+    "mixed": {
+      "accusative": {
+        "f": "gewichtige",
+        "m": "gewichtigen",
+        "n": "gewichtiges",
+        "p": "gewichtigen"
+      },
+      "dative": {
+        "f": "gewichtigen",
+        "m": "gewichtigen",
+        "n": "gewichtigen",
+        "p": "gewichtigen"
+      },
+      "genitive": {
+        "f": "gewichtigen",
+        "m": "gewichtigen",
+        "n": "gewichtigen",
+        "p": "gewichtigen"
+      },
+      "nominative": {
+        "f": "gewichtige",
+        "m": "gewichtiger",
+        "n": "gewichtiges",
+        "p": "gewichtigen"
+      }
+    },
+    "notDeclinable": false,
+    "predicativeOnly": false,
+    "singularOnly": false,
+    "strong": {
+      "accusative": {
+        "f": "gewichtige",
+        "m": "gewichtigen",
+        "n": "gewichtiges",
+        "p": "gewichtige"
+      },
+      "dative": {
+        "f": "gewichtiger",
+        "m": "gewichtigem",
+        "n": "gewichtigem",
+        "p": "gewichtigen"
+      },
+      "genitive": {
+        "f": "gewichtiger",
+        "m": "gewichtigen",
+        "n": "gewichtigen",
+        "p": "gewichtiger"
+      },
+      "nominative": {
+        "f": "gewichtige",
+        "m": "gewichtiger",
+        "n": "gewichtiges",
+        "p": "gewichtige"
+      }
+    },
+    "weak": {
+      "accusative": {
+        "f": "gewichtige",
+        "m": "gewichtigen",
+        "n": "gewichtige",
+        "p": "gewichtigen"
+      },
+      "dative": {
+        "f": "gewichtigen",
+        "m": "gewichtigen",
+        "n": "gewichtigen",
+        "p": "gewichtigen"
+      },
+      "genitive": {
+        "f": "gewichtigen",
+        "m": "gewichtigen",
+        "n": "gewichtigen",
+        "p": "gewichtigen"
+      },
+      "nominative": {
+        "f": "gewichtige",
+        "m": "gewichtige",
+        "n": "gewichtige",
+        "p": "gewichtigen"
+      }
+    }
+  },
+  {
+    "lemma": "gewieft",
+    "language": "de",
+    "type": "adjective",
+    "translations": {
+      "de": [],
+      "en": [
+        "crafty",
+        "shrewd",
+        "wily"
+      ],
+      "es": [
+        "astuto",
+        "taimado"
+      ]
+    },
+    "frequency": 0.000006340333907344897,
+    "commonNouns": [
+      "Geschäftsmann",
+      "Junge"
+    ],
+    "mixed": {
+      "accusative": {
+        "f": "gewiefte",
+        "m": "gewieften",
+        "n": "gewieftes",
+        "p": "gewieften"
+      },
+      "dative": {
+        "f": "gewieften",
+        "m": "gewieften",
+        "n": "gewieften",
+        "p": "gewieften"
+      },
+      "genitive": {
+        "f": "gewieften",
+        "m": "gewieften",
+        "n": "gewieften",
+        "p": "gewieften"
+      },
+      "nominative": {
+        "f": "gewiefte",
+        "m": "gewiefter",
+        "n": "gewieftes",
+        "p": "gewieften"
+      }
+    },
+    "notDeclinable": false,
+    "predicativeOnly": false,
+    "singularOnly": false,
+    "strong": {
+      "accusative": {
+        "f": "gewiefte",
+        "m": "gewieften",
+        "n": "gewieftes",
+        "p": "gewiefte"
+      },
+      "dative": {
+        "f": "gewiefter",
+        "m": "gewieftem",
+        "n": "gewieftem",
+        "p": "gewieften"
+      },
+      "genitive": {
+        "f": "gewiefter",
+        "m": "gewieften",
+        "n": "gewieften",
+        "p": "gewiefter"
+      },
+      "nominative": {
+        "f": "gewiefte",
+        "m": "gewiefter",
+        "n": "gewieftes",
+        "p": "gewiefte"
+      }
+    },
+    "weak": {
+      "accusative": {
+        "f": "gewiefte",
+        "m": "gewieften",
+        "n": "gewiefte",
+        "p": "gewieften"
+      },
+      "dative": {
+        "f": "gewieften",
+        "m": "gewieften",
+        "n": "gewieften",
+        "p": "gewieften"
+      },
+      "genitive": {
+        "f": "gewieften",
+        "m": "gewieften",
+        "n": "gewieften",
+        "p": "gewieften"
+      },
+      "nominative": {
+        "f": "gewiefte",
+        "m": "gewiefte",
+        "n": "gewiefte",
+        "p": "gewieften"
+      }
+    }
+  },
+  {
+    "lemma": "Gewitterwolke",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [
+        "storm cloud"
+      ],
+      "es": []
+    },
+    "frequency": 0.000006340333907344897,
+    "cases": {
+      "accusative": {
+        "plural": "Gewitterwolken",
+        "singular": "Gewitterwolke"
+      },
+      "dative": {
+        "plural": "Gewitterwolken",
+        "singular": "Gewitterwolke"
+      },
+      "genitive": {
+        "plural": "Gewitterwolken",
+        "singular": "Gewitterwolke"
+      },
+      "nominative": {
+        "plural": "Gewitterwolken",
+        "singular": "Gewitterwolke"
+      }
+    },
+    "gender": "f",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false
+  },
+  {
+    "lemma": "Gicht",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [
+        "furnace mouth",
+        "gout"
+      ],
+      "es": [
+        "gota",
+        "tragante"
+      ]
+    },
+    "frequency": 0.000006340333907344897,
+    "cases": {
+      "accusative": {
+        "plural": "Gichten",
+        "singular": "Gicht"
+      },
+      "dative": {
+        "plural": "Gichten",
+        "singular": "Gicht"
+      },
+      "genitive": {
+        "plural": "Gichten",
+        "singular": "Gicht"
+      },
+      "nominative": {
+        "plural": "Gichten",
+        "singular": "Gicht"
+      }
+    },
+    "gender": "f",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false
+  },
+  {
+    "lemma": "Giftstoff",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000006340333907344897,
+    "cases": {
+      "accusative": {
+        "plural": "Giftstoffe",
+        "singular": "Giftstoff"
+      },
+      "dative": {
+        "plural": "Giftstoffen",
+        "singular": "Giftstoffe"
+      },
+      "genitive": {
+        "plural": "Giftstoffe",
+        "singular": "Giftstoffs"
+      },
+      "nominative": {
+        "plural": "Giftstoffe",
+        "singular": "Giftstoff"
+      }
+    },
+    "gender": "m",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false
+  },
+  {
+    "lemma": "Gigant",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [
+        "giant"
+      ],
+      "es": [
+        "gigante"
+      ]
+    },
+    "frequency": 0.000006340333907344897,
+    "cases": {
+      "accusative": {
+        "plural": "Giganten",
+        "singular": "Giganten"
+      },
+      "dative": {
+        "plural": "Giganten",
+        "singular": "Giganten"
+      },
+      "genitive": {
+        "plural": "Giganten",
+        "singular": "Giganten"
+      },
+      "nominative": {
+        "plural": "Giganten",
+        "singular": "Gigant"
+      }
+    },
+    "gender": "m",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false
+  },
+  {
+    "lemma": "Ginkgobaum",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000006340333907344897,
+    "cases": {
+      "accusative": {
+        "plural": "Ginkgobäume",
+        "singular": "Ginkgobaum"
+      },
+      "dative": {
+        "plural": "Ginkgobäumen",
+        "singular": "Ginkgobaume"
+      },
+      "genitive": {
+        "plural": "Ginkgobäume",
+        "singular": "Ginkgobaums"
+      },
+      "nominative": {
+        "plural": "Ginkgobäume",
+        "singular": "Ginkgobaum"
+      }
+    },
+    "gender": "m",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false
+  },
+  {
+    "lemma": "Gipfeltreffen",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [
+        "summit",
+        "summit conference",
+        "summit meeting",
+        "summitry"
+      ],
+      "es": [
+        "cumbre"
+      ]
+    },
+    "frequency": 0.000006340333907344897,
+    "cases": {
+      "accusative": {
+        "plural": "Gipfeltreffen",
+        "singular": "Gipfeltreffen"
+      },
+      "dative": {
+        "plural": "Gipfeltreffen",
+        "singular": "Gipfeltreffen"
+      },
+      "genitive": {
+        "plural": "Gipfeltreffen",
+        "singular": "Gipfeltreffens"
+      },
+      "nominative": {
+        "plural": "Gipfeltreffen",
+        "singular": "Gipfeltreffen"
+      }
+    },
+    "gender": "n",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false
+  },
+  {
+    "lemma": "Girlande",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [
+        "festoon",
+        "garland",
+        "swag"
+      ],
+      "es": [
+        "festón",
+        "guirnalda"
+      ]
+    },
+    "frequency": 0.000006340333907344897,
+    "cases": {
+      "accusative": {
+        "plural": "Girlanden",
+        "singular": "Girlande"
+      },
+      "dative": {
+        "plural": "Girlanden",
+        "singular": "Girlande"
+      },
+      "genitive": {
+        "plural": "Girlanden",
+        "singular": "Girlande"
+      },
+      "nominative": {
+        "plural": "Girlanden",
+        "singular": "Girlande"
+      }
+    },
+    "gender": "f",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false
+  },
+  {
+    "lemma": "Girokonto",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [
+        "checking account",
+        "current account",
+        "giro account"
+      ],
+      "es": [
+        "cuenta corriente"
+      ]
+    },
+    "frequency": 0.000006340333907344897,
+    "cases": {
+      "accusative": {
+        "plural": "Girokonti",
+        "singular": "Girokonto"
+      },
+      "dative": {
+        "plural": "Girokonti",
+        "singular": "Girokonto"
+      },
+      "genitive": {
+        "plural": "Girokonti",
+        "singular": "Girokontos"
+      },
+      "nominative": {
+        "plural": "Girokonti",
+        "singular": "Girokonto"
+      }
+    },
+    "gender": "n",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false
+  },
+  {
+    "lemma": "Gitarrensaite",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [
+        "guitar string"
+      ],
+      "es": []
+    },
+    "frequency": 0.000006340333907344897,
+    "cases": {
+      "accusative": {
+        "plural": "Gitarrensaiten",
+        "singular": "Gitarrensaite"
+      },
+      "dative": {
+        "plural": "Gitarrensaiten",
+        "singular": "Gitarrensaite"
+      },
+      "genitive": {
+        "plural": "Gitarrensaiten",
+        "singular": "Gitarrensaite"
+      },
+      "nominative": {
+        "plural": "Gitarrensaiten",
+        "singular": "Gitarrensaite"
+      }
+    },
+    "gender": "f",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false
+  },
+  {
+    "lemma": "Gitarristin",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [
+        "guitarist"
+      ],
+      "es": [
+        "guitarrista",
+        "jugadora de guitarra"
+      ]
+    },
+    "frequency": 0.000006340333907344897,
+    "cases": {
+      "accusative": {
+        "plural": "Gitarristinnen",
+        "singular": "Gitarristin"
+      },
+      "dative": {
+        "plural": "Gitarristinnen",
+        "singular": "Gitarristin"
+      },
+      "genitive": {
+        "plural": "Gitarristinnen",
+        "singular": "Gitarristin"
+      },
+      "nominative": {
+        "plural": "Gitarristinnen",
+        "singular": "Gitarristin"
+      }
+    },
+    "gender": "f",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false
+  },
+  {
+    "lemma": "Glanzstück",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000006340333907344897,
+    "cases": {
+      "accusative": {
+        "plural": "Glanzstücke",
+        "singular": "Glanzstück"
+      },
+      "dative": {
+        "plural": "Glanzstücken",
+        "singular": "Glanzstücke"
+      },
+      "genitive": {
+        "plural": "Glanzstücke",
+        "singular": "Glanzstückes"
+      },
+      "nominative": {
+        "plural": "Glanzstücke",
+        "singular": "Glanzstück"
+      }
+    },
+    "gender": "n",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false
+  },
+  {
+    "lemma": "Glatzkopf",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000006340333907344897,
+    "cases": {
+      "accusative": {
+        "plural": "Glatzköpfe",
+        "singular": "Glatzkopf"
+      },
+      "dative": {
+        "plural": "Glatzköpfen",
+        "singular": "Glatzkopfe"
+      },
+      "genitive": {
+        "plural": "Glatzköpfe",
+        "singular": "Glatzkopfs"
+      },
+      "nominative": {
+        "plural": "Glatzköpfe",
+        "singular": "Glatzkopf"
+      }
+    },
+    "gender": "m",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false
+  },
+  {
+    "lemma": "gleichseitig",
+    "language": "de",
+    "type": "adjective",
+    "translations": {
+      "de": [],
+      "en": [
+        "equilateral"
+      ],
+      "es": [
+        "equilátero"
+      ]
+    },
+    "frequency": 0.000006340333907344897,
+    "commonNouns": [
+      "Dreieck"
+    ],
+    "mixed": {
+      "accusative": {
+        "f": "gleichseitige",
+        "m": "gleichseitigen",
+        "n": "gleichseitiges",
+        "p": "gleichseitigen"
+      },
+      "dative": {
+        "f": "gleichseitigen",
+        "m": "gleichseitigen",
+        "n": "gleichseitigen",
+        "p": "gleichseitigen"
+      },
+      "genitive": {
+        "f": "gleichseitigen",
+        "m": "gleichseitigen",
+        "n": "gleichseitigen",
+        "p": "gleichseitigen"
+      },
+      "nominative": {
+        "f": "gleichseitige",
+        "m": "gleichseitiger",
+        "n": "gleichseitiges",
+        "p": "gleichseitigen"
+      }
+    },
+    "notDeclinable": false,
+    "predicativeOnly": false,
+    "singularOnly": false,
+    "strong": {
+      "accusative": {
+        "f": "gleichseitige",
+        "m": "gleichseitigen",
+        "n": "gleichseitiges",
+        "p": "gleichseitige"
+      },
+      "dative": {
+        "f": "gleichseitiger",
+        "m": "gleichseitigem",
+        "n": "gleichseitigem",
+        "p": "gleichseitigen"
+      },
+      "genitive": {
+        "f": "gleichseitiger",
+        "m": "gleichseitigen",
+        "n": "gleichseitigen",
+        "p": "gleichseitiger"
+      },
+      "nominative": {
+        "f": "gleichseitige",
+        "m": "gleichseitiger",
+        "n": "gleichseitiges",
+        "p": "gleichseitige"
+      }
+    },
+    "weak": {
+      "accusative": {
+        "f": "gleichseitige",
+        "m": "gleichseitigen",
+        "n": "gleichseitige",
+        "p": "gleichseitigen"
+      },
+      "dative": {
+        "f": "gleichseitigen",
+        "m": "gleichseitigen",
+        "n": "gleichseitigen",
+        "p": "gleichseitigen"
+      },
+      "genitive": {
+        "f": "gleichseitigen",
+        "m": "gleichseitigen",
+        "n": "gleichseitigen",
+        "p": "gleichseitigen"
+      },
+      "nominative": {
+        "f": "gleichseitige",
+        "m": "gleichseitige",
+        "n": "gleichseitige",
+        "p": "gleichseitigen"
+      }
+    }
+  },
+  {
+    "lemma": "Gliederfüßer",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [
+        "arthropod"
+      ],
+      "es": [
+        "artrópodo"
+      ]
+    },
+    "frequency": 0.000006340333907344897,
+    "cases": {
+      "accusative": {
+        "plural": "Gliederfüßer",
+        "singular": "Gliederfüßer"
+      },
+      "dative": {
+        "plural": "Gliederfüßern",
+        "singular": "Gliederfüßer"
+      },
+      "genitive": {
+        "plural": "Gliederfüßer",
+        "singular": "Gliederfüßers"
+      },
+      "nominative": {
+        "plural": "Gliederfüßer",
+        "singular": "Gliederfüßer"
+      }
+    },
+    "gender": "m",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false
+  },
+  {
+    "lemma": "gliedern",
+    "language": "de",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [
+        "be divided",
+        "divide",
+        "organise",
+        "structure"
+      ],
+      "es": []
+    },
+    "frequency": 0.000006340333907344897,
+    "gerund": "gliedernd",
+    "imperative": {
+      "spp": "gliedert",
+      "sps": "gliedere"
+    },
+    "modal": false,
+    "perfect": "gegliedert",
+    "present": {
+      "fps": "glieder",
+      "spp": "gliedert",
+      "sps": "gliederst",
+      "tpp": "gliedern",
+      "tps": "gliedert"
+    },
+    "reflexive": false,
+    "separable": false,
+    "simple": {
+      "fps": "gliederte",
+      "spp": "gliedertet",
+      "sps": "gliedertest",
+      "tpp": "gliederten",
+      "tps": "gliederte"
+    },
+    "superSeparable": false,
+    "withSein": false,
+    "zuinfinitive": "zu gliedern"
+  },
+  {
+    "lemma": "Globus",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [
+        "globe"
+      ],
+      "es": [
+        "globo",
+        "globo terráqueo"
+      ]
+    },
+    "frequency": 0.000006340333907344897,
+    "cases": {
+      "accusative": {
+        "plural": "Globusse",
+        "singular": "Globus"
+      },
+      "dative": {
+        "plural": "Globussen",
+        "singular": "Globusse"
+      },
+      "genitive": {
+        "plural": "Globusse",
+        "singular": "Globusses"
+      },
+      "nominative": {
+        "plural": "Globusse",
+        "singular": "Globus"
+      }
+    },
+    "gender": "m",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false
+  },
+  {
+    "lemma": "Goldbarren",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [
+        "gold bar",
+        "gold ingot"
+      ],
+      "es": [
+        "lingote de oro"
+      ]
+    },
+    "frequency": 0.000006340333907344897,
+    "cases": {
+      "accusative": {
+        "plural": "Goldbarren",
+        "singular": "Goldbarren"
+      },
+      "dative": {
+        "plural": "Goldbarren",
+        "singular": "Goldbarren"
+      },
+      "genitive": {
+        "plural": "Goldbarren",
+        "singular": "Goldbarrens"
+      },
+      "nominative": {
+        "plural": "Goldbarren",
+        "singular": "Goldbarren"
+      }
+    },
+    "gender": "m",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false
+  },
+  {
+    "lemma": "goldfarben",
+    "language": "de",
+    "type": "adjective",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000006340333907344897,
+    "commonNouns": [
+      "Kreuz",
+      "Vogel",
+      "Wein"
+    ],
+    "mixed": {
+      "accusative": {
+        "f": "goldfarbene",
+        "m": "goldfarbenen",
+        "n": "goldfarbenes",
+        "p": "goldfarbenen"
+      },
+      "dative": {
+        "f": "goldfarbenen",
+        "m": "goldfarbenen",
+        "n": "goldfarbenen",
+        "p": "goldfarbenen"
+      },
+      "genitive": {
+        "f": "goldfarbenen",
+        "m": "goldfarbenen",
+        "n": "goldfarbenen",
+        "p": "goldfarbenen"
+      },
+      "nominative": {
+        "f": "goldfarbene",
+        "m": "goldfarbener",
+        "n": "goldfarbenes",
+        "p": "goldfarbenen"
+      }
+    },
+    "notDeclinable": false,
+    "predicativeOnly": false,
+    "singularOnly": false,
+    "strong": {
+      "accusative": {
+        "f": "goldfarbene",
+        "m": "goldfarbenen",
+        "n": "goldfarbenes",
+        "p": "goldfarbene"
+      },
+      "dative": {
+        "f": "goldfarbener",
+        "m": "goldfarbenem",
+        "n": "goldfarbenem",
+        "p": "goldfarbenen"
+      },
+      "genitive": {
+        "f": "goldfarbener",
+        "m": "goldfarbenen",
+        "n": "goldfarbenen",
+        "p": "goldfarbener"
+      },
+      "nominative": {
+        "f": "goldfarbene",
+        "m": "goldfarbener",
+        "n": "goldfarbenes",
+        "p": "goldfarbene"
+      }
+    },
+    "weak": {
+      "accusative": {
+        "f": "goldfarbene",
+        "m": "goldfarbenen",
+        "n": "goldfarbene",
+        "p": "goldfarbenen"
+      },
+      "dative": {
+        "f": "goldfarbenen",
+        "m": "goldfarbenen",
+        "n": "goldfarbenen",
+        "p": "goldfarbenen"
+      },
+      "genitive": {
+        "f": "goldfarbenen",
+        "m": "goldfarbenen",
+        "n": "goldfarbenen",
+        "p": "goldfarbenen"
+      },
+      "nominative": {
+        "f": "goldfarbene",
+        "m": "goldfarbene",
+        "n": "goldfarbene",
+        "p": "goldfarbenen"
+      }
+    }
+  },
+  {
+    "lemma": "Golfball",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [
+        "golf ball"
+      ],
+      "es": [
+        "bola de golf"
+      ]
+    },
+    "frequency": 0.000006340333907344897,
+    "cases": {
+      "accusative": {
+        "plural": "Golfbälle",
+        "singular": "Golfball"
+      },
+      "dative": {
+        "plural": "Golfbällen",
+        "singular": "Golfballe"
+      },
+      "genitive": {
+        "plural": "Golfbälle",
+        "singular": "Golfballes"
+      },
+      "nominative": {
+        "plural": "Golfbälle",
+        "singular": "Golfball"
+      }
+    },
+    "gender": "m",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false
+  },
+  {
+    "lemma": "Göre",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000006340333907344897,
+    "cases": {
+      "accusative": {
+        "plural": "Gören",
+        "singular": "Göre"
+      },
+      "dative": {
+        "plural": "Gören",
+        "singular": "Göre"
+      },
+      "genitive": {
+        "plural": "Gören",
+        "singular": "Göre"
+      },
+      "nominative": {
+        "plural": "Gören",
+        "singular": "Göre"
+      }
+    },
+    "gender": "f",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false
+  },
+  {
     "lemma": "Gosse",
     "language": "de",
     "type": "noun",
@@ -3248,7 +4856,7 @@
       "tps": "kam herab"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "herabzukommen"
   },
   {
@@ -3329,7 +4937,7 @@
       "tps": "stieg herab"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "herabzusteigen"
   },
   {
@@ -3578,7 +5186,7 @@
       "tps": "lungerte herum"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "herumzulungern"
   },
   {
@@ -3622,7 +5230,7 @@
       "tps": "brach hervor"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "hervorzubrechen"
   },
   {
@@ -3696,7 +5304,7 @@
       "tps": "sprang hervor"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "hervorzuspringen"
   },
   {
@@ -3941,7 +5549,7 @@
       "tps": "stieg hinab"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "hinabzusteigen"
   },
   {
@@ -4343,7 +5951,7 @@
       "tps": "ging hinüber"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "hinüberzugehen"
   },
   {
@@ -4417,7 +6025,7 @@
       "tps": "stieg hinunter"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "hinunterzusteigen"
   },
   {
@@ -4456,7 +6064,7 @@
       "tps": "stürzte hinunter"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "hinunterzustürzen"
   },
   {
@@ -11374,7 +12982,7 @@
       "tps": "kondensierte"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu kondensieren"
   },
   {
@@ -16502,7 +18110,7 @@
       "tps": "schoss los"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "loszuschießen"
   },
   {
@@ -25343,7 +26951,7 @@
       "tps": "pilgerte"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu pilgern"
   },
   {
@@ -25711,7 +27319,7 @@
       "tps": "plätscherte"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu plätschern"
   },
   {
@@ -33071,7 +34679,7 @@
       "tps": "schiffte"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu schiffen"
   },
   {
@@ -35241,7 +36849,7 @@
       "tps": "schwappte"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu schwappen"
   },
   {
@@ -39662,7 +41270,7 @@
       "tps": "stelzte"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu stelzen"
   },
   {
@@ -40727,7 +42335,7 @@
       "tps": "strampelte"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu strampeln"
   },
   {
@@ -43372,7 +44980,7 @@
       "tps": "torkelte"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu torkeln"
   },
   {
@@ -43481,1476 +45089,5 @@
     "noArticle": false,
     "pluralOnly": false,
     "singularOnly": false
-  },
-  {
-    "lemma": "Tragweite",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [
-        "magnitude",
-        "range",
-        "scope"
-      ],
-      "es": []
-    },
-    "frequency": 0.000006340333907344897,
-    "cases": {
-      "accusative": {
-        "plural": "Tragweiten",
-        "singular": "Tragweite"
-      },
-      "dative": {
-        "plural": "Tragweiten",
-        "singular": "Tragweite"
-      },
-      "genitive": {
-        "plural": "Tragweiten",
-        "singular": "Tragweite"
-      },
-      "nominative": {
-        "plural": "Tragweiten",
-        "singular": "Tragweite"
-      }
-    },
-    "gender": "f",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": false
-  },
-  {
-    "lemma": "Trampen",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [
-        "hitchhiking"
-      ],
-      "es": [
-        "autoestop"
-      ]
-    },
-    "frequency": 0.000006340333907344897,
-    "cases": {
-      "accusative": {
-        "plural": null,
-        "singular": "Trampen"
-      },
-      "dative": {
-        "plural": null,
-        "singular": "Trampen"
-      },
-      "genitive": {
-        "plural": null,
-        "singular": "Trampens"
-      },
-      "nominative": {
-        "plural": null,
-        "singular": "Trampen"
-      }
-    },
-    "gender": "n",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": true
-  },
-  {
-    "lemma": "tränen",
-    "language": "de",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [
-        "tear"
-      ],
-      "es": [
-        "lagrimear"
-      ]
-    },
-    "frequency": 0.000006340333907344897,
-    "gerund": "tränend",
-    "imperative": {
-      "spp": "tränt",
-      "sps": "trän"
-    },
-    "modal": false,
-    "perfect": "getränt",
-    "present": {
-      "fps": "trän",
-      "spp": "tränt",
-      "sps": "tränst",
-      "tpp": "tränen",
-      "tps": "tränt"
-    },
-    "reflexive": false,
-    "separable": false,
-    "simple": {
-      "fps": "tränte",
-      "spp": "träntet",
-      "sps": "träntest",
-      "tpp": "tränten",
-      "tps": "tränte"
-    },
-    "superSeparable": false,
-    "withSein": false,
-    "zuinfinitive": "zu tränen"
-  },
-  {
-    "lemma": "tränenfeucht",
-    "language": "de",
-    "type": "adjective",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000006340333907344897,
-    "commonNouns": [
-      "Auge",
-      "Taschentuch"
-    ],
-    "mixed": {
-      "accusative": {
-        "f": "tränenfeuchte",
-        "m": "tränenfeuchten",
-        "n": "tränenfeuchtes",
-        "p": "tränenfeuchten"
-      },
-      "dative": {
-        "f": "tränenfeuchten",
-        "m": "tränenfeuchten",
-        "n": "tränenfeuchten",
-        "p": "tränenfeuchten"
-      },
-      "genitive": {
-        "f": "tränenfeuchten",
-        "m": "tränenfeuchten",
-        "n": "tränenfeuchten",
-        "p": "tränenfeuchten"
-      },
-      "nominative": {
-        "f": "tränenfeuchte",
-        "m": "tränenfeuchter",
-        "n": "tränenfeuchtes",
-        "p": "tränenfeuchten"
-      }
-    },
-    "notDeclinable": false,
-    "predicativeOnly": false,
-    "singularOnly": false,
-    "strong": {
-      "accusative": {
-        "f": "tränenfeuchte",
-        "m": "tränenfeuchten",
-        "n": "tränenfeuchtes",
-        "p": "tränenfeuchte"
-      },
-      "dative": {
-        "f": "tränenfeuchter",
-        "m": "tränenfeuchtem",
-        "n": "tränenfeuchtem",
-        "p": "tränenfeuchten"
-      },
-      "genitive": {
-        "f": "tränenfeuchter",
-        "m": "tränenfeuchten",
-        "n": "tränenfeuchten",
-        "p": "tränenfeuchter"
-      },
-      "nominative": {
-        "f": "tränenfeuchte",
-        "m": "tränenfeuchter",
-        "n": "tränenfeuchtes",
-        "p": "tränenfeuchte"
-      }
-    },
-    "weak": {
-      "accusative": {
-        "f": "tränenfeuchte",
-        "m": "tränenfeuchten",
-        "n": "tränenfeuchte",
-        "p": "tränenfeuchten"
-      },
-      "dative": {
-        "f": "tränenfeuchten",
-        "m": "tränenfeuchten",
-        "n": "tränenfeuchten",
-        "p": "tränenfeuchten"
-      },
-      "genitive": {
-        "f": "tränenfeuchten",
-        "m": "tränenfeuchten",
-        "n": "tränenfeuchten",
-        "p": "tränenfeuchten"
-      },
-      "nominative": {
-        "f": "tränenfeuchte",
-        "m": "tränenfeuchte",
-        "n": "tränenfeuchte",
-        "p": "tränenfeuchten"
-      }
-    }
-  },
-  {
-    "lemma": "Tränengasgranate",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [
-        "tear gas grenade"
-      ],
-      "es": []
-    },
-    "frequency": 0.000006340333907344897,
-    "cases": {
-      "accusative": {
-        "plural": "Tränengasgranaten",
-        "singular": "Tränengasgranate"
-      },
-      "dative": {
-        "plural": "Tränengasgranaten",
-        "singular": "Tränengasgranate"
-      },
-      "genitive": {
-        "plural": "Tränengasgranaten",
-        "singular": "Tränengasgranate"
-      },
-      "nominative": {
-        "plural": "Tränengasgranaten",
-        "singular": "Tränengasgranate"
-      }
-    },
-    "gender": "f",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": false
-  },
-  {
-    "lemma": "Transporter",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [
-        "cargo aircraft",
-        "cargo plane",
-        "shuttle"
-      ],
-      "es": [
-        "avión de transporte",
-        "avión de trasporte"
-      ]
-    },
-    "frequency": 0.000006340333907344897,
-    "cases": {
-      "accusative": {
-        "plural": "Transporter",
-        "singular": "Transporter"
-      },
-      "dative": {
-        "plural": "Transportern",
-        "singular": "Transporter"
-      },
-      "genitive": {
-        "plural": "Transporter",
-        "singular": "Transporters"
-      },
-      "nominative": {
-        "plural": "Transporter",
-        "singular": "Transporter"
-      }
-    },
-    "gender": "m",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": false
-  },
-  {
-    "lemma": "Trapez",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [
-        "trapeze",
-        "trapezium",
-        "trapezoid"
-      ],
-      "es": [
-        "trapecio"
-      ]
-    },
-    "frequency": 0.000006340333907344897,
-    "cases": {
-      "accusative": {
-        "plural": "Trapeze",
-        "singular": "Trapez"
-      },
-      "dative": {
-        "plural": "Trapezen",
-        "singular": "Trapeze"
-      },
-      "genitive": {
-        "plural": "Trapeze",
-        "singular": "Trapezes"
-      },
-      "nominative": {
-        "plural": "Trapeze",
-        "singular": "Trapez"
-      }
-    },
-    "gender": "n",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": false
-  },
-  {
-    "lemma": "traumatisch",
-    "language": "de",
-    "type": "adjective",
-    "translations": {
-      "de": [],
-      "en": [
-        "traumatic"
-      ],
-      "es": [
-        "traumático"
-      ]
-    },
-    "frequency": 0.000006340333907344897,
-    "commonNouns": [
-      "Erfahrung",
-      "Erlebnis"
-    ],
-    "mixed": {
-      "accusative": {
-        "f": "traumatische",
-        "m": "traumatischen",
-        "n": "traumatisches",
-        "p": "traumatischen"
-      },
-      "dative": {
-        "f": "traumatischen",
-        "m": "traumatischen",
-        "n": "traumatischen",
-        "p": "traumatischen"
-      },
-      "genitive": {
-        "f": "traumatischen",
-        "m": "traumatischen",
-        "n": "traumatischen",
-        "p": "traumatischen"
-      },
-      "nominative": {
-        "f": "traumatische",
-        "m": "traumatischer",
-        "n": "traumatisches",
-        "p": "traumatischen"
-      }
-    },
-    "notDeclinable": false,
-    "predicativeOnly": false,
-    "singularOnly": false,
-    "strong": {
-      "accusative": {
-        "f": "traumatische",
-        "m": "traumatischen",
-        "n": "traumatisches",
-        "p": "traumatische"
-      },
-      "dative": {
-        "f": "traumatischer",
-        "m": "traumatischem",
-        "n": "traumatischem",
-        "p": "traumatischen"
-      },
-      "genitive": {
-        "f": "traumatischer",
-        "m": "traumatischen",
-        "n": "traumatischen",
-        "p": "traumatischer"
-      },
-      "nominative": {
-        "f": "traumatische",
-        "m": "traumatischer",
-        "n": "traumatisches",
-        "p": "traumatische"
-      }
-    },
-    "weak": {
-      "accusative": {
-        "f": "traumatische",
-        "m": "traumatischen",
-        "n": "traumatische",
-        "p": "traumatischen"
-      },
-      "dative": {
-        "f": "traumatischen",
-        "m": "traumatischen",
-        "n": "traumatischen",
-        "p": "traumatischen"
-      },
-      "genitive": {
-        "f": "traumatischen",
-        "m": "traumatischen",
-        "n": "traumatischen",
-        "p": "traumatischen"
-      },
-      "nominative": {
-        "f": "traumatische",
-        "m": "traumatische",
-        "n": "traumatische",
-        "p": "traumatischen"
-      }
-    }
-  },
-  {
-    "lemma": "Traumberuf",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [
-        "dream job"
-      ],
-      "es": [
-        "trabajo ideal"
-      ]
-    },
-    "frequency": 0.000006340333907344897,
-    "cases": {
-      "accusative": {
-        "plural": "Traumberufe",
-        "singular": "Traumberuf"
-      },
-      "dative": {
-        "plural": "Traumberufen",
-        "singular": "Traumberufe"
-      },
-      "genitive": {
-        "plural": "Traumberufe",
-        "singular": "Traumberufs"
-      },
-      "nominative": {
-        "plural": "Traumberufe",
-        "singular": "Traumberuf"
-      }
-    },
-    "gender": "m",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": false
-  },
-  {
-    "lemma": "Träumerin",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000006340333907344897,
-    "cases": {
-      "accusative": {
-        "plural": "Träumerinnen",
-        "singular": "Träumerin"
-      },
-      "dative": {
-        "plural": "Träumerinnen",
-        "singular": "Träumerin"
-      },
-      "genitive": {
-        "plural": "Träumerinnen",
-        "singular": "Träumerin"
-      },
-      "nominative": {
-        "plural": "Träumerinnen",
-        "singular": "Träumerin"
-      }
-    },
-    "gender": "f",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": false
-  },
-  {
-    "lemma": "Traummann",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [
-        "kinda man"
-      ],
-      "es": []
-    },
-    "frequency": 0.000006340333907344897,
-    "cases": {
-      "accusative": {
-        "plural": "Traummänner",
-        "singular": "Traummann"
-      },
-      "dative": {
-        "plural": "Traummännern",
-        "singular": "Traummann"
-      },
-      "genitive": {
-        "plural": "Traummänner",
-        "singular": "Traummannes"
-      },
-      "nominative": {
-        "plural": "Traummänner",
-        "singular": "Traummann"
-      }
-    },
-    "gender": "m",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": false
-  },
-  {
-    "lemma": "Trecker",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [
-        "tractor"
-      ],
-      "es": [
-        "tractor"
-      ]
-    },
-    "frequency": 0.000006340333907344897,
-    "cases": {
-      "accusative": {
-        "plural": "Trecker",
-        "singular": "Trecker"
-      },
-      "dative": {
-        "plural": "Treckern",
-        "singular": "Trecker"
-      },
-      "genitive": {
-        "plural": "Trecker",
-        "singular": "Treckers"
-      },
-      "nominative": {
-        "plural": "Trecker",
-        "singular": "Trecker"
-      }
-    },
-    "gender": "m",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": false
-  },
-  {
-    "lemma": "Trema",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [
-        "diaeresis",
-        "dieresis"
-      ],
-      "es": [
-        "diéresis",
-        "trema"
-      ]
-    },
-    "frequency": 0.000006340333907344897,
-    "cases": {
-      "accusative": {
-        "plural": "Tremata",
-        "singular": "Trema"
-      },
-      "dative": {
-        "plural": "Tremata",
-        "singular": "Trema"
-      },
-      "genitive": {
-        "plural": "Tremata",
-        "singular": "Tremas"
-      },
-      "nominative": {
-        "plural": "Tremata",
-        "singular": "Trema"
-      }
-    },
-    "gender": "n",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": false
-  },
-  {
-    "lemma": "Trennlinie",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000006340333907344897,
-    "cases": {
-      "accusative": {
-        "plural": "Trennlinien",
-        "singular": "Trennlinie"
-      },
-      "dative": {
-        "plural": "Trennlinien",
-        "singular": "Trennlinie"
-      },
-      "genitive": {
-        "plural": "Trennlinien",
-        "singular": "Trennlinie"
-      },
-      "nominative": {
-        "plural": "Trennlinien",
-        "singular": "Trennlinie"
-      }
-    },
-    "gender": "f",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": false
-  },
-  {
-    "lemma": "Tribut",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [
-        "tribute"
-      ],
-      "es": [
-        "tributo"
-      ]
-    },
-    "frequency": 0.000006340333907344897,
-    "cases": {
-      "accusative": {
-        "plural": "Tribute",
-        "singular": "Tribut"
-      },
-      "dative": {
-        "plural": "Tributen",
-        "singular": "Tribut"
-      },
-      "genitive": {
-        "plural": "Tribute",
-        "singular": "Tributes"
-      },
-      "nominative": {
-        "plural": "Tribute",
-        "singular": "Tribut"
-      }
-    },
-    "gender": "m",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": false
-  },
-  {
-    "lemma": "Trilogie",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [
-        "trilogy"
-      ],
-      "es": [
-        "trilogía"
-      ]
-    },
-    "frequency": 0.000006340333907344897,
-    "cases": {
-      "accusative": {
-        "plural": "Trilogien",
-        "singular": "Trilogie"
-      },
-      "dative": {
-        "plural": "Trilogien",
-        "singular": "Trilogie"
-      },
-      "genitive": {
-        "plural": "Trilogien",
-        "singular": "Trilogie"
-      },
-      "nominative": {
-        "plural": "Trilogien",
-        "singular": "Trilogie"
-      }
-    },
-    "gender": "f",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": false
-  },
-  {
-    "lemma": "Trinkerei",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000006340333907344897,
-    "cases": {
-      "accusative": {
-        "plural": "Trinkereien",
-        "singular": "Trinkerei"
-      },
-      "dative": {
-        "plural": "Trinkereien",
-        "singular": "Trinkerei"
-      },
-      "genitive": {
-        "plural": "Trinkereien",
-        "singular": "Trinkerei"
-      },
-      "nominative": {
-        "plural": "Trinkereien",
-        "singular": "Trinkerei"
-      }
-    },
-    "gender": "f",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": false
-  },
-  {
-    "lemma": "Trommeln",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000006340333907344897,
-    "cases": {
-      "accusative": {
-        "plural": null,
-        "singular": "Trommeln"
-      },
-      "dative": {
-        "plural": null,
-        "singular": "Trommeln"
-      },
-      "genitive": {
-        "plural": null,
-        "singular": "Trommelns"
-      },
-      "nominative": {
-        "plural": null,
-        "singular": "Trommeln"
-      }
-    },
-    "gender": "n",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": true
-  },
-  {
-    "lemma": "Tropf",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [
-        "simpleton"
-      ],
-      "es": []
-    },
-    "frequency": 0.000006340333907344897,
-    "cases": {
-      "accusative": {
-        "plural": "Tröpfe",
-        "singular": "Tropf"
-      },
-      "dative": {
-        "plural": "Tröpfen",
-        "singular": "Tropfe"
-      },
-      "genitive": {
-        "plural": "Tröpfe",
-        "singular": "Tropfes"
-      },
-      "nominative": {
-        "plural": "Tröpfe",
-        "singular": "Tropf"
-      }
-    },
-    "gender": "m",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": false
-  },
-  {
-    "lemma": "tschechoslowakisch",
-    "language": "de",
-    "type": "adjective",
-    "translations": {
-      "de": [],
-      "en": [
-        "Czechoslovak",
-        "Czechoslovakian"
-      ],
-      "es": []
-    },
-    "frequency": 0.000006340333907344897,
-    "commonNouns": [
-      "Brigade",
-      "Film",
-      "Revolution",
-      "Staatsbürgerschaft"
-    ],
-    "mixed": {
-      "accusative": {
-        "f": "tschechoslowakische",
-        "m": "tschechoslowakischen",
-        "n": "tschechoslowakisches",
-        "p": "tschechoslowakischen"
-      },
-      "dative": {
-        "f": "tschechoslowakischen",
-        "m": "tschechoslowakischen",
-        "n": "tschechoslowakischen",
-        "p": "tschechoslowakischen"
-      },
-      "genitive": {
-        "f": "tschechoslowakischen",
-        "m": "tschechoslowakischen",
-        "n": "tschechoslowakischen",
-        "p": "tschechoslowakischen"
-      },
-      "nominative": {
-        "f": "tschechoslowakische",
-        "m": "tschechoslowakischer",
-        "n": "tschechoslowakisches",
-        "p": "tschechoslowakischen"
-      }
-    },
-    "notDeclinable": false,
-    "predicativeOnly": false,
-    "singularOnly": false,
-    "strong": {
-      "accusative": {
-        "f": "tschechoslowakische",
-        "m": "tschechoslowakischen",
-        "n": "tschechoslowakisches",
-        "p": "tschechoslowakische"
-      },
-      "dative": {
-        "f": "tschechoslowakischer",
-        "m": "tschechoslowakischem",
-        "n": "tschechoslowakischem",
-        "p": "tschechoslowakischen"
-      },
-      "genitive": {
-        "f": "tschechoslowakischer",
-        "m": "tschechoslowakischen",
-        "n": "tschechoslowakischen",
-        "p": "tschechoslowakischer"
-      },
-      "nominative": {
-        "f": "tschechoslowakische",
-        "m": "tschechoslowakischer",
-        "n": "tschechoslowakisches",
-        "p": "tschechoslowakische"
-      }
-    },
-    "weak": {
-      "accusative": {
-        "f": "tschechoslowakische",
-        "m": "tschechoslowakischen",
-        "n": "tschechoslowakische",
-        "p": "tschechoslowakischen"
-      },
-      "dative": {
-        "f": "tschechoslowakischen",
-        "m": "tschechoslowakischen",
-        "n": "tschechoslowakischen",
-        "p": "tschechoslowakischen"
-      },
-      "genitive": {
-        "f": "tschechoslowakischen",
-        "m": "tschechoslowakischen",
-        "n": "tschechoslowakischen",
-        "p": "tschechoslowakischen"
-      },
-      "nominative": {
-        "f": "tschechoslowakische",
-        "m": "tschechoslowakische",
-        "n": "tschechoslowakische",
-        "p": "tschechoslowakischen"
-      }
-    }
-  },
-  {
-    "lemma": "Tugendhaftigkeit",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [
-        "virtuousness"
-      ],
-      "es": []
-    },
-    "frequency": 0.000006340333907344897,
-    "cases": {
-      "accusative": {
-        "plural": null,
-        "singular": "Tugendhaftigkeit"
-      },
-      "dative": {
-        "plural": null,
-        "singular": "Tugendhaftigkeit"
-      },
-      "genitive": {
-        "plural": null,
-        "singular": "Tugendhaftigkeit"
-      },
-      "nominative": {
-        "plural": null,
-        "singular": "Tugendhaftigkeit"
-      }
-    },
-    "gender": "f",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": true
-  },
-  {
-    "lemma": "Tukan",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [
-        "toucan"
-      ],
-      "es": [
-        "tucán"
-      ]
-    },
-    "frequency": 0.000006340333907344897,
-    "cases": {
-      "accusative": {
-        "plural": "Tukane",
-        "singular": "Tukan"
-      },
-      "dative": {
-        "plural": "Tukanen",
-        "singular": "Tukan"
-      },
-      "genitive": {
-        "plural": "Tukane",
-        "singular": "Tukans"
-      },
-      "nominative": {
-        "plural": "Tukane",
-        "singular": "Tukan"
-      }
-    },
-    "gender": "m",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": false
-  },
-  {
-    "lemma": "Tundra",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [
-        "tundra"
-      ],
-      "es": [
-        "tundra"
-      ]
-    },
-    "frequency": 0.000006340333907344897,
-    "cases": {
-      "accusative": {
-        "plural": "Tundren",
-        "singular": "Tundra"
-      },
-      "dative": {
-        "plural": "Tundren",
-        "singular": "Tundra"
-      },
-      "genitive": {
-        "plural": "Tundren",
-        "singular": "Tundra"
-      },
-      "nominative": {
-        "plural": "Tundren",
-        "singular": "Tundra"
-      }
-    },
-    "gender": "f",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": false
-  },
-  {
-    "lemma": "Türhüter",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000006340333907344897,
-    "cases": {
-      "accusative": {
-        "plural": "Türhüter",
-        "singular": "Türhüter"
-      },
-      "dative": {
-        "plural": "Türhütern",
-        "singular": "Türhüter"
-      },
-      "genitive": {
-        "plural": "Türhüter",
-        "singular": "Türhüters"
-      },
-      "nominative": {
-        "plural": "Türhüter",
-        "singular": "Türhüter"
-      }
-    },
-    "gender": "m",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": false
-  },
-  {
-    "lemma": "Türspion",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [
-        "peephole"
-      ],
-      "es": [
-        "mirilla"
-      ]
-    },
-    "frequency": 0.000006340333907344897,
-    "cases": {
-      "accusative": {
-        "plural": "Türspione",
-        "singular": "Türspion"
-      },
-      "dative": {
-        "plural": "Türspionen",
-        "singular": "Türspion"
-      },
-      "genitive": {
-        "plural": "Türspione",
-        "singular": "Türspions"
-      },
-      "nominative": {
-        "plural": "Türspione",
-        "singular": "Türspion"
-      }
-    },
-    "gender": "m",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": false
-  },
-  {
-    "lemma": "Tussi",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [
-        "bimbo"
-      ],
-      "es": [
-        "pava"
-      ]
-    },
-    "frequency": 0.000006340333907344897,
-    "cases": {
-      "accusative": {
-        "plural": "Tussis",
-        "singular": "Tussi"
-      },
-      "dative": {
-        "plural": "Tussis",
-        "singular": "Tussi"
-      },
-      "genitive": {
-        "plural": "Tussis",
-        "singular": "Tussi"
-      },
-      "nominative": {
-        "plural": "Tussis",
-        "singular": "Tussi"
-      }
-    },
-    "gender": "f",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": false
-  },
-  {
-    "lemma": "TV",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [
-        "TV"
-      ],
-      "es": []
-    },
-    "frequency": 0.000006340333907344897,
-    "cases": {
-      "accusative": {
-        "plural": "TVs",
-        "singular": "TV"
-      },
-      "dative": {
-        "plural": "TVs",
-        "singular": "TV"
-      },
-      "genitive": {
-        "plural": "TVs",
-        "singular": "TVs"
-      },
-      "nominative": {
-        "plural": "TVs",
-        "singular": "TV"
-      }
-    },
-    "gender": "n",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": false
-  },
-  {
-    "lemma": "tyrannisch",
-    "language": "de",
-    "type": "adjective",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000006340333907344897,
-    "commonNouns": [
-      "Regime"
-    ],
-    "mixed": {
-      "accusative": {
-        "f": "tyrannische",
-        "m": "tyrannischen",
-        "n": "tyrannisches",
-        "p": "tyrannischen"
-      },
-      "dative": {
-        "f": "tyrannischen",
-        "m": "tyrannischen",
-        "n": "tyrannischen",
-        "p": "tyrannischen"
-      },
-      "genitive": {
-        "f": "tyrannischen",
-        "m": "tyrannischen",
-        "n": "tyrannischen",
-        "p": "tyrannischen"
-      },
-      "nominative": {
-        "f": "tyrannische",
-        "m": "tyrannischer",
-        "n": "tyrannisches",
-        "p": "tyrannischen"
-      }
-    },
-    "notDeclinable": false,
-    "predicativeOnly": false,
-    "singularOnly": false,
-    "strong": {
-      "accusative": {
-        "f": "tyrannische",
-        "m": "tyrannischen",
-        "n": "tyrannisches",
-        "p": "tyrannische"
-      },
-      "dative": {
-        "f": "tyrannischer",
-        "m": "tyrannischem",
-        "n": "tyrannischem",
-        "p": "tyrannischen"
-      },
-      "genitive": {
-        "f": "tyrannischer",
-        "m": "tyrannischen",
-        "n": "tyrannischen",
-        "p": "tyrannischer"
-      },
-      "nominative": {
-        "f": "tyrannische",
-        "m": "tyrannischer",
-        "n": "tyrannisches",
-        "p": "tyrannische"
-      }
-    },
-    "weak": {
-      "accusative": {
-        "f": "tyrannische",
-        "m": "tyrannischen",
-        "n": "tyrannische",
-        "p": "tyrannischen"
-      },
-      "dative": {
-        "f": "tyrannischen",
-        "m": "tyrannischen",
-        "n": "tyrannischen",
-        "p": "tyrannischen"
-      },
-      "genitive": {
-        "f": "tyrannischen",
-        "m": "tyrannischen",
-        "n": "tyrannischen",
-        "p": "tyrannischen"
-      },
-      "nominative": {
-        "f": "tyrannische",
-        "m": "tyrannische",
-        "n": "tyrannische",
-        "p": "tyrannischen"
-      }
-    }
-  },
-  {
-    "lemma": "tyrannisieren",
-    "language": "de",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000006340333907344897,
-    "gerund": "tyrannisierend",
-    "imperative": {
-      "spp": "tyrannisiert",
-      "sps": "tyrannisier"
-    },
-    "modal": false,
-    "perfect": "tyrannisiert",
-    "present": {
-      "fps": "tyrannisiere",
-      "spp": "tyrannisiert",
-      "sps": "tyrannisierst",
-      "tpp": "tyrannisieren",
-      "tps": "tyrannisiert"
-    },
-    "reflexive": false,
-    "separable": false,
-    "simple": {
-      "fps": "tyrannisierte",
-      "spp": "tyrannisiertet",
-      "sps": "tyrannisiertest",
-      "tpp": "tyrannisierten",
-      "tps": "tyrannisierte"
-    },
-    "superSeparable": false,
-    "withSein": false,
-    "zuinfinitive": "zu tyrannisieren"
-  },
-  {
-    "lemma": "übelriechend",
-    "language": "de",
-    "type": "adjective",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000006340333907344897,
-    "commonNouns": [
-      "Duft",
-      "Flüssigkeit"
-    ],
-    "mixed": {
-      "accusative": {
-        "f": "übelriechende",
-        "m": "übelriechenden",
-        "n": "übelriechendes",
-        "p": "übelriechenden"
-      },
-      "dative": {
-        "f": "übelriechenden",
-        "m": "übelriechenden",
-        "n": "übelriechenden",
-        "p": "übelriechenden"
-      },
-      "genitive": {
-        "f": "übelriechenden",
-        "m": "übelriechenden",
-        "n": "übelriechenden",
-        "p": "übelriechenden"
-      },
-      "nominative": {
-        "f": "übelriechende",
-        "m": "übelriechender",
-        "n": "übelriechendes",
-        "p": "übelriechenden"
-      }
-    },
-    "notDeclinable": false,
-    "predicativeOnly": false,
-    "singularOnly": false,
-    "strong": {
-      "accusative": {
-        "f": "übelriechende",
-        "m": "übelriechenden",
-        "n": "übelriechendes",
-        "p": "übelriechende"
-      },
-      "dative": {
-        "f": "übelriechender",
-        "m": "übelriechendem",
-        "n": "übelriechendem",
-        "p": "übelriechenden"
-      },
-      "genitive": {
-        "f": "übelriechender",
-        "m": "übelriechenden",
-        "n": "übelriechenden",
-        "p": "übelriechender"
-      },
-      "nominative": {
-        "f": "übelriechende",
-        "m": "übelriechender",
-        "n": "übelriechendes",
-        "p": "übelriechende"
-      }
-    },
-    "weak": {
-      "accusative": {
-        "f": "übelriechende",
-        "m": "übelriechenden",
-        "n": "übelriechende",
-        "p": "übelriechenden"
-      },
-      "dative": {
-        "f": "übelriechenden",
-        "m": "übelriechenden",
-        "n": "übelriechenden",
-        "p": "übelriechenden"
-      },
-      "genitive": {
-        "f": "übelriechenden",
-        "m": "übelriechenden",
-        "n": "übelriechenden",
-        "p": "übelriechenden"
-      },
-      "nominative": {
-        "f": "übelriechende",
-        "m": "übelriechende",
-        "n": "übelriechende",
-        "p": "übelriechenden"
-      }
-    }
-  },
-  {
-    "lemma": "Überbringer",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000006340333907344897,
-    "cases": {
-      "accusative": {
-        "plural": "Überbringer",
-        "singular": "Überbringer"
-      },
-      "dative": {
-        "plural": "Überbringern",
-        "singular": "Überbringer"
-      },
-      "genitive": {
-        "plural": "Überbringer",
-        "singular": "Überbringers"
-      },
-      "nominative": {
-        "plural": "Überbringer",
-        "singular": "Überbringer"
-      }
-    },
-    "gender": "m",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": false
-  },
-  {
-    "lemma": "überdrehen",
-    "language": "de",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [
-        "overspeed",
-        "overwind",
-        "strip"
-      ],
-      "es": [
-        "dar demasiada cuerda a, pasar de rosca",
-        "embalar"
-      ]
-    },
-    "frequency": 0.000006340333907344897,
-    "gerund": "überdrehend",
-    "imperative": {
-      "spp": "überdreht",
-      "sps": "überdreh"
-    },
-    "modal": false,
-    "perfect": "überdreht",
-    "present": {
-      "fps": "überdrehe",
-      "spp": "überdreht",
-      "sps": "überdrehst",
-      "tpp": "überdrehen",
-      "tps": "überdreht"
-    },
-    "reflexive": false,
-    "separable": false,
-    "simple": {
-      "fps": "überdrehte",
-      "spp": "überdrehtet",
-      "sps": "überdrehtest",
-      "tpp": "überdrehten",
-      "tps": "überdrehte"
-    },
-    "superSeparable": false,
-    "withSein": false,
-    "zuinfinitive": "zu überdrehen"
   }
 ]

@@ -1,5 +1,102 @@
 [
   {
+    "lemma": "sparen",
+    "language": "de",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [
+        "put aside",
+        "save"
+      ],
+      "es": [
+        "ahorrar",
+        "economizar",
+        "escatimar"
+      ]
+    },
+    "frequency": 0.00045523597454736567,
+    "gerund": "sparend",
+    "imperative": {
+      "spp": "spart",
+      "sps": "spare"
+    },
+    "modal": false,
+    "perfect": "gespart",
+    "present": {
+      "fps": "spare",
+      "spp": "spart",
+      "sps": "sparst",
+      "tpp": "sparen",
+      "tps": "spart"
+    },
+    "reflexive": false,
+    "separable": false,
+    "simple": {
+      "fps": "sparte",
+      "spp": "spartet",
+      "sps": "spartest",
+      "tpp": "sparten",
+      "tps": "sparte"
+    },
+    "superSeparable": false,
+    "withSein": false,
+    "zuinfinitive": "zu sparen"
+  },
+  {
+    "lemma": "drehen",
+    "language": "de",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [
+        "shoot",
+        "spin",
+        "turn",
+        "twist"
+      ],
+      "es": [
+        "cilindrar",
+        "dar vueltas",
+        "enroscar",
+        "filmar",
+        "girar",
+        "hilar",
+        "rodar",
+        "rotar",
+        "torcer",
+        "virar"
+      ]
+    },
+    "frequency": 0.0004539679077658967,
+    "gerund": "drehend",
+    "imperative": {
+      "spp": "dreht",
+      "sps": "drehe"
+    },
+    "modal": false,
+    "perfect": "gedreht",
+    "present": {
+      "fps": "drehe",
+      "spp": "dreht",
+      "sps": "drehst",
+      "tpp": "drehen",
+      "tps": "dreht"
+    },
+    "reflexive": false,
+    "separable": false,
+    "simple": {
+      "fps": "drehte",
+      "spp": "drehtet",
+      "sps": "drehtest",
+      "tpp": "drehten",
+      "tps": "drehte"
+    },
+    "superSeparable": false,
+    "withSein": false,
+    "zuinfinitive": "zu drehen"
+  },
+  {
     "lemma": "Universum",
     "language": "de",
     "type": "noun",
@@ -1708,7 +1805,7 @@
       "tps": "ging an"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "anzugehen"
   },
   {
@@ -2655,7 +2752,7 @@
       "tps": "kam mit"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "mitzukommen"
   },
   {
@@ -5974,7 +6071,7 @@
       "tps": "brach aus"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "auszubrechen"
   },
   {
@@ -6575,7 +6672,7 @@
       "tps": "löschte"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu löschen"
   },
   {
@@ -7101,7 +7198,7 @@
       "tps": "schneite"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu schneien"
   },
   {
@@ -9304,7 +9401,7 @@
       "tps": "fiel auf"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "aufzufallen"
   },
   {
@@ -10687,7 +10784,7 @@
       "tps": "verbrannte"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu verbrennen"
   },
   {
@@ -10903,7 +11000,7 @@
       "tps": "kam vorbei"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "vorbeizukommen"
   },
   {
@@ -11247,7 +11344,7 @@
       "tps": "kam aus"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "auszukommen"
   },
   {
@@ -11901,7 +11998,7 @@
       "tps": "fuhr ab"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "abzufahren"
   },
   {
@@ -12129,7 +12226,7 @@
       "tps": "kam wieder"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "wiederzukommen"
   },
   {
@@ -13218,7 +13315,7 @@
       "tps": "ging auf"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "aufzugehen"
   },
   {
@@ -13259,7 +13356,7 @@
       "tps": "kam her"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "herzukommen"
   },
   {
@@ -16226,7 +16323,7 @@
       "tps": "trat ein"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "einzutreten"
   },
   {
@@ -17254,7 +17351,7 @@
       "tps": "ging ein"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "einzugehen"
   },
   {
@@ -18968,7 +19065,7 @@
       "tps": "verlief"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu verlaufen"
   },
   {
@@ -20263,7 +20360,7 @@
       "tps": "ging weiter"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "weiterzugehen"
   },
   {
@@ -20523,7 +20620,7 @@
       "tps": "ging zurück"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zurückzugehen"
   },
   {
@@ -21991,7 +22088,7 @@
       "tps": "zog um"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "umzuziehen"
   },
   {
@@ -23491,7 +23588,7 @@
       "tps": "ging los"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "loszugehen"
   },
   {
@@ -23634,7 +23731,7 @@
       "tps": "stürzte"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu stürzen"
   },
   {
@@ -24005,7 +24102,7 @@
       "tps": "kam heraus"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "herauszukommen"
   },
   {
@@ -24086,7 +24183,7 @@
       "tps": "scheiterte"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu scheitern"
   },
   {
@@ -24939,7 +25036,7 @@
       "tps": "geriet"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu geraten"
   },
   {
@@ -26434,7 +26531,7 @@
       "tps": "blieb hier"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "hierzubleiben"
   },
   {
@@ -27055,7 +27152,7 @@
       "tps": "kam herein"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "hereinzukommen"
   },
   {
@@ -30257,7 +30354,7 @@
       "tps": "entkam"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu entkommen"
   },
   {
@@ -30834,7 +30931,7 @@
       "tps": "brach auf"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "aufzubrechen"
   },
   {
@@ -33809,7 +33906,7 @@
       "tps": "kletterte"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu klettern"
   },
   {
@@ -33893,7 +33990,7 @@
       "tps": "reiste ab"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "abzureisen"
   },
   {
@@ -34597,6 +34694,45 @@
     },
     "superSeparable": false,
     "withSein": false,
+    "zuinfinitive": "zu starten"
+  },
+  {
+    "lemma": "starten",
+    "language": "de",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [
+        "start"
+      ],
+      "es": []
+    },
+    "frequency": 0.00025868562341967253,
+    "gerund": "startend",
+    "imperative": {
+      "spp": "startet",
+      "sps": "starte"
+    },
+    "modal": false,
+    "perfect": "gestartet",
+    "present": {
+      "fps": "starte",
+      "spp": "startet",
+      "sps": "startest",
+      "tpp": "starten",
+      "tps": "startet"
+    },
+    "reflexive": false,
+    "separable": false,
+    "simple": {
+      "fps": "startete",
+      "spp": "startetet",
+      "sps": "startetest",
+      "tpp": "starteten",
+      "tps": "startete"
+    },
+    "superSeparable": false,
+    "withSein": true,
     "zuinfinitive": "zu starten"
   },
   {
@@ -35596,7 +35732,7 @@
       "tps": "sank"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu sinken"
   },
   {
@@ -35893,7 +36029,7 @@
       "tps": "wurde los"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "loszuwerden"
   },
   {
@@ -36638,7 +36774,7 @@
       "tps": "floss"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu fließen"
   },
   {
@@ -36955,7 +37091,7 @@
       "tps": "ging unter"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "unterzugehen"
   },
   {
@@ -39843,7 +39979,7 @@
       "tps": "heilte"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu heilen"
   },
   {
@@ -40156,7 +40292,7 @@
       "tps": "stieß"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu stoßen"
   },
   {
@@ -40768,7 +40904,7 @@
       "tps": "wehte"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu wehen"
   },
   {
@@ -41949,7 +42085,7 @@
       "tps": "stieg aus"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "auszusteigen"
   },
   {
@@ -42070,7 +42206,7 @@
       "tps": "entging"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu entgehen"
   },
   {
@@ -42713,7 +42849,7 @@
       "tps": "wanderte"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu wandern"
   },
   {
@@ -43443,7 +43579,7 @@
       "tps": "ging fort"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "fortzugehen"
   },
   {
@@ -45126,7 +45262,7 @@
       "tps": "floh"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu fliehen"
   },
   {
@@ -46132,7 +46268,7 @@
       "tps": "tauchte auf"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "aufzutauchen"
   },
   {
@@ -48277,7 +48413,7 @@
       "tps": "verhaftete"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu verhaften"
   },
   {
@@ -54125,7 +54261,7 @@
       "tps": "trat auf"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "aufzutreten"
   },
   {
@@ -55194,7 +55330,7 @@
       "tps": "kam zurecht"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zurechtzukommen"
   },
   {
@@ -57725,7 +57861,7 @@
       "tps": "verreiste"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu verreisen"
   },
   {
@@ -57771,136 +57907,7 @@
       "tps": "ging vor"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "vorzugehen"
-  },
-  {
-    "lemma": "zweifeln",
-    "language": "de",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [
-        "doubt"
-      ],
-      "es": [
-        "dudar"
-      ]
-    },
-    "frequency": 0.00019655035112769211,
-    "gerund": "zweifelnd",
-    "imperative": {
-      "spp": "zweifelt",
-      "sps": "zweifle"
-    },
-    "modal": false,
-    "perfect": "gezweifelt",
-    "present": {
-      "fps": "zweifle",
-      "spp": "zweifelt",
-      "sps": "zweifelst",
-      "tpp": "zweifeln",
-      "tps": "zweifelt"
-    },
-    "reflexive": false,
-    "separable": false,
-    "simple": {
-      "fps": "zweifelte",
-      "spp": "zweifeltet",
-      "sps": "zweifeltest",
-      "tpp": "zweifelten",
-      "tps": "zweifelte"
-    },
-    "superSeparable": false,
-    "withSein": false,
-    "zuinfinitive": "zu zweifeln"
-  },
-  {
-    "lemma": "bestreiten",
-    "language": "de",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [
-        "challenge",
-        "deny",
-        "finance",
-        "pay for"
-      ],
-      "es": [
-        "financiar",
-        "negar",
-        "pagar",
-        "refutar"
-      ]
-    },
-    "frequency": 0.00019528228434622313,
-    "gerund": "bestreitend",
-    "imperative": {
-      "spp": "bestreitet",
-      "sps": "bestreite"
-    },
-    "modal": false,
-    "perfect": "bestritten",
-    "present": {
-      "fps": "bestreite",
-      "spp": "bestreitet",
-      "sps": "bestreitest",
-      "tpp": "bestreiten",
-      "tps": "bestreitet"
-    },
-    "reflexive": false,
-    "separable": false,
-    "simple": {
-      "fps": "bestritt",
-      "spp": "bestrittet",
-      "sps": "bestrittest",
-      "tpp": "bestritten",
-      "tps": "bestritt"
-    },
-    "superSeparable": false,
-    "withSein": false,
-    "zuinfinitive": "zu bestreiten"
-  },
-  {
-    "lemma": "Ernst",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [
-        "austerity",
-        "earnestness",
-        "seriousness"
-      ],
-      "es": [
-        "rigor",
-        "seriedad",
-        "severidad"
-      ]
-    },
-    "frequency": 0.00019528228434622313,
-    "cases": {
-      "accusative": {
-        "plural": null,
-        "singular": "Ernst"
-      },
-      "dative": {
-        "plural": null,
-        "singular": "Ernste"
-      },
-      "genitive": {
-        "plural": null,
-        "singular": "Ernstes"
-      },
-      "nominative": {
-        "plural": null,
-        "singular": "Ernst"
-      }
-    },
-    "gender": "m",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": true
   }
 ]

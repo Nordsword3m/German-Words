@@ -40,7 +40,7 @@
       "tps": "war"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu sein"
   },
   {
@@ -139,7 +139,7 @@
       "tps": "wurde"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu werden"
   },
   {
@@ -416,7 +416,7 @@
       "tps": "ging"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu gehen"
   },
   {
@@ -1820,7 +1820,7 @@
       "tps": "kam"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu kommen"
   },
   {
@@ -6135,7 +6135,7 @@
       "tps": "blieb"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu bleiben"
   },
   {
@@ -7754,7 +7754,7 @@
       "tps": "fuhr"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu fahren"
   },
   {
@@ -8874,7 +8874,7 @@
       "tps": "stand"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu stehen"
   },
   {
@@ -11328,7 +11328,7 @@
       "tps": "bekam"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu bekommen"
   },
   {
@@ -12119,7 +12119,7 @@
       "tps": "lag"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu liegen"
   },
   {
@@ -12924,7 +12924,7 @@
       "tps": "passierte"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu passieren"
   },
   {
@@ -13372,7 +13372,7 @@
       "tps": "starb"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu sterben"
   },
   {
@@ -14346,7 +14346,7 @@
       "tps": "fing an"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "anzufangen"
   },
   {
@@ -16430,7 +16430,7 @@
       "tps": "saß"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu sitzen"
   },
   {
@@ -18462,7 +18462,7 @@
       "tps": "kam an"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "anzukommen"
   },
   {
@@ -22820,7 +22820,7 @@
       "tps": "zog"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu ziehen"
   },
   {
@@ -22916,7 +22916,7 @@
       "tps": "schwamm"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu schwimmen"
   },
   {
@@ -26653,14 +26653,9 @@
     "translations": {
       "de": [],
       "en": [
-        "carry over",
-        "cross",
-        "ferry",
         "translate"
       ],
       "es": [
-        "atravesar",
-        "cruzar",
         "traducir"
       ]
     },
@@ -26690,6 +26685,50 @@
     },
     "superSeparable": false,
     "withSein": false,
+    "zuinfinitive": "zu übersetzen"
+  },
+  {
+    "lemma": "übersetzen",
+    "language": "de",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [
+        "carry over",
+        "cross",
+        "ferry"
+      ],
+      "es": [
+        "atravesar",
+        "cruzar"
+      ]
+    },
+    "frequency": 0.001672580084757603,
+    "gerund": "übersetzend",
+    "imperative": {
+      "spp": "übersetzt",
+      "sps": "übersetz"
+    },
+    "modal": false,
+    "perfect": "übersetzt",
+    "present": {
+      "fps": "übersetze",
+      "spp": "übersetzt",
+      "sps": "übersetzt",
+      "tpp": "übersetzen",
+      "tps": "übersetzt"
+    },
+    "reflexive": false,
+    "separable": false,
+    "simple": {
+      "fps": "übersetzte",
+      "spp": "übersetztet",
+      "sps": "übersetztest",
+      "tpp": "übersetzten",
+      "tps": "übersetzte"
+    },
+    "superSeparable": false,
+    "withSein": true,
     "zuinfinitive": "zu übersetzen"
   },
   {
@@ -28833,7 +28872,7 @@
       "tps": "fiel"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu fallen"
   },
   {
@@ -32726,7 +32765,7 @@
       "tps": "ging aus"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "auszugehen"
   },
   {
@@ -32890,7 +32929,7 @@
       "tps": "kam zurück"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zurückzukommen"
   },
   {
@@ -34565,7 +34604,7 @@
       "tps": "folgte"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu folgen"
   },
   {
@@ -37154,7 +37193,7 @@
       "tps": "gelang"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu gelingen"
   },
   {
@@ -37450,7 +37489,7 @@
       "tps": "stieg"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu steigen"
   },
   {
@@ -41167,7 +41206,7 @@
       "tps": "ging hin"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "hinzugehen"
   },
   {
@@ -41877,7 +41916,7 @@
       "tps": "kehrte zurück"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zurückzukehren"
   },
   {
@@ -44109,7 +44148,7 @@
       "tps": "reiste"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu reisen"
   },
   {
@@ -44531,7 +44570,7 @@
       "tps": "brach"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu brechen"
   },
   {
@@ -44626,7 +44665,7 @@
       "tps": "verschwand"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu verschwinden"
   },
   {
@@ -49038,7 +49077,7 @@
       "tps": "erschien"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu erscheinen"
   },
   {
@@ -51457,7 +51496,7 @@
       "tps": "schlief ein"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "einzuschlafen"
   },
   {
@@ -53887,7 +53926,7 @@
       "tps": "kam vor"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "vorzukommen"
   },
   {
@@ -57225,7 +57264,7 @@
       "tps": "spazierte"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu spazieren"
   },
   {
@@ -57528,7 +57567,7 @@
       "tps": "rannte"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu rennen"
   },
   {
@@ -58236,7 +58275,7 @@
       "tps": "trat"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu treten"
   },
   {
@@ -58361,7 +58400,7 @@
       "tps": "begegnete"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu begegnen"
   },
   {
@@ -59584,7 +59623,7 @@
       "tps": "irrte"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu irren"
   },
   {
@@ -59813,18 +59852,15 @@
     "translations": {
       "de": [],
       "en": [
-        "be fond of",
         "hang",
         "impend",
-        "love",
         "pend"
       ],
       "es": [
         "ahorcar",
         "colgar",
         "enganchar",
-        "fijar",
-        "suspender"
+        "fijar"
       ]
     },
     "frequency": 0.0006175485225753906,
@@ -59853,6 +59889,50 @@
     },
     "superSeparable": false,
     "withSein": false,
+    "zuinfinitive": "zu hängen"
+  },
+  {
+    "lemma": "hängen",
+    "language": "de",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [
+        "be fond of",
+        "hang",
+        "love"
+      ],
+      "es": [
+        "colgar",
+        "suspender"
+      ]
+    },
+    "frequency": 0.0006175485225753906,
+    "gerund": "hängend",
+    "imperative": {
+      "spp": "hängt",
+      "sps": "hänge"
+    },
+    "modal": false,
+    "perfect": "gehangen",
+    "present": {
+      "fps": "hänge",
+      "spp": "hängt",
+      "sps": "hängst",
+      "tpp": "hängen",
+      "tps": "hängt"
+    },
+    "reflexive": false,
+    "separable": false,
+    "simple": {
+      "fps": "hing",
+      "spp": "hingt",
+      "sps": "hingst",
+      "tpp": "hingen",
+      "tps": "hing"
+    },
+    "superSeparable": false,
+    "withSein": true,
     "zuinfinitive": "zu hängen"
   },
   {
@@ -60112,7 +60192,7 @@
       "tps": "sprang"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu springen"
   },
   {
@@ -60826,7 +60906,7 @@
       "tps": "verging"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu vergehen"
   },
   {
@@ -61130,7 +61210,7 @@
       "tps": "ging weg"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "wegzugehen"
   },
   {
@@ -61974,7 +62054,7 @@
       "tps": "wechselte"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu wechseln"
   },
   {
@@ -63297,7 +63377,7 @@
       "tps": "strich"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu streichen"
   },
   {
@@ -65158,7 +65238,7 @@
       "tps": "zog aus"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "auszuziehen"
   },
   {
@@ -65587,7 +65667,7 @@
       "tps": "wachte auf"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "aufzuwachen"
   },
   {
@@ -66900,7 +66980,7 @@
       "tps": "entstand"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu entstehen"
   },
   {
@@ -67435,7 +67515,7 @@
       "tps": "ging um"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "umzugehen"
   },
   {
@@ -67597,7 +67677,7 @@
       "tps": "schoss"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu schießen"
   },
   {
@@ -69770,7 +69850,7 @@
       "tps": "trieb"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu treiben"
   },
   {
@@ -70408,7 +70488,7 @@
       "tps": "fiel ein"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "einzufallen"
   },
   {
@@ -75901,102 +75981,5 @@
     "superSeparable": false,
     "withSein": false,
     "zuinfinitive": "zu wagen"
-  },
-  {
-    "lemma": "sparen",
-    "language": "de",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [
-        "put aside",
-        "save"
-      ],
-      "es": [
-        "ahorrar",
-        "economizar",
-        "escatimar"
-      ]
-    },
-    "frequency": 0.00045523597454736567,
-    "gerund": "sparend",
-    "imperative": {
-      "spp": "spart",
-      "sps": "spare"
-    },
-    "modal": false,
-    "perfect": "gespart",
-    "present": {
-      "fps": "spare",
-      "spp": "spart",
-      "sps": "sparst",
-      "tpp": "sparen",
-      "tps": "spart"
-    },
-    "reflexive": false,
-    "separable": false,
-    "simple": {
-      "fps": "sparte",
-      "spp": "spartet",
-      "sps": "spartest",
-      "tpp": "sparten",
-      "tps": "sparte"
-    },
-    "superSeparable": false,
-    "withSein": false,
-    "zuinfinitive": "zu sparen"
-  },
-  {
-    "lemma": "drehen",
-    "language": "de",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [
-        "shoot",
-        "spin",
-        "turn",
-        "twist"
-      ],
-      "es": [
-        "cilindrar",
-        "dar vueltas",
-        "enroscar",
-        "filmar",
-        "girar",
-        "hilar",
-        "rodar",
-        "rotar",
-        "torcer",
-        "virar"
-      ]
-    },
-    "frequency": 0.0004539679077658967,
-    "gerund": "drehend",
-    "imperative": {
-      "spp": "dreht",
-      "sps": "drehe"
-    },
-    "modal": false,
-    "perfect": "gedreht",
-    "present": {
-      "fps": "drehe",
-      "spp": "dreht",
-      "sps": "drehst",
-      "tpp": "drehen",
-      "tps": "dreht"
-    },
-    "reflexive": false,
-    "separable": false,
-    "simple": {
-      "fps": "drehte",
-      "spp": "drehtet",
-      "sps": "drehtest",
-      "tpp": "drehten",
-      "tps": "drehte"
-    },
-    "superSeparable": false,
-    "withSein": false,
-    "zuinfinitive": "zu drehen"
   }
 ]

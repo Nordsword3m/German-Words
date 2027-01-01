@@ -1,5 +1,1773 @@
 [
   {
+    "lemma": "Klassifikation",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [
+        "classification"
+      ],
+      "es": [
+        "clasificación"
+      ]
+    },
+    "frequency": 0.0000012680667814689793,
+    "cases": {
+      "accusative": {
+        "plural": "Klassifikationen",
+        "singular": "Klassifikation"
+      },
+      "dative": {
+        "plural": "Klassifikationen",
+        "singular": "Klassifikation"
+      },
+      "genitive": {
+        "plural": "Klassifikationen",
+        "singular": "Klassifikation"
+      },
+      "nominative": {
+        "plural": "Klassifikationen",
+        "singular": "Klassifikation"
+      }
+    },
+    "gender": "f",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false
+  },
+  {
+    "lemma": "klassizistisch",
+    "language": "de",
+    "type": "adjective",
+    "translations": {
+      "de": [],
+      "en": [
+        "classicistic"
+      ],
+      "es": []
+    },
+    "frequency": 0.0000012680667814689793,
+    "commonNouns": [
+      "Rathaus"
+    ],
+    "mixed": {
+      "accusative": {
+        "f": "klassizistische",
+        "m": "klassizistischen",
+        "n": "klassizistisches",
+        "p": "klassizistischen"
+      },
+      "dative": {
+        "f": "klassizistischen",
+        "m": "klassizistischen",
+        "n": "klassizistischen",
+        "p": "klassizistischen"
+      },
+      "genitive": {
+        "f": "klassizistischen",
+        "m": "klassizistischen",
+        "n": "klassizistischen",
+        "p": "klassizistischen"
+      },
+      "nominative": {
+        "f": "klassizistische",
+        "m": "klassizistischer",
+        "n": "klassizistisches",
+        "p": "klassizistischen"
+      }
+    },
+    "notDeclinable": false,
+    "predicativeOnly": false,
+    "singularOnly": false,
+    "strong": {
+      "accusative": {
+        "f": "klassizistische",
+        "m": "klassizistischen",
+        "n": "klassizistisches",
+        "p": "klassizistische"
+      },
+      "dative": {
+        "f": "klassizistischer",
+        "m": "klassizistischem",
+        "n": "klassizistischem",
+        "p": "klassizistischen"
+      },
+      "genitive": {
+        "f": "klassizistischer",
+        "m": "klassizistischen",
+        "n": "klassizistischen",
+        "p": "klassizistischer"
+      },
+      "nominative": {
+        "f": "klassizistische",
+        "m": "klassizistischer",
+        "n": "klassizistisches",
+        "p": "klassizistische"
+      }
+    },
+    "weak": {
+      "accusative": {
+        "f": "klassizistische",
+        "m": "klassizistischen",
+        "n": "klassizistische",
+        "p": "klassizistischen"
+      },
+      "dative": {
+        "f": "klassizistischen",
+        "m": "klassizistischen",
+        "n": "klassizistischen",
+        "p": "klassizistischen"
+      },
+      "genitive": {
+        "f": "klassizistischen",
+        "m": "klassizistischen",
+        "n": "klassizistischen",
+        "p": "klassizistischen"
+      },
+      "nominative": {
+        "f": "klassizistische",
+        "m": "klassizistische",
+        "n": "klassizistische",
+        "p": "klassizistischen"
+      }
+    }
+  },
+  {
+    "lemma": "Klatschmohn",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [
+        "corn poppy",
+        "red poppy"
+      ],
+      "es": [
+        "ababa",
+        "ababol",
+        "amapola"
+      ]
+    },
+    "frequency": 0.0000012680667814689793,
+    "cases": {
+      "accusative": {
+        "plural": null,
+        "singular": "Klatschmohn"
+      },
+      "dative": {
+        "plural": null,
+        "singular": "Klatschmohne"
+      },
+      "genitive": {
+        "plural": null,
+        "singular": "Klatschmohnes"
+      },
+      "nominative": {
+        "plural": null,
+        "singular": "Klatschmohn"
+      }
+    },
+    "gender": "m",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": true
+  },
+  {
+    "lemma": "Klatschspalte",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.0000012680667814689793,
+    "cases": {
+      "accusative": {
+        "plural": "Klatschspalten",
+        "singular": "Klatschspalte"
+      },
+      "dative": {
+        "plural": "Klatschspalten",
+        "singular": "Klatschspalte"
+      },
+      "genitive": {
+        "plural": "Klatschspalten",
+        "singular": "Klatschspalte"
+      },
+      "nominative": {
+        "plural": "Klatschspalten",
+        "singular": "Klatschspalte"
+      }
+    },
+    "gender": "f",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false
+  },
+  {
+    "lemma": "klauben",
+    "language": "de",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [
+        "collect",
+        "pick",
+        "sort out"
+      ],
+      "es": []
+    },
+    "frequency": 0.0000012680667814689793,
+    "gerund": "klaubend",
+    "imperative": {
+      "spp": "klaubt",
+      "sps": "klaube"
+    },
+    "modal": false,
+    "perfect": "geklaubt",
+    "present": {
+      "fps": "klaube",
+      "spp": "klaubt",
+      "sps": "klaubst",
+      "tpp": "klauben",
+      "tps": "klaubt"
+    },
+    "reflexive": false,
+    "separable": false,
+    "simple": {
+      "fps": "klaubte",
+      "spp": "klaubtet",
+      "sps": "klaubtest",
+      "tpp": "klaubten",
+      "tps": "klaubte"
+    },
+    "superSeparable": false,
+    "withSein": false,
+    "zuinfinitive": "zu klauben"
+  },
+  {
+    "lemma": "Klaue",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [
+        "claw",
+        "cloven hoof"
+      ],
+      "es": [
+        "garra",
+        "zarpa"
+      ]
+    },
+    "frequency": 0.0000012680667814689793,
+    "cases": {
+      "accusative": {
+        "plural": "Klauen",
+        "singular": "Klaue"
+      },
+      "dative": {
+        "plural": "Klauen",
+        "singular": "Klaue"
+      },
+      "genitive": {
+        "plural": "Klauen",
+        "singular": "Klaue"
+      },
+      "nominative": {
+        "plural": "Klauen",
+        "singular": "Klaue"
+      }
+    },
+    "gender": "f",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false
+  },
+  {
+    "lemma": "Klaviersaite",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.0000012680667814689793,
+    "cases": {
+      "accusative": {
+        "plural": "Klaviersaiten",
+        "singular": "Klaviersaite"
+      },
+      "dative": {
+        "plural": "Klaviersaiten",
+        "singular": "Klaviersaite"
+      },
+      "genitive": {
+        "plural": "Klaviersaiten",
+        "singular": "Klaviersaite"
+      },
+      "nominative": {
+        "plural": "Klaviersaiten",
+        "singular": "Klaviersaite"
+      }
+    },
+    "gender": "f",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false
+  },
+  {
+    "lemma": "Klavierstimmer",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.0000012680667814689793,
+    "cases": {
+      "accusative": {
+        "plural": "Klavierstimmer",
+        "singular": "Klavierstimmer"
+      },
+      "dative": {
+        "plural": "Klavierstimmern",
+        "singular": "Klavierstimmer"
+      },
+      "genitive": {
+        "plural": "Klavierstimmer",
+        "singular": "Klavierstimmers"
+      },
+      "nominative": {
+        "plural": "Klavierstimmer",
+        "singular": "Klavierstimmer"
+      }
+    },
+    "gender": "m",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false
+  },
+  {
+    "lemma": "Klavierstück",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.0000012680667814689793,
+    "cases": {
+      "accusative": {
+        "plural": "Klavierstücke",
+        "singular": "Klavierstück"
+      },
+      "dative": {
+        "plural": "Klavierstücken",
+        "singular": "Klavierstücke"
+      },
+      "genitive": {
+        "plural": "Klavierstücke",
+        "singular": "Klavierstücks"
+      },
+      "nominative": {
+        "plural": "Klavierstücke",
+        "singular": "Klavierstück"
+      }
+    },
+    "gender": "n",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false
+  },
+  {
+    "lemma": "Klaviertaste",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.0000012680667814689793,
+    "cases": {
+      "accusative": {
+        "plural": "Klaviertasten",
+        "singular": "Klaviertaste"
+      },
+      "dative": {
+        "plural": "Klaviertasten",
+        "singular": "Klaviertaste"
+      },
+      "genitive": {
+        "plural": "Klaviertasten",
+        "singular": "Klaviertaste"
+      },
+      "nominative": {
+        "plural": "Klaviertasten",
+        "singular": "Klaviertaste"
+      }
+    },
+    "gender": "f",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false
+  },
+  {
+    "lemma": "Klebestreifen",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.0000012680667814689793,
+    "cases": {
+      "accusative": {
+        "plural": "Klebestreifen",
+        "singular": "Klebestreifen"
+      },
+      "dative": {
+        "plural": "Klebestreifen",
+        "singular": "Klebestreifen"
+      },
+      "genitive": {
+        "plural": "Klebestreifen",
+        "singular": "Klebestreifens"
+      },
+      "nominative": {
+        "plural": "Klebestreifen",
+        "singular": "Klebestreifen"
+      }
+    },
+    "gender": "m",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false
+  },
+  {
+    "lemma": "Kleiber",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [
+        "Eurasian nuthatch",
+        "Sitta",
+        "mud wall builder",
+        "nuthatch"
+      ],
+      "es": [
+        "trepador azul",
+        "trepatroncos"
+      ]
+    },
+    "frequency": 0.0000012680667814689793,
+    "cases": {
+      "accusative": {
+        "plural": "Kleiber",
+        "singular": "Kleiber"
+      },
+      "dative": {
+        "plural": "Kleibern",
+        "singular": "Kleiber"
+      },
+      "genitive": {
+        "plural": "Kleiber",
+        "singular": "Kleibers"
+      },
+      "nominative": {
+        "plural": "Kleiber",
+        "singular": "Kleiber"
+      }
+    },
+    "gender": "m",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false
+  },
+  {
+    "lemma": "Kleidergröße",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.0000012680667814689793,
+    "cases": {
+      "accusative": {
+        "plural": "Kleidergrößen",
+        "singular": "Kleidergröße"
+      },
+      "dative": {
+        "plural": "Kleidergrößen",
+        "singular": "Kleidergröße"
+      },
+      "genitive": {
+        "plural": "Kleidergrößen",
+        "singular": "Kleidergröße"
+      },
+      "nominative": {
+        "plural": "Kleidergrößen",
+        "singular": "Kleidergröße"
+      }
+    },
+    "gender": "f",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false
+  },
+  {
+    "lemma": "Kleiderhaken",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [
+        "clothes peg",
+        "coathook"
+      ],
+      "es": []
+    },
+    "frequency": 0.0000012680667814689793,
+    "cases": {
+      "accusative": {
+        "plural": "Kleiderhaken",
+        "singular": "Kleiderhaken"
+      },
+      "dative": {
+        "plural": "Kleiderhaken",
+        "singular": "Kleiderhaken"
+      },
+      "genitive": {
+        "plural": "Kleiderhaken",
+        "singular": "Kleiderhakens"
+      },
+      "nominative": {
+        "plural": "Kleiderhaken",
+        "singular": "Kleiderhaken"
+      }
+    },
+    "gender": "m",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false
+  },
+  {
+    "lemma": "Kleiderhaufen",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.0000012680667814689793,
+    "cases": {
+      "accusative": {
+        "plural": "Kleiderhaufen",
+        "singular": "Kleiderhaufen"
+      },
+      "dative": {
+        "plural": "Kleiderhaufen",
+        "singular": "Kleiderhaufen"
+      },
+      "genitive": {
+        "plural": "Kleiderhaufen",
+        "singular": "Kleiderhaufens"
+      },
+      "nominative": {
+        "plural": "Kleiderhaufen",
+        "singular": "Kleiderhaufen"
+      }
+    },
+    "gender": "m",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false
+  },
+  {
+    "lemma": "Kleiderstange",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [
+        "clothes rail"
+      ],
+      "es": []
+    },
+    "frequency": 0.0000012680667814689793,
+    "cases": {
+      "accusative": {
+        "plural": "Kleiderstangen",
+        "singular": "Kleiderstange"
+      },
+      "dative": {
+        "plural": "Kleiderstangen",
+        "singular": "Kleiderstange"
+      },
+      "genitive": {
+        "plural": "Kleiderstangen",
+        "singular": "Kleiderstange"
+      },
+      "nominative": {
+        "plural": "Kleiderstangen",
+        "singular": "Kleiderstange"
+      }
+    },
+    "gender": "f",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false
+  },
+  {
+    "lemma": "Kleiderstoff",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.0000012680667814689793,
+    "cases": {
+      "accusative": {
+        "plural": "Kleiderstoffe",
+        "singular": "Kleiderstoff"
+      },
+      "dative": {
+        "plural": "Kleiderstoffen",
+        "singular": "Kleiderstoffe"
+      },
+      "genitive": {
+        "plural": "Kleiderstoffe",
+        "singular": "Kleiderstoffs"
+      },
+      "nominative": {
+        "plural": "Kleiderstoffe",
+        "singular": "Kleiderstoff"
+      }
+    },
+    "gender": "m",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false
+  },
+  {
+    "lemma": "Kleiderwechsel",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.0000012680667814689793,
+    "cases": {
+      "accusative": {
+        "plural": "Kleiderwechsel",
+        "singular": "Kleiderwechsel"
+      },
+      "dative": {
+        "plural": "Kleiderwechseln",
+        "singular": "Kleiderwechsel"
+      },
+      "genitive": {
+        "plural": "Kleiderwechsel",
+        "singular": "Kleiderwechsels"
+      },
+      "nominative": {
+        "plural": "Kleiderwechsel",
+        "singular": "Kleiderwechsel"
+      }
+    },
+    "gender": "m",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false
+  },
+  {
+    "lemma": "Klein",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.0000012680667814689793,
+    "cases": {
+      "accusative": {
+        "plural": null,
+        "singular": "Klein"
+      },
+      "dative": {
+        "plural": null,
+        "singular": "Klein"
+      },
+      "genitive": {
+        "plural": null,
+        "singular": "Kleins"
+      },
+      "nominative": {
+        "plural": null,
+        "singular": "Klein"
+      }
+    },
+    "gender": "n",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": true
+  },
+  {
+    "lemma": "Kleinbauer",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [
+        "crofter",
+        "peasant",
+        "small farmer"
+      ],
+      "es": [
+        "minifundista",
+        "pequeño agricultor"
+      ]
+    },
+    "frequency": 0.0000012680667814689793,
+    "cases": {
+      "accusative": {
+        "plural": "Kleinbauern",
+        "singular": "Kleinbauer"
+      },
+      "dative": {
+        "plural": "Kleinbauern",
+        "singular": "Kleinbauer"
+      },
+      "genitive": {
+        "plural": "Kleinbauern",
+        "singular": "Kleinbauers"
+      },
+      "nominative": {
+        "plural": "Kleinbauern",
+        "singular": "Kleinbauer"
+      }
+    },
+    "gender": "m",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false
+  },
+  {
+    "lemma": "Kleinbetrieb",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.0000012680667814689793,
+    "cases": {
+      "accusative": {
+        "plural": "Kleinbetriebe",
+        "singular": "Kleinbetrieb"
+      },
+      "dative": {
+        "plural": "Kleinbetrieben",
+        "singular": "Kleinbetrieb"
+      },
+      "genitive": {
+        "plural": "Kleinbetriebe",
+        "singular": "Kleinbetriebes"
+      },
+      "nominative": {
+        "plural": "Kleinbetriebe",
+        "singular": "Kleinbetrieb"
+      }
+    },
+    "gender": "m",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false
+  },
+  {
+    "lemma": "Kleinbürger",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [
+        "petty bourgeois"
+      ],
+      "es": []
+    },
+    "frequency": 0.0000012680667814689793,
+    "cases": {
+      "accusative": {
+        "plural": "Kleinbürger",
+        "singular": "Kleinbürger"
+      },
+      "dative": {
+        "plural": "Kleinbürgern",
+        "singular": "Kleinbürger"
+      },
+      "genitive": {
+        "plural": "Kleinbürger",
+        "singular": "Kleinbürgers"
+      },
+      "nominative": {
+        "plural": "Kleinbürger",
+        "singular": "Kleinbürger"
+      }
+    },
+    "gender": "m",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false
+  },
+  {
+    "lemma": "Kleinfamilie",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.0000012680667814689793,
+    "cases": {
+      "accusative": {
+        "plural": "Kleinfamilien",
+        "singular": "Kleinfamilie"
+      },
+      "dative": {
+        "plural": "Kleinfamilien",
+        "singular": "Kleinfamilie"
+      },
+      "genitive": {
+        "plural": "Kleinfamilien",
+        "singular": "Kleinfamilie"
+      },
+      "nominative": {
+        "plural": "Kleinfamilien",
+        "singular": "Kleinfamilie"
+      }
+    },
+    "gender": "f",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false
+  },
+  {
+    "lemma": "Kleingedrucktes",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [
+        "fine print",
+        "small print"
+      ],
+      "es": []
+    },
+    "frequency": 0.0000012680667814689793,
+    "cases": {
+      "accusative": {
+        "plural": null,
+        "singular": "Kleingedrucktes"
+      },
+      "dative": {
+        "plural": null,
+        "singular": "Kleingedruckten"
+      },
+      "genitive": {
+        "plural": null,
+        "singular": "Kleingedruckten"
+      },
+      "nominative": {
+        "plural": null,
+        "singular": "Kleingedrucktes"
+      }
+    },
+    "gender": "n",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": true
+  },
+  {
+    "lemma": "Kleinkrieg",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.0000012680667814689793,
+    "cases": {
+      "accusative": {
+        "plural": "Kleinkriege",
+        "singular": "Kleinkrieg"
+      },
+      "dative": {
+        "plural": "Kleinkriegen",
+        "singular": "Kleinkriege"
+      },
+      "genitive": {
+        "plural": "Kleinkriege",
+        "singular": "Kleinkriegs"
+      },
+      "nominative": {
+        "plural": "Kleinkriege",
+        "singular": "Kleinkrieg"
+      }
+    },
+    "gender": "m",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false
+  },
+  {
+    "lemma": "Kleinlaster",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.0000012680667814689793,
+    "cases": {
+      "accusative": {
+        "plural": "Kleinlaster",
+        "singular": "Kleinlaster"
+      },
+      "dative": {
+        "plural": "Kleinlastern",
+        "singular": "Kleinlaster"
+      },
+      "genitive": {
+        "plural": "Kleinlaster",
+        "singular": "Kleinlasters"
+      },
+      "nominative": {
+        "plural": "Kleinlaster",
+        "singular": "Kleinlaster"
+      }
+    },
+    "gender": "m",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false
+  },
+  {
+    "lemma": "kleinlaut",
+    "language": "de",
+    "type": "adjective",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.0000012680667814689793,
+    "commonNouns": [],
+    "mixed": {
+      "accusative": {
+        "f": "kleinlaute",
+        "m": "kleinlauten",
+        "n": "kleinlautes",
+        "p": "kleinlauten"
+      },
+      "dative": {
+        "f": "kleinlauten",
+        "m": "kleinlauten",
+        "n": "kleinlauten",
+        "p": "kleinlauten"
+      },
+      "genitive": {
+        "f": "kleinlauten",
+        "m": "kleinlauten",
+        "n": "kleinlauten",
+        "p": "kleinlauten"
+      },
+      "nominative": {
+        "f": "kleinlaute",
+        "m": "kleinlauter",
+        "n": "kleinlautes",
+        "p": "kleinlauten"
+      }
+    },
+    "notDeclinable": false,
+    "predicativeOnly": false,
+    "singularOnly": false,
+    "strong": {
+      "accusative": {
+        "f": "kleinlaute",
+        "m": "kleinlauten",
+        "n": "kleinlautes",
+        "p": "kleinlaute"
+      },
+      "dative": {
+        "f": "kleinlauter",
+        "m": "kleinlautem",
+        "n": "kleinlautem",
+        "p": "kleinlauten"
+      },
+      "genitive": {
+        "f": "kleinlauter",
+        "m": "kleinlauten",
+        "n": "kleinlauten",
+        "p": "kleinlauter"
+      },
+      "nominative": {
+        "f": "kleinlaute",
+        "m": "kleinlauter",
+        "n": "kleinlautes",
+        "p": "kleinlaute"
+      }
+    },
+    "weak": {
+      "accusative": {
+        "f": "kleinlaute",
+        "m": "kleinlauten",
+        "n": "kleinlaute",
+        "p": "kleinlauten"
+      },
+      "dative": {
+        "f": "kleinlauten",
+        "m": "kleinlauten",
+        "n": "kleinlauten",
+        "p": "kleinlauten"
+      },
+      "genitive": {
+        "f": "kleinlauten",
+        "m": "kleinlauten",
+        "n": "kleinlauten",
+        "p": "kleinlauten"
+      },
+      "nominative": {
+        "f": "kleinlaute",
+        "m": "kleinlaute",
+        "n": "kleinlaute",
+        "p": "kleinlauten"
+      }
+    }
+  },
+  {
+    "lemma": "Kleinmut",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [
+        "pusillanimity"
+      ],
+      "es": [
+        "pusilanimidad"
+      ]
+    },
+    "frequency": 0.0000012680667814689793,
+    "cases": {
+      "accusative": {
+        "plural": null,
+        "singular": "Kleinmut"
+      },
+      "dative": {
+        "plural": null,
+        "singular": "Kleinmute"
+      },
+      "genitive": {
+        "plural": null,
+        "singular": "Kleinmutes"
+      },
+      "nominative": {
+        "plural": null,
+        "singular": "Kleinmut"
+      }
+    },
+    "gender": "m",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": true
+  },
+  {
+    "lemma": "kleinreden",
+    "language": "de",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [
+        "downplay",
+        "play down"
+      ],
+      "es": []
+    },
+    "frequency": 0.0000012680667814689793,
+    "gerund": "kleinredend",
+    "imperative": {
+      "spp": "redet klein",
+      "sps": "rede klein"
+    },
+    "modal": false,
+    "perfect": "kleingeredet",
+    "present": {
+      "fps": "rede klein",
+      "spp": "redet klein",
+      "sps": "redest klein",
+      "tpp": "reden klein",
+      "tps": "redet klein"
+    },
+    "reflexive": false,
+    "separable": true,
+    "simple": {
+      "fps": "redete klein",
+      "spp": "redetet klein",
+      "sps": "redetest klein",
+      "tpp": "redeten klein",
+      "tps": "redete klein"
+    },
+    "superSeparable": false,
+    "withSein": false,
+    "zuinfinitive": "kleinzureden"
+  },
+  {
+    "lemma": "kleinstädtisch",
+    "language": "de",
+    "type": "adjective",
+    "translations": {
+      "de": [],
+      "en": [
+        "provincial"
+      ],
+      "es": []
+    },
+    "frequency": 0.0000012680667814689793,
+    "commonNouns": [
+      "Gastfreundlichkeit"
+    ],
+    "mixed": {
+      "accusative": {
+        "f": "kleinstädtische",
+        "m": "kleinstädtischen",
+        "n": "kleinstädtisches",
+        "p": "kleinstädtischen"
+      },
+      "dative": {
+        "f": "kleinstädtischen",
+        "m": "kleinstädtischen",
+        "n": "kleinstädtischen",
+        "p": "kleinstädtischen"
+      },
+      "genitive": {
+        "f": "kleinstädtischen",
+        "m": "kleinstädtischen",
+        "n": "kleinstädtischen",
+        "p": "kleinstädtischen"
+      },
+      "nominative": {
+        "f": "kleinstädtische",
+        "m": "kleinstädtischer",
+        "n": "kleinstädtisches",
+        "p": "kleinstädtischen"
+      }
+    },
+    "notDeclinable": false,
+    "predicativeOnly": false,
+    "singularOnly": false,
+    "strong": {
+      "accusative": {
+        "f": "kleinstädtische",
+        "m": "kleinstädtischen",
+        "n": "kleinstädtisches",
+        "p": "kleinstädtische"
+      },
+      "dative": {
+        "f": "kleinstädtischer",
+        "m": "kleinstädtischem",
+        "n": "kleinstädtischem",
+        "p": "kleinstädtischen"
+      },
+      "genitive": {
+        "f": "kleinstädtischer",
+        "m": "kleinstädtischen",
+        "n": "kleinstädtischen",
+        "p": "kleinstädtischer"
+      },
+      "nominative": {
+        "f": "kleinstädtische",
+        "m": "kleinstädtischer",
+        "n": "kleinstädtisches",
+        "p": "kleinstädtische"
+      }
+    },
+    "weak": {
+      "accusative": {
+        "f": "kleinstädtische",
+        "m": "kleinstädtischen",
+        "n": "kleinstädtische",
+        "p": "kleinstädtischen"
+      },
+      "dative": {
+        "f": "kleinstädtischen",
+        "m": "kleinstädtischen",
+        "n": "kleinstädtischen",
+        "p": "kleinstädtischen"
+      },
+      "genitive": {
+        "f": "kleinstädtischen",
+        "m": "kleinstädtischen",
+        "n": "kleinstädtischen",
+        "p": "kleinstädtischen"
+      },
+      "nominative": {
+        "f": "kleinstädtische",
+        "m": "kleinstädtische",
+        "n": "kleinstädtische",
+        "p": "kleinstädtischen"
+      }
+    }
+  },
+  {
+    "lemma": "Kleinstlebewesen",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [
+        "microorganism"
+      ],
+      "es": [
+        "microorganismo"
+      ]
+    },
+    "frequency": 0.0000012680667814689793,
+    "cases": {
+      "accusative": {
+        "plural": "Kleinstlebewesen",
+        "singular": "Kleinstlebewesen"
+      },
+      "dative": {
+        "plural": "Kleinstlebewesen",
+        "singular": "Kleinstlebewesen"
+      },
+      "genitive": {
+        "plural": "Kleinstlebewesen",
+        "singular": "Kleinstlebewesens"
+      },
+      "nominative": {
+        "plural": "Kleinstlebewesen",
+        "singular": "Kleinstlebewesen"
+      }
+    },
+    "gender": "n",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false
+  },
+  {
+    "lemma": "Kleinstwagen",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [
+        "city car"
+      ],
+      "es": []
+    },
+    "frequency": 0.0000012680667814689793,
+    "cases": {
+      "accusative": {
+        "plural": "Kleinstwägen",
+        "singular": "Kleinstwagen"
+      },
+      "dative": {
+        "plural": "Kleinstwägen",
+        "singular": "Kleinstwagen"
+      },
+      "genitive": {
+        "plural": "Kleinstwägen",
+        "singular": "Kleinstwagens"
+      },
+      "nominative": {
+        "plural": "Kleinstwägen",
+        "singular": "Kleinstwagen"
+      }
+    },
+    "gender": "m",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false
+  },
+  {
+    "lemma": "Kleinvieh",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [
+        "flock",
+        "small domestic animals",
+        "small livestock"
+      ],
+      "es": [
+        "ganado menor"
+      ]
+    },
+    "frequency": 0.0000012680667814689793,
+    "cases": {
+      "accusative": {
+        "plural": null,
+        "singular": "Kleinvieh"
+      },
+      "dative": {
+        "plural": null,
+        "singular": "Kleinvieh"
+      },
+      "genitive": {
+        "plural": null,
+        "singular": "Kleinviehs"
+      },
+      "nominative": {
+        "plural": null,
+        "singular": "Kleinvieh"
+      }
+    },
+    "gender": "n",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": true
+  },
+  {
+    "lemma": "Klemmbrett",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [
+        "clipboard"
+      ],
+      "es": []
+    },
+    "frequency": 0.0000012680667814689793,
+    "cases": {
+      "accusative": {
+        "plural": "Klemmbretter",
+        "singular": "Klemmbrett"
+      },
+      "dative": {
+        "plural": "Klemmbrettern",
+        "singular": "Klemmbrette"
+      },
+      "genitive": {
+        "plural": "Klemmbretter",
+        "singular": "Klemmbretts"
+      },
+      "nominative": {
+        "plural": "Klemmbretter",
+        "singular": "Klemmbrett"
+      }
+    },
+    "gender": "n",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false
+  },
+  {
+    "lemma": "Klepper",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": [
+        "jamelgo"
+      ]
+    },
+    "frequency": 0.0000012680667814689793,
+    "cases": {
+      "accusative": {
+        "plural": "Klepper",
+        "singular": "Klepper"
+      },
+      "dative": {
+        "plural": "Kleppern",
+        "singular": "Klepper"
+      },
+      "genitive": {
+        "plural": "Klepper",
+        "singular": "Kleppers"
+      },
+      "nominative": {
+        "plural": "Klepper",
+        "singular": "Klepper"
+      }
+    },
+    "gender": "m",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false
+  },
+  {
+    "lemma": "Kleptomanie",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [
+        "kleptomania"
+      ],
+      "es": [
+        "cleptomanía"
+      ]
+    },
+    "frequency": 0.0000012680667814689793,
+    "cases": {
+      "accusative": {
+        "plural": "Kleptomanien",
+        "singular": "Kleptomanie"
+      },
+      "dative": {
+        "plural": "Kleptomanien",
+        "singular": "Kleptomanie"
+      },
+      "genitive": {
+        "plural": "Kleptomanien",
+        "singular": "Kleptomanie"
+      },
+      "nominative": {
+        "plural": "Kleptomanien",
+        "singular": "Kleptomanie"
+      }
+    },
+    "gender": "f",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false
+  },
+  {
+    "lemma": "Kleriker",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [
+        "clergyman"
+      ],
+      "es": [
+        "clérigo"
+      ]
+    },
+    "frequency": 0.0000012680667814689793,
+    "cases": {
+      "accusative": {
+        "plural": "Kleriker",
+        "singular": "Kleriker"
+      },
+      "dative": {
+        "plural": "Klerikern",
+        "singular": "Kleriker"
+      },
+      "genitive": {
+        "plural": "Kleriker",
+        "singular": "Klerikers"
+      },
+      "nominative": {
+        "plural": "Kleriker",
+        "singular": "Kleriker"
+      }
+    },
+    "gender": "m",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false
+  },
+  {
+    "lemma": "Kletterhalle",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.0000012680667814689793,
+    "cases": {
+      "accusative": {
+        "plural": "Kletterhallen",
+        "singular": "Kletterhalle"
+      },
+      "dative": {
+        "plural": "Kletterhallen",
+        "singular": "Kletterhalle"
+      },
+      "genitive": {
+        "plural": "Kletterhallen",
+        "singular": "Kletterhalle"
+      },
+      "nominative": {
+        "plural": "Kletterhallen",
+        "singular": "Kletterhalle"
+      }
+    },
+    "gender": "f",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false
+  },
+  {
+    "lemma": "Kletterrose",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [
+        "climbing rose"
+      ],
+      "es": []
+    },
+    "frequency": 0.0000012680667814689793,
+    "cases": {
+      "accusative": {
+        "plural": "Kletterrosen",
+        "singular": "Kletterrose"
+      },
+      "dative": {
+        "plural": "Kletterrosen",
+        "singular": "Kletterrose"
+      },
+      "genitive": {
+        "plural": "Kletterrosen",
+        "singular": "Kletterrose"
+      },
+      "nominative": {
+        "plural": "Kletterrosen",
+        "singular": "Kletterrose"
+      }
+    },
+    "gender": "f",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false
+  },
+  {
+    "lemma": "Klettersteig",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [
+        "via ferrata"
+      ],
+      "es": [
+        "vía ferrata"
+      ]
+    },
+    "frequency": 0.0000012680667814689793,
+    "cases": {
+      "accusative": {
+        "plural": "Klettersteige",
+        "singular": "Klettersteig"
+      },
+      "dative": {
+        "plural": "Klettersteigen",
+        "singular": "Klettersteige"
+      },
+      "genitive": {
+        "plural": "Klettersteige",
+        "singular": "Klettersteigs"
+      },
+      "nominative": {
+        "plural": "Klettersteige",
+        "singular": "Klettersteig"
+      }
+    },
+    "gender": "m",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false
+  },
+  {
+    "lemma": "Klicken",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.0000012680667814689793,
+    "cases": {
+      "accusative": {
+        "plural": null,
+        "singular": "Klicken"
+      },
+      "dative": {
+        "plural": null,
+        "singular": "Klicken"
+      },
+      "genitive": {
+        "plural": null,
+        "singular": "Klickens"
+      },
+      "nominative": {
+        "plural": null,
+        "singular": "Klicken"
+      }
+    },
+    "gender": "n",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": true
+  },
+  {
+    "lemma": "Klickgeräusch",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.0000012680667814689793,
+    "cases": {
+      "accusative": {
+        "plural": "Klickgeräusche",
+        "singular": "Klickgeräusch"
+      },
+      "dative": {
+        "plural": "Klickgeräuschen",
+        "singular": "Klickgeräusche"
+      },
+      "genitive": {
+        "plural": "Klickgeräusche",
+        "singular": "Klickgeräusches"
+      },
+      "nominative": {
+        "plural": "Klickgeräusche",
+        "singular": "Klickgeräusch"
+      }
+    },
+    "gender": "m",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false
+  },
+  {
+    "lemma": "Klicklaut",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [
+        "click"
+      ],
+      "es": []
+    },
+    "frequency": 0.0000012680667814689793,
+    "cases": {
+      "accusative": {
+        "plural": "Klicklaute",
+        "singular": "Klicklaut"
+      },
+      "dative": {
+        "plural": "Klicklauten",
+        "singular": "Klicklaute"
+      },
+      "genitive": {
+        "plural": "Klicklaute",
+        "singular": "Klicklautes"
+      },
+      "nominative": {
+        "plural": "Klicklaute",
+        "singular": "Klicklaut"
+      }
+    },
+    "gender": "m",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false
+  },
+  {
+    "lemma": "Klientin",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [
+        "client"
+      ],
+      "es": []
+    },
+    "frequency": 0.0000012680667814689793,
+    "cases": {
+      "accusative": {
+        "plural": "Klientinnen",
+        "singular": "Klientin"
+      },
+      "dative": {
+        "plural": "Klientinnen",
+        "singular": "Klientin"
+      },
+      "genitive": {
+        "plural": "Klientinnen",
+        "singular": "Klientin"
+      },
+      "nominative": {
+        "plural": "Klientinnen",
+        "singular": "Klientin"
+      }
+    },
+    "gender": "f",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false
+  },
+  {
+    "lemma": "Klimaänderung",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.0000012680667814689793,
+    "cases": {
+      "accusative": {
+        "plural": "Klimaänderungen",
+        "singular": "Klimaänderung"
+      },
+      "dative": {
+        "plural": "Klimaänderungen",
+        "singular": "Klimaänderung"
+      },
+      "genitive": {
+        "plural": "Klimaänderungen",
+        "singular": "Klimaänderung"
+      },
+      "nominative": {
+        "plural": "Klimaänderungen",
+        "singular": "Klimaänderung"
+      }
+    },
+    "gender": "f",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false
+  },
+  {
     "lemma": "Klimaflüchtling",
     "language": "de",
     "type": "noun",
@@ -4811,6 +6579,43 @@
     },
     "superSeparable": false,
     "withSein": false,
+    "zuinfinitive": "zu kollern"
+  },
+  {
+    "lemma": "kollern",
+    "language": "de",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.0000012680667814689793,
+    "gerund": "kollernd",
+    "imperative": {
+      "spp": "kollert",
+      "sps": "koller"
+    },
+    "modal": false,
+    "perfect": "gekollert",
+    "present": {
+      "fps": "koller",
+      "spp": "kollert",
+      "sps": "kollerst",
+      "tpp": "kollern",
+      "tps": "kollert"
+    },
+    "reflexive": false,
+    "separable": false,
+    "simple": {
+      "fps": "kollerte",
+      "spp": "kollertet",
+      "sps": "kollertest",
+      "tpp": "kollerten",
+      "tps": "kollerte"
+    },
+    "superSeparable": false,
+    "withSein": true,
     "zuinfinitive": "zu kollern"
   },
   {
@@ -13614,7 +15419,7 @@
       "tps": "krankte"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu kranken"
   },
   {
@@ -14719,7 +16524,7 @@
       "tps": "kraxelte"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu kraxeln"
   },
   {
@@ -14920,7 +16725,7 @@
       "tps": "krebste"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu krebsen"
   },
   {
@@ -15468,7 +17273,7 @@
       "tps": "kreiselte"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu kreiseln"
   },
   {
@@ -22957,7 +24762,7 @@
       "tps": "kutschierte"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu kutschieren"
   },
   {
@@ -33455,7 +35260,7 @@
       "tps": "levitierte"
     },
     "superSeparable": false,
-    "withSein": false,
+    "withSein": true,
     "zuinfinitive": "zu levitieren"
   },
   {
@@ -39200,1740 +41005,6 @@
       }
     },
     "gender": "m",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": false
-  },
-  {
-    "lemma": "löffeln",
-    "language": "de",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [
-        "spoon up"
-      ],
-      "es": [
-        "comer con cuchara",
-        "servir"
-      ]
-    },
-    "frequency": 0.0000012680667814689793,
-    "gerund": "löffelnd",
-    "imperative": {
-      "spp": "löffelt",
-      "sps": "löffle"
-    },
-    "modal": false,
-    "perfect": "gelöffelt",
-    "present": {
-      "fps": "löffle",
-      "spp": "löffelt",
-      "sps": "löffelst",
-      "tpp": "löffeln",
-      "tps": "löffelt"
-    },
-    "reflexive": false,
-    "separable": false,
-    "simple": {
-      "fps": "löffelte",
-      "spp": "löffeltet",
-      "sps": "löffeltest",
-      "tpp": "löffelten",
-      "tps": "löffelte"
-    },
-    "superSeparable": false,
-    "withSein": false,
-    "zuinfinitive": "zu löffeln"
-  },
-  {
-    "lemma": "Logis",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [
-        "accommodation",
-        "lodging"
-      ],
-      "es": [
-        "albergue",
-        "hospedaje"
-      ]
-    },
-    "frequency": 0.0000012680667814689793,
-    "cases": {
-      "accusative": {
-        "plural": "Logis",
-        "singular": "Logis"
-      },
-      "dative": {
-        "plural": "Logis",
-        "singular": "Logis"
-      },
-      "genitive": {
-        "plural": "Logis",
-        "singular": "Logis"
-      },
-      "nominative": {
-        "plural": "Logis",
-        "singular": "Logis"
-      }
-    },
-    "gender": "n",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": false
-  },
-  {
-    "lemma": "Lohnarbeit",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.0000012680667814689793,
-    "cases": {
-      "accusative": {
-        "plural": "Lohnarbeiten",
-        "singular": "Lohnarbeit"
-      },
-      "dative": {
-        "plural": "Lohnarbeiten",
-        "singular": "Lohnarbeit"
-      },
-      "genitive": {
-        "plural": "Lohnarbeiten",
-        "singular": "Lohnarbeit"
-      },
-      "nominative": {
-        "plural": "Lohnarbeiten",
-        "singular": "Lohnarbeit"
-      }
-    },
-    "gender": "f",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": false
-  },
-  {
-    "lemma": "Lohnempfänger",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.0000012680667814689793,
-    "cases": {
-      "accusative": {
-        "plural": "Lohnempfänger",
-        "singular": "Lohnempfänger"
-      },
-      "dative": {
-        "plural": "Lohnempfängern",
-        "singular": "Lohnempfänger"
-      },
-      "genitive": {
-        "plural": "Lohnempfänger",
-        "singular": "Lohnempfängers"
-      },
-      "nominative": {
-        "plural": "Lohnempfänger",
-        "singular": "Lohnempfänger"
-      }
-    },
-    "gender": "m",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": false
-  },
-  {
-    "lemma": "Lohnfortzahlung",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.0000012680667814689793,
-    "cases": {
-      "accusative": {
-        "plural": "Lohnfortzahlungen",
-        "singular": "Lohnfortzahlung"
-      },
-      "dative": {
-        "plural": "Lohnfortzahlungen",
-        "singular": "Lohnfortzahlung"
-      },
-      "genitive": {
-        "plural": "Lohnfortzahlungen",
-        "singular": "Lohnfortzahlung"
-      },
-      "nominative": {
-        "plural": "Lohnfortzahlungen",
-        "singular": "Lohnfortzahlung"
-      }
-    },
-    "gender": "f",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": false
-  },
-  {
-    "lemma": "Lohnkürzung",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.0000012680667814689793,
-    "cases": {
-      "accusative": {
-        "plural": "Lohnkürzungen",
-        "singular": "Lohnkürzung"
-      },
-      "dative": {
-        "plural": "Lohnkürzungen",
-        "singular": "Lohnkürzung"
-      },
-      "genitive": {
-        "plural": "Lohnkürzungen",
-        "singular": "Lohnkürzung"
-      },
-      "nominative": {
-        "plural": "Lohnkürzungen",
-        "singular": "Lohnkürzung"
-      }
-    },
-    "gender": "f",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": false
-  },
-  {
-    "lemma": "Lohntüte",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.0000012680667814689793,
-    "cases": {
-      "accusative": {
-        "plural": "Lohntüten",
-        "singular": "Lohntüte"
-      },
-      "dative": {
-        "plural": "Lohntüten",
-        "singular": "Lohntüte"
-      },
-      "genitive": {
-        "plural": "Lohntüten",
-        "singular": "Lohntüte"
-      },
-      "nominative": {
-        "plural": "Lohntüten",
-        "singular": "Lohntüte"
-      }
-    },
-    "gender": "f",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": false
-  },
-  {
-    "lemma": "Lohnuntergrenze",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.0000012680667814689793,
-    "cases": {
-      "accusative": {
-        "plural": "Lohnuntergrenzen",
-        "singular": "Lohnuntergrenze"
-      },
-      "dative": {
-        "plural": "Lohnuntergrenzen",
-        "singular": "Lohnuntergrenze"
-      },
-      "genitive": {
-        "plural": "Lohnuntergrenzen",
-        "singular": "Lohnuntergrenze"
-      },
-      "nominative": {
-        "plural": "Lohnuntergrenzen",
-        "singular": "Lohnuntergrenze"
-      }
-    },
-    "gender": "f",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": false
-  },
-  {
-    "lemma": "Lohnzahlung",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.0000012680667814689793,
-    "cases": {
-      "accusative": {
-        "plural": "Lohnzahlungen",
-        "singular": "Lohnzahlung"
-      },
-      "dative": {
-        "plural": "Lohnzahlungen",
-        "singular": "Lohnzahlung"
-      },
-      "genitive": {
-        "plural": "Lohnzahlungen",
-        "singular": "Lohnzahlung"
-      },
-      "nominative": {
-        "plural": "Lohnzahlungen",
-        "singular": "Lohnzahlung"
-      }
-    },
-    "gender": "f",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": false
-  },
-  {
-    "lemma": "Lojban",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [
-        "Lojban"
-      ],
-      "es": [
-        "lojban"
-      ]
-    },
-    "frequency": 0.0000012680667814689793,
-    "cases": {
-      "accusative": {
-        "plural": null,
-        "singular": "Lojban"
-      },
-      "dative": {
-        "plural": null,
-        "singular": "Lojban"
-      },
-      "genitive": {
-        "plural": null,
-        "singular": "Lojbans"
-      },
-      "nominative": {
-        "plural": null,
-        "singular": "Lojban"
-      }
-    },
-    "gender": "n",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": true
-  },
-  {
-    "lemma": "Lokalblatt",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.0000012680667814689793,
-    "cases": {
-      "accusative": {
-        "plural": "Lokalblätter",
-        "singular": "Lokalblatt"
-      },
-      "dative": {
-        "plural": "Lokalblättern",
-        "singular": "Lokalblatte"
-      },
-      "genitive": {
-        "plural": "Lokalblätter",
-        "singular": "Lokalblatts"
-      },
-      "nominative": {
-        "plural": "Lokalblätter",
-        "singular": "Lokalblatt"
-      }
-    },
-    "gender": "n",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": false
-  },
-  {
-    "lemma": "Lokalität",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [
-        "locality",
-        "place"
-      ],
-      "es": []
-    },
-    "frequency": 0.0000012680667814689793,
-    "cases": {
-      "accusative": {
-        "plural": "Lokalitäten",
-        "singular": "Lokalität"
-      },
-      "dative": {
-        "plural": "Lokalitäten",
-        "singular": "Lokalität"
-      },
-      "genitive": {
-        "plural": "Lokalitäten",
-        "singular": "Lokalität"
-      },
-      "nominative": {
-        "plural": "Lokalitäten",
-        "singular": "Lokalität"
-      }
-    },
-    "gender": "f",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": false
-  },
-  {
-    "lemma": "Lokalrunde",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.0000012680667814689793,
-    "cases": {
-      "accusative": {
-        "plural": "Lokalrunden",
-        "singular": "Lokalrunde"
-      },
-      "dative": {
-        "plural": "Lokalrunden",
-        "singular": "Lokalrunde"
-      },
-      "genitive": {
-        "plural": "Lokalrunden",
-        "singular": "Lokalrunde"
-      },
-      "nominative": {
-        "plural": "Lokalrunden",
-        "singular": "Lokalrunde"
-      }
-    },
-    "gender": "f",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": false
-  },
-  {
-    "lemma": "Lokativ",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [
-        "locative"
-      ],
-      "es": [
-        "locativo"
-      ]
-    },
-    "frequency": 0.0000012680667814689793,
-    "cases": {
-      "accusative": {
-        "plural": "Lokative",
-        "singular": "Lokativ"
-      },
-      "dative": {
-        "plural": "Lokativen",
-        "singular": "Lokativ"
-      },
-      "genitive": {
-        "plural": "Lokative",
-        "singular": "Lokativs"
-      },
-      "nominative": {
-        "plural": "Lokative",
-        "singular": "Lokativ"
-      }
-    },
-    "gender": "m",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": false
-  },
-  {
-    "lemma": "Lokführerstreik",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.0000012680667814689793,
-    "cases": {
-      "accusative": {
-        "plural": "Lokführerstreike",
-        "singular": "Lokführerstreik"
-      },
-      "dative": {
-        "plural": "Lokführerstreiken",
-        "singular": "Lokführerstreike"
-      },
-      "genitive": {
-        "plural": "Lokführerstreike",
-        "singular": "Lokführerstreiks"
-      },
-      "nominative": {
-        "plural": "Lokführerstreike",
-        "singular": "Lokführerstreik"
-      }
-    },
-    "gender": "m",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": false
-  },
-  {
-    "lemma": "Lolli",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [
-        "lollipop"
-      ],
-      "es": [
-        "chupachús",
-        "chupeta"
-      ]
-    },
-    "frequency": 0.0000012680667814689793,
-    "cases": {
-      "accusative": {
-        "plural": "Lollis",
-        "singular": "Lolli"
-      },
-      "dative": {
-        "plural": "Lollis",
-        "singular": "Lolli"
-      },
-      "genitive": {
-        "plural": "Lollis",
-        "singular": "Lollis"
-      },
-      "nominative": {
-        "plural": "Lollis",
-        "singular": "Lolli"
-      }
-    },
-    "gender": "m",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": false
-  },
-  {
-    "lemma": "lombardisch",
-    "language": "de",
-    "type": "adjective",
-    "translations": {
-      "de": [],
-      "en": [
-        "Lombard"
-      ],
-      "es": [
-        "lombardo"
-      ]
-    },
-    "frequency": 0.0000012680667814689793,
-    "commonNouns": [
-      "Stadt"
-    ],
-    "mixed": {
-      "accusative": {
-        "f": "lombardische",
-        "m": "lombardischen",
-        "n": "lombardisches",
-        "p": "lombardischen"
-      },
-      "dative": {
-        "f": "lombardischen",
-        "m": "lombardischen",
-        "n": "lombardischen",
-        "p": "lombardischen"
-      },
-      "genitive": {
-        "f": "lombardischen",
-        "m": "lombardischen",
-        "n": "lombardischen",
-        "p": "lombardischen"
-      },
-      "nominative": {
-        "f": "lombardische",
-        "m": "lombardischer",
-        "n": "lombardisches",
-        "p": "lombardischen"
-      }
-    },
-    "notDeclinable": false,
-    "predicativeOnly": false,
-    "singularOnly": false,
-    "strong": {
-      "accusative": {
-        "f": "lombardische",
-        "m": "lombardischen",
-        "n": "lombardisches",
-        "p": "lombardische"
-      },
-      "dative": {
-        "f": "lombardischer",
-        "m": "lombardischem",
-        "n": "lombardischem",
-        "p": "lombardischen"
-      },
-      "genitive": {
-        "f": "lombardischer",
-        "m": "lombardischen",
-        "n": "lombardischen",
-        "p": "lombardischer"
-      },
-      "nominative": {
-        "f": "lombardische",
-        "m": "lombardischer",
-        "n": "lombardisches",
-        "p": "lombardische"
-      }
-    },
-    "weak": {
-      "accusative": {
-        "f": "lombardische",
-        "m": "lombardischen",
-        "n": "lombardische",
-        "p": "lombardischen"
-      },
-      "dative": {
-        "f": "lombardischen",
-        "m": "lombardischen",
-        "n": "lombardischen",
-        "p": "lombardischen"
-      },
-      "genitive": {
-        "f": "lombardischen",
-        "m": "lombardischen",
-        "n": "lombardischen",
-        "p": "lombardischen"
-      },
-      "nominative": {
-        "f": "lombardische",
-        "m": "lombardische",
-        "n": "lombardische",
-        "p": "lombardischen"
-      }
-    }
-  },
-  {
-    "lemma": "Looping",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [
-        "loop"
-      ],
-      "es": []
-    },
-    "frequency": 0.0000012680667814689793,
-    "cases": {
-      "accusative": {
-        "plural": "Loopings",
-        "singular": "Looping"
-      },
-      "dative": {
-        "plural": "Loopings",
-        "singular": "Looping"
-      },
-      "genitive": {
-        "plural": "Loopings",
-        "singular": "Loopings"
-      },
-      "nominative": {
-        "plural": "Loopings",
-        "singular": "Looping"
-      }
-    },
-    "gender": "m",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": false
-  },
-  {
-    "lemma": "Lorgnette",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [
-        "lorgnette"
-      ],
-      "es": []
-    },
-    "frequency": 0.0000012680667814689793,
-    "cases": {
-      "accusative": {
-        "plural": "Lorgnetten",
-        "singular": "Lorgnette"
-      },
-      "dative": {
-        "plural": "Lorgnetten",
-        "singular": "Lorgnette"
-      },
-      "genitive": {
-        "plural": "Lorgnetten",
-        "singular": "Lorgnette"
-      },
-      "nominative": {
-        "plural": "Lorgnetten",
-        "singular": "Lorgnette"
-      }
-    },
-    "gender": "f",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": false
-  },
-  {
-    "lemma": "Löschpapier",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [
-        "blotting paper"
-      ],
-      "es": [
-        "papel secante",
-        "secante"
-      ]
-    },
-    "frequency": 0.0000012680667814689793,
-    "cases": {
-      "accusative": {
-        "plural": "Löschpapiere",
-        "singular": "Löschpapier"
-      },
-      "dative": {
-        "plural": "Löschpapieren",
-        "singular": "Löschpapiere"
-      },
-      "genitive": {
-        "plural": "Löschpapiere",
-        "singular": "Löschpapiers"
-      },
-      "nominative": {
-        "plural": "Löschpapiere",
-        "singular": "Löschpapier"
-      }
-    },
-    "gender": "n",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": false
-  },
-  {
-    "lemma": "Löschteich",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [
-        "fire pond",
-        "static water tank"
-      ],
-      "es": []
-    },
-    "frequency": 0.0000012680667814689793,
-    "cases": {
-      "accusative": {
-        "plural": "Löschteiche",
-        "singular": "Löschteich"
-      },
-      "dative": {
-        "plural": "Löschteichen",
-        "singular": "Löschteiche"
-      },
-      "genitive": {
-        "plural": "Löschteiche",
-        "singular": "Löschteichs"
-      },
-      "nominative": {
-        "plural": "Löschteiche",
-        "singular": "Löschteich"
-      }
-    },
-    "gender": "m",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": false
-  },
-  {
-    "lemma": "Lösegeldforderung",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.0000012680667814689793,
-    "cases": {
-      "accusative": {
-        "plural": "Lösegeldforderungen",
-        "singular": "Lösegeldforderung"
-      },
-      "dative": {
-        "plural": "Lösegeldforderungen",
-        "singular": "Lösegeldforderung"
-      },
-      "genitive": {
-        "plural": "Lösegeldforderungen",
-        "singular": "Lösegeldforderung"
-      },
-      "nominative": {
-        "plural": "Lösegeldforderungen",
-        "singular": "Lösegeldforderung"
-      }
-    },
-    "gender": "f",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": false
-  },
-  {
-    "lemma": "loseisen",
-    "language": "de",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [
-        "get away from, get out of",
-        "get something from someone, get something out of someone"
-      ],
-      "es": []
-    },
-    "frequency": 0.0000012680667814689793,
-    "gerund": "loseisend",
-    "imperative": {
-      "spp": "eist los",
-      "sps": "eis los"
-    },
-    "modal": false,
-    "perfect": "losgeeist",
-    "present": {
-      "fps": "eise los",
-      "spp": "eist los",
-      "sps": "eist los",
-      "tpp": "eisen los",
-      "tps": "eist los"
-    },
-    "reflexive": false,
-    "separable": true,
-    "simple": {
-      "fps": "eiste los",
-      "spp": "eistet los",
-      "sps": "eistest los",
-      "tpp": "eisten los",
-      "tps": "eiste los"
-    },
-    "superSeparable": false,
-    "withSein": false,
-    "zuinfinitive": "loszueisen"
-  },
-  {
-    "lemma": "Losglück",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.0000012680667814689793,
-    "cases": {
-      "accusative": {
-        "plural": null,
-        "singular": "Losglück"
-      },
-      "dative": {
-        "plural": null,
-        "singular": "Losglücke"
-      },
-      "genitive": {
-        "plural": null,
-        "singular": "Losglücks"
-      },
-      "nominative": {
-        "plural": null,
-        "singular": "Losglück"
-      }
-    },
-    "gender": "n",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": true
-  },
-  {
-    "lemma": "losjoggen",
-    "language": "de",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.0000012680667814689793,
-    "gerund": "losjoggend",
-    "imperative": {
-      "spp": "joggt los",
-      "sps": "jogg los"
-    },
-    "modal": false,
-    "perfect": "losgejoggt",
-    "present": {
-      "fps": "jogge los",
-      "spp": "joggt los",
-      "sps": "joggst los",
-      "tpp": "joggen los",
-      "tps": "joggt los"
-    },
-    "reflexive": false,
-    "separable": true,
-    "simple": {
-      "fps": "joggte los",
-      "spp": "joggtet los",
-      "sps": "joggtest los",
-      "tpp": "joggten los",
-      "tps": "joggte los"
-    },
-    "superSeparable": false,
-    "withSein": false,
-    "zuinfinitive": "loszujoggen"
-  },
-  {
-    "lemma": "loskreischen",
-    "language": "de",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.0000012680667814689793,
-    "gerund": "loskreischend",
-    "imperative": {
-      "spp": "kreischt los",
-      "sps": "kreisch los"
-    },
-    "modal": false,
-    "perfect": "losgekreischt",
-    "present": {
-      "fps": "kreische los",
-      "spp": "kreischt los",
-      "sps": "kreischst los",
-      "tpp": "kreischen los",
-      "tps": "kreischt los"
-    },
-    "reflexive": false,
-    "separable": true,
-    "simple": {
-      "fps": "kreischte los",
-      "spp": "kreischtet los",
-      "sps": "kreischtest los",
-      "tpp": "kreischten los",
-      "tps": "kreischte los"
-    },
-    "superSeparable": false,
-    "withSein": false,
-    "zuinfinitive": "loszukreischen"
-  },
-  {
-    "lemma": "losmarschieren",
-    "language": "de",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [
-        "march off"
-      ],
-      "es": []
-    },
-    "frequency": 0.0000012680667814689793,
-    "gerund": "losmarschierend",
-    "imperative": {
-      "spp": "marschiert los",
-      "sps": "marschier los"
-    },
-    "modal": false,
-    "perfect": "losmarschiert",
-    "present": {
-      "fps": "marschiere los",
-      "spp": "marschiert los",
-      "sps": "marschierst los",
-      "tpp": "marschieren los",
-      "tps": "marschiert los"
-    },
-    "reflexive": false,
-    "separable": true,
-    "simple": {
-      "fps": "marschierte los",
-      "spp": "marschiertet los",
-      "sps": "marschiertest los",
-      "tpp": "marschierten los",
-      "tps": "marschierte los"
-    },
-    "superSeparable": false,
-    "withSein": false,
-    "zuinfinitive": "loszumarschieren"
-  },
-  {
-    "lemma": "losrasen",
-    "language": "de",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.0000012680667814689793,
-    "gerund": "losrasend",
-    "imperative": {
-      "spp": "rast los",
-      "sps": "ras los"
-    },
-    "modal": false,
-    "perfect": "losgerast",
-    "present": {
-      "fps": "rase los",
-      "spp": "rast los",
-      "sps": "rast los",
-      "tpp": "rasen los",
-      "tps": "rast los"
-    },
-    "reflexive": false,
-    "separable": true,
-    "simple": {
-      "fps": "raste los",
-      "spp": "rastet los",
-      "sps": "rastest los",
-      "tpp": "rasten los",
-      "tps": "raste los"
-    },
-    "superSeparable": false,
-    "withSein": false,
-    "zuinfinitive": "loszurasen"
-  },
-  {
-    "lemma": "Lost",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.0000012680667814689793,
-    "cases": {
-      "accusative": {
-        "plural": null,
-        "singular": "Lost"
-      },
-      "dative": {
-        "plural": null,
-        "singular": "Loste"
-      },
-      "genitive": {
-        "plural": null,
-        "singular": "Lostes"
-      },
-      "nominative": {
-        "plural": null,
-        "singular": "Lost"
-      }
-    },
-    "gender": "m",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": true
-  },
-  {
-    "lemma": "Lösungsmöglichkeit",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.0000012680667814689793,
-    "cases": {
-      "accusative": {
-        "plural": "Lösungsmöglichkeiten",
-        "singular": "Lösungsmöglichkeit"
-      },
-      "dative": {
-        "plural": "Lösungsmöglichkeiten",
-        "singular": "Lösungsmöglichkeit"
-      },
-      "genitive": {
-        "plural": "Lösungsmöglichkeiten",
-        "singular": "Lösungsmöglichkeit"
-      },
-      "nominative": {
-        "plural": "Lösungsmöglichkeiten",
-        "singular": "Lösungsmöglichkeit"
-      }
-    },
-    "gender": "f",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": false
-  },
-  {
-    "lemma": "lösungsorientiert",
-    "language": "de",
-    "type": "adjective",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.0000012680667814689793,
-    "commonNouns": [],
-    "mixed": {
-      "accusative": {
-        "f": "lösungsorientierte",
-        "m": "lösungsorientierten",
-        "n": "lösungsorientiertes",
-        "p": "lösungsorientierten"
-      },
-      "dative": {
-        "f": "lösungsorientierten",
-        "m": "lösungsorientierten",
-        "n": "lösungsorientierten",
-        "p": "lösungsorientierten"
-      },
-      "genitive": {
-        "f": "lösungsorientierten",
-        "m": "lösungsorientierten",
-        "n": "lösungsorientierten",
-        "p": "lösungsorientierten"
-      },
-      "nominative": {
-        "f": "lösungsorientierte",
-        "m": "lösungsorientierter",
-        "n": "lösungsorientiertes",
-        "p": "lösungsorientierten"
-      }
-    },
-    "notDeclinable": false,
-    "predicativeOnly": false,
-    "singularOnly": false,
-    "strong": {
-      "accusative": {
-        "f": "lösungsorientierte",
-        "m": "lösungsorientierten",
-        "n": "lösungsorientiertes",
-        "p": "lösungsorientierte"
-      },
-      "dative": {
-        "f": "lösungsorientierter",
-        "m": "lösungsorientiertem",
-        "n": "lösungsorientiertem",
-        "p": "lösungsorientierten"
-      },
-      "genitive": {
-        "f": "lösungsorientierter",
-        "m": "lösungsorientierten",
-        "n": "lösungsorientierten",
-        "p": "lösungsorientierter"
-      },
-      "nominative": {
-        "f": "lösungsorientierte",
-        "m": "lösungsorientierter",
-        "n": "lösungsorientiertes",
-        "p": "lösungsorientierte"
-      }
-    },
-    "weak": {
-      "accusative": {
-        "f": "lösungsorientierte",
-        "m": "lösungsorientierten",
-        "n": "lösungsorientierte",
-        "p": "lösungsorientierten"
-      },
-      "dative": {
-        "f": "lösungsorientierten",
-        "m": "lösungsorientierten",
-        "n": "lösungsorientierten",
-        "p": "lösungsorientierten"
-      },
-      "genitive": {
-        "f": "lösungsorientierten",
-        "m": "lösungsorientierten",
-        "n": "lösungsorientierten",
-        "p": "lösungsorientierten"
-      },
-      "nominative": {
-        "f": "lösungsorientierte",
-        "m": "lösungsorientierte",
-        "n": "lösungsorientierte",
-        "p": "lösungsorientierten"
-      }
-    }
-  },
-  {
-    "lemma": "Lösungsversuch",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.0000012680667814689793,
-    "cases": {
-      "accusative": {
-        "plural": "Lösungsversuche",
-        "singular": "Lösungsversuch"
-      },
-      "dative": {
-        "plural": "Lösungsversuchen",
-        "singular": "Lösungsversuche"
-      },
-      "genitive": {
-        "plural": "Lösungsversuche",
-        "singular": "Lösungsversuchs"
-      },
-      "nominative": {
-        "plural": "Lösungsversuche",
-        "singular": "Lösungsversuch"
-      }
-    },
-    "gender": "m",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": false
-  },
-  {
-    "lemma": "Lösungsweg",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.0000012680667814689793,
-    "cases": {
-      "accusative": {
-        "plural": "Lösungswege",
-        "singular": "Lösungsweg"
-      },
-      "dative": {
-        "plural": "Lösungswegen",
-        "singular": "Lösungswege"
-      },
-      "genitive": {
-        "plural": "Lösungswege",
-        "singular": "Lösungswegs"
-      },
-      "nominative": {
-        "plural": "Lösungswege",
-        "singular": "Lösungsweg"
-      }
-    },
-    "gender": "m",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": false
-  },
-  {
-    "lemma": "Lotion",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.0000012680667814689793,
-    "cases": {
-      "accusative": {
-        "plural": "Lotions",
-        "singular": "Lotion"
-      },
-      "dative": {
-        "plural": "Lotions",
-        "singular": "Lotion"
-      },
-      "genitive": {
-        "plural": "Lotions",
-        "singular": "Lotion"
-      },
-      "nominative": {
-        "plural": "Lotions",
-        "singular": "Lotion"
-      }
-    },
-    "gender": "f",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": false
-  },
-  {
-    "lemma": "Lotos",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [
-        "lotos"
-      ],
-      "es": []
-    },
-    "frequency": 0.0000012680667814689793,
-    "cases": {
-      "accusative": {
-        "plural": "Lotos",
-        "singular": "Lotos"
-      },
-      "dative": {
-        "plural": "Lotos",
-        "singular": "Lotos"
-      },
-      "genitive": {
-        "plural": "Lotos",
-        "singular": "Lotos"
-      },
-      "nominative": {
-        "plural": "Lotos",
-        "singular": "Lotos"
-      }
-    },
-    "gender": "m",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": false
-  },
-  {
-    "lemma": "Lotsenboot",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [
-        "pilot boat"
-      ],
-      "es": []
-    },
-    "frequency": 0.0000012680667814689793,
-    "cases": {
-      "accusative": {
-        "plural": "Lotsenboote",
-        "singular": "Lotsenboot"
-      },
-      "dative": {
-        "plural": "Lotsenbooten",
-        "singular": "Lotsenboote"
-      },
-      "genitive": {
-        "plural": "Lotsenboote",
-        "singular": "Lotsenbootes"
-      },
-      "nominative": {
-        "plural": "Lotsenboote",
-        "singular": "Lotsenboot"
-      }
-    },
-    "gender": "n",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": false
-  },
-  {
-    "lemma": "Lotterbett",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.0000012680667814689793,
-    "cases": {
-      "accusative": {
-        "plural": "Lotterbetten",
-        "singular": "Lotterbett"
-      },
-      "dative": {
-        "plural": "Lotterbetten",
-        "singular": "Lotterbette"
-      },
-      "genitive": {
-        "plural": "Lotterbetten",
-        "singular": "Lotterbetts"
-      },
-      "nominative": {
-        "plural": "Lotterbetten",
-        "singular": "Lotterbett"
-      }
-    },
-    "gender": "n",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": false
-  },
-  {
-    "lemma": "Lover",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [
-        "lover"
-      ],
-      "es": []
-    },
-    "frequency": 0.0000012680667814689793,
-    "cases": {
-      "accusative": {
-        "plural": "Lovers",
-        "singular": "Lover"
-      },
-      "dative": {
-        "plural": "Lovers",
-        "singular": "Lover"
-      },
-      "genitive": {
-        "plural": "Lovers",
-        "singular": "Lovers"
-      },
-      "nominative": {
-        "plural": "Lovers",
-        "singular": "Lover"
-      }
-    },
-    "gender": "m",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": false
-  },
-  {
-    "lemma": "Löwenbändiger",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [
-        "lion tamer"
-      ],
-      "es": [
-        "domador de leones"
-      ]
-    },
-    "frequency": 0.0000012680667814689793,
-    "cases": {
-      "accusative": {
-        "plural": "Löwenbändiger",
-        "singular": "Löwenbändiger"
-      },
-      "dative": {
-        "plural": "Löwenbändigern",
-        "singular": "Löwenbändiger"
-      },
-      "genitive": {
-        "plural": "Löwenbändiger",
-        "singular": "Löwenbändigers"
-      },
-      "nominative": {
-        "plural": "Löwenbändiger",
-        "singular": "Löwenbändiger"
-      }
-    },
-    "gender": "m",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": false
-  },
-  {
-    "lemma": "Löwenhaut",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [
-        "lion skin"
-      ],
-      "es": []
-    },
-    "frequency": 0.0000012680667814689793,
-    "cases": {
-      "accusative": {
-        "plural": "Löwenhäute",
-        "singular": "Löwenhaut"
-      },
-      "dative": {
-        "plural": "Löwenhäuten",
-        "singular": "Löwenhaut"
-      },
-      "genitive": {
-        "plural": "Löwenhäute",
-        "singular": "Löwenhaut"
-      },
-      "nominative": {
-        "plural": "Löwenhäute",
-        "singular": "Löwenhaut"
-      }
-    },
-    "gender": "f",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": false
-  },
-  {
-    "lemma": "Löwenkäfig",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.0000012680667814689793,
-    "cases": {
-      "accusative": {
-        "plural": "Löwenkäfige",
-        "singular": "Löwenkäfig"
-      },
-      "dative": {
-        "plural": "Löwenkäfigen",
-        "singular": "Löwenkäfig"
-      },
-      "genitive": {
-        "plural": "Löwenkäfige",
-        "singular": "Löwenkäfigs"
-      },
-      "nominative": {
-        "plural": "Löwenkäfige",
-        "singular": "Löwenkäfig"
-      }
-    },
-    "gender": "m",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": false
-  },
-  {
-    "lemma": "Löwenmaul",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [
-        "dragon flower",
-        "snapdragon"
-      ],
-      "es": [
-        "boca de dragón",
-        "dragón"
-      ]
-    },
-    "frequency": 0.0000012680667814689793,
-    "cases": {
-      "accusative": {
-        "plural": "Löwenmäuler",
-        "singular": "Löwenmaul"
-      },
-      "dative": {
-        "plural": "Löwenmäulern",
-        "singular": "Löwenmaule"
-      },
-      "genitive": {
-        "plural": "Löwenmäuler",
-        "singular": "Löwenmauls"
-      },
-      "nominative": {
-        "plural": "Löwenmäuler",
-        "singular": "Löwenmaul"
-      }
-    },
-    "gender": "n",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": false
-  },
-  {
-    "lemma": "Ludographie",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.0000012680667814689793,
-    "cases": {
-      "accusative": {
-        "plural": "Ludographien",
-        "singular": "Ludographie"
-      },
-      "dative": {
-        "plural": "Ludographien",
-        "singular": "Ludographie"
-      },
-      "genitive": {
-        "plural": "Ludographien",
-        "singular": "Ludographie"
-      },
-      "nominative": {
-        "plural": "Ludographien",
-        "singular": "Ludographie"
-      }
-    },
-    "gender": "f",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": false
-  },
-  {
-    "lemma": "Luftabwehrrakete",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.0000012680667814689793,
-    "cases": {
-      "accusative": {
-        "plural": "Luftabwehrraketen",
-        "singular": "Luftabwehrrakete"
-      },
-      "dative": {
-        "plural": "Luftabwehrraketen",
-        "singular": "Luftabwehrrakete"
-      },
-      "genitive": {
-        "plural": "Luftabwehrraketen",
-        "singular": "Luftabwehrrakete"
-      },
-      "nominative": {
-        "plural": "Luftabwehrraketen",
-        "singular": "Luftabwehrrakete"
-      }
-    },
-    "gender": "f",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": false
-  },
-  {
-    "lemma": "Luftbefeuchter",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [
-        "humidifier"
-      ],
-      "es": [
-        "humidificador"
-      ]
-    },
-    "frequency": 0.0000012680667814689793,
-    "cases": {
-      "accusative": {
-        "plural": "Luftbefeuchter",
-        "singular": "Luftbefeuchter"
-      },
-      "dative": {
-        "plural": "Luftbefeuchtern",
-        "singular": "Luftbefeuchter"
-      },
-      "genitive": {
-        "plural": "Luftbefeuchter",
-        "singular": "Luftbefeuchters"
-      },
-      "nominative": {
-        "plural": "Luftbefeuchter",
-        "singular": "Luftbefeuchter"
-      }
-    },
-    "gender": "m",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": false
-  },
-  {
-    "lemma": "Luftbewegung",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.0000012680667814689793,
-    "cases": {
-      "accusative": {
-        "plural": "Luftbewegungen",
-        "singular": "Luftbewegung"
-      },
-      "dative": {
-        "plural": "Luftbewegungen",
-        "singular": "Luftbewegung"
-      },
-      "genitive": {
-        "plural": "Luftbewegungen",
-        "singular": "Luftbewegung"
-      },
-      "nominative": {
-        "plural": "Luftbewegungen",
-        "singular": "Luftbewegung"
-      }
-    },
-    "gender": "f",
     "noArticle": false,
     "pluralOnly": false,
     "singularOnly": false
