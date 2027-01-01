@@ -67,7 +67,7 @@
       "en": [],
       "es": []
     },
-    "frequency": 0.10413322496900651,
+    "frequency": 0.10699917376014861,
     "future": {
       "fpp": "estaremos",
       "fps": "estaré",
@@ -89,6 +89,7 @@
       "tps": "estaba"
     },
     "modal": false,
+    "participle": "estado",
     "present": {
       "fpp": "estamos",
       "fps": "estoy",
@@ -9700,29 +9701,6 @@
     "gender": "m"
   },
   {
-    "lemma": "estado",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.002865948791145967,
-    "future": {},
-    "gerund": "",
-    "imperative": {
-      "spp": "",
-      "sps": ""
-    },
-    "imperfect": {},
-    "modal": false,
-    "participle": "",
-    "present": {},
-    "preterite": {},
-    "pronomial": false
-  },
-  {
     "lemma": "contar",
     "language": "es",
     "type": "verb",
@@ -13786,6 +13764,67 @@
     "pronomial": false
   },
   {
+    "lemma": "caminar",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [
+        "bewegen",
+        "fahren",
+        "gehen",
+        "schreiten"
+      ],
+      "en": [
+        "cover",
+        "move",
+        "travel",
+        "walk"
+      ],
+      "es": []
+    },
+    "frequency": 0.0019181369756923515,
+    "future": {
+      "fpp": "caminaremos",
+      "fps": "caminaré",
+      "spp": "caminaréis",
+      "sps": "caminarás",
+      "tpp": "caminarán",
+      "tps": "caminará"
+    },
+    "gerund": "caminando",
+    "imperative": {
+      "spp": "caminad",
+      "sps": "camina"
+    },
+    "imperfect": {
+      "fpp": "caminábamos",
+      "fps": "caminaba",
+      "spp": "caminabais",
+      "sps": "caminabas",
+      "tpp": "caminaban",
+      "tps": "caminaba"
+    },
+    "modal": false,
+    "participle": "caminado",
+    "present": {
+      "fpp": "caminamos",
+      "fps": "camino",
+      "spp": "camináis",
+      "sps": "caminas",
+      "tpp": "caminan",
+      "tps": "camina"
+    },
+    "preterite": {
+      "fpp": "caminamos",
+      "fps": "caminé",
+      "spp": "caminasteis",
+      "sps": "caminaste",
+      "tpp": "caminaron",
+      "tps": "caminó"
+    },
+    "pronomial": false
+  },
+  {
     "lemma": "enseñar",
     "language": "es",
     "type": "verb",
@@ -13899,67 +13938,6 @@
       "sps": "lograste",
       "tpp": "lograron",
       "tps": "logró"
-    },
-    "pronomial": false
-  },
-  {
-    "lemma": "caminar",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [
-        "bewegen",
-        "fahren",
-        "gehen",
-        "schreiten"
-      ],
-      "en": [
-        "cover",
-        "move",
-        "travel",
-        "walk"
-      ],
-      "es": []
-    },
-    "frequency": 0.001909131637778303,
-    "future": {
-      "fpp": "caminaremos",
-      "fps": "caminaré",
-      "spp": "caminaréis",
-      "sps": "caminarás",
-      "tpp": "caminarán",
-      "tps": "caminará"
-    },
-    "gerund": "caminando",
-    "imperative": {
-      "spp": "caminad",
-      "sps": "camina"
-    },
-    "imperfect": {
-      "fpp": "caminábamos",
-      "fps": "caminaba",
-      "spp": "caminabais",
-      "sps": "caminabas",
-      "tpp": "caminaban",
-      "tps": "caminaba"
-    },
-    "modal": false,
-    "participle": "caminado",
-    "present": {
-      "fpp": "caminamos",
-      "fps": "camino",
-      "spp": "camináis",
-      "sps": "caminas",
-      "tpp": "caminan",
-      "tps": "camina"
-    },
-    "preterite": {
-      "fpp": "caminamos",
-      "fps": "caminé",
-      "spp": "caminasteis",
-      "sps": "caminaste",
-      "tpp": "caminaron",
-      "tps": "caminó"
     },
     "pronomial": false
   },
@@ -39862,5 +39840,25 @@
       }
     },
     "gender": "m"
+  },
+  {
+    "lemma": "señal",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [
+        "sign"
+      ],
+      "es": []
+    },
+    "frequency": 0.0004907909163156481,
+    "cases": {
+      "na": {
+        "plural": "señales",
+        "singular": "señal"
+      }
+    },
+    "gender": "f"
   }
 ]

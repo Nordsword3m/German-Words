@@ -1,28 +1,5 @@
 [
   {
-    "lemma": "iluminado",
-    "language": "es",
-    "type": "adjective",
-    "translations": {
-      "de": [
-        "erleuchtet"
-      ],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.0000720427033123884,
-    "commonNouns": [],
-    "forms": {
-      "na": {
-        "f": "iluminada",
-        "fp": "iluminadas",
-        "m": "iluminado",
-        "p": "iluminados"
-      }
-    },
-    "invariable": false
-  },
-  {
     "lemma": "librarse",
     "language": "es",
     "type": "verb",
@@ -24247,29 +24224,6 @@
     "gender": "f"
   },
   {
-    "lemma": "cierre",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.00005178069300577916,
-    "future": {},
-    "gerund": "",
-    "imperative": {
-      "spp": "",
-      "sps": ""
-    },
-    "imperfect": {},
-    "modal": false,
-    "participle": "",
-    "present": {},
-    "preterite": {},
-    "pronomial": false
-  },
-  {
     "lemma": "congelador",
     "language": "es",
     "type": "noun",
@@ -28624,5 +28578,44 @@
       "tps": "exportó"
     },
     "pronomial": false
+  },
+  {
+    "lemma": "fatiga",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000049529358527267024,
+    "cases": {
+      "na": {
+        "plural": "fatigas",
+        "singular": "fatiga"
+      }
+    },
+    "gender": "f"
+  },
+  {
+    "lemma": "fibra",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [
+        "Ballaststoff",
+        "Faser"
+      ],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000049529358527267024,
+    "cases": {
+      "na": {
+        "plural": "fibras",
+        "singular": "fibra"
+      }
+    },
+    "gender": "f"
   }
 ]

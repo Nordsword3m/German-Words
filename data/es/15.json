@@ -1,151 +1,5 @@
 [
   {
-    "lemma": "carcoma",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000004502668957024276,
-    "cases": {
-      "na": {
-        "plural": "carcomas",
-        "singular": "carcoma"
-      }
-    },
-    "gender": "f"
-  },
-  {
-    "lemma": "carcomer",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [
-        "eat away"
-      ],
-      "es": []
-    },
-    "frequency": 0.000004502668957024276,
-    "future": {
-      "fpp": "carcomeremos",
-      "fps": "carcomeré",
-      "spp": "carcomeréis",
-      "sps": "carcomerás",
-      "tpp": "carcomerán",
-      "tps": "carcomerá"
-    },
-    "gerund": "carcomiendo",
-    "imperative": {
-      "spp": "carcomed",
-      "sps": "carcome"
-    },
-    "imperfect": {
-      "fpp": "carcomíamos",
-      "fps": "carcomía",
-      "spp": "carcomíais",
-      "sps": "carcomías",
-      "tpp": "carcomían",
-      "tps": "carcomía"
-    },
-    "modal": false,
-    "participle": "carcomido",
-    "present": {
-      "fpp": "carcomemos",
-      "fps": "carcomo",
-      "spp": "carcoméis",
-      "sps": "carcomes",
-      "tpp": "carcomen",
-      "tps": "carcome"
-    },
-    "preterite": {
-      "fpp": "carcomimos",
-      "fps": "carcomí",
-      "spp": "carcomisteis",
-      "sps": "carcomiste",
-      "tpp": "carcomieron",
-      "tps": "carcomió"
-    },
-    "pronomial": false
-  },
-  {
-    "lemma": "cardamomo",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000004502668957024276,
-    "cases": {
-      "na": {
-        "plural": "cardamomos",
-        "singular": "cardamomo"
-      }
-    },
-    "gender": "m"
-  },
-  {
-    "lemma": "cardar",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [
-        "kardieren",
-        "krempeln",
-        "kämmen"
-      ],
-      "en": [
-        "card"
-      ],
-      "es": []
-    },
-    "frequency": 0.000004502668957024276,
-    "future": {
-      "fpp": "cardaremos",
-      "fps": "cardaré",
-      "spp": "cardaréis",
-      "sps": "cardarás",
-      "tpp": "cardarán",
-      "tps": "cardará"
-    },
-    "gerund": "cardando",
-    "imperative": {
-      "spp": "cardad",
-      "sps": "carda"
-    },
-    "imperfect": {
-      "fpp": "cardábamos",
-      "fps": "cardaba",
-      "spp": "cardabais",
-      "sps": "cardabas",
-      "tpp": "cardaban",
-      "tps": "cardaba"
-    },
-    "modal": false,
-    "participle": "cardado",
-    "present": {
-      "fpp": "cardamos",
-      "fps": "cardo",
-      "spp": "cardáis",
-      "sps": "cardas",
-      "tpp": "cardan",
-      "tps": "carda"
-    },
-    "preterite": {
-      "fpp": "cardamos",
-      "fps": "cardé",
-      "spp": "cardasteis",
-      "sps": "cardaste",
-      "tpp": "cardaron",
-      "tps": "cardó"
-    },
-    "pronomial": false
-  },
-  {
     "lemma": "carestía",
     "language": "es",
     "type": "noun",
@@ -27696,5 +27550,85 @@
       }
     },
     "invariable": false
+  },
+  {
+    "lemma": "incongruencia",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000004502668957024276,
+    "cases": {
+      "na": {
+        "plural": "incongruencias",
+        "singular": "incongruencia"
+      }
+    },
+    "gender": "f"
+  },
+  {
+    "lemma": "incontestable",
+    "language": "es",
+    "type": "adjective",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000004502668957024276,
+    "commonNouns": [],
+    "forms": {
+      "na": {
+        "f": "incontestable",
+        "fp": "incontestables",
+        "m": "incontestable",
+        "p": "incontestables"
+      }
+    },
+    "invariable": true
+  },
+  {
+    "lemma": "incordio",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000004502668957024276,
+    "cases": {
+      "na": {
+        "plural": "incordios",
+        "singular": "incordio"
+      }
+    },
+    "gender": "m"
+  },
+  {
+    "lemma": "incorruptible",
+    "language": "es",
+    "type": "adjective",
+    "translations": {
+      "de": [],
+      "en": [
+        "incorruptible"
+      ],
+      "es": []
+    },
+    "frequency": 0.000004502668957024276,
+    "commonNouns": [],
+    "forms": {
+      "na": {
+        "f": "incorruptible",
+        "fp": "incorruptibles",
+        "m": "incorruptible",
+        "p": "incorruptibles"
+      }
+    },
+    "invariable": true
   }
 ]

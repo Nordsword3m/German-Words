@@ -1,116 +1,5 @@
 [
   {
-    "lemma": "calzado",
-    "language": "es",
-    "type": "adjective",
-    "translations": {
-      "de": [
-        "Schuh"
-      ],
-      "en": [
-        "shoe"
-      ],
-      "es": []
-    },
-    "frequency": 0.000002251334478512138,
-    "commonNouns": [],
-    "forms": {
-      "na": {
-        "f": "calzada",
-        "fp": "calzadas",
-        "m": "calzado",
-        "p": "calzados"
-      }
-    },
-    "invariable": false
-  },
-  {
-    "lemma": "calzón",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000002251334478512138,
-    "cases": {
-      "na": {
-        "plural": "calzones",
-        "singular": "calzón"
-      }
-    },
-    "gender": "m"
-  },
-  {
-    "lemma": "camafeo",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [
-        "Camaieu"
-      ],
-      "en": [
-        "cameo"
-      ],
-      "es": []
-    },
-    "frequency": 0.000002251334478512138,
-    "cases": {
-      "na": {
-        "plural": "camafeos",
-        "singular": "camafeo"
-      }
-    },
-    "gender": "m"
-  },
-  {
-    "lemma": "camandulero",
-    "language": "es",
-    "type": "adjective",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000002251334478512138,
-    "commonNouns": [],
-    "forms": {
-      "na": {
-        "f": "camandulera",
-        "fp": "camanduleras",
-        "m": "camandulero",
-        "p": "camanduleros"
-      }
-    },
-    "invariable": false
-  },
-  {
-    "lemma": "camarilla",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [
-        "Kamarilla"
-      ],
-      "en": [
-        "cabal",
-        "camarilla",
-        "clique",
-        "coterie"
-      ],
-      "es": []
-    },
-    "frequency": 0.000002251334478512138,
-    "cases": {
-      "na": {
-        "plural": "camarillas",
-        "singular": "camarilla"
-      }
-    },
-    "gender": "f"
-  },
-  {
     "lemma": "cambiante",
     "language": "es",
     "type": "noun",
@@ -28574,6 +28463,167 @@
       "sps": "engrosaste",
       "tpp": "engrosaron",
       "tps": "engrosó"
+    },
+    "pronomial": false
+  },
+  {
+    "lemma": "engrudo",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [
+        "Geschlagener Eierteig",
+        "Kleister"
+      ],
+      "en": [
+        "batter"
+      ],
+      "es": []
+    },
+    "frequency": 0.000002251334478512138,
+    "cases": {
+      "na": {
+        "plural": "engrudos",
+        "singular": "engrudo"
+      }
+    },
+    "gender": "m"
+  },
+  {
+    "lemma": "enharinar",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000002251334478512138,
+    "future": {
+      "fpp": "enharinaremos",
+      "fps": "enharinaré",
+      "spp": "enharinaréis",
+      "sps": "enharinarás",
+      "tpp": "enharinarán",
+      "tps": "enharinará"
+    },
+    "gerund": "enharinando",
+    "imperative": {
+      "spp": "enharinad",
+      "sps": "enharina"
+    },
+    "imperfect": {
+      "fpp": "enharinábamos",
+      "fps": "enharinaba",
+      "spp": "enharinabais",
+      "sps": "enharinabas",
+      "tpp": "enharinaban",
+      "tps": "enharinaba"
+    },
+    "modal": false,
+    "participle": "enharinado",
+    "present": {
+      "fpp": "enharinamos",
+      "fps": "enharino",
+      "spp": "enharináis",
+      "sps": "enharinas",
+      "tpp": "enharinan",
+      "tps": "enharina"
+    },
+    "preterite": {
+      "fpp": "enharinamos",
+      "fps": "enhariné",
+      "spp": "enharinasteis",
+      "sps": "enharinaste",
+      "tpp": "enharinaron",
+      "tps": "enharinó"
+    },
+    "pronomial": false
+  },
+  {
+    "lemma": "enhorabuena",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000002251334478512138,
+    "cases": {
+      "na": {
+        "plural": "enhorabuenas",
+        "singular": "enhorabuena"
+      }
+    },
+    "gender": "f"
+  },
+  {
+    "lemma": "enlatado",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000002251334478512138,
+    "cases": {
+      "na": {
+        "plural": "enlatados",
+        "singular": "enlatado"
+      }
+    },
+    "gender": "m"
+  },
+  {
+    "lemma": "enlatar",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000002251334478512138,
+    "future": {
+      "fpp": "enlataremos",
+      "fps": "enlataré",
+      "spp": "enlataréis",
+      "sps": "enlatarás",
+      "tpp": "enlatarán",
+      "tps": "enlatará"
+    },
+    "gerund": "enlatando",
+    "imperative": {
+      "spp": "enlatad",
+      "sps": "enlata"
+    },
+    "imperfect": {
+      "fpp": "enlatábamos",
+      "fps": "enlataba",
+      "spp": "enlatabais",
+      "sps": "enlatabas",
+      "tpp": "enlataban",
+      "tps": "enlataba"
+    },
+    "modal": false,
+    "participle": "enlatado",
+    "present": {
+      "fpp": "enlatamos",
+      "fps": "enlato",
+      "spp": "enlatáis",
+      "sps": "enlatas",
+      "tpp": "enlatan",
+      "tps": "enlata"
+    },
+    "preterite": {
+      "fpp": "enlatamos",
+      "fps": "enlaté",
+      "spp": "enlatasteis",
+      "sps": "enlataste",
+      "tpp": "enlataron",
+      "tps": "enlató"
     },
     "pronomial": false
   }

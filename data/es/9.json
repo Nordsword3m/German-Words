@@ -1,50 +1,5 @@
 [
   {
-    "lemma": "renacimiento",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [
-        "Renaissance"
-      ],
-      "en": [
-        "revival"
-      ],
-      "es": []
-    },
-    "frequency": 0.0000180106758280971,
-    "cases": {
-      "na": {
-        "plural": "renacimientos",
-        "singular": "renacimiento"
-      }
-    },
-    "gender": "m"
-  },
-  {
-    "lemma": "renacuajo",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [
-        "Kaulquappe"
-      ],
-      "en": [
-        "polliwog",
-        "tadpole"
-      ],
-      "es": []
-    },
-    "frequency": 0.0000180106758280971,
-    "cases": {
-      "na": {
-        "plural": "renacuajos",
-        "singular": "renacuajo"
-      }
-    },
-    "gender": "m"
-  },
-  {
     "lemma": "represión",
     "language": "es",
     "type": "noun",
@@ -28143,5 +28098,46 @@
       "tps": "edificó"
     },
     "pronomial": false
+  },
+  {
+    "lemma": "elegido",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000013508006871072826,
+    "cases": {
+      "na": {
+        "plural": "elegidos",
+        "singular": "elegido"
+      }
+    },
+    "gender": "m"
+  },
+  {
+    "lemma": "elemental",
+    "language": "es",
+    "type": "adjective",
+    "translations": {
+      "de": [],
+      "en": [
+        "elemental"
+      ],
+      "es": []
+    },
+    "frequency": 0.000013508006871072826,
+    "commonNouns": [],
+    "forms": {
+      "na": {
+        "f": "elemental",
+        "fp": "elementales",
+        "m": "elemental",
+        "p": "elementales"
+      }
+    },
+    "invariable": true
   }
 ]

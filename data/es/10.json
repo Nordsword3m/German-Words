@@ -1,46 +1,5 @@
 [
   {
-    "lemma": "elegido",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000013508006871072826,
-    "cases": {
-      "na": {
-        "plural": "elegidos",
-        "singular": "elegido"
-      }
-    },
-    "gender": "m"
-  },
-  {
-    "lemma": "elemental",
-    "language": "es",
-    "type": "adjective",
-    "translations": {
-      "de": [],
-      "en": [
-        "elemental"
-      ],
-      "es": []
-    },
-    "frequency": 0.000013508006871072826,
-    "commonNouns": [],
-    "forms": {
-      "na": {
-        "f": "elemental",
-        "fp": "elementales",
-        "m": "elemental",
-        "p": "elementales"
-      }
-    },
-    "invariable": true
-  },
-  {
     "lemma": "elle",
     "language": "es",
     "type": "noun",
@@ -26724,5 +26683,61 @@
       }
     },
     "gender": "f"
+  },
+  {
+    "lemma": "ilustre",
+    "language": "es",
+    "type": "adjective",
+    "translations": {
+      "de": [
+        "erlaucht"
+      ],
+      "en": [
+        "illustrious"
+      ],
+      "es": []
+    },
+    "frequency": 0.00001125667239256069,
+    "commonNouns": [
+      "filósofo",
+      "linaje"
+    ],
+    "forms": {
+      "na": {
+        "f": "ilustre",
+        "fp": "ilustres",
+        "m": "ilustre",
+        "p": "ilustres"
+      }
+    },
+    "invariable": true
+  },
+  {
+    "lemma": "impasible",
+    "language": "es",
+    "type": "adjective",
+    "translations": {
+      "de": [
+        "gefühllos",
+        "gelassen",
+        "gleichmütig",
+        "unempfindlich"
+      ],
+      "en": [
+        "impassible"
+      ],
+      "es": []
+    },
+    "frequency": 0.00001125667239256069,
+    "commonNouns": [],
+    "forms": {
+      "na": {
+        "f": "impasible",
+        "fp": "impasibles",
+        "m": "impasible",
+        "p": "impasibles"
+      }
+    },
+    "invariable": true
   }
 ]

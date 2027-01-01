@@ -1,53 +1,5 @@
 [
   {
-    "lemma": "nasal",
-    "language": "es",
-    "type": "adjective",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000022513344785121375,
-    "commonNouns": [
-      "derecha"
-    ],
-    "forms": {
-      "na": {
-        "f": "nasal",
-        "fp": "nasales",
-        "m": "nasal",
-        "p": "nasales"
-      }
-    },
-    "invariable": true
-  },
-  {
-    "lemma": "necesitado",
-    "language": "es",
-    "type": "adjective",
-    "translations": {
-      "de": [
-        "Bedürftige"
-      ],
-      "en": [
-        "needy"
-      ],
-      "es": []
-    },
-    "frequency": 0.000022513344785121375,
-    "commonNouns": [],
-    "forms": {
-      "na": {
-        "f": "necesitada",
-        "fp": "necesitadas",
-        "m": "necesitado",
-        "p": "necesitados"
-      }
-    },
-    "invariable": false
-  },
-  {
     "lemma": "neerlandés",
     "language": "es",
     "type": "adjective",
@@ -28341,5 +28293,50 @@
       "tps": "se remontó"
     },
     "pronomial": true
+  },
+  {
+    "lemma": "renacimiento",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [
+        "Renaissance"
+      ],
+      "en": [
+        "revival"
+      ],
+      "es": []
+    },
+    "frequency": 0.0000180106758280971,
+    "cases": {
+      "na": {
+        "plural": "renacimientos",
+        "singular": "renacimiento"
+      }
+    },
+    "gender": "m"
+  },
+  {
+    "lemma": "renacuajo",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [
+        "Kaulquappe"
+      ],
+      "en": [
+        "polliwog",
+        "tadpole"
+      ],
+      "es": []
+    },
+    "frequency": 0.0000180106758280971,
+    "cases": {
+      "na": {
+        "plural": "renacuajos",
+        "singular": "renacuajo"
+      }
+    },
+    "gender": "m"
   }
 ]

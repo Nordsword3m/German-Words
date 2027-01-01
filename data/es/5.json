@@ -1,44 +1,5 @@
 [
   {
-    "lemma": "fatiga",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000049529358527267024,
-    "cases": {
-      "na": {
-        "plural": "fatigas",
-        "singular": "fatiga"
-      }
-    },
-    "gender": "f"
-  },
-  {
-    "lemma": "fibra",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [
-        "Ballaststoff",
-        "Faser"
-      ],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000049529358527267024,
-    "cases": {
-      "na": {
-        "plural": "fibras",
-        "singular": "fibra"
-      }
-    },
-    "gender": "f"
-  },
-  {
     "lemma": "finlandés",
     "language": "es",
     "type": "adjective",
@@ -28758,5 +28719,78 @@
       }
     },
     "invariable": false
+  },
+  {
+    "lemma": "crujir",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.0000360213516561942,
+    "future": {
+      "fpp": "crujiremos",
+      "fps": "crujiré",
+      "spp": "crujiréis",
+      "sps": "crujirás",
+      "tpp": "crujirán",
+      "tps": "crujirá"
+    },
+    "gerund": "crujiendo",
+    "imperative": {
+      "spp": "crujid",
+      "sps": "cruje"
+    },
+    "imperfect": {
+      "fpp": "crujíamos",
+      "fps": "crujía",
+      "spp": "crujíais",
+      "sps": "crujías",
+      "tpp": "crujían",
+      "tps": "crujía"
+    },
+    "modal": false,
+    "participle": "crujido",
+    "present": {
+      "fpp": "crujimos",
+      "fps": "crujo",
+      "spp": "crujís",
+      "sps": "crujes",
+      "tpp": "crujen",
+      "tps": "cruje"
+    },
+    "preterite": {
+      "fpp": "crujimos",
+      "fps": "crují",
+      "spp": "crujisteis",
+      "sps": "crujiste",
+      "tpp": "crujieron",
+      "tps": "crujió"
+    },
+    "pronomial": false
+  },
+  {
+    "lemma": "cuestionario",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [
+        "Fragebogen"
+      ],
+      "en": [
+        "questionnaire"
+      ],
+      "es": []
+    },
+    "frequency": 0.0000360213516561942,
+    "cases": {
+      "na": {
+        "plural": "cuestionarios",
+        "singular": "cuestionario"
+      }
+    },
+    "gender": "m"
   }
 ]

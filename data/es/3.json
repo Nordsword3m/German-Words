@@ -1,25 +1,5 @@
 [
   {
-    "lemma": "préstamo",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [
-        "loan"
-      ],
-      "es": []
-    },
-    "frequency": 0.00011706939288263115,
-    "cases": {
-      "na": {
-        "plural": "préstamos",
-        "singular": "préstamo"
-      }
-    },
-    "gender": "m"
-  },
-  {
     "lemma": "profesión",
     "language": "es",
     "type": "noun",
@@ -29300,5 +29280,28 @@
       }
     },
     "gender": "f"
+  },
+  {
+    "lemma": "iluminado",
+    "language": "es",
+    "type": "adjective",
+    "translations": {
+      "de": [
+        "erleuchtet"
+      ],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.0000720427033123884,
+    "commonNouns": [],
+    "forms": {
+      "na": {
+        "f": "iluminada",
+        "fp": "iluminadas",
+        "m": "iluminado",
+        "p": "iluminados"
+      }
+    },
+    "invariable": false
   }
 ]

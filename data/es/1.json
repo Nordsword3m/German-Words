@@ -1,25 +1,5 @@
 [
   {
-    "lemma": "señal",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [
-        "sign"
-      ],
-      "es": []
-    },
-    "frequency": 0.0004907909163156481,
-    "cases": {
-      "na": {
-        "plural": "señales",
-        "singular": "señal"
-      }
-    },
-    "gender": "f"
-  },
-  {
     "lemma": "tarjeta",
     "language": "es",
     "type": "noun",
@@ -1286,6 +1266,64 @@
     "superlative": "tontísimo"
   },
   {
+    "lemma": "agarrar",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [
+        "festhalten",
+        "greifen",
+        "packen"
+      ],
+      "en": [
+        "grab",
+        "hold"
+      ],
+      "es": []
+    },
+    "frequency": 0.00046602623705201444,
+    "future": {
+      "fpp": "agarraremos",
+      "fps": "agarraré",
+      "spp": "agarraréis",
+      "sps": "agarrarás",
+      "tpp": "agarrarán",
+      "tps": "agarrará"
+    },
+    "gerund": "agarrando",
+    "imperative": {
+      "spp": "agarrad",
+      "sps": "agarra"
+    },
+    "imperfect": {
+      "fpp": "agarrábamos",
+      "fps": "agarraba",
+      "spp": "agarrabais",
+      "sps": "agarrabas",
+      "tpp": "agarraban",
+      "tps": "agarraba"
+    },
+    "modal": false,
+    "participle": "agarrado",
+    "present": {
+      "fpp": "agarramos",
+      "fps": "agarro",
+      "spp": "agarráis",
+      "sps": "agarras",
+      "tpp": "agarran",
+      "tps": "agarra"
+    },
+    "preterite": {
+      "fpp": "agarramos",
+      "fps": "agarré",
+      "spp": "agarrasteis",
+      "sps": "agarraste",
+      "tpp": "agarraron",
+      "tps": "agarró"
+    },
+    "pronomial": false
+  },
+  {
     "lemma": "aspecto",
     "language": "es",
     "type": "noun",
@@ -1824,64 +1862,6 @@
       }
     },
     "invariable": false
-  },
-  {
-    "lemma": "agarrar",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [
-        "festhalten",
-        "greifen",
-        "packen"
-      ],
-      "en": [
-        "grab",
-        "hold"
-      ],
-      "es": []
-    },
-    "frequency": 0.000459272233616478,
-    "future": {
-      "fpp": "agarraremos",
-      "fps": "agarraré",
-      "spp": "agarraréis",
-      "sps": "agarrarás",
-      "tpp": "agarrarán",
-      "tps": "agarrará"
-    },
-    "gerund": "agarrando",
-    "imperative": {
-      "spp": "agarrad",
-      "sps": "agarra"
-    },
-    "imperfect": {
-      "fpp": "agarrábamos",
-      "fps": "agarraba",
-      "spp": "agarrabais",
-      "sps": "agarrabas",
-      "tpp": "agarraban",
-      "tps": "agarraba"
-    },
-    "modal": false,
-    "participle": "agarrado",
-    "present": {
-      "fpp": "agarramos",
-      "fps": "agarro",
-      "spp": "agarráis",
-      "sps": "agarras",
-      "tpp": "agarran",
-      "tps": "agarra"
-    },
-    "preterite": {
-      "fpp": "agarramos",
-      "fps": "agarré",
-      "spp": "agarrasteis",
-      "sps": "agarraste",
-      "tpp": "agarraron",
-      "tps": "agarró"
-    },
-    "pronomial": false
   },
   {
     "lemma": "botón",
@@ -30880,5 +30860,31 @@
       }
     },
     "gender": "m"
+  },
+  {
+    "lemma": "químico",
+    "language": "es",
+    "type": "adjective",
+    "translations": {
+      "de": [
+        "chemisch"
+      ],
+      "en": [
+        "chemical",
+        "chemist"
+      ],
+      "es": []
+    },
+    "frequency": 0.00021162544098014143,
+    "commonNouns": [],
+    "forms": {
+      "na": {
+        "f": "química",
+        "fp": "químicas",
+        "m": "químico",
+        "p": "químicos"
+      }
+    },
+    "invariable": false
   }
 ]

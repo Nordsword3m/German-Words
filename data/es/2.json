@@ -1,31 +1,5 @@
 [
   {
-    "lemma": "químico",
-    "language": "es",
-    "type": "adjective",
-    "translations": {
-      "de": [
-        "chemisch"
-      ],
-      "en": [
-        "chemical",
-        "chemist"
-      ],
-      "es": []
-    },
-    "frequency": 0.00021162544098014143,
-    "commonNouns": [],
-    "forms": {
-      "na": {
-        "f": "química",
-        "fp": "químicas",
-        "m": "químico",
-        "p": "químicos"
-      }
-    },
-    "invariable": false
-  },
-  {
     "lemma": "responsable",
     "language": "es",
     "type": "adjective",
@@ -6509,6 +6483,60 @@
     "pronomial": true
   },
   {
+    "lemma": "apreciar",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [
+        "esteem",
+        "prize"
+      ],
+      "es": []
+    },
+    "frequency": 0.00018235809275948348,
+    "future": {
+      "fpp": "apreciaremos",
+      "fps": "apreciaré",
+      "spp": "apreciaréis",
+      "sps": "apreciarás",
+      "tpp": "apreciarán",
+      "tps": "apreciará"
+    },
+    "gerund": "apreciando",
+    "imperative": {
+      "spp": "apreciad",
+      "sps": "aprecia"
+    },
+    "imperfect": {
+      "fpp": "apreciábamos",
+      "fps": "apreciaba",
+      "spp": "apreciabais",
+      "sps": "apreciabas",
+      "tpp": "apreciaban",
+      "tps": "apreciaba"
+    },
+    "modal": false,
+    "participle": "apreciado",
+    "present": {
+      "fpp": "apreciamos",
+      "fps": "aprecio",
+      "spp": "apreciáis",
+      "sps": "aprecias",
+      "tpp": "aprecian",
+      "tps": "aprecia"
+    },
+    "preterite": {
+      "fpp": "apreciamos",
+      "fps": "aprecié",
+      "spp": "apreciasteis",
+      "sps": "apreciaste",
+      "tpp": "apreciaron",
+      "tps": "apreció"
+    },
+    "pronomial": false
+  },
+  {
     "lemma": "campaña",
     "language": "es",
     "type": "noun",
@@ -7123,60 +7151,6 @@
       }
     },
     "gender": "m"
-  },
-  {
-    "lemma": "apreciar",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [
-        "esteem",
-        "prize"
-      ],
-      "es": []
-    },
-    "frequency": 0.00018010675828097133,
-    "future": {
-      "fpp": "apreciaremos",
-      "fps": "apreciaré",
-      "spp": "apreciaréis",
-      "sps": "apreciarás",
-      "tpp": "apreciarán",
-      "tps": "apreciará"
-    },
-    "gerund": "apreciando",
-    "imperative": {
-      "spp": "apreciad",
-      "sps": "aprecia"
-    },
-    "imperfect": {
-      "fpp": "apreciábamos",
-      "fps": "apreciaba",
-      "spp": "apreciabais",
-      "sps": "apreciabas",
-      "tpp": "apreciaban",
-      "tps": "apreciaba"
-    },
-    "modal": false,
-    "participle": "apreciado",
-    "present": {
-      "fpp": "apreciamos",
-      "fps": "aprecio",
-      "spp": "apreciáis",
-      "sps": "aprecias",
-      "tpp": "aprecian",
-      "tps": "aprecia"
-    },
-    "preterite": {
-      "fpp": "apreciamos",
-      "fps": "aprecié",
-      "spp": "apreciasteis",
-      "sps": "apreciaste",
-      "tpp": "apreciaron",
-      "tps": "apreció"
-    },
-    "pronomial": false
   },
   {
     "lemma": "astuto",
@@ -31454,6 +31428,26 @@
       "na": {
         "plural": "neumáticos",
         "singular": "neumático"
+      }
+    },
+    "gender": "m"
+  },
+  {
+    "lemma": "préstamo",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [
+        "loan"
+      ],
+      "es": []
+    },
+    "frequency": 0.00011706939288263115,
+    "cases": {
+      "na": {
+        "plural": "préstamos",
+        "singular": "préstamo"
       }
     },
     "gender": "m"

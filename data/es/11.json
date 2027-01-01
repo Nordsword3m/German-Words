@@ -1,61 +1,5 @@
 [
   {
-    "lemma": "ilustre",
-    "language": "es",
-    "type": "adjective",
-    "translations": {
-      "de": [
-        "erlaucht"
-      ],
-      "en": [
-        "illustrious"
-      ],
-      "es": []
-    },
-    "frequency": 0.00001125667239256069,
-    "commonNouns": [
-      "filósofo",
-      "linaje"
-    ],
-    "forms": {
-      "na": {
-        "f": "ilustre",
-        "fp": "ilustres",
-        "m": "ilustre",
-        "p": "ilustres"
-      }
-    },
-    "invariable": true
-  },
-  {
-    "lemma": "impasible",
-    "language": "es",
-    "type": "adjective",
-    "translations": {
-      "de": [
-        "gefühllos",
-        "gelassen",
-        "gleichmütig",
-        "unempfindlich"
-      ],
-      "en": [
-        "impassible"
-      ],
-      "es": []
-    },
-    "frequency": 0.00001125667239256069,
-    "commonNouns": [],
-    "forms": {
-      "na": {
-        "f": "impasible",
-        "fp": "impasibles",
-        "m": "impasible",
-        "p": "impasibles"
-      }
-    },
-    "invariable": true
-  },
-  {
     "lemma": "imperativo",
     "language": "es",
     "type": "adjective",
@@ -19453,29 +19397,6 @@
     "gender": "m"
   },
   {
-    "lemma": "camino",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000009005337914048552,
-    "future": {},
-    "gerund": "",
-    "imperative": {
-      "spp": "",
-      "sps": ""
-    },
-    "imperfect": {},
-    "modal": false,
-    "participle": "",
-    "present": {},
-    "preterite": {},
-    "pronomial": false
-  },
-  {
     "lemma": "camisón",
     "language": "es",
     "type": "noun",
@@ -28029,5 +27950,71 @@
       "tps": "se enrolló"
     },
     "pronomial": true
+  },
+  {
+    "lemma": "ente",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [
+        "Entität"
+      ],
+      "en": [
+        "entity"
+      ],
+      "es": []
+    },
+    "frequency": 0.000009005337914048552,
+    "cases": {
+      "na": {
+        "plural": "entes",
+        "singular": "ente"
+      }
+    },
+    "gender": "m"
+  },
+  {
+    "lemma": "entendible",
+    "language": "es",
+    "type": "adjective",
+    "translations": {
+      "de": [],
+      "en": [
+        "understandable"
+      ],
+      "es": []
+    },
+    "frequency": 0.000009005337914048552,
+    "commonNouns": [],
+    "forms": {
+      "na": {
+        "f": "entendible",
+        "fp": "entendibles",
+        "m": "entendible",
+        "p": "entendibles"
+      }
+    },
+    "invariable": true
+  },
+  {
+    "lemma": "enternecedor",
+    "language": "es",
+    "type": "adjective",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000009005337914048552,
+    "commonNouns": [],
+    "forms": {
+      "na": {
+        "f": "enternecedora",
+        "fp": "enternecedoras",
+        "m": "enternecedor",
+        "p": "enternecedores"
+      }
+    },
+    "invariable": false
   }
 ]

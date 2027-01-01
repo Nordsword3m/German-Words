@@ -1,127 +1,5 @@
 [
   {
-    "lemma": "bailarín",
-    "language": "es",
-    "type": "adjective",
-    "translations": {
-      "de": [
-        "Tänzer",
-        "Weißschwanzaar"
-      ],
-      "en": [
-        "dancer"
-      ],
-      "es": []
-    },
-    "frequency": 0.000006754003435536414,
-    "commonNouns": [],
-    "forms": {
-      "na": {
-        "f": "bailarina",
-        "fp": "bailarinas",
-        "m": "bailarín",
-        "p": "bailarines"
-      }
-    },
-    "invariable": false
-  },
-  {
-    "lemma": "balada",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [
-        "Ballade"
-      ],
-      "en": [
-        "ballad",
-        "ballade"
-      ],
-      "es": []
-    },
-    "frequency": 0.000006754003435536414,
-    "cases": {
-      "na": {
-        "plural": "baladas",
-        "singular": "balada"
-      }
-    },
-    "gender": "f"
-  },
-  {
-    "lemma": "balancear",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000006754003435536414,
-    "future": {
-      "fpp": "balancearemos",
-      "fps": "balancearé",
-      "spp": "balancearéis",
-      "sps": "balancearás",
-      "tpp": "balancearán",
-      "tps": "balanceará"
-    },
-    "gerund": "balanceando",
-    "imperative": {
-      "spp": "balancead",
-      "sps": "balancea"
-    },
-    "imperfect": {
-      "fpp": "balanceábamos",
-      "fps": "balanceaba",
-      "spp": "balanceabais",
-      "sps": "balanceabas",
-      "tpp": "balanceaban",
-      "tps": "balanceaba"
-    },
-    "modal": false,
-    "participle": "balanceado",
-    "present": {
-      "fpp": "balanceamos",
-      "fps": "balanceo",
-      "spp": "balanceáis",
-      "sps": "balanceas",
-      "tpp": "balancean",
-      "tps": "balancea"
-    },
-    "preterite": {
-      "fpp": "balanceamos",
-      "fps": "balanceé",
-      "spp": "balanceasteis",
-      "sps": "balanceaste",
-      "tpp": "balancearon",
-      "tps": "balanceó"
-    },
-    "pronomial": false
-  },
-  {
-    "lemma": "baliza",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [
-        "beacon",
-        "buoy",
-        "marker"
-      ],
-      "es": []
-    },
-    "frequency": 0.000006754003435536414,
-    "cases": {
-      "na": {
-        "plural": "balizas",
-        "singular": "baliza"
-      }
-    },
-    "gender": "f"
-  },
-  {
     "lemma": "banalidad",
     "language": "es",
     "type": "noun",
@@ -26473,5 +26351,117 @@
       }
     },
     "gender": "m"
+  },
+  {
+    "lemma": "obstaculizar",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000006754003435536414,
+    "future": {
+      "fpp": "obstaculizaremos",
+      "fps": "obstaculizaré",
+      "spp": "obstaculizaréis",
+      "sps": "obstaculizarás",
+      "tpp": "obstaculizarán",
+      "tps": "obstaculizará"
+    },
+    "gerund": "obstaculizando",
+    "imperative": {
+      "spp": "obstaculizad",
+      "sps": "obstaculiza"
+    },
+    "imperfect": {
+      "fpp": "obstaculizábamos",
+      "fps": "obstaculizaba",
+      "spp": "obstaculizabais",
+      "sps": "obstaculizabas",
+      "tpp": "obstaculizaban",
+      "tps": "obstaculizaba"
+    },
+    "modal": false,
+    "participle": "obstaculizado",
+    "present": {
+      "fpp": "obstaculizamos",
+      "fps": "obstaculizo",
+      "spp": "obstaculizáis",
+      "sps": "obstaculizas",
+      "tpp": "obstaculizan",
+      "tps": "obstaculiza"
+    },
+    "preterite": {
+      "fpp": "obstaculizamos",
+      "fps": "obstaculicé",
+      "spp": "obstaculizasteis",
+      "sps": "obstaculizaste",
+      "tpp": "obstaculizaron",
+      "tps": "obstaculizó"
+    },
+    "pronomial": false
+  },
+  {
+    "lemma": "obtención",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [
+        "Beschaffung"
+      ],
+      "en": [
+        "obtaining"
+      ],
+      "es": []
+    },
+    "frequency": 0.000006754003435536414,
+    "cases": {
+      "na": {
+        "plural": "obtenciones",
+        "singular": "obtención"
+      }
+    },
+    "gender": "f"
+  },
+  {
+    "lemma": "ocelo",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000006754003435536414,
+    "cases": {
+      "na": {
+        "plural": "ocelos",
+        "singular": "ocelo"
+      }
+    },
+    "gender": "m"
+  },
+  {
+    "lemma": "octogenario",
+    "language": "es",
+    "type": "adjective",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000006754003435536414,
+    "commonNouns": [],
+    "forms": {
+      "na": {
+        "f": "octogenaria",
+        "fp": "octogenarias",
+        "m": "octogenario",
+        "p": "octogenarios"
+      }
+    },
+    "invariable": false
   }
 ]
