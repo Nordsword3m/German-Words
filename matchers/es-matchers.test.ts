@@ -147,6 +147,11 @@ const tenerse: SpanishVerb = {
   gerund: 'teniéndose',
   participle: 'tenido'
 };
+const haber: SpanishVerb = {
+  ...makeVerb('haber'),
+  present: { [Pronoun.ThirdPersonSingular]: 'ha' },
+  impersonalPresent: 'hay'
+};
 const verbLookups = getLookupTables<LanguageCode.Spanish>([
   conjugatedVerb,
   lavar,
@@ -241,6 +246,12 @@ const cases: {
     name: 'matches a verb',
     sentence: [token('comer', SpanishPosTag.Verb)],
     expected: [comer]
+  },
+  {
+    name: 'matches ordinary and impersonal present forms to haber',
+    sentence: [token('ha', SpanishPosTag.Auxiliary), token('hay', SpanishPosTag.Verb)],
+    expected: [haber, haber],
+    lookupTables: getLookupTables<LanguageCode.Spanish>([haber])
   },
   {
     name: 'matches an auxiliary using the verb lookup table',

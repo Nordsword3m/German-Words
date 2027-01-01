@@ -1,70 +1,5 @@
 [
   {
-    "lemma": "transversal",
-    "language": "es",
-    "type": "adjective",
-    "translations": {
-      "de": [],
-      "en": [
-        "transversal",
-        "transverse"
-      ],
-      "es": []
-    },
-    "frequency": 0.000004502668957024276,
-    "commonNouns": [],
-    "forms": {
-      "na": {
-        "f": "transversal",
-        "fp": "transversales",
-        "m": "transversal",
-        "p": "transversales"
-      }
-    },
-    "invariable": true
-  },
-  {
-    "lemma": "trapacería",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000004502668957024276,
-    "cases": {
-      "na": {
-        "plural": "trapacerías",
-        "singular": "trapacería"
-      }
-    },
-    "gender": "f"
-  },
-  {
-    "lemma": "trapecio",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [
-        "Trapez"
-      ],
-      "en": [
-        "trapezium",
-        "trapezoid"
-      ],
-      "es": []
-    },
-    "frequency": 0.000004502668957024276,
-    "cases": {
-      "na": {
-        "plural": "trapecios",
-        "singular": "trapecio"
-      }
-    },
-    "gender": "m"
-  },
-  {
     "lemma": "trapicheo",
     "language": "es",
     "type": "noun",
@@ -27312,5 +27247,64 @@
       }
     },
     "gender": "m"
+  },
+  {
+    "lemma": "cardio",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000002251334478512138,
+    "cases": {
+      "na": {
+        "plural": "cardios",
+        "singular": "cardio"
+      }
+    },
+    "gender": "f"
+  },
+  {
+    "lemma": "cardiología",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [
+        "cardiology"
+      ],
+      "es": []
+    },
+    "frequency": 0.000002251334478512138,
+    "cases": {
+      "na": {
+        "plural": "cardiologías",
+        "singular": "cardiología"
+      }
+    },
+    "gender": "f"
+  },
+  {
+    "lemma": "cardiopulmonar",
+    "language": "es",
+    "type": "adjective",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000002251334478512138,
+    "commonNouns": [],
+    "forms": {
+      "na": {
+        "f": "cardiopulmonar",
+        "fp": "cardiopulmonares",
+        "m": "cardiopulmonar",
+        "p": "cardiopulmonares"
+      }
+    },
+    "invariable": true
   }
 ]

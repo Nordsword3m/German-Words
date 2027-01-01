@@ -1,95 +1,5 @@
 [
   {
-    "lemma": "infumable",
-    "language": "es",
-    "type": "adjective",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.00001125667239256069,
-    "commonNouns": [],
-    "forms": {
-      "na": {
-        "f": "infumable",
-        "fp": "infumables",
-        "m": "infumable",
-        "p": "infumables"
-      }
-    },
-    "invariable": true
-  },
-  {
-    "lemma": "infundir",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.00001125667239256069,
-    "future": {
-      "fpp": "infundiremos",
-      "fps": "infundiré",
-      "spp": "infundiréis",
-      "sps": "infundirás",
-      "tpp": "infundirán",
-      "tps": "infundirá"
-    },
-    "gerund": "infundiendo",
-    "imperative": {
-      "spp": "infundid",
-      "sps": "infunde"
-    },
-    "imperfect": {
-      "fpp": "infundíamos",
-      "fps": "infundía",
-      "spp": "infundíais",
-      "sps": "infundías",
-      "tpp": "infundían",
-      "tps": "infundía"
-    },
-    "modal": false,
-    "participle": "infundido",
-    "present": {
-      "fpp": "infundimos",
-      "fps": "infundo",
-      "spp": "infundís",
-      "sps": "infundes",
-      "tpp": "infunden",
-      "tps": "infunde"
-    },
-    "preterite": {
-      "fpp": "infundimos",
-      "fps": "infundí",
-      "spp": "infundisteis",
-      "sps": "infundiste",
-      "tpp": "infundieron",
-      "tps": "infundió"
-    },
-    "pronomial": false
-  },
-  {
-    "lemma": "ingesta",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.00001125667239256069,
-    "cases": {
-      "na": {
-        "plural": "ingestas",
-        "singular": "ingesta"
-      }
-    },
-    "gender": "f"
-  },
-  {
     "lemma": "ingrávido",
     "language": "es",
     "type": "adjective",
@@ -28033,5 +27943,67 @@
       }
     },
     "gender": "m"
+  },
+  {
+    "lemma": "etimología",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [
+        "Etymologie"
+      ],
+      "en": [
+        "etymology"
+      ],
+      "es": []
+    },
+    "frequency": 0.000009005337914048552,
+    "cases": {
+      "na": {
+        "plural": "etimologías",
+        "singular": "etimología"
+      }
+    },
+    "gender": "f"
+  },
+  {
+    "lemma": "evacuación",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [
+        "evacuation"
+      ],
+      "es": []
+    },
+    "frequency": 0.000009005337914048552,
+    "cases": {
+      "na": {
+        "plural": "evacuaciones",
+        "singular": "evacuación"
+      }
+    },
+    "gender": "f"
+  },
+  {
+    "lemma": "evaluación",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [
+        "evaluation"
+      ],
+      "es": []
+    },
+    "frequency": 0.000009005337914048552,
+    "cases": {
+      "na": {
+        "plural": "evaluaciones",
+        "singular": "evaluación"
+      }
+    },
+    "gender": "f"
   }
 ]

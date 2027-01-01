@@ -1,107 +1,5 @@
 [
   {
-    "lemma": "estacar",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000013508006871072826,
-    "future": {
-      "fpp": "estacaremos",
-      "fps": "estacaré",
-      "spp": "estacaréis",
-      "sps": "estacarás",
-      "tpp": "estacarán",
-      "tps": "estacará"
-    },
-    "gerund": "estacando",
-    "imperative": {
-      "spp": "estacad",
-      "sps": "estaca"
-    },
-    "imperfect": {
-      "fpp": "estacábamos",
-      "fps": "estacaba",
-      "spp": "estacabais",
-      "sps": "estacabas",
-      "tpp": "estacaban",
-      "tps": "estacaba"
-    },
-    "modal": false,
-    "participle": "estacado",
-    "present": {
-      "fpp": "estacamos",
-      "fps": "estaco",
-      "spp": "estacáis",
-      "sps": "estacas",
-      "tpp": "estacan",
-      "tps": "estaca"
-    },
-    "preterite": {
-      "fpp": "estacamos",
-      "fps": "estaqué",
-      "spp": "estacasteis",
-      "sps": "estacaste",
-      "tpp": "estacaron",
-      "tps": "estacó"
-    },
-    "pronomial": false
-  },
-  {
-    "lemma": "estamparse",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000013508006871072826,
-    "future": {
-      "fpp": "nos estamparemos",
-      "fps": "me estamparé",
-      "spp": "os estamparéis",
-      "sps": "te estamparás",
-      "tpp": "se estamparán",
-      "tps": "se estampará"
-    },
-    "gerund": "estampándose",
-    "imperative": {
-      "spp": "estampaos",
-      "sps": "estámpate"
-    },
-    "imperfect": {
-      "fpp": "nos estampábamos",
-      "fps": "me estampaba",
-      "spp": "os estampabais",
-      "sps": "te estampabas",
-      "tpp": "se estampaban",
-      "tps": "se estampaba"
-    },
-    "modal": false,
-    "participle": "estampado",
-    "present": {
-      "fpp": "nos estampamos",
-      "fps": "me estampo",
-      "spp": "os estampáis",
-      "sps": "te estampas",
-      "tpp": "se estampan",
-      "tps": "se estampa"
-    },
-    "preterite": {
-      "fpp": "nos estampamos",
-      "fps": "me estampé",
-      "spp": "os estampasteis",
-      "sps": "te estampaste",
-      "tpp": "se estamparon",
-      "tps": "se estampó"
-    },
-    "pronomial": true
-  },
-  {
     "lemma": "estelar",
     "language": "es",
     "type": "adjective",
@@ -9329,17 +9227,6 @@
       }
     },
     "invariable": false
-  },
-  {
-    "lemma": "sacarlo",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000013508006871072826
   },
   {
     "lemma": "sacramento",
@@ -26356,5 +26243,95 @@
       }
     },
     "gender": "m"
+  },
+  {
+    "lemma": "infumable",
+    "language": "es",
+    "type": "adjective",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.00001125667239256069,
+    "commonNouns": [],
+    "forms": {
+      "na": {
+        "f": "infumable",
+        "fp": "infumables",
+        "m": "infumable",
+        "p": "infumables"
+      }
+    },
+    "invariable": true
+  },
+  {
+    "lemma": "infundir",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.00001125667239256069,
+    "future": {
+      "fpp": "infundiremos",
+      "fps": "infundiré",
+      "spp": "infundiréis",
+      "sps": "infundirás",
+      "tpp": "infundirán",
+      "tps": "infundirá"
+    },
+    "gerund": "infundiendo",
+    "imperative": {
+      "spp": "infundid",
+      "sps": "infunde"
+    },
+    "imperfect": {
+      "fpp": "infundíamos",
+      "fps": "infundía",
+      "spp": "infundíais",
+      "sps": "infundías",
+      "tpp": "infundían",
+      "tps": "infundía"
+    },
+    "modal": false,
+    "participle": "infundido",
+    "present": {
+      "fpp": "infundimos",
+      "fps": "infundo",
+      "spp": "infundís",
+      "sps": "infundes",
+      "tpp": "infunden",
+      "tps": "infunde"
+    },
+    "preterite": {
+      "fpp": "infundimos",
+      "fps": "infundí",
+      "spp": "infundisteis",
+      "sps": "infundiste",
+      "tpp": "infundieron",
+      "tps": "infundió"
+    },
+    "pronomial": false
+  },
+  {
+    "lemma": "ingesta",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.00001125667239256069,
+    "cases": {
+      "na": {
+        "plural": "ingestas",
+        "singular": "ingesta"
+      }
+    },
+    "gender": "f"
   }
 ]

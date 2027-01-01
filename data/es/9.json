@@ -1,51 +1,5 @@
 [
   {
-    "lemma": "transitorio",
-    "language": "es",
-    "type": "adjective",
-    "translations": {
-      "de": [],
-      "en": [
-        "temporary",
-        "transitional"
-      ],
-      "es": []
-    },
-    "frequency": 0.0000180106758280971,
-    "commonNouns": [],
-    "forms": {
-      "na": {
-        "f": "transitoria",
-        "fp": "transitorias",
-        "m": "transitorio",
-        "p": "transitorios"
-      }
-    },
-    "invariable": false
-  },
-  {
-    "lemma": "trifulca",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [
-        "Schlägerei"
-      ],
-      "en": [
-        "brawl"
-      ],
-      "es": []
-    },
-    "frequency": 0.0000180106758280971,
-    "cases": {
-      "na": {
-        "plural": "trifulcas",
-        "singular": "trifulca"
-      }
-    },
-    "gender": "f"
-  },
-  {
     "lemma": "trombón",
     "language": "es",
     "type": "noun",
@@ -28479,5 +28433,107 @@
       "tps": "estabilizó"
     },
     "pronomial": false
+  },
+  {
+    "lemma": "estacar",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000013508006871072826,
+    "future": {
+      "fpp": "estacaremos",
+      "fps": "estacaré",
+      "spp": "estacaréis",
+      "sps": "estacarás",
+      "tpp": "estacarán",
+      "tps": "estacará"
+    },
+    "gerund": "estacando",
+    "imperative": {
+      "spp": "estacad",
+      "sps": "estaca"
+    },
+    "imperfect": {
+      "fpp": "estacábamos",
+      "fps": "estacaba",
+      "spp": "estacabais",
+      "sps": "estacabas",
+      "tpp": "estacaban",
+      "tps": "estacaba"
+    },
+    "modal": false,
+    "participle": "estacado",
+    "present": {
+      "fpp": "estacamos",
+      "fps": "estaco",
+      "spp": "estacáis",
+      "sps": "estacas",
+      "tpp": "estacan",
+      "tps": "estaca"
+    },
+    "preterite": {
+      "fpp": "estacamos",
+      "fps": "estaqué",
+      "spp": "estacasteis",
+      "sps": "estacaste",
+      "tpp": "estacaron",
+      "tps": "estacó"
+    },
+    "pronomial": false
+  },
+  {
+    "lemma": "estamparse",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000013508006871072826,
+    "future": {
+      "fpp": "nos estamparemos",
+      "fps": "me estamparé",
+      "spp": "os estamparéis",
+      "sps": "te estamparás",
+      "tpp": "se estamparán",
+      "tps": "se estampará"
+    },
+    "gerund": "estampándose",
+    "imperative": {
+      "spp": "estampaos",
+      "sps": "estámpate"
+    },
+    "imperfect": {
+      "fpp": "nos estampábamos",
+      "fps": "me estampaba",
+      "spp": "os estampabais",
+      "sps": "te estampabas",
+      "tpp": "se estampaban",
+      "tps": "se estampaba"
+    },
+    "modal": false,
+    "participle": "estampado",
+    "present": {
+      "fpp": "nos estampamos",
+      "fps": "me estampo",
+      "spp": "os estampáis",
+      "sps": "te estampas",
+      "tpp": "se estampan",
+      "tps": "se estampa"
+    },
+    "preterite": {
+      "fpp": "nos estampamos",
+      "fps": "me estampé",
+      "spp": "os estampasteis",
+      "sps": "te estampaste",
+      "tpp": "se estamparon",
+      "tps": "se estampó"
+    },
+    "pronomial": true
   }
 ]

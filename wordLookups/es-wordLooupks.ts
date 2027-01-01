@@ -23,6 +23,7 @@ export const getSpanishVerbLookups: LookupGetter<LanguageCode.Spanish, WordType.
 ): string[] => {
   const forms = collectLookups(
     verb.lemma,
+    verb.impersonalPresent,
     ...Object.values(verb.present ?? {}),
     ...Object.values(verb.preterite ?? {}),
     ...Object.values(verb.imperfect ?? {}),

@@ -1,78 +1,5 @@
 [
   {
-    "lemma": "equivocación",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [
-        "mistake"
-      ],
-      "es": []
-    },
-    "frequency": 0.0000360213516561942,
-    "cases": {
-      "na": {
-        "plural": "equivocaciones",
-        "singular": "equivocación"
-      }
-    },
-    "gender": "f"
-  },
-  {
-    "lemma": "erradicar",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [
-        "eradicate"
-      ],
-      "es": []
-    },
-    "frequency": 0.0000360213516561942,
-    "future": {
-      "fpp": "erradicaremos",
-      "fps": "erradicaré",
-      "spp": "erradicaréis",
-      "sps": "erradicarás",
-      "tpp": "erradicarán",
-      "tps": "erradicará"
-    },
-    "gerund": "erradicando",
-    "imperative": {
-      "spp": "erradicad",
-      "sps": "erradica"
-    },
-    "imperfect": {
-      "fpp": "erradicábamos",
-      "fps": "erradicaba",
-      "spp": "erradicabais",
-      "sps": "erradicabas",
-      "tpp": "erradicaban",
-      "tps": "erradicaba"
-    },
-    "modal": false,
-    "participle": "erradicado",
-    "present": {
-      "fpp": "erradicamos",
-      "fps": "erradico",
-      "spp": "erradicáis",
-      "sps": "erradicas",
-      "tpp": "erradican",
-      "tps": "erradica"
-    },
-    "preterite": {
-      "fpp": "erradicamos",
-      "fps": "erradiqué",
-      "spp": "erradicasteis",
-      "sps": "erradicaste",
-      "tpp": "erradicaron",
-      "tps": "erradicó"
-    },
-    "pronomial": false
-  },
-  {
     "lemma": "espárrago",
     "language": "es",
     "type": "noun",
@@ -27986,5 +27913,59 @@
       }
     },
     "gender": "f"
+  },
+  {
+    "lemma": "vano",
+    "language": "es",
+    "type": "adjective",
+    "translations": {
+      "de": [],
+      "en": [
+        "gate",
+        "opening",
+        "vain"
+      ],
+      "es": []
+    },
+    "frequency": 0.000029267348220657786,
+    "commonNouns": [
+      "esperanza",
+      "intento",
+      "peregrinación"
+    ],
+    "forms": {
+      "na": {
+        "f": "vana",
+        "fp": "vanas",
+        "m": "vano",
+        "p": "vanos"
+      }
+    },
+    "invariable": false
+  },
+  {
+    "lemma": "vasco",
+    "language": "es",
+    "type": "adjective",
+    "translations": {
+      "de": [
+        "baskisch"
+      ],
+      "en": [
+        "Basque"
+      ],
+      "es": []
+    },
+    "frequency": 0.000029267348220657786,
+    "commonNouns": [],
+    "forms": {
+      "na": {
+        "f": "vasca",
+        "fp": "vascas",
+        "m": "vasco",
+        "p": "vascos"
+      }
+    },
+    "invariable": false
   }
 ]

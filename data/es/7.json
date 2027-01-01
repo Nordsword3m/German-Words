@@ -1,59 +1,5 @@
 [
   {
-    "lemma": "vano",
-    "language": "es",
-    "type": "adjective",
-    "translations": {
-      "de": [],
-      "en": [
-        "gate",
-        "opening",
-        "vain"
-      ],
-      "es": []
-    },
-    "frequency": 0.000029267348220657786,
-    "commonNouns": [
-      "esperanza",
-      "intento",
-      "peregrinación"
-    ],
-    "forms": {
-      "na": {
-        "f": "vana",
-        "fp": "vanas",
-        "m": "vano",
-        "p": "vanos"
-      }
-    },
-    "invariable": false
-  },
-  {
-    "lemma": "vasco",
-    "language": "es",
-    "type": "adjective",
-    "translations": {
-      "de": [
-        "baskisch"
-      ],
-      "en": [
-        "Basque"
-      ],
-      "es": []
-    },
-    "frequency": 0.000029267348220657786,
-    "commonNouns": [],
-    "forms": {
-      "na": {
-        "f": "vasca",
-        "fp": "vascas",
-        "m": "vasco",
-        "p": "vascos"
-      }
-    },
-    "invariable": false
-  },
-  {
     "lemma": "veinte",
     "language": "es",
     "type": "noun",
@@ -27015,5 +26961,60 @@
       }
     },
     "invariable": false
+  },
+  {
+    "lemma": "plural",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [
+        "Mehrzahl"
+      ],
+      "en": [
+        "plural"
+      ],
+      "es": []
+    },
+    "frequency": 0.000022513344785121375,
+    "cases": {
+      "na": {
+        "plural": "plurales",
+        "singular": "plural"
+      }
+    },
+    "gender": "m"
+  },
+  {
+    "lemma": "polla",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [
+        "Henne",
+        "Junghenne",
+        "Mädchen",
+        "Schwanz",
+        "Teichhuhn",
+        "Teichralle"
+      ],
+      "en": [
+        "chick",
+        "common moorhen",
+        "dick",
+        "kitty",
+        "pool",
+        "prick",
+        "pullet"
+      ],
+      "es": []
+    },
+    "frequency": 0.000022513344785121375,
+    "cases": {
+      "na": {
+        "plural": "pollas",
+        "singular": "polla"
+      }
+    },
+    "gender": "f"
   }
 ]

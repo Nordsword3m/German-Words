@@ -1,63 +1,5 @@
 [
   {
-    "lemma": "lumen",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [
-        "Lumen"
-      ],
-      "en": [
-        "lumen"
-      ],
-      "es": []
-    },
-    "frequency": 0.000002251334478512138,
-    "cases": {
-      "na": {
-        "plural": "lúmenes",
-        "singular": "lumen"
-      }
-    },
-    "gender": "m"
-  },
-  {
-    "lemma": "luminaria",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000002251334478512138,
-    "cases": {
-      "na": {
-        "plural": "luminarias",
-        "singular": "luminaria"
-      }
-    },
-    "gender": "f"
-  },
-  {
-    "lemma": "lunfardo",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000002251334478512138,
-    "cases": {
-      "na": {
-        "plural": "lunfardos",
-        "singular": "lunfardo"
-      }
-    },
-    "gender": "m"
-  },
-  {
     "lemma": "lusitano",
     "language": "es",
     "type": "adjective",
@@ -25054,5 +24996,96 @@
       "tps": "se reforzó"
     },
     "pronomial": true
+  },
+  {
+    "lemma": "refracción",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [
+        "Brechung"
+      ],
+      "en": [
+        "refraction"
+      ],
+      "es": []
+    },
+    "frequency": 0.000002251334478512138,
+    "cases": {
+      "na": {
+        "plural": "refracciones",
+        "singular": "refracción"
+      }
+    },
+    "gender": "f"
+  },
+  {
+    "lemma": "refranero",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000002251334478512138,
+    "cases": {
+      "na": {
+        "plural": "refraneros",
+        "singular": "refranero"
+      }
+    },
+    "gender": "m"
+  },
+  {
+    "lemma": "refrenar",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000002251334478512138,
+    "future": {
+      "fpp": "refrenaremos",
+      "fps": "refrenaré",
+      "spp": "refrenaréis",
+      "sps": "refrenarás",
+      "tpp": "refrenarán",
+      "tps": "refrenará"
+    },
+    "gerund": "refrenando",
+    "imperative": {
+      "spp": "refrenad",
+      "sps": "refrena"
+    },
+    "imperfect": {
+      "fpp": "refrenábamos",
+      "fps": "refrenaba",
+      "spp": "refrenabais",
+      "sps": "refrenabas",
+      "tpp": "refrenaban",
+      "tps": "refrenaba"
+    },
+    "modal": false,
+    "participle": "refrenado",
+    "present": {
+      "fpp": "refrenamos",
+      "fps": "refreno",
+      "spp": "refrenáis",
+      "sps": "refrenas",
+      "tpp": "refrenan",
+      "tps": "refrena"
+    },
+    "preterite": {
+      "fpp": "refrenamos",
+      "fps": "refrené",
+      "spp": "refrenasteis",
+      "sps": "refrenaste",
+      "tpp": "refrenaron",
+      "tps": "refrenó"
+    },
+    "pronomial": false
   }
 ]

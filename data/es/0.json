@@ -110,6 +110,65 @@
     "pronomial": false
   },
   {
+    "lemma": "haber",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [
+        "es gibt",
+        "haben",
+        "man muss"
+      ],
+      "en": [
+        "have",
+        "there is"
+      ],
+      "es": []
+    },
+    "frequency": 0.07504148083771173,
+    "future": {
+      "fpp": "habremos",
+      "fps": "habré",
+      "spp": "habréis",
+      "sps": "habrás",
+      "tpp": "habrán",
+      "tps": "habrá"
+    },
+    "gerund": "habiendo",
+    "imperative": {
+      "spp": "habed",
+      "sps": "he"
+    },
+    "imperfect": {
+      "fpp": "habíamos",
+      "fps": "había",
+      "spp": "habíais",
+      "sps": "habías",
+      "tpp": "habían",
+      "tps": "había"
+    },
+    "impersonalPresent": "hay",
+    "modal": false,
+    "participle": "habido",
+    "present": {
+      "fpp": "hemos",
+      "fps": "he",
+      "spp": "habéis",
+      "sps": "has",
+      "tpp": "han",
+      "tps": "ha"
+    },
+    "preterite": {
+      "fpp": "hubimos",
+      "fps": "hube",
+      "spp": "hubisteis",
+      "sps": "hubiste",
+      "tpp": "hubieron",
+      "tps": "hubo"
+    },
+    "pronomial": false
+  },
+  {
     "lemma": "tener",
     "language": "es",
     "type": "verb",
@@ -166,64 +225,6 @@
       "sps": "tuviste",
       "tpp": "tuvieron",
       "tps": "tuvo"
-    },
-    "pronomial": false
-  },
-  {
-    "lemma": "haber",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [
-        "es gibt",
-        "haben",
-        "man muss"
-      ],
-      "en": [
-        "have",
-        "there is"
-      ],
-      "es": []
-    },
-    "frequency": 0.05624283794216061,
-    "future": {
-      "fpp": "habremos",
-      "fps": "habré",
-      "spp": "habréis",
-      "sps": "habrás",
-      "tpp": "habrán",
-      "tps": "habrá"
-    },
-    "gerund": "habiendo",
-    "imperative": {
-      "spp": "habed",
-      "sps": "he"
-    },
-    "imperfect": {
-      "fpp": "habíamos",
-      "fps": "había",
-      "spp": "habíais",
-      "sps": "habías",
-      "tpp": "habían",
-      "tps": "había"
-    },
-    "modal": false,
-    "participle": "habido",
-    "present": {
-      "fpp": "hemos",
-      "fps": "he",
-      "spp": "habéis",
-      "sps": "has",
-      "tpp": "han",
-      "tps": "ha"
-    },
-    "preterite": {
-      "fpp": "hubimos",
-      "fps": "hube",
-      "spp": "hubisteis",
-      "sps": "hubiste",
-      "tpp": "hubieron",
-      "tps": "hubo"
     },
     "pronomial": false
   },
@@ -565,29 +566,6 @@
       "tpp": "supieron",
       "tps": "supo"
     },
-    "pronomial": false
-  },
-  {
-    "lemma": "hay",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.01879864289557782,
-    "future": {},
-    "gerund": "",
-    "imperative": {
-      "spp": "",
-      "sps": ""
-    },
-    "imperfect": {},
-    "modal": false,
-    "participle": "",
-    "present": {},
-    "preterite": {},
     "pronomial": false
   },
   {
@@ -39807,5 +39785,27 @@
       }
     },
     "gender": "m"
+  },
+  {
+    "lemma": "bandera",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [
+        "Flagge"
+      ],
+      "en": [
+        "flag"
+      ],
+      "es": []
+    },
+    "frequency": 0.0004862882473586238,
+    "cases": {
+      "na": {
+        "plural": "banderas",
+        "singular": "bandera"
+      }
+    },
+    "gender": "f"
   }
 ]

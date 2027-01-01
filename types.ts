@@ -128,6 +128,7 @@ export type GermanVerb = BaseVerb & {
 };
 export type SpanishVerb = BaseVerb & {
   pronomial: boolean;
+  impersonalPresent?: string;
   preterite: Conjugation; // Pretérito indefinido (comí)
   imperfect: Conjugation; // Pretérito imperfecto (comía)
   future: Conjugation; // Futuro simple (comeré)

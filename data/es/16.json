@@ -1,97 +1,5 @@
 [
   {
-    "lemma": "inquina",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000004502668957024276,
-    "cases": {
-      "na": {
-        "plural": "inquinas",
-        "singular": "inquina"
-      }
-    },
-    "gender": "f"
-  },
-  {
-    "lemma": "insano",
-    "language": "es",
-    "type": "adjective",
-    "translations": {
-      "de": [],
-      "en": [
-        "insane"
-      ],
-      "es": []
-    },
-    "frequency": 0.000004502668957024276,
-    "commonNouns": [],
-    "forms": {
-      "na": {
-        "f": "insana",
-        "fp": "insanas",
-        "m": "insano",
-        "p": "insanos"
-      }
-    },
-    "invariable": false
-  },
-  {
-    "lemma": "insinuarse",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000004502668957024276,
-    "future": {
-      "fpp": "nos insinuaremos",
-      "fps": "me insinuaré",
-      "spp": "os insinuaréis",
-      "sps": "te insinuarás",
-      "tpp": "se insinuarán",
-      "tps": "se insinuará"
-    },
-    "gerund": "insinuándose",
-    "imperative": {
-      "spp": "insinuaos",
-      "sps": "insinúate"
-    },
-    "imperfect": {
-      "fpp": "nos insinuábamos",
-      "fps": "me insinuaba",
-      "spp": "os insinuabais",
-      "sps": "te insinuabas",
-      "tpp": "se insinuaban",
-      "tps": "se insinuaba"
-    },
-    "modal": false,
-    "participle": "insinuado",
-    "present": {
-      "fpp": "nos insinuamos",
-      "fps": "me insinúo",
-      "spp": "os insinuáis",
-      "sps": "te insinúas",
-      "tpp": "se insinúan",
-      "tps": "se insinúa"
-    },
-    "preterite": {
-      "fpp": "nos insinuamos",
-      "fps": "me insinué",
-      "spp": "os insinuasteis",
-      "sps": "te insinuaste",
-      "tpp": "se insinuaron",
-      "tps": "se insinuó"
-    },
-    "pronomial": true
-  },
-  {
     "lemma": "institutor",
     "language": "es",
     "type": "noun",
@@ -24973,5 +24881,70 @@
       }
     },
     "invariable": true
+  },
+  {
+    "lemma": "transversal",
+    "language": "es",
+    "type": "adjective",
+    "translations": {
+      "de": [],
+      "en": [
+        "transversal",
+        "transverse"
+      ],
+      "es": []
+    },
+    "frequency": 0.000004502668957024276,
+    "commonNouns": [],
+    "forms": {
+      "na": {
+        "f": "transversal",
+        "fp": "transversales",
+        "m": "transversal",
+        "p": "transversales"
+      }
+    },
+    "invariable": true
+  },
+  {
+    "lemma": "trapacería",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000004502668957024276,
+    "cases": {
+      "na": {
+        "plural": "trapacerías",
+        "singular": "trapacería"
+      }
+    },
+    "gender": "f"
+  },
+  {
+    "lemma": "trapecio",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [
+        "Trapez"
+      ],
+      "en": [
+        "trapezium",
+        "trapezoid"
+      ],
+      "es": []
+    },
+    "frequency": 0.000004502668957024276,
+    "cases": {
+      "na": {
+        "plural": "trapecios",
+        "singular": "trapecio"
+      }
+    },
+    "gender": "m"
   }
 ]

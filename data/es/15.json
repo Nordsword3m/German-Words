@@ -1,69 +1,5 @@
 [
   {
-    "lemma": "centella",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [
-        "sparkle"
-      ],
-      "es": []
-    },
-    "frequency": 0.000004502668957024276,
-    "cases": {
-      "na": {
-        "plural": "centellas",
-        "singular": "centella"
-      }
-    },
-    "gender": "f"
-  },
-  {
-    "lemma": "centelleante",
-    "language": "es",
-    "type": "adjective",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000004502668957024276,
-    "commonNouns": [],
-    "forms": {
-      "na": {
-        "f": "centelleante",
-        "fp": "centelleantes",
-        "m": "centelleante",
-        "p": "centelleantes"
-      }
-    },
-    "invariable": true
-  },
-  {
-    "lemma": "céntrico",
-    "language": "es",
-    "type": "adjective",
-    "translations": {
-      "de": [],
-      "en": [
-        "centric"
-      ],
-      "es": []
-    },
-    "frequency": 0.000004502668957024276,
-    "commonNouns": [],
-    "forms": {
-      "na": {
-        "f": "céntrica",
-        "fp": "céntricas",
-        "m": "céntrico",
-        "p": "céntricos"
-      }
-    },
-    "invariable": false
-  },
-  {
     "lemma": "centrifugadora",
     "language": "es",
     "type": "noun",
@@ -27840,5 +27776,97 @@
       }
     },
     "gender": "f"
+  },
+  {
+    "lemma": "inquina",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000004502668957024276,
+    "cases": {
+      "na": {
+        "plural": "inquinas",
+        "singular": "inquina"
+      }
+    },
+    "gender": "f"
+  },
+  {
+    "lemma": "insano",
+    "language": "es",
+    "type": "adjective",
+    "translations": {
+      "de": [],
+      "en": [
+        "insane"
+      ],
+      "es": []
+    },
+    "frequency": 0.000004502668957024276,
+    "commonNouns": [],
+    "forms": {
+      "na": {
+        "f": "insana",
+        "fp": "insanas",
+        "m": "insano",
+        "p": "insanos"
+      }
+    },
+    "invariable": false
+  },
+  {
+    "lemma": "insinuarse",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000004502668957024276,
+    "future": {
+      "fpp": "nos insinuaremos",
+      "fps": "me insinuaré",
+      "spp": "os insinuaréis",
+      "sps": "te insinuarás",
+      "tpp": "se insinuarán",
+      "tps": "se insinuará"
+    },
+    "gerund": "insinuándose",
+    "imperative": {
+      "spp": "insinuaos",
+      "sps": "insinúate"
+    },
+    "imperfect": {
+      "fpp": "nos insinuábamos",
+      "fps": "me insinuaba",
+      "spp": "os insinuabais",
+      "sps": "te insinuabas",
+      "tpp": "se insinuaban",
+      "tps": "se insinuaba"
+    },
+    "modal": false,
+    "participle": "insinuado",
+    "present": {
+      "fpp": "nos insinuamos",
+      "fps": "me insinúo",
+      "spp": "os insinuáis",
+      "sps": "te insinúas",
+      "tpp": "se insinúan",
+      "tps": "se insinúa"
+    },
+    "preterite": {
+      "fpp": "nos insinuamos",
+      "fps": "me insinué",
+      "spp": "os insinuasteis",
+      "sps": "te insinuaste",
+      "tpp": "se insinuaron",
+      "tps": "se insinuó"
+    },
+    "pronomial": true
   }
 ]

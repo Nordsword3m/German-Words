@@ -1,60 +1,5 @@
 [
   {
-    "lemma": "pronunciar",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [
-        "aussprechen"
-      ],
-      "en": [
-        "pronounce"
-      ],
-      "es": []
-    },
-    "frequency": 0.00020937410650162928,
-    "future": {
-      "fpp": "pronunciaremos",
-      "fps": "pronunciaré",
-      "spp": "pronunciaréis",
-      "sps": "pronunciarás",
-      "tpp": "pronunciarán",
-      "tps": "pronunciará"
-    },
-    "gerund": "pronunciando",
-    "imperative": {
-      "spp": "pronunciad",
-      "sps": "pronuncia"
-    },
-    "imperfect": {
-      "fpp": "pronunciábamos",
-      "fps": "pronunciaba",
-      "spp": "pronunciabais",
-      "sps": "pronunciabas",
-      "tpp": "pronunciaban",
-      "tps": "pronunciaba"
-    },
-    "modal": false,
-    "participle": "pronunciado",
-    "present": {
-      "fpp": "pronunciamos",
-      "fps": "pronuncio",
-      "spp": "pronunciáis",
-      "sps": "pronuncias",
-      "tpp": "pronuncian",
-      "tps": "pronuncia"
-    },
-    "preterite": {
-      "fpp": "pronunciamos",
-      "fps": "pronuncié",
-      "spp": "pronunciasteis",
-      "sps": "pronunciaste",
-      "tpp": "pronunciaron",
-      "tps": "pronunció"
-    },
-    "pronomial": false
-  },
-  {
     "lemma": "regar",
     "language": "es",
     "type": "verb",
@@ -31526,5 +31471,25 @@
       "tps": "se desmayó"
     },
     "pronomial": true
+  },
+  {
+    "lemma": "especialista",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [
+        "specialist"
+      ],
+      "es": []
+    },
+    "frequency": 0.00011481805840411901,
+    "cases": {
+      "na": {
+        "plural": "especialistas",
+        "singular": "especialista"
+      }
+    },
+    "gender": "m"
   }
 ]

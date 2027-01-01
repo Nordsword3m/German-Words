@@ -1,31 +1,5 @@
 [
   {
-    "lemma": "sinónimo",
-    "language": "es",
-    "type": "adjective",
-    "translations": {
-      "de": [
-        "Synonym"
-      ],
-      "en": [
-        "synonym",
-        "synonymous"
-      ],
-      "es": []
-    },
-    "frequency": 0.0000720427033123884,
-    "commonNouns": [],
-    "forms": {
-      "na": {
-        "f": "sinónima",
-        "fp": "sinónimas",
-        "m": "sinónimo",
-        "p": "sinónimos"
-      }
-    },
-    "invariable": false
-  },
-  {
     "lemma": "suspirar",
     "language": "es",
     "type": "verb",
@@ -25440,21 +25414,6 @@
     "pronomial": true
   },
   {
-    "lemma": "sacarme",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.00005178069300577916,
-    "imperative": {
-      "spp": "",
-      "sps": "sácame"
-    }
-  },
-  {
     "lemma": "salmón",
     "language": "es",
     "type": "noun",
@@ -28573,5 +28532,41 @@
       }
     },
     "invariable": false
+  },
+  {
+    "lemma": "obrero",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000049529358527267024,
+    "cases": {
+      "na": {
+        "plural": "obreros",
+        "singular": "obrero"
+      }
+    },
+    "gender": "m"
+  },
+  {
+    "lemma": "obrero",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000049529358527267024,
+    "cases": {
+      "na": {
+        "plural": "obreras",
+        "singular": "obrera"
+      }
+    },
+    "gender": "f"
   }
 ]

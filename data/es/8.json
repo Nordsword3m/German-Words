@@ -1,60 +1,5 @@
 [
   {
-    "lemma": "plural",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [
-        "Mehrzahl"
-      ],
-      "en": [
-        "plural"
-      ],
-      "es": []
-    },
-    "frequency": 0.000022513344785121375,
-    "cases": {
-      "na": {
-        "plural": "plurales",
-        "singular": "plural"
-      }
-    },
-    "gender": "m"
-  },
-  {
-    "lemma": "polla",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [
-        "Henne",
-        "Junghenne",
-        "Mädchen",
-        "Schwanz",
-        "Teichhuhn",
-        "Teichralle"
-      ],
-      "en": [
-        "chick",
-        "common moorhen",
-        "dick",
-        "kitty",
-        "pool",
-        "prick",
-        "pullet"
-      ],
-      "es": []
-    },
-    "frequency": 0.000022513344785121375,
-    "cases": {
-      "na": {
-        "plural": "pollas",
-        "singular": "polla"
-      }
-    },
-    "gender": "f"
-  },
-  {
     "lemma": "polola",
     "language": "es",
     "type": "noun",
@@ -28429,5 +28374,51 @@
       "tps": "se tranquilizó"
     },
     "pronomial": true
+  },
+  {
+    "lemma": "transitorio",
+    "language": "es",
+    "type": "adjective",
+    "translations": {
+      "de": [],
+      "en": [
+        "temporary",
+        "transitional"
+      ],
+      "es": []
+    },
+    "frequency": 0.0000180106758280971,
+    "commonNouns": [],
+    "forms": {
+      "na": {
+        "f": "transitoria",
+        "fp": "transitorias",
+        "m": "transitorio",
+        "p": "transitorios"
+      }
+    },
+    "invariable": false
+  },
+  {
+    "lemma": "trifulca",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [
+        "Schlägerei"
+      ],
+      "en": [
+        "brawl"
+      ],
+      "es": []
+    },
+    "frequency": 0.0000180106758280971,
+    "cases": {
+      "na": {
+        "plural": "trifulcas",
+        "singular": "trifulca"
+      }
+    },
+    "gender": "f"
   }
 ]
