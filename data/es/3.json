@@ -1,82 +1,5 @@
 [
   {
-    "lemma": "conquistar",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [
-        "conquer",
-        "seduce"
-      ],
-      "es": []
-    },
-    "frequency": 0.00011481805840411901,
-    "future": {
-      "fpp": "conquistaremos",
-      "fps": "conquistaré",
-      "spp": "conquistaréis",
-      "sps": "conquistarás",
-      "tpp": "conquistarán",
-      "tps": "conquistará"
-    },
-    "gerund": "conquistando",
-    "imperative": {
-      "spp": "conquistad",
-      "sps": "conquista"
-    },
-    "imperfect": {
-      "fpp": "conquistábamos",
-      "fps": "conquistaba",
-      "spp": "conquistabais",
-      "sps": "conquistabas",
-      "tpp": "conquistaban",
-      "tps": "conquistaba"
-    },
-    "modal": false,
-    "participle": "conquistado",
-    "present": {
-      "fpp": "conquistamos",
-      "fps": "conquisto",
-      "spp": "conquistáis",
-      "sps": "conquistas",
-      "tpp": "conquistan",
-      "tps": "conquista"
-    },
-    "preterite": {
-      "fpp": "conquistamos",
-      "fps": "conquisté",
-      "spp": "conquistasteis",
-      "sps": "conquistaste",
-      "tpp": "conquistaron",
-      "tps": "conquistó"
-    },
-    "pronomial": false
-  },
-  {
-    "lemma": "corrupto",
-    "language": "es",
-    "type": "adjective",
-    "translations": {
-      "de": [],
-      "en": [
-        "corrupt"
-      ],
-      "es": []
-    },
-    "frequency": 0.00011481805840411901,
-    "commonNouns": [],
-    "forms": {
-      "na": {
-        "f": "corrupta",
-        "fp": "corruptas",
-        "m": "corrupto",
-        "p": "corruptos"
-      }
-    },
-    "invariable": false
-  },
-  {
     "lemma": "desmayarse",
     "language": "es",
     "type": "verb",
@@ -29243,5 +29166,81 @@
       }
     },
     "gender": "f"
+  },
+  {
+    "lemma": "salvarse",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.0000720427033123884,
+    "future": {
+      "fpp": "nos salvaremos",
+      "fps": "me salvaré",
+      "spp": "os salvaréis",
+      "sps": "te salvarás",
+      "tpp": "se salvarán",
+      "tps": "se salvará"
+    },
+    "gerund": "salvándose",
+    "imperative": {
+      "spp": "salvaos",
+      "sps": "sálvate"
+    },
+    "imperfect": {
+      "fpp": "nos salvábamos",
+      "fps": "me salvaba",
+      "spp": "os salvabais",
+      "sps": "te salvabas",
+      "tpp": "se salvaban",
+      "tps": "se salvaba"
+    },
+    "modal": false,
+    "participle": "salvado",
+    "present": {
+      "fpp": "nos salvamos",
+      "fps": "me salvo",
+      "spp": "os salváis",
+      "sps": "te salvas",
+      "tpp": "se salvan",
+      "tps": "se salva"
+    },
+    "preterite": {
+      "fpp": "nos salvamos",
+      "fps": "me salvé",
+      "spp": "os salvasteis",
+      "sps": "te salvaste",
+      "tpp": "se salvaron",
+      "tps": "se salvó"
+    },
+    "pronomial": true
+  },
+  {
+    "lemma": "sensato",
+    "language": "es",
+    "type": "adjective",
+    "translations": {
+      "de": [
+        "vernünftig"
+      ],
+      "en": [
+        "judicious"
+      ],
+      "es": []
+    },
+    "frequency": 0.0000720427033123884,
+    "commonNouns": [],
+    "forms": {
+      "na": {
+        "f": "sensata",
+        "fp": "sensatas",
+        "m": "sensato",
+        "p": "sensatos"
+      }
+    },
+    "invariable": false
   }
 ]

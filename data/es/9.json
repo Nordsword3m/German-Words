@@ -1,52 +1,5 @@
 [
   {
-    "lemma": "terrenal",
-    "language": "es",
-    "type": "adjective",
-    "translations": {
-      "de": [],
-      "en": [
-        "earthly",
-        "terrestrial"
-      ],
-      "es": []
-    },
-    "frequency": 0.0000180106758280971,
-    "commonNouns": [
-      "delegado"
-    ],
-    "forms": {
-      "na": {
-        "f": "terrenal",
-        "fp": "terrenales",
-        "m": "terrenal",
-        "p": "terrenales"
-      }
-    },
-    "invariable": true
-  },
-  {
-    "lemma": "tiránico",
-    "language": "es",
-    "type": "adjective",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.0000180106758280971,
-    "commonNouns": [],
-    "forms": {
-      "na": {
-        "f": "tiránica",
-        "fp": "tiránicas",
-        "m": "tiránico",
-        "p": "tiránicos"
-      }
-    },
-    "invariable": false
-  },
-  {
     "lemma": "tranquilizarse",
     "language": "es",
     "type": "verb",
@@ -28481,5 +28434,50 @@
       }
     },
     "gender": "f"
+  },
+  {
+    "lemma": "esperanzado",
+    "language": "es",
+    "type": "adjective",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000013508006871072826,
+    "commonNouns": [],
+    "forms": {
+      "na": {
+        "f": "esperanzada",
+        "fp": "esperanzadas",
+        "m": "esperanzado",
+        "p": "esperanzados"
+      }
+    },
+    "invariable": false
+  },
+  {
+    "lemma": "espinoso",
+    "language": "es",
+    "type": "adjective",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000013508006871072826,
+    "commonNouns": [
+      "enigma"
+    ],
+    "forms": {
+      "na": {
+        "f": "espinosa",
+        "fp": "espinosas",
+        "m": "espinoso",
+        "p": "espinosos"
+      }
+    },
+    "invariable": false,
+    "superlative": "espinosísimo"
   }
 ]

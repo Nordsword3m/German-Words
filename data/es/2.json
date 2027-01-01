@@ -1,53 +1,5 @@
 [
   {
-    "lemma": "exacto",
-    "language": "es",
-    "type": "adjective",
-    "translations": {
-      "de": [],
-      "en": [
-        "exact"
-      ],
-      "es": []
-    },
-    "frequency": 0.00020937410650162928,
-    "commonNouns": [],
-    "forms": {
-      "na": {
-        "f": "exacta",
-        "fp": "exactas",
-        "m": "exacto",
-        "p": "exactos"
-      }
-    },
-    "invariable": false
-  },
-  {
-    "lemma": "garganta",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [
-        "Gurgel",
-        "Hals",
-        "Rachen",
-        "f"
-      ],
-      "en": [
-        "throat"
-      ],
-      "es": []
-    },
-    "frequency": 0.00020937410650162928,
-    "cases": {
-      "na": {
-        "plural": "gargantas",
-        "singular": "garganta"
-      }
-    },
-    "gender": "f"
-  },
-  {
     "lemma": "gobernar",
     "language": "es",
     "type": "verb",
@@ -31497,5 +31449,82 @@
       }
     },
     "gender": "m"
+  },
+  {
+    "lemma": "conquistar",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [
+        "conquer",
+        "seduce"
+      ],
+      "es": []
+    },
+    "frequency": 0.00011481805840411901,
+    "future": {
+      "fpp": "conquistaremos",
+      "fps": "conquistaré",
+      "spp": "conquistaréis",
+      "sps": "conquistarás",
+      "tpp": "conquistarán",
+      "tps": "conquistará"
+    },
+    "gerund": "conquistando",
+    "imperative": {
+      "spp": "conquistad",
+      "sps": "conquista"
+    },
+    "imperfect": {
+      "fpp": "conquistábamos",
+      "fps": "conquistaba",
+      "spp": "conquistabais",
+      "sps": "conquistabas",
+      "tpp": "conquistaban",
+      "tps": "conquistaba"
+    },
+    "modal": false,
+    "participle": "conquistado",
+    "present": {
+      "fpp": "conquistamos",
+      "fps": "conquisto",
+      "spp": "conquistáis",
+      "sps": "conquistas",
+      "tpp": "conquistan",
+      "tps": "conquista"
+    },
+    "preterite": {
+      "fpp": "conquistamos",
+      "fps": "conquisté",
+      "spp": "conquistasteis",
+      "sps": "conquistaste",
+      "tpp": "conquistaron",
+      "tps": "conquistó"
+    },
+    "pronomial": false
+  },
+  {
+    "lemma": "corrupto",
+    "language": "es",
+    "type": "adjective",
+    "translations": {
+      "de": [],
+      "en": [
+        "corrupt"
+      ],
+      "es": []
+    },
+    "frequency": 0.00011481805840411901,
+    "commonNouns": [],
+    "forms": {
+      "na": {
+        "f": "corrupta",
+        "fp": "corruptas",
+        "m": "corrupto",
+        "p": "corruptos"
+      }
+    },
+    "invariable": false
   }
 ]

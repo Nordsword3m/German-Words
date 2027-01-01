@@ -1,74 +1,5 @@
 [
   {
-    "lemma": "entrometimiento",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000002251334478512138,
-    "cases": {
-      "na": {
-        "plural": "entrometimientos",
-        "singular": "entrometimiento"
-      }
-    },
-    "gender": "m"
-  },
-  {
-    "lemma": "enturbiarse",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000002251334478512138,
-    "future": {
-      "fpp": "nos enturbiaremos",
-      "fps": "me enturbiaré",
-      "spp": "os enturbiaréis",
-      "sps": "te enturbiarás",
-      "tpp": "se enturbiarán",
-      "tps": "se enturbiará"
-    },
-    "gerund": "enturbiándose",
-    "imperative": {
-      "spp": "enturbiaos",
-      "sps": "entúrbiate"
-    },
-    "imperfect": {
-      "fpp": "nos enturbiábamos",
-      "fps": "me enturbiaba",
-      "spp": "os enturbiabais",
-      "sps": "te enturbiabas",
-      "tpp": "se enturbiaban",
-      "tps": "se enturbiaba"
-    },
-    "modal": false,
-    "participle": "enturbiado",
-    "present": {
-      "fpp": "nos enturbiamos",
-      "fps": "me enturbio",
-      "spp": "os enturbiáis",
-      "sps": "te enturbias",
-      "tpp": "se enturbian",
-      "tps": "se enturbia"
-    },
-    "preterite": {
-      "fpp": "nos enturbiamos",
-      "fps": "me enturbié",
-      "spp": "os enturbiasteis",
-      "sps": "te enturbiaste",
-      "tpp": "se enturbiaron",
-      "tps": "se enturbió"
-    },
-    "pronomial": true
-  },
-  {
     "lemma": "envainar",
     "language": "es",
     "type": "verb",
@@ -25402,5 +25333,77 @@
       }
     },
     "invariable": true
+  },
+  {
+    "lemma": "lucido",
+    "language": "es",
+    "type": "adjective",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000002251334478512138,
+    "commonNouns": [],
+    "forms": {
+      "na": {
+        "f": "lucida",
+        "fp": "lucidas",
+        "m": "lucido",
+        "p": "lucidos"
+      }
+    },
+    "invariable": false
+  },
+  {
+    "lemma": "lucrar",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000002251334478512138,
+    "future": {
+      "fpp": "lucraremos",
+      "fps": "lucraré",
+      "spp": "lucraréis",
+      "sps": "lucrarás",
+      "tpp": "lucrarán",
+      "tps": "lucrará"
+    },
+    "gerund": "lucrando",
+    "imperative": {
+      "spp": "lucrad",
+      "sps": "lucra"
+    },
+    "imperfect": {
+      "fpp": "lucrábamos",
+      "fps": "lucraba",
+      "spp": "lucrabais",
+      "sps": "lucrabas",
+      "tpp": "lucraban",
+      "tps": "lucraba"
+    },
+    "modal": false,
+    "participle": "lucrado",
+    "present": {
+      "fpp": "lucramos",
+      "fps": "lucro",
+      "spp": "lucráis",
+      "sps": "lucras",
+      "tpp": "lucran",
+      "tps": "lucra"
+    },
+    "preterite": {
+      "fpp": "lucramos",
+      "fps": "lucré",
+      "spp": "lucrasteis",
+      "sps": "lucraste",
+      "tpp": "lucraron",
+      "tps": "lucró"
+    },
+    "pronomial": false
   }
 ]

@@ -4981,6 +4981,62 @@
     "gender": "m"
   },
   {
+    "lemma": "tomar",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [
+        "nehmen",
+        "zu sich nehmen"
+      ],
+      "en": [
+        "take"
+      ],
+      "es": []
+    },
+    "frequency": 0.006168656471122857,
+    "future": {
+      "fpp": "tomaremos",
+      "fps": "tomaré",
+      "spp": "tomaréis",
+      "sps": "tomarás",
+      "tpp": "tomarán",
+      "tps": "tomará"
+    },
+    "gerund": "tomando",
+    "imperative": {
+      "spp": "tomad",
+      "sps": "toma"
+    },
+    "imperfect": {
+      "fpp": "tomábamos",
+      "fps": "tomaba",
+      "spp": "tomabais",
+      "sps": "tomabas",
+      "tpp": "tomaban",
+      "tps": "tomaba"
+    },
+    "modal": false,
+    "participle": "tomado",
+    "present": {
+      "fpp": "tomamos",
+      "fps": "tomo",
+      "spp": "tomáis",
+      "sps": "tomas",
+      "tpp": "toman",
+      "tps": "toma"
+    },
+    "preterite": {
+      "fpp": "tomamos",
+      "fps": "tomé",
+      "spp": "tomasteis",
+      "sps": "tomaste",
+      "tpp": "tomaron",
+      "tps": "tomó"
+    },
+    "pronomial": false
+  },
+  {
     "lemma": "conocer",
     "language": "es",
     "type": "verb",
@@ -5111,62 +5167,6 @@
       "sps": "leíste",
       "tpp": "leyeron",
       "tps": "leyó"
-    },
-    "pronomial": false
-  },
-  {
-    "lemma": "tomar",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [
-        "nehmen",
-        "zu sich nehmen"
-      ],
-      "en": [
-        "take"
-      ],
-      "es": []
-    },
-    "frequency": 0.005702630234070931,
-    "future": {
-      "fpp": "tomaremos",
-      "fps": "tomaré",
-      "spp": "tomaréis",
-      "sps": "tomarás",
-      "tpp": "tomarán",
-      "tps": "tomará"
-    },
-    "gerund": "tomando",
-    "imperative": {
-      "spp": "tomad",
-      "sps": "toma"
-    },
-    "imperfect": {
-      "fpp": "tomábamos",
-      "fps": "tomaba",
-      "spp": "tomabais",
-      "sps": "tomabas",
-      "tpp": "tomaban",
-      "tps": "tomaba"
-    },
-    "modal": false,
-    "participle": "tomado",
-    "present": {
-      "fpp": "tomamos",
-      "fps": "tomo",
-      "spp": "tomáis",
-      "sps": "tomas",
-      "tpp": "toman",
-      "tps": "toma"
-    },
-    "preterite": {
-      "fpp": "tomamos",
-      "fps": "tomé",
-      "spp": "tomasteis",
-      "sps": "tomaste",
-      "tpp": "tomaron",
-      "tps": "tomó"
     },
     "pronomial": false
   },
@@ -29124,31 +29124,6 @@
     "gender": "f"
   },
   {
-    "lemma": "dame",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [
-        "dame"
-      ],
-      "es": []
-    },
-    "frequency": 0.0007316837055164482,
-    "future": {},
-    "gerund": "",
-    "imperative": {
-      "spp": "",
-      "sps": ""
-    },
-    "imperfect": {},
-    "modal": false,
-    "participle": "",
-    "present": {},
-    "preterite": {},
-    "pronomial": false
-  },
-  {
     "lemma": "chocolate",
     "language": "es",
     "type": "noun",
@@ -39798,5 +39773,27 @@
       }
     },
     "gender": "f"
+  },
+  {
+    "lemma": "rojo",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [
+        "rot"
+      ],
+      "en": [
+        "red"
+      ],
+      "es": []
+    },
+    "frequency": 0.0004885395818371359,
+    "cases": {
+      "na": {
+        "plural": "rojos",
+        "singular": "rojo"
+      }
+    },
+    "gender": "m"
   }
 ]

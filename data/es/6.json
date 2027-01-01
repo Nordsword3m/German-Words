@@ -1,56 +1,5 @@
 [
   {
-    "lemma": "entusiasta",
-    "language": "es",
-    "type": "adjective",
-    "translations": {
-      "de": [
-        "begeistert",
-        "enthusiastisch"
-      ],
-      "en": [
-        "enthusiastic"
-      ],
-      "es": []
-    },
-    "frequency": 0.0000360213516561942,
-    "commonNouns": [],
-    "forms": {
-      "na": {
-        "f": "entusiasta",
-        "fp": "entusiastas",
-        "m": "entusiasta",
-        "p": "entusiastas"
-      }
-    },
-    "invariable": true
-  },
-  {
-    "lemma": "envidioso",
-    "language": "es",
-    "type": "adjective",
-    "translations": {
-      "de": [],
-      "en": [
-        "envious"
-      ],
-      "es": []
-    },
-    "frequency": 0.0000360213516561942,
-    "commonNouns": [
-      "tiempo"
-    ],
-    "forms": {
-      "na": {
-        "f": "envidiosa",
-        "fp": "envidiosas",
-        "m": "envidioso",
-        "p": "envidiosos"
-      }
-    },
-    "invariable": false
-  },
-  {
     "lemma": "envío",
     "language": "es",
     "type": "noun",
@@ -27966,5 +27915,76 @@
       "tps": "traspasó"
     },
     "pronomial": false
+  },
+  {
+    "lemma": "tumor",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [
+        "tumor"
+      ],
+      "es": []
+    },
+    "frequency": 0.000029267348220657786,
+    "cases": {
+      "na": {
+        "plural": "tumores",
+        "singular": "tumor"
+      }
+    },
+    "gender": "m"
+  },
+  {
+    "lemma": "turnarse",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000029267348220657786,
+    "future": {
+      "fpp": "nos turnaremos",
+      "fps": "me turnaré",
+      "spp": "os turnaréis",
+      "sps": "te turnarás",
+      "tpp": "se turnarán",
+      "tps": "se turnará"
+    },
+    "gerund": "turnándose",
+    "imperative": {
+      "spp": "turnaos",
+      "sps": "túrnate"
+    },
+    "imperfect": {
+      "fpp": "nos turnábamos",
+      "fps": "me turnaba",
+      "spp": "os turnabais",
+      "sps": "te turnabas",
+      "tpp": "se turnaban",
+      "tps": "se turnaba"
+    },
+    "modal": false,
+    "participle": "turnado",
+    "present": {
+      "fpp": "nos turnamos",
+      "fps": "me turno",
+      "spp": "os turnáis",
+      "sps": "te turnas",
+      "tpp": "se turnan",
+      "tps": "se turna"
+    },
+    "preterite": {
+      "fpp": "nos turnamos",
+      "fps": "me turné",
+      "spp": "os turnasteis",
+      "sps": "te turnaste",
+      "tpp": "se turnaron",
+      "tps": "se turnó"
+    },
+    "pronomial": true
   }
 ]

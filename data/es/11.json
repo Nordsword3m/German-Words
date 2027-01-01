@@ -1,53 +1,5 @@
 [
   {
-    "lemma": "infértil",
-    "language": "es",
-    "type": "adjective",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.00001125667239256069,
-    "commonNouns": [],
-    "forms": {
-      "na": {
-        "f": "infértil",
-        "fp": "infértiles",
-        "m": "infértil",
-        "p": "infértiles"
-      }
-    },
-    "invariable": true
-  },
-  {
-    "lemma": "infinito",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [
-        "endlos",
-        "unendlich"
-      ],
-      "en": [
-        "endless",
-        "everlasting",
-        "indefinite",
-        "infinite",
-        "interminable"
-      ],
-      "es": []
-    },
-    "frequency": 0.00001125667239256069,
-    "cases": {
-      "na": {
-        "plural": "infinitos",
-        "singular": "infinito"
-      }
-    },
-    "gender": "m"
-  },
-  {
     "lemma": "infortunio",
     "language": "es",
     "type": "noun",
@@ -28042,5 +27994,46 @@
       "tps": "estresó"
     },
     "pronomial": false
+  },
+  {
+    "lemma": "estridente",
+    "language": "es",
+    "type": "adjective",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000009005337914048552,
+    "commonNouns": [
+      "sonido"
+    ],
+    "forms": {
+      "na": {
+        "f": "estridente",
+        "fp": "estridentes",
+        "m": "estridente",
+        "p": "estridentes"
+      }
+    },
+    "invariable": true
+  },
+  {
+    "lemma": "estupor",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000009005337914048552,
+    "cases": {
+      "na": {
+        "plural": "estupores",
+        "singular": "estupor"
+      }
+    },
+    "gender": "m"
   }
 ]

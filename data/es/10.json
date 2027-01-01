@@ -1,50 +1,5 @@
 [
   {
-    "lemma": "esperanzado",
-    "language": "es",
-    "type": "adjective",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000013508006871072826,
-    "commonNouns": [],
-    "forms": {
-      "na": {
-        "f": "esperanzada",
-        "fp": "esperanzadas",
-        "m": "esperanzado",
-        "p": "esperanzados"
-      }
-    },
-    "invariable": false
-  },
-  {
-    "lemma": "espinoso",
-    "language": "es",
-    "type": "adjective",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000013508006871072826,
-    "commonNouns": [
-      "enigma"
-    ],
-    "forms": {
-      "na": {
-        "f": "espinosa",
-        "fp": "espinosas",
-        "m": "espinoso",
-        "p": "espinosos"
-      }
-    },
-    "invariable": false,
-    "superlative": "espinosísimo"
-  },
-  {
     "lemma": "estabilizar",
     "language": "es",
     "type": "verb",
@@ -26382,5 +26337,53 @@
       "tps": "infirió"
     },
     "pronomial": false
+  },
+  {
+    "lemma": "infértil",
+    "language": "es",
+    "type": "adjective",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.00001125667239256069,
+    "commonNouns": [],
+    "forms": {
+      "na": {
+        "f": "infértil",
+        "fp": "infértiles",
+        "m": "infértil",
+        "p": "infértiles"
+      }
+    },
+    "invariable": true
+  },
+  {
+    "lemma": "infinito",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [
+        "endlos",
+        "unendlich"
+      ],
+      "en": [
+        "endless",
+        "everlasting",
+        "indefinite",
+        "infinite",
+        "interminable"
+      ],
+      "es": []
+    },
+    "frequency": 0.00001125667239256069,
+    "cases": {
+      "na": {
+        "plural": "infinitos",
+        "singular": "infinito"
+      }
+    },
+    "gender": "m"
   }
 ]

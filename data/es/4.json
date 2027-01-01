@@ -1,81 +1,5 @@
 [
   {
-    "lemma": "salvarse",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.0000720427033123884,
-    "future": {
-      "fpp": "nos salvaremos",
-      "fps": "me salvaré",
-      "spp": "os salvaréis",
-      "sps": "te salvarás",
-      "tpp": "se salvarán",
-      "tps": "se salvará"
-    },
-    "gerund": "salvándose",
-    "imperative": {
-      "spp": "salvaos",
-      "sps": "sálvate"
-    },
-    "imperfect": {
-      "fpp": "nos salvábamos",
-      "fps": "me salvaba",
-      "spp": "os salvabais",
-      "sps": "te salvabas",
-      "tpp": "se salvaban",
-      "tps": "se salvaba"
-    },
-    "modal": false,
-    "participle": "salvado",
-    "present": {
-      "fpp": "nos salvamos",
-      "fps": "me salvo",
-      "spp": "os salváis",
-      "sps": "te salvas",
-      "tpp": "se salvan",
-      "tps": "se salva"
-    },
-    "preterite": {
-      "fpp": "nos salvamos",
-      "fps": "me salvé",
-      "spp": "os salvasteis",
-      "sps": "te salvaste",
-      "tpp": "se salvaron",
-      "tps": "se salvó"
-    },
-    "pronomial": true
-  },
-  {
-    "lemma": "sensato",
-    "language": "es",
-    "type": "adjective",
-    "translations": {
-      "de": [
-        "vernünftig"
-      ],
-      "en": [
-        "judicious"
-      ],
-      "es": []
-    },
-    "frequency": 0.0000720427033123884,
-    "commonNouns": [],
-    "forms": {
-      "na": {
-        "f": "sensata",
-        "fp": "sensatas",
-        "m": "sensato",
-        "p": "sensatos"
-      }
-    },
-    "invariable": false
-  },
-  {
     "lemma": "sílaba",
     "language": "es",
     "type": "noun",
@@ -28604,5 +28528,47 @@
       }
     },
     "gender": "m"
+  },
+  {
+    "lemma": "mutación",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [
+        "Mutation"
+      ],
+      "en": [
+        "mutation"
+      ],
+      "es": []
+    },
+    "frequency": 0.000049529358527267024,
+    "cases": {
+      "na": {
+        "plural": "mutaciones",
+        "singular": "mutación"
+      }
+    },
+    "gender": "f"
+  },
+  {
+    "lemma": "neblina",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [
+        "mist"
+      ],
+      "es": []
+    },
+    "frequency": 0.000049529358527267024,
+    "cases": {
+      "na": {
+        "plural": "neblinas",
+        "singular": "neblina"
+      }
+    },
+    "gender": "f"
   }
 ]

@@ -1,76 +1,5 @@
 [
   {
-    "lemma": "tumor",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [
-        "tumor"
-      ],
-      "es": []
-    },
-    "frequency": 0.000029267348220657786,
-    "cases": {
-      "na": {
-        "plural": "tumores",
-        "singular": "tumor"
-      }
-    },
-    "gender": "m"
-  },
-  {
-    "lemma": "turnarse",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000029267348220657786,
-    "future": {
-      "fpp": "nos turnaremos",
-      "fps": "me turnaré",
-      "spp": "os turnaréis",
-      "sps": "te turnarás",
-      "tpp": "se turnarán",
-      "tps": "se turnará"
-    },
-    "gerund": "turnándose",
-    "imperative": {
-      "spp": "turnaos",
-      "sps": "túrnate"
-    },
-    "imperfect": {
-      "fpp": "nos turnábamos",
-      "fps": "me turnaba",
-      "spp": "os turnabais",
-      "sps": "te turnabas",
-      "tpp": "se turnaban",
-      "tps": "se turnaba"
-    },
-    "modal": false,
-    "participle": "turnado",
-    "present": {
-      "fpp": "nos turnamos",
-      "fps": "me turno",
-      "spp": "os turnáis",
-      "sps": "te turnas",
-      "tpp": "se turnan",
-      "tps": "se turna"
-    },
-    "preterite": {
-      "fpp": "nos turnamos",
-      "fps": "me turné",
-      "spp": "os turnasteis",
-      "sps": "te turnaste",
-      "tpp": "se turnaron",
-      "tps": "se turnó"
-    },
-    "pronomial": true
-  },
-  {
     "lemma": "urna",
     "language": "es",
     "type": "noun",
@@ -27034,6 +26963,51 @@
       "na": {
         "plural": "pistachos",
         "singular": "pistacho"
+      }
+    },
+    "gender": "m"
+  },
+  {
+    "lemma": "pito",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [
+        "Pfeife"
+      ],
+      "en": [
+        "whistle"
+      ],
+      "es": []
+    },
+    "frequency": 0.000022513344785121375,
+    "cases": {
+      "na": {
+        "plural": "pitos",
+        "singular": "pito"
+      }
+    },
+    "gender": "m"
+  },
+  {
+    "lemma": "pizarrón",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [
+        "Tafel"
+      ],
+      "en": [
+        "blackboard",
+        "chalkboard"
+      ],
+      "es": []
+    },
+    "frequency": 0.000022513344785121375,
+    "cases": {
+      "na": {
+        "plural": "pizarrones",
+        "singular": "pizarrón"
       }
     },
     "gender": "m"

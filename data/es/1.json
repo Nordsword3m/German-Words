@@ -1,27 +1,5 @@
 [
   {
-    "lemma": "rojo",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [
-        "rot"
-      ],
-      "en": [
-        "red"
-      ],
-      "es": []
-    },
-    "frequency": 0.0004885395818371359,
-    "cases": {
-      "na": {
-        "plural": "rojos",
-        "singular": "rojo"
-      }
-    },
-    "gender": "m"
-  },
-  {
     "lemma": "alimento",
     "language": "es",
     "type": "noun",
@@ -1255,57 +1233,6 @@
       }
     },
     "gender": "m"
-  },
-  {
-    "lemma": "tomárselas",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.00046602623705201444,
-    "future": {
-      "fpp": "nos las tomaremos",
-      "fps": "me las tomaré",
-      "spp": "os las tomaréis",
-      "sps": "te las tomarás",
-      "tpp": "se las tomarán",
-      "tps": "se las tomará"
-    },
-    "gerund": "tomándoselas",
-    "imperative": {
-      "spp": "tomáoslas",
-      "sps": "tómatelas"
-    },
-    "imperfect": {
-      "fpp": "nos las tomábamos",
-      "fps": "me las tomaba",
-      "spp": "os las tomabais",
-      "sps": "te las tomabas",
-      "tpp": "se las tomaban",
-      "tps": "se las tomaba"
-    },
-    "modal": false,
-    "participle": "tomado",
-    "present": {
-      "fpp": "nos las tomamos",
-      "fps": "me las tomo",
-      "spp": "os las tomáis",
-      "sps": "te las tomas",
-      "tpp": "se las toman",
-      "tps": "se las toma"
-    },
-    "preterite": {
-      "fpp": "nos las tomamos",
-      "fps": "me las tomé",
-      "spp": "os las tomasteis",
-      "sps": "te las tomaste",
-      "tpp": "se las tomaron",
-      "tps": "se las tomó"
-    },
-    "pronomial": false
   },
   {
     "lemma": "votar",
@@ -30949,5 +30876,53 @@
       "tps": "se disculpó"
     },
     "pronomial": true
+  },
+  {
+    "lemma": "exacto",
+    "language": "es",
+    "type": "adjective",
+    "translations": {
+      "de": [],
+      "en": [
+        "exact"
+      ],
+      "es": []
+    },
+    "frequency": 0.00020937410650162928,
+    "commonNouns": [],
+    "forms": {
+      "na": {
+        "f": "exacta",
+        "fp": "exactas",
+        "m": "exacto",
+        "p": "exactos"
+      }
+    },
+    "invariable": false
+  },
+  {
+    "lemma": "garganta",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [
+        "Gurgel",
+        "Hals",
+        "Rachen",
+        "f"
+      ],
+      "en": [
+        "throat"
+      ],
+      "es": []
+    },
+    "frequency": 0.00020937410650162928,
+    "cases": {
+      "na": {
+        "plural": "gargantas",
+        "singular": "garganta"
+      }
+    },
+    "gender": "f"
   }
 ]

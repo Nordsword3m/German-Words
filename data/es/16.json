@@ -1,44 +1,5 @@
 [
   {
-    "lemma": "inmovilidad",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [
-        "immobility",
-        "stillness"
-      ],
-      "es": []
-    },
-    "frequency": 0.000004502668957024276,
-    "cases": {
-      "na": {
-        "plural": "inmovilidades",
-        "singular": "inmovilidad"
-      }
-    },
-    "gender": "f"
-  },
-  {
-    "lemma": "inmovilizador",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000004502668957024276,
-    "cases": {
-      "na": {
-        "plural": "inmovilizadores",
-        "singular": "inmovilizador"
-      }
-    },
-    "gender": "m"
-  },
-  {
     "lemma": "inmunización",
     "language": "es",
     "type": "noun",
@@ -24966,5 +24927,48 @@
       }
     },
     "gender": "f"
+  },
+  {
+    "lemma": "tranquilizador",
+    "language": "es",
+    "type": "adjective",
+    "translations": {
+      "de": [],
+      "en": [
+        "calming",
+        "reassuring",
+        "soothing"
+      ],
+      "es": []
+    },
+    "frequency": 0.000004502668957024276,
+    "commonNouns": [],
+    "forms": {
+      "na": {
+        "f": "tranquilizadora",
+        "fp": "tranquilizadoras",
+        "m": "tranquilizador",
+        "p": "tranquilizadores"
+      }
+    },
+    "invariable": false
+  },
+  {
+    "lemma": "transistor",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000004502668957024276,
+    "cases": {
+      "na": {
+        "plural": "transistores",
+        "singular": "transistor"
+      }
+    },
+    "gender": "m"
   }
 ]
