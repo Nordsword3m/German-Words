@@ -1,27 +1,5 @@
 [
   {
-    "lemma": "deshidratación",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [
-        "Dehydratation"
-      ],
-      "en": [
-        "dehydration"
-      ],
-      "es": []
-    },
-    "frequency": 0.000009005337914048552,
-    "cases": {
-      "na": {
-        "plural": "deshidrataciones",
-        "singular": "deshidratación"
-      }
-    },
-    "gender": "f"
-  },
-  {
     "lemma": "deshonrarse",
     "language": "es",
     "type": "verb",
@@ -124,6 +102,57 @@
       "tps": "deshumanizó"
     },
     "reflexive": false
+  },
+  {
+    "lemma": "desilusionarse",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000009005337914048552,
+    "future": {
+      "fpp": "nos desilusionaremos",
+      "fps": "me desilusionaré",
+      "spp": "os desilusionaréis",
+      "sps": "te desilusionarás",
+      "tpp": "se desilusionarán",
+      "tps": "se desilusionará"
+    },
+    "gerund": "desilusionándose",
+    "imperative": {
+      "spp": "desilusionaos",
+      "sps": "desilusiónate"
+    },
+    "imperfect": {
+      "fpp": "nos desilusionábamos",
+      "fps": "me desilusionaba",
+      "spp": "os desilusionabais",
+      "sps": "te desilusionabas",
+      "tpp": "se desilusionaban",
+      "tps": "se desilusionaba"
+    },
+    "modal": false,
+    "participle": "desilusionado",
+    "present": {
+      "fpp": "nos desilusionamos",
+      "fps": "me desilusiono",
+      "spp": "os desilusionáis",
+      "sps": "te desilusionas",
+      "tpp": "se desilusionan",
+      "tps": "se desilusiona"
+    },
+    "preterite": {
+      "fpp": "nos desilusionamos",
+      "fps": "me desilusioné",
+      "spp": "os desilusionasteis",
+      "sps": "te desilusionaste",
+      "tpp": "se desilusionaron",
+      "tps": "se desilusionó"
+    },
+    "reflexive": true
   },
   {
     "lemma": "desliz",
@@ -1176,7 +1205,7 @@
       "fpp": "dilapidamos",
       "fps": "dilapido",
       "spp": "dilapidáis",
-      "sps": "dilapidas",
+      "sps": "dilapidás",
       "tpp": "dilapidan",
       "tps": "dilapida"
     },
@@ -1788,7 +1817,7 @@
       "fpp": "drenamos",
       "fps": "dreno",
       "spp": "drenáis",
-      "sps": "drenas",
+      "sps": "drenás",
       "tpp": "drenan",
       "tps": "drena"
     },
@@ -5184,7 +5213,7 @@
       "fpp": "figuramos",
       "fps": "figuro",
       "spp": "figuráis",
-      "sps": "figuras",
+      "sps": "figures",
       "tpp": "figuran",
       "tps": "figura"
     },
@@ -6045,7 +6074,7 @@
     "participle": "fusionado",
     "present": {
       "fpp": "nos fusionamos",
-      "fps": "fusione",
+      "fps": "me fusiono",
       "spp": "os fusionáis",
       "sps": "te fusionas",
       "tpp": "se fusionan",
@@ -7970,7 +7999,7 @@
     "participle": "incautado",
     "present": {
       "fpp": "nos incautamos",
-      "fps": "incaute",
+      "fps": "me incauto",
       "spp": "os incautáis",
       "sps": "te incautas",
       "tpp": "se incautan",
@@ -10420,7 +10449,8 @@
     "modal": false,
     "participle": "lloviznado",
     "present": {
-      "fps": "llovizno"
+      "fps": "llovizno",
+      "sps": "lloviznas"
     },
     "preterite": {},
     "reflexive": false
@@ -10578,7 +10608,7 @@
     "participle": "lucrado",
     "present": {
       "fpp": "nos lucramos",
-      "fps": "lucre",
+      "fps": "me lucro",
       "spp": "os lucráis",
       "sps": "te lucras",
       "tpp": "se lucran",
@@ -11946,7 +11976,7 @@
       "fpp": "miamos",
       "fps": "mío",
       "spp": "miais",
-      "sps": "mías",
+      "sps": "mies",
       "tpp": "mían",
       "tps": "mía"
     },
@@ -13072,7 +13102,7 @@
       "fpp": "noviamos",
       "fps": "novie",
       "spp": "noviáis",
-      "sps": "novias",
+      "sps": "noviás",
       "tpp": "novian",
       "tps": "novia"
     },
@@ -13125,7 +13155,7 @@
       "fpp": "nublamos",
       "fps": "nuble",
       "spp": "nubláis",
-      "sps": "nublas",
+      "sps": "nubles",
       "tpp": "nublan",
       "tps": "nubla"
     },
@@ -13765,7 +13795,7 @@
       "fpp": "ovacionamos",
       "fps": "ovaciono",
       "spp": "ovacionáis",
-      "sps": "ovacionas",
+      "sps": "ovaciones",
       "tpp": "ovacionan",
       "tps": "ovaciona"
     },
@@ -14181,7 +14211,7 @@
       "fpp": "parloteamos",
       "fps": "parloteo",
       "spp": "parloteáis",
-      "sps": "parloteas",
+      "sps": "parloteás",
       "tpp": "parlotean",
       "tps": "parlotea"
     },
@@ -14558,7 +14588,7 @@
     "participle": "pedido",
     "present": {
       "fpp": "nos pedemos",
-      "fps": "pedo",
+      "fps": "me pedo",
       "spp": "os pedéis",
       "sps": "te pedes",
       "tpp": "se peden",
@@ -14668,7 +14698,7 @@
       "fpp": "penalizamos",
       "fps": "penalizo",
       "spp": "penalizáis",
-      "sps": "penalizas",
+      "sps": "penalizás",
       "tpp": "penalizan",
       "tps": "penaliza"
     },
@@ -16524,7 +16554,7 @@
       "fpp": "proliferamos",
       "fps": "prolifero",
       "spp": "proliferáis",
-      "sps": "proliferas",
+      "sps": "proliferás",
       "tpp": "proliferan",
       "tps": "prolifera"
     },
@@ -16651,7 +16681,7 @@
     "participle": "promocionado",
     "present": {
       "fpp": "nos promocionamos",
-      "fps": "promocione",
+      "fps": "me promociono",
       "spp": "os promocionáis",
       "sps": "te promocionas",
       "tpp": "se promocionan",
@@ -18252,7 +18282,7 @@
     "participle": "remangado",
     "present": {
       "fpp": "nos remangamos",
-      "fps": "remango",
+      "fps": "me remango",
       "spp": "os remangáis",
       "sps": "te remangas",
       "tpp": "se remangan",
@@ -19378,7 +19408,7 @@
     "participle": "salado",
     "present": {
       "fpp": "nos salamos",
-      "fps": "salo",
+      "fps": "me salo",
       "spp": "os saláis",
       "sps": "te salas",
       "tpp": "se salan",
@@ -19701,7 +19731,7 @@
       "fpp": "sesteamos",
       "fps": "sesteo",
       "spp": "sesteáis",
-      "sps": "sesteas",
+      "sps": "sesteás",
       "tpp": "sestean",
       "tps": "sestea"
     },
@@ -20777,7 +20807,7 @@
       "fpp": "sustentamos",
       "fps": "sustente",
       "spp": "sustentáis",
-      "sps": "sustentas",
+      "sps": "sustentás",
       "tpp": "sustentan",
       "tps": "sustenta"
     },
@@ -24145,7 +24175,7 @@
     "participle": "abrasado",
     "present": {
       "fpp": "nos abrasamos",
-      "fps": "abraso",
+      "fps": "me abraso",
       "spp": "os abrasáis",
       "sps": "te abrasas",
       "tpp": "se abrasan",
@@ -24898,7 +24928,7 @@
     "participle": "adjudicado",
     "present": {
       "fpp": "nos adjudicamos",
-      "fps": "adjudico",
+      "fps": "me adjudico",
       "spp": "os adjudicáis",
       "sps": "te adjudicas",
       "tpp": "se adjudican",
@@ -24951,7 +24981,7 @@
       "fpp": "adjuntamos",
       "fps": "adjunte",
       "spp": "adjuntáis",
-      "sps": "adjuntas",
+      "sps": "adjuntás",
       "tpp": "adjuntan",
       "tps": "adjunta"
     },
@@ -25283,7 +25313,7 @@
     "participle": "afiliado",
     "present": {
       "fpp": "nos afiliamos",
-      "fps": "afilio",
+      "fps": "me afilio",
       "spp": "os afiliáis",
       "sps": "te afilias",
       "tpp": "se afilian",
@@ -25546,7 +25576,7 @@
       "fpp": "agasajamos",
       "fps": "agasaje",
       "spp": "agasajáis",
-      "sps": "agasajas",
+      "sps": "agasajás",
       "tpp": "agasajan",
       "tps": "agasaja"
     },
@@ -26027,6 +26057,61 @@
       }
     },
     "gender": "f"
+  },
+  {
+    "lemma": "alborotar",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [
+        "disturb",
+        "infect",
+        "stir"
+      ],
+      "es": []
+    },
+    "frequency": 0.000006754003435536414,
+    "future": {
+      "fpp": "alborotaremos",
+      "fps": "alborotaré",
+      "spp": "alborotaréis",
+      "sps": "alborotarás",
+      "tpp": "alborotarán",
+      "tps": "alborotará"
+    },
+    "gerund": "alborotando",
+    "imperative": {
+      "spp": "alborotad",
+      "sps": "alborota"
+    },
+    "imperfect": {
+      "fpp": "alborotábamos",
+      "fps": "alborotaba",
+      "spp": "alborotabais",
+      "sps": "alborotabas",
+      "tpp": "alborotaban",
+      "tps": "alborotaba"
+    },
+    "modal": false,
+    "participle": "alborotado",
+    "present": {
+      "fpp": "alborotamos",
+      "fps": "alboroto",
+      "spp": "alborotáis",
+      "sps": "alborotes",
+      "tpp": "alborotan",
+      "tps": "alborota"
+    },
+    "preterite": {
+      "fpp": "alborotamos",
+      "fps": "alboroté",
+      "spp": "alborotasteis",
+      "sps": "alborotaste",
+      "tpp": "alborotaron",
+      "tps": "alborotó"
+    },
+    "reflexive": false
   },
   {
     "lemma": "albufera",
@@ -26845,7 +26930,7 @@
       "fpp": "amistamos",
       "fps": "amisto",
       "spp": "amistáis",
-      "sps": "amistas",
+      "sps": "amistás",
       "tpp": "amistan",
       "tps": "amista"
     },
@@ -27032,26 +27117,5 @@
       }
     },
     "invariable": true
-  },
-  {
-    "lemma": "analítico",
-    "language": "es",
-    "type": "adjective",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000006754003435536414,
-    "commonNouns": [],
-    "forms": {
-      "na": {
-        "f": "analítica",
-        "fp": "analíticas",
-        "m": "analítico",
-        "p": "analíticos"
-      }
-    },
-    "invariable": false
   }
 ]

@@ -257,7 +257,7 @@
     "participle": "atraído",
     "present": {
       "fpp": "nos atraemos",
-      "fps": "atraigo",
+      "fps": "me atraigo",
       "spp": "os atraéis",
       "sps": "te atraes",
       "tpp": "se atraen",
@@ -1327,57 +1327,6 @@
     "reflexive": false
   },
   {
-    "lemma": "provenir",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.00021612810993716574,
-    "future": {
-      "fpp": "provendremos",
-      "fps": "provendré",
-      "spp": "provendréis",
-      "sps": "provendrás",
-      "tpp": "provendrán",
-      "tps": "provendrá"
-    },
-    "gerund": "proviniendo",
-    "imperative": {
-      "spp": "provenid",
-      "sps": "provén"
-    },
-    "imperfect": {
-      "fpp": "proveníamos",
-      "fps": "provenía",
-      "spp": "proveníais",
-      "sps": "provenías",
-      "tpp": "provenían",
-      "tps": "provenía"
-    },
-    "modal": false,
-    "participle": "provenido",
-    "present": {
-      "fpp": "provenimos",
-      "fps": "provengo",
-      "spp": "provenís",
-      "sps": "provienes",
-      "tpp": "provienen",
-      "tps": "proviene"
-    },
-    "preterite": {
-      "fpp": "provinimos",
-      "fps": "provine",
-      "spp": "provinisteis",
-      "sps": "proviniste",
-      "tpp": "provinieron",
-      "tps": "provino"
-    },
-    "reflexive": false
-  },
-  {
     "lemma": "quitar",
     "language": "es",
     "type": "verb",
@@ -1835,6 +1784,57 @@
       "tps": "se lastimó"
     },
     "reflexive": true
+  },
+  {
+    "lemma": "provenir",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.00021387677545865359,
+    "future": {
+      "fpp": "provendremos",
+      "fps": "provendré",
+      "spp": "provendréis",
+      "sps": "provendrás",
+      "tpp": "provendrán",
+      "tps": "provendrá"
+    },
+    "gerund": "proviniendo",
+    "imperative": {
+      "spp": "provenid",
+      "sps": "provén"
+    },
+    "imperfect": {
+      "fpp": "proveníamos",
+      "fps": "provenía",
+      "spp": "proveníais",
+      "sps": "provenías",
+      "tpp": "provenían",
+      "tps": "provenía"
+    },
+    "modal": false,
+    "participle": "provenido",
+    "present": {
+      "fpp": "provenimos",
+      "fps": "provengo",
+      "spp": "provenís",
+      "sps": "provenís",
+      "tpp": "provienen",
+      "tps": "proviene"
+    },
+    "preterite": {
+      "fpp": "provinimos",
+      "fps": "provine",
+      "spp": "provinisteis",
+      "sps": "proviniste",
+      "tpp": "provinieron",
+      "tps": "provino"
+    },
+    "reflexive": false
   },
   {
     "lemma": "reserva",
@@ -4740,7 +4740,7 @@
     "participle": "tragado",
     "present": {
       "fpp": "nos tragamos",
-      "fps": "trago",
+      "fps": "me trago",
       "spp": "os tragáis",
       "sps": "te tragas",
       "tpp": "se tragan",
@@ -5341,7 +5341,7 @@
     "participle": "vencido",
     "present": {
       "fpp": "nos vencemos",
-      "fps": "venzo",
+      "fps": "me venzo",
       "spp": "os vencéis",
       "sps": "te vences",
       "tpp": "se vencen",
@@ -5874,7 +5874,7 @@
       "fpp": "triunfamos",
       "fps": "triunfe",
       "spp": "triunfáis",
-      "sps": "triunfas",
+      "sps": "triunfás",
       "tpp": "triunfan",
       "tps": "triunfa"
     },
@@ -8340,7 +8340,7 @@
     "participle": "arrancado",
     "present": {
       "fpp": "nos arrancamos",
-      "fps": "arranco",
+      "fps": "me arranco",
       "spp": "os arrancáis",
       "sps": "te arrancas",
       "tpp": "se arrancan",
@@ -9186,57 +9186,6 @@
       }
     },
     "gender": "m"
-  },
-  {
-    "lemma": "aplicarse",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.00018010675828097133,
-    "future": {
-      "fpp": "nos aplicaremos",
-      "fps": "me aplicaré",
-      "spp": "os aplicaréis",
-      "sps": "te aplicarás",
-      "tpp": "se aplicarán",
-      "tps": "se aplicará"
-    },
-    "gerund": "aplicándose",
-    "imperative": {
-      "spp": "aplicaos",
-      "sps": "aplícate"
-    },
-    "imperfect": {
-      "fpp": "nos aplicábamos",
-      "fps": "me aplicaba",
-      "spp": "os aplicabais",
-      "sps": "te aplicabas",
-      "tpp": "se aplicaban",
-      "tps": "se aplicaba"
-    },
-    "modal": false,
-    "participle": "aplicado",
-    "present": {
-      "fpp": "nos aplicamos",
-      "fps": "aplique",
-      "spp": "os aplicáis",
-      "sps": "te aplicas",
-      "tpp": "se aplican",
-      "tps": "se aplica"
-    },
-    "preterite": {
-      "fpp": "nos aplicamos",
-      "fps": "me apliqué",
-      "spp": "os aplicasteis",
-      "sps": "te aplicaste",
-      "tpp": "se aplicaron",
-      "tps": "se aplicó"
-    },
-    "reflexive": true
   },
   {
     "lemma": "astuto",
@@ -10494,7 +10443,7 @@
     "participle": "atropellado",
     "present": {
       "fpp": "nos atropellamos",
-      "fps": "atropello",
+      "fps": "me atropello",
       "spp": "os atropelláis",
       "sps": "te atropellas",
       "tpp": "se atropellan",
@@ -10868,6 +10817,57 @@
       }
     },
     "invariable": false
+  },
+  {
+    "lemma": "aplicarse",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.00017335275484543487,
+    "future": {
+      "fpp": "nos aplicaremos",
+      "fps": "me aplicaré",
+      "spp": "os aplicaréis",
+      "sps": "te aplicarás",
+      "tpp": "se aplicarán",
+      "tps": "se aplicará"
+    },
+    "gerund": "aplicándose",
+    "imperative": {
+      "spp": "aplicaos",
+      "sps": "aplícate"
+    },
+    "imperfect": {
+      "fpp": "nos aplicábamos",
+      "fps": "me aplicaba",
+      "spp": "os aplicabais",
+      "sps": "te aplicabas",
+      "tpp": "se aplicaban",
+      "tps": "se aplicaba"
+    },
+    "modal": false,
+    "participle": "aplicado",
+    "present": {
+      "fpp": "nos aplicamos",
+      "fps": "me aplico",
+      "spp": "os aplicáis",
+      "sps": "te aplicas",
+      "tpp": "se aplican",
+      "tps": "se aplica"
+    },
+    "preterite": {
+      "fpp": "nos aplicamos",
+      "fps": "me apliqué",
+      "spp": "os aplicasteis",
+      "sps": "te aplicaste",
+      "tpp": "se aplicaron",
+      "tps": "se aplicó"
+    },
+    "reflexive": true
   },
   {
     "lemma": "apuesto",
@@ -16829,7 +16829,7 @@
     "participle": "deshecho",
     "present": {
       "fpp": "nos deshacemos",
-      "fps": "deshago",
+      "fps": "me deshago",
       "spp": "os deshacéis",
       "sps": "te deshaces",
       "tpp": "se deshacen",
@@ -18147,57 +18147,6 @@
     "superlative": "acutísimo"
   },
   {
-    "lemma": "basarse",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.00014858807558180122,
-    "future": {
-      "fpp": "nos basaremos",
-      "fps": "me basaré",
-      "spp": "os basaréis",
-      "sps": "te basarás",
-      "tpp": "se basarán",
-      "tps": "se basará"
-    },
-    "gerund": "basándose",
-    "imperative": {
-      "spp": "basaos",
-      "sps": "básate"
-    },
-    "imperfect": {
-      "fpp": "nos basábamos",
-      "fps": "me basaba",
-      "spp": "os basabais",
-      "sps": "te basabas",
-      "tpp": "se basaban",
-      "tps": "se basaba"
-    },
-    "modal": false,
-    "participle": "basado",
-    "present": {
-      "fpp": "nos basamos",
-      "fps": "base",
-      "spp": "os basáis",
-      "sps": "te basas",
-      "tpp": "se basan",
-      "tps": "se basa"
-    },
-    "preterite": {
-      "fpp": "nos basamos",
-      "fps": "me basé",
-      "spp": "os basasteis",
-      "sps": "te basaste",
-      "tpp": "se basaron",
-      "tps": "se basó"
-    },
-    "reflexive": true
-  },
-  {
     "lemma": "cargarse",
     "language": "es",
     "type": "verb",
@@ -19194,57 +19143,6 @@
     "invariable": false
   },
   {
-    "lemma": "decepcionarse",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.00014633674110328906,
-    "future": {
-      "fpp": "nos decepcionaremos",
-      "fps": "me decepcionaré",
-      "spp": "os decepcionaréis",
-      "sps": "te decepcionarás",
-      "tpp": "se decepcionarán",
-      "tps": "se decepcionará"
-    },
-    "gerund": "decepcionándose",
-    "imperative": {
-      "spp": "decepcionaos",
-      "sps": "decepciónate"
-    },
-    "imperfect": {
-      "fpp": "nos decepcionábamos",
-      "fps": "me decepcionaba",
-      "spp": "os decepcionabais",
-      "sps": "te decepcionabas",
-      "tpp": "se decepcionaban",
-      "tps": "se decepcionaba"
-    },
-    "modal": false,
-    "participle": "decepcionado",
-    "present": {
-      "fpp": "nos decepcionamos",
-      "fps": "decepcione",
-      "spp": "os decepcionáis",
-      "sps": "te decepcionas",
-      "tpp": "se decepcionan",
-      "tps": "se decepciona"
-    },
-    "preterite": {
-      "fpp": "nos decepcionamos",
-      "fps": "me decepcioné",
-      "spp": "os decepcionasteis",
-      "sps": "te decepcionaste",
-      "tpp": "se decepcionaron",
-      "tps": "se decepcionó"
-    },
-    "reflexive": true
-  },
-  {
     "lemma": "derretirse",
     "language": "es",
     "type": "verb",
@@ -19281,7 +19179,7 @@
     "participle": "derretido",
     "present": {
       "fpp": "nos derretimos",
-      "fps": "derrito",
+      "fps": "me derrito",
       "spp": "os derretís",
       "sps": "te derrites",
       "tpp": "se derriten",
@@ -19963,7 +19861,7 @@
     "participle": "adaptado",
     "present": {
       "fpp": "nos adaptamos",
-      "fps": "adapto",
+      "fps": "me adapto",
       "spp": "os adaptáis",
       "sps": "te adaptas",
       "tpp": "se adaptan",
@@ -20101,6 +19999,57 @@
       }
     },
     "gender": "m"
+  },
+  {
+    "lemma": "basarse",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.00014408540662477691,
+    "future": {
+      "fpp": "nos basaremos",
+      "fps": "me basaré",
+      "spp": "os basaréis",
+      "sps": "te basarás",
+      "tpp": "se basarán",
+      "tps": "se basará"
+    },
+    "gerund": "basándose",
+    "imperative": {
+      "spp": "basaos",
+      "sps": "básate"
+    },
+    "imperfect": {
+      "fpp": "nos basábamos",
+      "fps": "me basaba",
+      "spp": "os basabais",
+      "sps": "te basabas",
+      "tpp": "se basaban",
+      "tps": "se basaba"
+    },
+    "modal": false,
+    "participle": "basado",
+    "present": {
+      "fpp": "nos basamos",
+      "fps": "me baso",
+      "spp": "os basáis",
+      "sps": "te basas",
+      "tpp": "se basan",
+      "tps": "se basa"
+    },
+    "preterite": {
+      "fpp": "nos basamos",
+      "fps": "me basé",
+      "spp": "os basasteis",
+      "sps": "te basaste",
+      "tpp": "se basaron",
+      "tps": "se basó"
+    },
+    "reflexive": true
   },
   {
     "lemma": "búsqueda",
@@ -20383,6 +20332,57 @@
     "reflexive": true
   },
   {
+    "lemma": "decepcionarse",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.00014408540662477691,
+    "future": {
+      "fpp": "nos decepcionaremos",
+      "fps": "me decepcionaré",
+      "spp": "os decepcionaréis",
+      "sps": "te decepcionarás",
+      "tpp": "se decepcionarán",
+      "tps": "se decepcionará"
+    },
+    "gerund": "decepcionándose",
+    "imperative": {
+      "spp": "decepcionaos",
+      "sps": "decepciónate"
+    },
+    "imperfect": {
+      "fpp": "nos decepcionábamos",
+      "fps": "me decepcionaba",
+      "spp": "os decepcionabais",
+      "sps": "te decepcionabas",
+      "tpp": "se decepcionaban",
+      "tps": "se decepcionaba"
+    },
+    "modal": false,
+    "participle": "decepcionado",
+    "present": {
+      "fpp": "nos decepcionamos",
+      "fps": "me decepciono",
+      "spp": "os decepcionáis",
+      "sps": "te decepcionas",
+      "tpp": "se decepcionan",
+      "tps": "se decepciona"
+    },
+    "preterite": {
+      "fpp": "nos decepcionamos",
+      "fps": "me decepcioné",
+      "spp": "os decepcionasteis",
+      "sps": "te decepcionaste",
+      "tpp": "se decepcionaron",
+      "tps": "se decepcionó"
+    },
+    "reflexive": true
+  },
+  {
     "lemma": "defensa",
     "language": "es",
     "type": "noun",
@@ -20406,57 +20406,6 @@
       }
     },
     "gender": "f"
-  },
-  {
-    "lemma": "distraerse",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.00014408540662477691,
-    "future": {
-      "fpp": "nos distraeremos",
-      "fps": "me distraeré",
-      "spp": "os distraeréis",
-      "sps": "te distraerás",
-      "tpp": "se distraerán",
-      "tps": "se distraerá"
-    },
-    "gerund": "distrayéndose",
-    "imperative": {
-      "spp": "distraeos",
-      "sps": "distráete"
-    },
-    "imperfect": {
-      "fpp": "nos distraíamos",
-      "fps": "me distraía",
-      "spp": "os distraíais",
-      "sps": "te distraías",
-      "tpp": "se distraían",
-      "tps": "se distraía"
-    },
-    "modal": false,
-    "participle": "distraído",
-    "present": {
-      "fpp": "nos distraemos",
-      "fps": "distraiga",
-      "spp": "os distraéis",
-      "sps": "te distraes",
-      "tpp": "se distraen",
-      "tps": "se distrae"
-    },
-    "preterite": {
-      "fpp": "nos distrajimos",
-      "fps": "me distraje",
-      "spp": "os distrajisteis",
-      "sps": "te distrajiste",
-      "tpp": "se distrajeron",
-      "tps": "se distrajo"
-    },
-    "reflexive": true
   },
   {
     "lemma": "dominar",
@@ -22543,7 +22492,7 @@
     "participle": "atado",
     "present": {
       "fpp": "nos atamos",
-      "fps": "ato",
+      "fps": "me ato",
       "spp": "os atáis",
       "sps": "te atas",
       "tpp": "se atan",
@@ -23168,7 +23117,7 @@
     "participle": "opuesto",
     "present": {
       "fpp": "nos oponemos",
-      "fps": "opongo",
+      "fps": "me opongo",
       "spp": "os oponéis",
       "sps": "te opones",
       "tpp": "se oponen",
@@ -23535,62 +23484,6 @@
       }
     },
     "invariable": false
-  },
-  {
-    "lemma": "valorar",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [
-        "schätzen"
-      ],
-      "en": [
-        "appraise",
-        "value"
-      ],
-      "es": []
-    },
-    "frequency": 0.00013733140318924046,
-    "future": {
-      "fpp": "valoraremos",
-      "fps": "valoraré",
-      "spp": "valoraréis",
-      "sps": "valorarás",
-      "tpp": "valorarán",
-      "tps": "valorará"
-    },
-    "gerund": "valorando",
-    "imperative": {
-      "spp": "valorad",
-      "sps": "valora"
-    },
-    "imperfect": {
-      "fpp": "valorábamos",
-      "fps": "valoraba",
-      "spp": "valorabais",
-      "sps": "valorabas",
-      "tpp": "valoraban",
-      "tps": "valoraba"
-    },
-    "modal": false,
-    "participle": "valorado",
-    "present": {
-      "fpp": "valoramos",
-      "fps": "valoro",
-      "spp": "valoráis",
-      "sps": "valoras",
-      "tpp": "valoran",
-      "tps": "valora"
-    },
-    "preterite": {
-      "fpp": "valoramos",
-      "fps": "valoré",
-      "spp": "valorasteis",
-      "sps": "valoraste",
-      "tpp": "valoraron",
-      "tps": "valoró"
-    },
-    "reflexive": false
   },
   {
     "lemma": "avance",
@@ -24609,7 +24502,7 @@
     "participle": "iniciado",
     "present": {
       "fpp": "nos iniciamos",
-      "fps": "inicio",
+      "fps": "me inicio",
       "spp": "os iniciáis",
       "sps": "te inicias",
       "tpp": "se inician",
@@ -24745,61 +24638,6 @@
     },
     "invariable": false,
     "superlative": "mexicanísimo"
-  },
-  {
-    "lemma": "nombrar",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [
-        "appoint",
-        "assign",
-        "name"
-      ],
-      "es": []
-    },
-    "frequency": 0.00013282873423221616,
-    "future": {
-      "fpp": "nombraremos",
-      "fps": "nombraré",
-      "spp": "nombraréis",
-      "sps": "nombrarás",
-      "tpp": "nombrarán",
-      "tps": "nombrará"
-    },
-    "gerund": "nombrando",
-    "imperative": {
-      "spp": "nombrad",
-      "sps": "nombra"
-    },
-    "imperfect": {
-      "fpp": "nombrábamos",
-      "fps": "nombraba",
-      "spp": "nombrabais",
-      "sps": "nombrabas",
-      "tpp": "nombraban",
-      "tps": "nombraba"
-    },
-    "modal": false,
-    "participle": "nombrado",
-    "present": {
-      "fpp": "nombramos",
-      "fps": "nombre",
-      "spp": "nombráis",
-      "sps": "nombras",
-      "tpp": "nombran",
-      "tps": "nombra"
-    },
-    "preterite": {
-      "fpp": "nombramos",
-      "fps": "nombré",
-      "spp": "nombrasteis",
-      "sps": "nombraste",
-      "tpp": "nombraron",
-      "tps": "nombró"
-    },
-    "reflexive": false
   },
   {
     "lemma": "pánico",
@@ -25175,6 +25013,62 @@
     "invariable": true
   },
   {
+    "lemma": "valorar",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [
+        "schätzen"
+      ],
+      "en": [
+        "appraise",
+        "value"
+      ],
+      "es": []
+    },
+    "frequency": 0.00013282873423221616,
+    "future": {
+      "fpp": "valoraremos",
+      "fps": "valoraré",
+      "spp": "valoraréis",
+      "sps": "valorarás",
+      "tpp": "valorarán",
+      "tps": "valorará"
+    },
+    "gerund": "valorando",
+    "imperative": {
+      "spp": "valorad",
+      "sps": "valora"
+    },
+    "imperfect": {
+      "fpp": "valorábamos",
+      "fps": "valoraba",
+      "spp": "valorabais",
+      "sps": "valorabas",
+      "tpp": "valoraban",
+      "tps": "valoraba"
+    },
+    "modal": false,
+    "participle": "valorado",
+    "present": {
+      "fpp": "valoramos",
+      "fps": "valoro",
+      "spp": "valoráis",
+      "sps": "valores",
+      "tpp": "valoran",
+      "tps": "valora"
+    },
+    "preterite": {
+      "fpp": "valoramos",
+      "fps": "valoré",
+      "spp": "valorasteis",
+      "sps": "valoraste",
+      "tpp": "valoraron",
+      "tps": "valoró"
+    },
+    "reflexive": false
+  },
+  {
     "lemma": "vocabulario",
     "language": "es",
     "type": "noun",
@@ -25529,7 +25423,7 @@
     "participle": "concentrado",
     "present": {
       "fpp": "nos concentramos",
-      "fps": "concentro",
+      "fps": "me concentro",
       "spp": "os concentráis",
       "sps": "te concentras",
       "tpp": "se concentran",
@@ -26108,6 +26002,61 @@
     },
     "invariable": true,
     "superlative": "nobilísimo"
+  },
+  {
+    "lemma": "nombrar",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [
+        "appoint",
+        "assign",
+        "name"
+      ],
+      "es": []
+    },
+    "frequency": 0.000130577399753704,
+    "future": {
+      "fpp": "nombraremos",
+      "fps": "nombraré",
+      "spp": "nombraréis",
+      "sps": "nombrarás",
+      "tpp": "nombrarán",
+      "tps": "nombrará"
+    },
+    "gerund": "nombrando",
+    "imperative": {
+      "spp": "nombrad",
+      "sps": "nombra"
+    },
+    "imperfect": {
+      "fpp": "nombrábamos",
+      "fps": "nombraba",
+      "spp": "nombrabais",
+      "sps": "nombrabas",
+      "tpp": "nombraban",
+      "tps": "nombraba"
+    },
+    "modal": false,
+    "participle": "nombrado",
+    "present": {
+      "fpp": "nombramos",
+      "fps": "nombre",
+      "spp": "nombráis",
+      "sps": "nombres",
+      "tpp": "nombran",
+      "tps": "nombra"
+    },
+    "preterite": {
+      "fpp": "nombramos",
+      "fps": "nombré",
+      "spp": "nombrasteis",
+      "sps": "nombraste",
+      "tpp": "nombraron",
+      "tps": "nombró"
+    },
+    "reflexive": false
   },
   {
     "lemma": "paro",
@@ -26746,6 +26695,57 @@
     "invariable": false
   },
   {
+    "lemma": "distraerse",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.00012832606527519186,
+    "future": {
+      "fpp": "nos distraeremos",
+      "fps": "me distraeré",
+      "spp": "os distraeréis",
+      "sps": "te distraerás",
+      "tpp": "se distraerán",
+      "tps": "se distraerá"
+    },
+    "gerund": "distrayéndose",
+    "imperative": {
+      "spp": "distraeos",
+      "sps": "distráete"
+    },
+    "imperfect": {
+      "fpp": "nos distraíamos",
+      "fps": "me distraía",
+      "spp": "os distraíais",
+      "sps": "te distraías",
+      "tpp": "se distraían",
+      "tps": "se distraía"
+    },
+    "modal": false,
+    "participle": "distraído",
+    "present": {
+      "fpp": "nos distraemos",
+      "fps": "me distraigo",
+      "spp": "os distraéis",
+      "sps": "te distraes",
+      "tpp": "se distraen",
+      "tps": "se distrae"
+    },
+    "preterite": {
+      "fpp": "nos distrajimos",
+      "fps": "me distraje",
+      "spp": "os distrajisteis",
+      "sps": "te distrajiste",
+      "tpp": "se distrajeron",
+      "tps": "se distrajo"
+    },
+    "reflexive": true
+  },
+  {
     "lemma": "empeorar",
     "language": "es",
     "type": "verb",
@@ -26782,7 +26782,7 @@
       "fpp": "empeoramos",
       "fps": "empeoro",
       "spp": "empeoráis",
-      "sps": "empeoras",
+      "sps": "empeorás",
       "tpp": "empeoran",
       "tps": "empeora"
     },

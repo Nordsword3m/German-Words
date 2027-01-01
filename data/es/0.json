@@ -113,6 +113,57 @@
     "reflexive": true
   },
   {
+    "lemma": "tenerse",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.06986791420609778,
+    "future": {
+      "fpp": "nos tendremos",
+      "fps": "me tendré",
+      "spp": "os tendréis",
+      "sps": "te tendrás",
+      "tpp": "se tendrán",
+      "tps": "se tendrá"
+    },
+    "gerund": "teniéndose",
+    "imperative": {
+      "spp": "teneos",
+      "sps": "tente"
+    },
+    "imperfect": {
+      "fpp": "nos teníamos",
+      "fps": "me tenía",
+      "spp": "os teníais",
+      "sps": "te tenías",
+      "tpp": "se tenían",
+      "tps": "se tenía"
+    },
+    "modal": false,
+    "participle": "tenido",
+    "present": {
+      "fpp": "nos tenemos",
+      "fps": "me tengo",
+      "spp": "os tenéis",
+      "sps": "te tienes",
+      "tpp": "se tienen",
+      "tps": "se tiene"
+    },
+    "preterite": {
+      "fpp": "nos tuvimos",
+      "fps": "me tuve",
+      "spp": "os tuvisteis",
+      "sps": "te tuviste",
+      "tpp": "se tuvieron",
+      "tps": "se tuvo"
+    },
+    "reflexive": true
+  },
+  {
     "lemma": "haberse",
     "language": "es",
     "type": "verb",
@@ -160,57 +211,6 @@
       "sps": "te hubiste",
       "tpp": "se hubieron",
       "tps": "se hubo"
-    },
-    "reflexive": true
-  },
-  {
-    "lemma": "tenerse",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.05479297853800074,
-    "future": {
-      "fpp": "nos tendremos",
-      "fps": "me tendré",
-      "spp": "os tendréis",
-      "sps": "te tendrás",
-      "tpp": "se tendrán",
-      "tps": "se tendrá"
-    },
-    "gerund": "teniéndose",
-    "imperative": {
-      "spp": "teneos",
-      "sps": "tente"
-    },
-    "imperfect": {
-      "fpp": "nos teníamos",
-      "fps": "me tenía",
-      "spp": "os teníais",
-      "sps": "te tenías",
-      "tpp": "se tenían",
-      "tps": "se tenía"
-    },
-    "modal": false,
-    "participle": "tenido",
-    "present": {
-      "fpp": "nos tenemos",
-      "fps": "tenga",
-      "spp": "os tenéis",
-      "sps": "te tienes",
-      "tpp": "se tienen",
-      "tps": "se tiene"
-    },
-    "preterite": {
-      "fpp": "nos tuvimos",
-      "fps": "me tuve",
-      "spp": "os tuvisteis",
-      "sps": "te tuviste",
-      "tpp": "se tuvieron",
-      "tps": "se tuvo"
     },
     "reflexive": true
   },
@@ -417,7 +417,7 @@
     "participle": "hecho",
     "present": {
       "fpp": "nos hacemos",
-      "fps": "hago",
+      "fps": "me hago",
       "spp": "os hacéis",
       "sps": "te haces",
       "tpp": "se hacen",
@@ -486,66 +486,6 @@
       "sps": "dijiste",
       "tpp": "dijeron",
       "tps": "dijo"
-    },
-    "reflexive": false
-  },
-  {
-    "lemma": "tener",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [
-        "haben",
-        "müssen"
-      ],
-      "en": [
-        "be",
-        "feel",
-        "have",
-        "hold",
-        "must"
-      ],
-      "es": []
-    },
-    "frequency": 0.020293528989310177,
-    "future": {
-      "fpp": "tendremos",
-      "fps": "tendré",
-      "spp": "tendréis",
-      "sps": "tendrás",
-      "tpp": "tendrán",
-      "tps": "tendrá"
-    },
-    "gerund": "teniendo",
-    "imperative": {
-      "spp": "tened",
-      "sps": "ten"
-    },
-    "imperfect": {
-      "fpp": "teníamos",
-      "fps": "tenía",
-      "spp": "teníais",
-      "sps": "tenías",
-      "tpp": "tenían",
-      "tps": "tenía"
-    },
-    "modal": false,
-    "participle": "tenido",
-    "present": {
-      "fpp": "tenemos",
-      "fps": "tengo",
-      "spp": "tenéis",
-      "sps": "tienes",
-      "tpp": "tienen",
-      "tps": "tiene"
-    },
-    "preterite": {
-      "fpp": "tuvimos",
-      "fps": "tuve",
-      "spp": "tuvisteis",
-      "sps": "tuviste",
-      "tpp": "tuvieron",
-      "tps": "tuvo"
     },
     "reflexive": false
   },
@@ -1609,7 +1549,7 @@
       "en": [],
       "es": []
     },
-    "frequency": 0.011002271596488741,
+    "frequency": 0.011083319637715194,
     "future": {
       "fpp": "nos daremos",
       "fps": "me daré",
@@ -1635,7 +1575,7 @@
     "participle": "dado",
     "present": {
       "fpp": "nos damos",
-      "fps": "dé",
+      "fps": "me doy",
       "spp": "os dais",
       "sps": "te das",
       "tpp": "se dan",
@@ -2982,7 +2922,7 @@
     "participle": "pasado",
     "present": {
       "fpp": "nos pasamos",
-      "fps": "paso",
+      "fps": "me paso",
       "spp": "os pasáis",
       "sps": "te pasas",
       "tpp": "se pasan",
@@ -3114,7 +3054,7 @@
     "participle": "quedado",
     "present": {
       "fpp": "nos quedamos",
-      "fps": "quedo",
+      "fps": "me quedo",
       "spp": "os quedáis",
       "sps": "te quedas",
       "tpp": "se quedan",
@@ -5052,7 +4992,8 @@
     "imperfect": {},
     "modal": false,
     "present": {
-      "fps": "estoy"
+      "fps": "estoy",
+      "sps": "estás"
     },
     "preterite": {},
     "reflexive": false
@@ -5768,15 +5709,8 @@
     "language": "es",
     "type": "verb",
     "translations": {
-      "de": [
-        "als",
-        "wie"
-      ],
-      "en": [
-        "as",
-        "how",
-        "like"
-      ],
+      "de": [],
+      "en": [],
       "es": []
     },
     "frequency": 0.004885395818371178,
@@ -5805,7 +5739,7 @@
     "participle": "comido",
     "present": {
       "fpp": "nos comemos",
-      "fps": "como",
+      "fps": "me como",
       "spp": "os coméis",
       "sps": "te comes",
       "tpp": "se comen",
@@ -6546,6 +6480,66 @@
     "reflexive": true
   },
   {
+    "lemma": "tener",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [
+        "haben",
+        "müssen"
+      ],
+      "en": [
+        "be",
+        "feel",
+        "have",
+        "hold",
+        "must"
+      ],
+      "es": []
+    },
+    "frequency": 0.004358583550399436,
+    "future": {
+      "fpp": "tendremos",
+      "fps": "tendré",
+      "spp": "tendréis",
+      "sps": "tendrás",
+      "tpp": "tendrán",
+      "tps": "tendrá"
+    },
+    "gerund": "teniendo",
+    "imperative": {
+      "spp": "tened",
+      "sps": "ten"
+    },
+    "imperfect": {
+      "fpp": "teníamos",
+      "fps": "tenía",
+      "spp": "teníais",
+      "sps": "tenías",
+      "tpp": "tenían",
+      "tps": "tenía"
+    },
+    "modal": false,
+    "participle": "tenido",
+    "present": {
+      "fpp": "tenemos",
+      "fps": "tengo",
+      "spp": "tenéis",
+      "sps": "tienes",
+      "tpp": "tienen",
+      "tps": "tiene"
+    },
+    "preterite": {
+      "fpp": "tuvimos",
+      "fps": "tuve",
+      "spp": "tuvisteis",
+      "sps": "tuviste",
+      "tpp": "tuvieron",
+      "tps": "tuvo"
+    },
+    "reflexive": false
+  },
+  {
     "lemma": "volverse",
     "language": "es",
     "type": "verb",
@@ -6582,7 +6576,7 @@
     "participle": "vuelto",
     "present": {
       "fpp": "nos volvemos",
-      "fps": "vuelvo",
+      "fps": "me vuelvo",
       "spp": "os volvéis",
       "sps": "te vuelves",
       "tpp": "se vuelven",
@@ -7060,7 +7054,7 @@
     "participle": "tomado",
     "present": {
       "fpp": "nos tomamos",
-      "fps": "tomo",
+      "fps": "me tomo",
       "spp": "os tomáis",
       "sps": "te tomas",
       "tpp": "se toman",
@@ -7731,7 +7725,7 @@
     "participle": "muerto",
     "present": {
       "fpp": "nos morimos",
-      "fps": "muero",
+      "fps": "me muero",
       "spp": "os morís",
       "sps": "te mueres",
       "tpp": "se mueren",
@@ -7859,7 +7853,7 @@
     "participle": "entendido",
     "present": {
       "fpp": "nos entendemos",
-      "fps": "entiendo",
+      "fps": "me entiendo",
       "spp": "os entendéis",
       "sps": "te entiendes",
       "tpp": "se entienden",
@@ -9118,61 +9112,6 @@
     "superlative": "altísimo"
   },
   {
-    "lemma": "dar",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [
-        "geben"
-      ],
-      "en": [
-        "give"
-      ],
-      "es": []
-    },
-    "frequency": 0.00294249416341538,
-    "future": {
-      "fpp": "daremos",
-      "fps": "daré",
-      "spp": "daréis",
-      "sps": "darás",
-      "tpp": "darán",
-      "tps": "dará"
-    },
-    "gerund": "dando",
-    "imperative": {
-      "spp": "dad",
-      "sps": "da"
-    },
-    "imperfect": {
-      "fpp": "dábamos",
-      "fps": "daba",
-      "spp": "dabais",
-      "sps": "dabas",
-      "tpp": "daban",
-      "tps": "daba"
-    },
-    "modal": false,
-    "participle": "dado",
-    "present": {
-      "fpp": "damos",
-      "fps": "doy",
-      "spp": "dais",
-      "sps": "das",
-      "tpp": "dan",
-      "tps": "da"
-    },
-    "preterite": {
-      "fpp": "dimos",
-      "fps": "di",
-      "spp": "disteis",
-      "sps": "diste",
-      "tpp": "dieron",
-      "tps": "dio"
-    },
-    "reflexive": false
-  },
-  {
     "lemma": "historia",
     "language": "es",
     "type": "noun",
@@ -10358,6 +10297,57 @@
     "gender": "m"
   },
   {
+    "lemma": "mirarse",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.002674585360472434,
+    "future": {
+      "fpp": "nos miraremos",
+      "fps": "me miraré",
+      "spp": "os miraréis",
+      "sps": "te mirarás",
+      "tpp": "se mirarán",
+      "tps": "se mirará"
+    },
+    "gerund": "mirándose",
+    "imperative": {
+      "spp": "miraos",
+      "sps": "mírate"
+    },
+    "imperfect": {
+      "fpp": "nos mirábamos",
+      "fps": "me miraba",
+      "spp": "os mirabais",
+      "sps": "te mirabas",
+      "tpp": "se miraban",
+      "tps": "se miraba"
+    },
+    "modal": false,
+    "participle": "mirado",
+    "present": {
+      "fpp": "nos miramos",
+      "fps": "me miro",
+      "spp": "os miráis",
+      "sps": "te miras",
+      "tpp": "se miran",
+      "tps": "se mira"
+    },
+    "preterite": {
+      "fpp": "nos miramos",
+      "fps": "me miré",
+      "spp": "os mirasteis",
+      "sps": "te miraste",
+      "tpp": "se miraron",
+      "tps": "se miró"
+    },
+    "reflexive": true
+  },
+  {
     "lemma": "tomar",
     "language": "es",
     "type": "verb",
@@ -10467,57 +10457,6 @@
       "tps": "estudió"
     },
     "reflexive": false
-  },
-  {
-    "lemma": "mirarse",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.0026678313570368977,
-    "future": {
-      "fpp": "nos miraremos",
-      "fps": "me miraré",
-      "spp": "os miraréis",
-      "sps": "te mirarás",
-      "tpp": "se mirarán",
-      "tps": "se mirará"
-    },
-    "gerund": "mirándose",
-    "imperative": {
-      "spp": "miraos",
-      "sps": "mírate"
-    },
-    "imperfect": {
-      "fpp": "nos mirábamos",
-      "fps": "me miraba",
-      "spp": "os mirabais",
-      "sps": "te mirabas",
-      "tpp": "se miraban",
-      "tps": "se miraba"
-    },
-    "modal": false,
-    "participle": "mirado",
-    "present": {
-      "fpp": "nos miramos",
-      "fps": "mire",
-      "spp": "os miráis",
-      "sps": "te miras",
-      "tpp": "se miran",
-      "tps": "se mira"
-    },
-    "preterite": {
-      "fpp": "nos miramos",
-      "fps": "me miré",
-      "spp": "os mirasteis",
-      "sps": "te miraste",
-      "tpp": "se miraron",
-      "tps": "se miró"
-    },
-    "reflexive": true
   },
   {
     "lemma": "error",
@@ -10921,6 +10860,61 @@
       }
     },
     "invariable": false
+  },
+  {
+    "lemma": "dar",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [
+        "geben"
+      ],
+      "en": [
+        "give"
+      ],
+      "es": []
+    },
+    "frequency": 0.0024967299366699743,
+    "future": {
+      "fpp": "daremos",
+      "fps": "daré",
+      "spp": "daréis",
+      "sps": "darás",
+      "tpp": "darán",
+      "tps": "dará"
+    },
+    "gerund": "dando",
+    "imperative": {
+      "spp": "dad",
+      "sps": "da"
+    },
+    "imperfect": {
+      "fpp": "dábamos",
+      "fps": "daba",
+      "spp": "dabais",
+      "sps": "dabas",
+      "tpp": "daban",
+      "tps": "daba"
+    },
+    "modal": false,
+    "participle": "dado",
+    "present": {
+      "fpp": "damos",
+      "fps": "doy",
+      "spp": "dais",
+      "sps": "das",
+      "tpp": "dan",
+      "tps": "da"
+    },
+    "preterite": {
+      "fpp": "dimos",
+      "fps": "di",
+      "spp": "disteis",
+      "sps": "diste",
+      "tpp": "dieron",
+      "tps": "dio"
+    },
+    "reflexive": false
   },
   {
     "lemma": "rápido",
@@ -12623,7 +12617,7 @@
     "participle": "jugado",
     "present": {
       "fpp": "nos jugamos",
-      "fps": "juego",
+      "fps": "me juego",
       "spp": "os jugáis",
       "sps": "te juegas",
       "tpp": "se juegan",
@@ -12982,7 +12976,7 @@
     "participle": "dormido",
     "present": {
       "fpp": "nos dormimos",
-      "fps": "duermo",
+      "fps": "me duermo",
       "spp": "os dormís",
       "sps": "te duermes",
       "tpp": "se duermen",
@@ -13625,7 +13619,7 @@
     "participle": "cambiado",
     "present": {
       "fpp": "nos cambiamos",
-      "fps": "cambio",
+      "fps": "me cambio",
       "spp": "os cambiáis",
       "sps": "te cambias",
       "tpp": "se cambian",
@@ -14264,7 +14258,7 @@
     "participle": "abierto",
     "present": {
       "fpp": "nos abrimos",
-      "fps": "abro",
+      "fps": "me abro",
       "spp": "os abrís",
       "sps": "te abres",
       "tpp": "se abren",
@@ -14662,6 +14656,57 @@
       }
     },
     "invariable": false
+  },
+  {
+    "lemma": "beberse",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.0017650462311535253,
+    "future": {
+      "fpp": "nos beberemos",
+      "fps": "me beberé",
+      "spp": "os beberéis",
+      "sps": "te beberás",
+      "tpp": "se beberán",
+      "tps": "se beberá"
+    },
+    "gerund": "bebiéndose",
+    "imperative": {
+      "spp": "bebeos",
+      "sps": "bébete"
+    },
+    "imperfect": {
+      "fpp": "nos bebíamos",
+      "fps": "me bebía",
+      "spp": "os bebíais",
+      "sps": "te bebías",
+      "tpp": "se bebían",
+      "tps": "se bebía"
+    },
+    "modal": false,
+    "participle": "bebido",
+    "present": {
+      "fpp": "nos bebemos",
+      "fps": "me bebo",
+      "spp": "os bebéis",
+      "sps": "te bebes",
+      "tpp": "se beben",
+      "tps": "se bebe"
+    },
+    "preterite": {
+      "fpp": "nos bebimos",
+      "fps": "me bebí",
+      "spp": "os bebisteis",
+      "sps": "te bebiste",
+      "tpp": "se bebieron",
+      "tps": "se bebió"
+    },
+    "reflexive": true
   },
   {
     "lemma": "leche",
@@ -15725,61 +15770,6 @@
     "superlative": "ciertísimo"
   },
   {
-    "lemma": "beber",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [
-        "trinken"
-      ],
-      "en": [
-        "drink"
-      ],
-      "es": []
-    },
-    "frequency": 0.0016457255037923813,
-    "future": {
-      "fpp": "beberemos",
-      "fps": "beberé",
-      "spp": "beberéis",
-      "sps": "beberás",
-      "tpp": "beberán",
-      "tps": "beberá"
-    },
-    "gerund": "bebiendo",
-    "imperative": {
-      "spp": "bebed",
-      "sps": "bebe"
-    },
-    "imperfect": {
-      "fpp": "bebíamos",
-      "fps": "bebía",
-      "spp": "bebíais",
-      "sps": "bebías",
-      "tpp": "bebían",
-      "tps": "bebía"
-    },
-    "modal": false,
-    "participle": "bebido",
-    "present": {
-      "fpp": "bebemos",
-      "fps": "bebo",
-      "spp": "bebéis",
-      "sps": "bebes",
-      "tpp": "beben",
-      "tps": "bebe"
-    },
-    "preterite": {
-      "fpp": "bebimos",
-      "fps": "bebí",
-      "spp": "bebisteis",
-      "sps": "bebiste",
-      "tpp": "bebieron",
-      "tps": "bebió"
-    },
-    "reflexive": false
-  },
-  {
     "lemma": "viaje",
     "language": "es",
     "type": "noun",
@@ -15886,57 +15876,6 @@
     },
     "invariable": true,
     "superlative": "libérrimo"
-  },
-  {
-    "lemma": "beberse",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.0016209608245287476,
-    "future": {
-      "fpp": "nos beberemos",
-      "fps": "me beberé",
-      "spp": "os beberéis",
-      "sps": "te beberás",
-      "tpp": "se beberán",
-      "tps": "se beberá"
-    },
-    "gerund": "bebiéndose",
-    "imperative": {
-      "spp": "bebeos",
-      "sps": "bébete"
-    },
-    "imperfect": {
-      "fpp": "nos bebíamos",
-      "fps": "me bebía",
-      "spp": "os bebíais",
-      "sps": "te bebías",
-      "tpp": "se bebían",
-      "tps": "se bebía"
-    },
-    "modal": false,
-    "participle": "bebido",
-    "present": {
-      "fpp": "nos bebemos",
-      "fps": "beba",
-      "spp": "os bebéis",
-      "sps": "te bebes",
-      "tpp": "se beben",
-      "tps": "se bebe"
-    },
-    "preterite": {
-      "fpp": "nos bebimos",
-      "fps": "me bebí",
-      "spp": "os bebisteis",
-      "sps": "te bebiste",
-      "tpp": "se bebieron",
-      "tps": "se bebió"
-    },
-    "reflexive": true
   },
   {
     "lemma": "humano",
@@ -16874,57 +16813,6 @@
     "reflexive": true
   },
   {
-    "lemma": "sacarse",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.0014881320902965308,
-    "future": {
-      "fpp": "nos sacaremos",
-      "fps": "me sacaré",
-      "spp": "os sacaréis",
-      "sps": "te sacarás",
-      "tpp": "se sacarán",
-      "tps": "se sacará"
-    },
-    "gerund": "sacándose",
-    "imperative": {
-      "spp": "sacaos",
-      "sps": "sácate"
-    },
-    "imperfect": {
-      "fpp": "nos sacábamos",
-      "fps": "me sacaba",
-      "spp": "os sacabais",
-      "sps": "te sacabas",
-      "tpp": "se sacaban",
-      "tps": "se sacaba"
-    },
-    "modal": false,
-    "participle": "sacado",
-    "present": {
-      "fpp": "nos sacamos",
-      "fps": "saque",
-      "spp": "os sacáis",
-      "sps": "te sacas",
-      "tpp": "se sacan",
-      "tps": "se saca"
-    },
-    "preterite": {
-      "fpp": "nos sacamos",
-      "fps": "me saqué",
-      "spp": "os sacasteis",
-      "sps": "te sacaste",
-      "tpp": "se sacaron",
-      "tps": "se sacó"
-    },
-    "reflexive": true
-  },
-  {
     "lemma": "cielo",
     "language": "es",
     "type": "noun",
@@ -17191,6 +17079,61 @@
     "gender": "f"
   },
   {
+    "lemma": "beber",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [
+        "trinken"
+      ],
+      "en": [
+        "drink"
+      ],
+      "es": []
+    },
+    "frequency": 0.0014521107386403363,
+    "future": {
+      "fpp": "beberemos",
+      "fps": "beberé",
+      "spp": "beberéis",
+      "sps": "beberás",
+      "tpp": "beberán",
+      "tps": "beberá"
+    },
+    "gerund": "bebiendo",
+    "imperative": {
+      "spp": "bebed",
+      "sps": "bebe"
+    },
+    "imperfect": {
+      "fpp": "bebíamos",
+      "fps": "bebía",
+      "spp": "bebíais",
+      "sps": "bebías",
+      "tpp": "bebían",
+      "tps": "bebía"
+    },
+    "modal": false,
+    "participle": "bebido",
+    "present": {
+      "fpp": "bebemos",
+      "fps": "bebo",
+      "spp": "bebéis",
+      "sps": "bebes",
+      "tpp": "beben",
+      "tps": "bebe"
+    },
+    "preterite": {
+      "fpp": "bebimos",
+      "fps": "bebí",
+      "spp": "bebisteis",
+      "sps": "bebiste",
+      "tpp": "bebieron",
+      "tps": "bebió"
+    },
+    "reflexive": false
+  },
+  {
     "lemma": "autobús",
     "language": "es",
     "type": "noun",
@@ -17238,6 +17181,57 @@
       }
     },
     "gender": "f"
+  },
+  {
+    "lemma": "sacarse",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.0014363513972907513,
+    "future": {
+      "fpp": "nos sacaremos",
+      "fps": "me sacaré",
+      "spp": "os sacaréis",
+      "sps": "te sacarás",
+      "tpp": "se sacarán",
+      "tps": "se sacará"
+    },
+    "gerund": "sacándose",
+    "imperative": {
+      "spp": "sacaos",
+      "sps": "sácate"
+    },
+    "imperfect": {
+      "fpp": "nos sacábamos",
+      "fps": "me sacaba",
+      "spp": "os sacabais",
+      "sps": "te sacabas",
+      "tpp": "se sacaban",
+      "tps": "se sacaba"
+    },
+    "modal": false,
+    "participle": "sacado",
+    "present": {
+      "fpp": "nos sacamos",
+      "fps": "me saco",
+      "spp": "os sacáis",
+      "sps": "te sacas",
+      "tpp": "se sacan",
+      "tps": "se saca"
+    },
+    "preterite": {
+      "fpp": "nos sacamos",
+      "fps": "me saqué",
+      "spp": "os sacasteis",
+      "sps": "te sacaste",
+      "tpp": "se sacaron",
+      "tps": "se sacó"
+    },
+    "reflexive": true
   },
   {
     "lemma": "voz",
@@ -17484,57 +17478,6 @@
     "gender": "m"
   },
   {
-    "lemma": "romperse",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.001416089386984142,
-    "future": {
-      "fpp": "nos romperemos",
-      "fps": "me romperé",
-      "spp": "os romperéis",
-      "sps": "te romperás",
-      "tpp": "se romperán",
-      "tps": "se romperá"
-    },
-    "gerund": "rompiéndose",
-    "imperative": {
-      "spp": "rompeos",
-      "sps": "rómpete"
-    },
-    "imperfect": {
-      "fpp": "nos rompíamos",
-      "fps": "me rompía",
-      "spp": "os rompíais",
-      "sps": "te rompías",
-      "tpp": "se rompían",
-      "tps": "se rompía"
-    },
-    "modal": false,
-    "participle": "roto",
-    "present": {
-      "fpp": "nos rompemos",
-      "fps": "rompa",
-      "spp": "os rompéis",
-      "sps": "te rompes",
-      "tpp": "se rompen",
-      "tps": "se rompe"
-    },
-    "preterite": {
-      "fpp": "nos rompimos",
-      "fps": "me rompí",
-      "spp": "os rompisteis",
-      "sps": "te rompiste",
-      "tpp": "se rompieron",
-      "tps": "se rompió"
-    },
-    "reflexive": true
-  },
-  {
     "lemma": "tal",
     "language": "es",
     "type": "noun",
@@ -17677,6 +17620,57 @@
       }
     },
     "gender": "f"
+  },
+  {
+    "lemma": "romperse",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.0013935760421990204,
+    "future": {
+      "fpp": "nos romperemos",
+      "fps": "me romperé",
+      "spp": "os romperéis",
+      "sps": "te romperás",
+      "tpp": "se romperán",
+      "tps": "se romperá"
+    },
+    "gerund": "rompiéndose",
+    "imperative": {
+      "spp": "rompeos",
+      "sps": "rómpete"
+    },
+    "imperfect": {
+      "fpp": "nos rompíamos",
+      "fps": "me rompía",
+      "spp": "os rompíais",
+      "sps": "te rompías",
+      "tpp": "se rompían",
+      "tps": "se rompía"
+    },
+    "modal": false,
+    "participle": "roto",
+    "present": {
+      "fpp": "nos rompemos",
+      "fps": "me rompo",
+      "spp": "os rompéis",
+      "sps": "te rompes",
+      "tpp": "se rompen",
+      "tps": "se rompe"
+    },
+    "preterite": {
+      "fpp": "nos rompimos",
+      "fps": "me rompí",
+      "spp": "os rompisteis",
+      "sps": "te rompiste",
+      "tpp": "se rompieron",
+      "tps": "se rompió"
+    },
+    "reflexive": true
   },
   {
     "lemma": "caballo",
@@ -18353,7 +18347,7 @@
     "participle": "conseguido",
     "present": {
       "fpp": "nos conseguimos",
-      "fps": "consigo",
+      "fps": "me consigo",
       "spp": "os conseguís",
       "sps": "te consigues",
       "tpp": "se consiguen",
@@ -18390,65 +18384,6 @@
       }
     },
     "gender": "f"
-  },
-  {
-    "lemma": "mirar",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [
-        "gucken",
-        "schauen",
-        "sehen"
-      ],
-      "en": [
-        "eye",
-        "face",
-        "look at"
-      ],
-      "es": []
-    },
-    "frequency": 0.001326036007843656,
-    "future": {
-      "fpp": "miraremos",
-      "fps": "miraré",
-      "spp": "miraréis",
-      "sps": "mirarás",
-      "tpp": "mirarán",
-      "tps": "mirará"
-    },
-    "gerund": "mirando",
-    "imperative": {
-      "spp": "mirad",
-      "sps": "mira"
-    },
-    "imperfect": {
-      "fpp": "mirábamos",
-      "fps": "miraba",
-      "spp": "mirabais",
-      "sps": "mirabas",
-      "tpp": "miraban",
-      "tps": "miraba"
-    },
-    "modal": false,
-    "participle": "mirado",
-    "present": {
-      "fpp": "miramos",
-      "fps": "miro",
-      "spp": "miráis",
-      "sps": "miras",
-      "tpp": "miran",
-      "tps": "mira"
-    },
-    "preterite": {
-      "fpp": "miramos",
-      "fps": "miré",
-      "spp": "mirasteis",
-      "sps": "miraste",
-      "tpp": "miraron",
-      "tps": "miró"
-    },
-    "reflexive": false
   },
   {
     "lemma": "tocar",
@@ -19777,6 +19712,65 @@
     "gender": "m"
   },
   {
+    "lemma": "mirar",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [
+        "gucken",
+        "schauen",
+        "sehen"
+      ],
+      "en": [
+        "eye",
+        "face",
+        "look at"
+      ],
+      "es": []
+    },
+    "frequency": 0.0012134692839180484,
+    "future": {
+      "fpp": "miraremos",
+      "fps": "miraré",
+      "spp": "miraréis",
+      "sps": "mirarás",
+      "tpp": "mirarán",
+      "tps": "mirará"
+    },
+    "gerund": "mirando",
+    "imperative": {
+      "spp": "mirad",
+      "sps": "mira"
+    },
+    "imperfect": {
+      "fpp": "mirábamos",
+      "fps": "miraba",
+      "spp": "mirabais",
+      "sps": "mirabas",
+      "tpp": "miraban",
+      "tps": "miraba"
+    },
+    "modal": false,
+    "participle": "mirado",
+    "present": {
+      "fpp": "miramos",
+      "fps": "miro",
+      "spp": "miráis",
+      "sps": "miras",
+      "tpp": "miran",
+      "tps": "mira"
+    },
+    "preterite": {
+      "fpp": "miramos",
+      "fps": "miré",
+      "spp": "mirasteis",
+      "sps": "miraste",
+      "tpp": "miraron",
+      "tps": "miró"
+    },
+    "reflexive": false
+  },
+  {
     "lemma": "fuego",
     "language": "es",
     "type": "noun",
@@ -20001,7 +19995,7 @@
     "participle": "convertido",
     "present": {
       "fpp": "nos convertimos",
-      "fps": "convierto",
+      "fps": "me convierto",
       "spp": "os convertís",
       "sps": "te conviertes",
       "tpp": "se convierten",
@@ -20184,7 +20178,7 @@
     "participle": "cerrado",
     "present": {
       "fpp": "nos cerramos",
-      "fps": "cierro",
+      "fps": "me cierro",
       "spp": "os cerráis",
       "sps": "te cierras",
       "tpp": "se cierran",
@@ -21444,7 +21438,7 @@
     "participle": "subido",
     "present": {
       "fpp": "nos subimos",
-      "fps": "subo",
+      "fps": "me subo",
       "spp": "os subís",
       "sps": "te subes",
       "tpp": "se suben",
@@ -24382,7 +24376,7 @@
     "participle": "prometido",
     "present": {
       "fpp": "nos prometemos",
-      "fps": "prometo",
+      "fps": "me prometo",
       "spp": "os prometéis",
       "sps": "te prometes",
       "tpp": "se prometen",
@@ -24768,7 +24762,7 @@
     "participle": "permitido",
     "present": {
       "fpp": "nos permitimos",
-      "fps": "permito",
+      "fps": "me permito",
       "spp": "os permitís",
       "sps": "te permites",
       "tpp": "se permiten",
@@ -25255,57 +25249,6 @@
     "invariable": false
   },
   {
-    "lemma": "meterse",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.0009343038085825418,
-    "future": {
-      "fpp": "nos meteremos",
-      "fps": "me meteré",
-      "spp": "os meteréis",
-      "sps": "te meterás",
-      "tpp": "se meterán",
-      "tps": "se meterá"
-    },
-    "gerund": "metiéndose",
-    "imperative": {
-      "spp": "meteos",
-      "sps": "métete"
-    },
-    "imperfect": {
-      "fpp": "nos metíamos",
-      "fps": "me metía",
-      "spp": "os metíais",
-      "sps": "te metías",
-      "tpp": "se metían",
-      "tps": "se metía"
-    },
-    "modal": false,
-    "participle": "metido",
-    "present": {
-      "fpp": "nos metemos",
-      "fps": "meta",
-      "spp": "os metéis",
-      "sps": "te metes",
-      "tpp": "se meten",
-      "tps": "se mete"
-    },
-    "preterite": {
-      "fpp": "nos metimos",
-      "fps": "me metí",
-      "spp": "os metisteis",
-      "sps": "te metiste",
-      "tpp": "se metieron",
-      "tps": "se metió"
-    },
-    "reflexive": true
-  },
-  {
     "lemma": "pierna",
     "language": "es",
     "type": "noun",
@@ -25417,7 +25360,7 @@
     "participle": "quitado",
     "present": {
       "fpp": "nos quitamos",
-      "fps": "quito",
+      "fps": "me quito",
       "spp": "os quitáis",
       "sps": "te quitas",
       "tpp": "se quitan",
@@ -25481,6 +25424,57 @@
       "sps": "te cometiste",
       "tpp": "se cometieron",
       "tps": "se cometió"
+    },
+    "reflexive": true
+  },
+  {
+    "lemma": "meterse",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000923047136189981,
+    "future": {
+      "fpp": "nos meteremos",
+      "fps": "me meteré",
+      "spp": "os meteréis",
+      "sps": "te meterás",
+      "tpp": "se meterán",
+      "tps": "se meterá"
+    },
+    "gerund": "metiéndose",
+    "imperative": {
+      "spp": "meteos",
+      "sps": "métete"
+    },
+    "imperfect": {
+      "fpp": "nos metíamos",
+      "fps": "me metía",
+      "spp": "os metíais",
+      "sps": "te metías",
+      "tpp": "se metían",
+      "tps": "se metía"
+    },
+    "modal": false,
+    "participle": "metido",
+    "present": {
+      "fpp": "nos metemos",
+      "fps": "me meto",
+      "spp": "os metéis",
+      "sps": "te metes",
+      "tpp": "se meten",
+      "tps": "se mete"
+    },
+    "preterite": {
+      "fpp": "nos metimos",
+      "fps": "me metí",
+      "spp": "os metisteis",
+      "sps": "te metiste",
+      "tpp": "se metieron",
+      "tps": "se metió"
     },
     "reflexive": true
   },
@@ -26128,7 +26122,7 @@
     "participle": "descubierto",
     "present": {
       "fpp": "nos descubrimos",
-      "fps": "descubro",
+      "fps": "me descubro",
       "spp": "os descubrís",
       "sps": "te descubres",
       "tpp": "se descubren",
@@ -28338,7 +28332,7 @@
     "participle": "cortado",
     "present": {
       "fpp": "nos cortamos",
-      "fps": "corto",
+      "fps": "me corto",
       "spp": "os cortáis",
       "sps": "te cortas",
       "tpp": "se cortan",
@@ -29159,65 +29153,6 @@
     "gender": "m"
   },
   {
-    "lemma": "bajarse",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [
-        "bend down",
-        "descend",
-        "download",
-        "duck",
-        "get down",
-        "go down",
-        "lower"
-      ],
-      "es": []
-    },
-    "frequency": 0.0007541970503015697,
-    "future": {
-      "fpp": "nos bajaremos",
-      "fps": "me bajaré",
-      "spp": "os bajaréis",
-      "sps": "te bajarás",
-      "tpp": "se bajarán",
-      "tps": "se bajará"
-    },
-    "gerund": "bajándose",
-    "imperative": {
-      "spp": "bajaos",
-      "sps": "bájate"
-    },
-    "imperfect": {
-      "fpp": "nos bajábamos",
-      "fps": "me bajaba",
-      "spp": "os bajabais",
-      "sps": "te bajabas",
-      "tpp": "se bajaban",
-      "tps": "se bajaba"
-    },
-    "modal": false,
-    "participle": "bajado",
-    "present": {
-      "fpp": "nos bajamos",
-      "fps": "baje",
-      "spp": "os bajáis",
-      "sps": "te bajas",
-      "tpp": "se bajan",
-      "tps": "se baja"
-    },
-    "preterite": {
-      "fpp": "nos bajamos",
-      "fps": "me bajé",
-      "spp": "os bajasteis",
-      "sps": "te bajaste",
-      "tpp": "se bajaron",
-      "tps": "se bajó"
-    },
-    "reflexive": true
-  },
-  {
     "lemma": "común",
     "language": "es",
     "type": "adjective",
@@ -29421,7 +29356,7 @@
     "participle": "conducido",
     "present": {
       "fpp": "nos conducimos",
-      "fps": "conduzco",
+      "fps": "me conduzco",
       "spp": "os conducís",
       "sps": "te conduces",
       "tpp": "se conducen",
@@ -29674,7 +29609,7 @@
     "participle": "abandonado",
     "present": {
       "fpp": "nos abandonamos",
-      "fps": "abandono",
+      "fps": "me abandono",
       "spp": "os abandonáis",
       "sps": "te abandonas",
       "tpp": "se abandonan",
@@ -30990,6 +30925,65 @@
       "sps": "te alcanzaste",
       "tpp": "se alcanzaron",
       "tps": "se alcanzó"
+    },
+    "reflexive": true
+  },
+  {
+    "lemma": "bajarse",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [
+        "bend down",
+        "descend",
+        "download",
+        "duck",
+        "get down",
+        "go down",
+        "lower"
+      ],
+      "es": []
+    },
+    "frequency": 0.0007046676917743024,
+    "future": {
+      "fpp": "nos bajaremos",
+      "fps": "me bajaré",
+      "spp": "os bajaréis",
+      "sps": "te bajarás",
+      "tpp": "se bajarán",
+      "tps": "se bajará"
+    },
+    "gerund": "bajándose",
+    "imperative": {
+      "spp": "bajaos",
+      "sps": "bájate"
+    },
+    "imperfect": {
+      "fpp": "nos bajábamos",
+      "fps": "me bajaba",
+      "spp": "os bajabais",
+      "sps": "te bajabas",
+      "tpp": "se bajaban",
+      "tps": "se bajaba"
+    },
+    "modal": false,
+    "participle": "bajado",
+    "present": {
+      "fpp": "nos bajamos",
+      "fps": "me bajo",
+      "spp": "os bajáis",
+      "sps": "te bajas",
+      "tpp": "se bajan",
+      "tps": "se baja"
+    },
+    "preterite": {
+      "fpp": "nos bajamos",
+      "fps": "me bajé",
+      "spp": "os bajasteis",
+      "sps": "te bajaste",
+      "tpp": "se bajaron",
+      "tps": "se bajó"
     },
     "reflexive": true
   },
@@ -33549,6 +33543,59 @@
     "gender": "f"
   },
   {
+    "lemma": "sacar",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [
+        "take"
+      ],
+      "es": []
+    },
+    "frequency": 0.0006303736539834014,
+    "future": {
+      "fpp": "sacaremos",
+      "fps": "sacaré",
+      "spp": "sacaréis",
+      "sps": "sacarás",
+      "tpp": "sacarán",
+      "tps": "sacará"
+    },
+    "gerund": "sacando",
+    "imperative": {
+      "spp": "sacad",
+      "sps": "saca"
+    },
+    "imperfect": {
+      "fpp": "sacábamos",
+      "fps": "sacaba",
+      "spp": "sacabais",
+      "sps": "sacabas",
+      "tpp": "sacaban",
+      "tps": "sacaba"
+    },
+    "modal": false,
+    "participle": "sacado",
+    "present": {
+      "fpp": "sacamos",
+      "fps": "saque",
+      "spp": "sacáis",
+      "sps": "sacas",
+      "tpp": "sacan",
+      "tps": "saca"
+    },
+    "preterite": {
+      "fpp": "sacamos",
+      "fps": "saqué",
+      "spp": "sacasteis",
+      "sps": "sacaste",
+      "tpp": "sacaron",
+      "tps": "sacó"
+    },
+    "reflexive": false
+  },
+  {
     "lemma": "servicio",
     "language": "es",
     "type": "noun",
@@ -34487,7 +34534,7 @@
     "participle": "producido",
     "present": {
       "fpp": "nos producimos",
-      "fps": "produzco",
+      "fps": "me produzco",
       "spp": "os producís",
       "sps": "te produces",
       "tpp": "se producen",
@@ -36816,59 +36863,6 @@
       }
     },
     "gender": "m"
-  },
-  {
-    "lemma": "sacar",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [
-        "take"
-      ],
-      "es": []
-    },
-    "frequency": 0.0005538282817139883,
-    "future": {
-      "fpp": "sacaremos",
-      "fps": "sacaré",
-      "spp": "sacaréis",
-      "sps": "sacarás",
-      "tpp": "sacarán",
-      "tps": "sacará"
-    },
-    "gerund": "sacando",
-    "imperative": {
-      "spp": "sacad",
-      "sps": "saca"
-    },
-    "imperfect": {
-      "fpp": "sacábamos",
-      "fps": "sacaba",
-      "spp": "sacabais",
-      "sps": "sacabas",
-      "tpp": "sacaban",
-      "tps": "sacaba"
-    },
-    "modal": false,
-    "participle": "sacado",
-    "present": {
-      "fpp": "sacamos",
-      "fps": "saque",
-      "spp": "sacáis",
-      "sps": "sacas",
-      "tpp": "sacan",
-      "tps": "saca"
-    },
-    "preterite": {
-      "fpp": "sacamos",
-      "fps": "saqué",
-      "spp": "sacasteis",
-      "sps": "sacaste",
-      "tpp": "sacaron",
-      "tps": "sacó"
-    },
-    "reflexive": false
   },
   {
     "lemma": "comprenderse",
@@ -39319,6 +39313,59 @@
     "reflexive": false
   },
   {
+    "lemma": "atreverse",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [
+        "dare"
+      ],
+      "es": []
+    },
+    "frequency": 0.0005065502576652332,
+    "future": {
+      "fpp": "nos atreveremos",
+      "fps": "me atreveré",
+      "spp": "os atreveréis",
+      "sps": "te atreverás",
+      "tpp": "se atreverán",
+      "tps": "se atreverá"
+    },
+    "gerund": "atreviéndose",
+    "imperative": {
+      "spp": "atreveos",
+      "sps": "atrévete"
+    },
+    "imperfect": {
+      "fpp": "nos atrevíamos",
+      "fps": "me atrevía",
+      "spp": "os atrevíais",
+      "sps": "te atrevías",
+      "tpp": "se atrevían",
+      "tps": "se atrevía"
+    },
+    "modal": false,
+    "participle": "atrevido",
+    "present": {
+      "fpp": "nos atrevemos",
+      "fps": "me atrevo",
+      "spp": "os atrevéis",
+      "sps": "te atreves",
+      "tpp": "se atreven",
+      "tps": "se atreve"
+    },
+    "preterite": {
+      "fpp": "nos atrevimos",
+      "fps": "me atreví",
+      "spp": "os atrevisteis",
+      "sps": "te atreviste",
+      "tpp": "se atrevieron",
+      "tps": "se atrevió"
+    },
+    "reflexive": true
+  },
+  {
     "lemma": "cuadro",
     "language": "es",
     "type": "noun",
@@ -39786,42 +39833,5 @@
       }
     },
     "gender": "m"
-  },
-  {
-    "lemma": "pesado",
-    "language": "es",
-    "type": "adjective",
-    "translations": {
-      "de": [
-        "schwer"
-      ],
-      "en": [
-        "annoying",
-        "deep",
-        "heavy"
-      ],
-      "es": []
-    },
-    "frequency": 0.0004997962542296967,
-    "commonNouns": [
-      "bastón",
-      "bolsa",
-      "caja",
-      "carga",
-      "copa",
-      "marco",
-      "mesa",
-      "sofá",
-      "tronco"
-    ],
-    "forms": {
-      "na": {
-        "f": "pesada",
-        "fp": "pesadas",
-        "m": "pesado",
-        "p": "pesados"
-      }
-    },
-    "invariable": false
   }
 ]

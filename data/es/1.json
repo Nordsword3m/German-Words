@@ -1,5 +1,42 @@
 [
   {
+    "lemma": "pesado",
+    "language": "es",
+    "type": "adjective",
+    "translations": {
+      "de": [
+        "schwer"
+      ],
+      "en": [
+        "annoying",
+        "deep",
+        "heavy"
+      ],
+      "es": []
+    },
+    "frequency": 0.0004997962542296967,
+    "commonNouns": [
+      "bastón",
+      "bolsa",
+      "caja",
+      "carga",
+      "copa",
+      "marco",
+      "mesa",
+      "sofá",
+      "tronco"
+    ],
+    "forms": {
+      "na": {
+        "f": "pesada",
+        "fp": "pesadas",
+        "m": "pesado",
+        "p": "pesados"
+      }
+    },
+    "invariable": false
+  },
+  {
     "lemma": "zona",
     "language": "es",
     "type": "noun",
@@ -1296,7 +1333,7 @@
     "participle": "dirigido",
     "present": {
       "fpp": "nos dirigimos",
-      "fps": "dirijo",
+      "fps": "me dirijo",
       "spp": "os dirigís",
       "sps": "te diriges",
       "tpp": "se dirigen",
@@ -2078,7 +2115,7 @@
     "participle": "partido",
     "present": {
       "fpp": "nos partimos",
-      "fps": "parto",
+      "fps": "me parto",
       "spp": "os partís",
       "sps": "te partes",
       "tpp": "se parten",
@@ -2203,59 +2240,6 @@
       }
     },
     "gender": "m"
-  },
-  {
-    "lemma": "atreverse",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [
-        "dare"
-      ],
-      "es": []
-    },
-    "frequency": 0.00046602623705201444,
-    "future": {
-      "fpp": "nos atreveremos",
-      "fps": "me atreveré",
-      "spp": "os atreveréis",
-      "sps": "te atreverás",
-      "tpp": "se atreverán",
-      "tps": "se atreverá"
-    },
-    "gerund": "atreviéndose",
-    "imperative": {
-      "spp": "atreveos",
-      "sps": "atrévete"
-    },
-    "imperfect": {
-      "fpp": "nos atrevíamos",
-      "fps": "me atrevía",
-      "spp": "os atrevíais",
-      "sps": "te atrevías",
-      "tpp": "se atrevían",
-      "tps": "se atrevía"
-    },
-    "modal": false,
-    "participle": "atrevido",
-    "present": {
-      "fpp": "nos atrevemos",
-      "fps": "atreva",
-      "spp": "os atrevéis",
-      "sps": "te atreves",
-      "tpp": "se atreven",
-      "tps": "se atreve"
-    },
-    "preterite": {
-      "fpp": "nos atrevimos",
-      "fps": "me atreví",
-      "spp": "os atrevisteis",
-      "sps": "te atreviste",
-      "tpp": "se atrevieron",
-      "tps": "se atrevió"
-    },
-    "reflexive": true
   },
   {
     "lemma": "explicar",
@@ -2802,7 +2786,7 @@
     "participle": "acostumbrado",
     "present": {
       "fpp": "nos acostumbramos",
-      "fps": "acostumbro",
+      "fps": "me acostumbro",
       "spp": "os acostumbráis",
       "sps": "te acostumbras",
       "tpp": "se acostumbran",
@@ -3127,7 +3111,7 @@
     "participle": "enamorado",
     "present": {
       "fpp": "nos enamoramos",
-      "fps": "enamoro",
+      "fps": "me enamoro",
       "spp": "os enamoráis",
       "sps": "te enamoras",
       "tpp": "se enamoran",
@@ -3482,57 +3466,6 @@
     "gender": "m"
   },
   {
-    "lemma": "agarrarse",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.0004502668957024294,
-    "future": {
-      "fpp": "nos agarraremos",
-      "fps": "me agarraré",
-      "spp": "os agarraréis",
-      "sps": "te agarrarás",
-      "tpp": "se agarrarán",
-      "tps": "se agarrará"
-    },
-    "gerund": "agarrándose",
-    "imperative": {
-      "spp": "agarraos",
-      "sps": "agárrate"
-    },
-    "imperfect": {
-      "fpp": "nos agarrábamos",
-      "fps": "me agarraba",
-      "spp": "os agarrabais",
-      "sps": "te agarrabas",
-      "tpp": "se agarraban",
-      "tps": "se agarraba"
-    },
-    "modal": false,
-    "participle": "agarrado",
-    "present": {
-      "fpp": "nos agarramos",
-      "fps": "agarre",
-      "spp": "os agarráis",
-      "sps": "te agarras",
-      "tpp": "se agarran",
-      "tps": "se agarra"
-    },
-    "preterite": {
-      "fpp": "nos agarramos",
-      "fps": "me agarré",
-      "spp": "os agarrasteis",
-      "sps": "te agarraste",
-      "tpp": "se agarraron",
-      "tps": "se agarró"
-    },
-    "reflexive": true
-  },
-  {
     "lemma": "arrepentirse",
     "language": "es",
     "type": "verb",
@@ -3758,6 +3691,57 @@
     "reflexive": false
   },
   {
+    "lemma": "agarrarse",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.0004457642267454051,
+    "future": {
+      "fpp": "nos agarraremos",
+      "fps": "me agarraré",
+      "spp": "os agarraréis",
+      "sps": "te agarrarás",
+      "tpp": "se agarrarán",
+      "tps": "se agarrará"
+    },
+    "gerund": "agarrándose",
+    "imperative": {
+      "spp": "agarraos",
+      "sps": "agárrate"
+    },
+    "imperfect": {
+      "fpp": "nos agarrábamos",
+      "fps": "me agarraba",
+      "spp": "os agarrabais",
+      "sps": "te agarrabas",
+      "tpp": "se agarraban",
+      "tps": "se agarraba"
+    },
+    "modal": false,
+    "participle": "agarrado",
+    "present": {
+      "fpp": "nos agarramos",
+      "fps": "me agarro",
+      "spp": "os agarráis",
+      "sps": "te agarras",
+      "tpp": "se agarran",
+      "tps": "se agarra"
+    },
+    "preterite": {
+      "fpp": "nos agarramos",
+      "fps": "me agarré",
+      "spp": "os agarrasteis",
+      "sps": "te agarraste",
+      "tpp": "se agarraron",
+      "tps": "se agarró"
+    },
+    "reflexive": true
+  },
+  {
     "lemma": "arena",
     "language": "es",
     "type": "noun",
@@ -3778,59 +3762,6 @@
       }
     },
     "gender": "f"
-  },
-  {
-    "lemma": "cruzar",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [
-        "cross"
-      ],
-      "es": []
-    },
-    "frequency": 0.0004457642267454051,
-    "future": {
-      "fpp": "cruzaremos",
-      "fps": "cruzaré",
-      "spp": "cruzaréis",
-      "sps": "cruzarás",
-      "tpp": "cruzarán",
-      "tps": "cruzará"
-    },
-    "gerund": "cruzando",
-    "imperative": {
-      "spp": "cruzad",
-      "sps": "cruza"
-    },
-    "imperfect": {
-      "fpp": "cruzábamos",
-      "fps": "cruzaba",
-      "spp": "cruzabais",
-      "sps": "cruzabas",
-      "tpp": "cruzaban",
-      "tps": "cruzaba"
-    },
-    "modal": false,
-    "participle": "cruzado",
-    "present": {
-      "fpp": "cruzamos",
-      "fps": "cruzo",
-      "spp": "cruzáis",
-      "sps": "cruzas",
-      "tpp": "cruzan",
-      "tps": "cruza"
-    },
-    "preterite": {
-      "fpp": "cruzamos",
-      "fps": "crucé",
-      "spp": "cruzasteis",
-      "sps": "cruzaste",
-      "tpp": "cruzaron",
-      "tps": "cruzó"
-    },
-    "reflexive": false
   },
   {
     "lemma": "estadounidense",
@@ -4544,57 +4475,6 @@
     "gender": "m"
   },
   {
-    "lemma": "cruzarse",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.00043450755435284433,
-    "future": {
-      "fpp": "nos cruzaremos",
-      "fps": "me cruzaré",
-      "spp": "os cruzaréis",
-      "sps": "te cruzarás",
-      "tpp": "se cruzarán",
-      "tps": "se cruzará"
-    },
-    "gerund": "cruzándose",
-    "imperative": {
-      "spp": "cruzaos",
-      "sps": "crúzate"
-    },
-    "imperfect": {
-      "fpp": "nos cruzábamos",
-      "fps": "me cruzaba",
-      "spp": "os cruzabais",
-      "sps": "te cruzabas",
-      "tpp": "se cruzaban",
-      "tps": "se cruzaba"
-    },
-    "modal": false,
-    "participle": "cruzado",
-    "present": {
-      "fpp": "nos cruzamos",
-      "fps": "cruce",
-      "spp": "os cruzáis",
-      "sps": "te cruzas",
-      "tpp": "se cruzan",
-      "tps": "se cruza"
-    },
-    "preterite": {
-      "fpp": "nos cruzamos",
-      "fps": "me crucé",
-      "spp": "os cruzasteis",
-      "sps": "te cruzaste",
-      "tpp": "se cruzaron",
-      "tps": "se cruzó"
-    },
-    "reflexive": true
-  },
-  {
     "lemma": "fumarse",
     "language": "es",
     "type": "verb",
@@ -4796,6 +4676,57 @@
       "tps": "brilló"
     },
     "reflexive": false
+  },
+  {
+    "lemma": "cruzarse",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.0004322562198743322,
+    "future": {
+      "fpp": "nos cruzaremos",
+      "fps": "me cruzaré",
+      "spp": "os cruzaréis",
+      "sps": "te cruzarás",
+      "tpp": "se cruzarán",
+      "tps": "se cruzará"
+    },
+    "gerund": "cruzándose",
+    "imperative": {
+      "spp": "cruzaos",
+      "sps": "crúzate"
+    },
+    "imperfect": {
+      "fpp": "nos cruzábamos",
+      "fps": "me cruzaba",
+      "spp": "os cruzabais",
+      "sps": "te cruzabas",
+      "tpp": "se cruzaban",
+      "tps": "se cruzaba"
+    },
+    "modal": false,
+    "participle": "cruzado",
+    "present": {
+      "fpp": "nos cruzamos",
+      "fps": "me cruzo",
+      "spp": "os cruzáis",
+      "sps": "te cruzas",
+      "tpp": "se cruzan",
+      "tps": "se cruza"
+    },
+    "preterite": {
+      "fpp": "nos cruzamos",
+      "fps": "me crucé",
+      "spp": "os cruzasteis",
+      "sps": "te cruzaste",
+      "tpp": "se cruzaron",
+      "tps": "se cruzó"
+    },
+    "reflexive": true
   },
   {
     "lemma": "divertirse",
@@ -5190,6 +5121,59 @@
     "gender": "f"
   },
   {
+    "lemma": "cruzar",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [
+        "cross"
+      ],
+      "es": []
+    },
+    "frequency": 0.0004277535509173079,
+    "future": {
+      "fpp": "cruzaremos",
+      "fps": "cruzaré",
+      "spp": "cruzaréis",
+      "sps": "cruzarás",
+      "tpp": "cruzarán",
+      "tps": "cruzará"
+    },
+    "gerund": "cruzando",
+    "imperative": {
+      "spp": "cruzad",
+      "sps": "cruza"
+    },
+    "imperfect": {
+      "fpp": "cruzábamos",
+      "fps": "cruzaba",
+      "spp": "cruzabais",
+      "sps": "cruzabas",
+      "tpp": "cruzaban",
+      "tps": "cruzaba"
+    },
+    "modal": false,
+    "participle": "cruzado",
+    "present": {
+      "fpp": "cruzamos",
+      "fps": "cruzo",
+      "spp": "cruzáis",
+      "sps": "cruzas",
+      "tpp": "cruzan",
+      "tps": "cruza"
+    },
+    "preterite": {
+      "fpp": "cruzamos",
+      "fps": "crucé",
+      "spp": "cruzasteis",
+      "sps": "cruzaste",
+      "tpp": "cruzaron",
+      "tps": "cruzó"
+    },
+    "reflexive": false
+  },
+  {
     "lemma": "puro",
     "language": "es",
     "type": "adjective",
@@ -5443,7 +5427,7 @@
     "participle": "engañado",
     "present": {
       "fpp": "nos engañamos",
-      "fps": "engaño",
+      "fps": "me engaño",
       "spp": "os engañáis",
       "sps": "te engañas",
       "tpp": "se engañan",
@@ -6606,7 +6590,7 @@
     "participle": "tendido",
     "present": {
       "fpp": "nos tendemos",
-      "fps": "tiendo",
+      "fps": "me tiendo",
       "spp": "os tendéis",
       "sps": "te tiendes",
       "tpp": "se tienden",
@@ -7019,7 +7003,7 @@
     "participle": "encendido",
     "present": {
       "fpp": "nos encendemos",
-      "fps": "enciendo",
+      "fps": "me enciendo",
       "spp": "os encendéis",
       "sps": "te enciendes",
       "tpp": "se encienden",
@@ -8129,7 +8113,7 @@
     "participle": "acusado",
     "present": {
       "fpp": "nos acusamos",
-      "fps": "acuso",
+      "fps": "me acuso",
       "spp": "os acusáis",
       "sps": "te acusas",
       "tpp": "se acusan",
@@ -10604,62 +10588,6 @@
     "reflexive": false
   },
   {
-    "lemma": "romper",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [
-        "brechen",
-        "zerstören"
-      ],
-      "en": [
-        "break"
-      ],
-      "es": []
-    },
-    "frequency": 0.00036471618551896766,
-    "future": {
-      "fpp": "romperemos",
-      "fps": "romperé",
-      "spp": "romperéis",
-      "sps": "romperás",
-      "tpp": "romperán",
-      "tps": "romperá"
-    },
-    "gerund": "rompiendo",
-    "imperative": {
-      "spp": "romped",
-      "sps": "rompe"
-    },
-    "imperfect": {
-      "fpp": "rompíamos",
-      "fps": "rompía",
-      "spp": "rompíais",
-      "sps": "rompías",
-      "tpp": "rompían",
-      "tps": "rompía"
-    },
-    "modal": false,
-    "participle": "roto",
-    "present": {
-      "fpp": "rompemos",
-      "fps": "rompo",
-      "spp": "rompéis",
-      "sps": "rompes",
-      "tpp": "rompen",
-      "tps": "rompe"
-    },
-    "preterite": {
-      "fpp": "rompimos",
-      "fps": "rompí",
-      "spp": "rompisteis",
-      "sps": "rompiste",
-      "tpp": "rompieron",
-      "tps": "rompió"
-    },
-    "reflexive": false
-  },
-  {
     "lemma": "actuarse",
     "language": "es",
     "type": "verb",
@@ -10893,57 +10821,6 @@
     "gender": "f"
   },
   {
-    "lemma": "atacarse",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.00036021351656194335,
-    "future": {
-      "fpp": "nos atacaremos",
-      "fps": "me atacaré",
-      "spp": "os atacaréis",
-      "sps": "te atacarás",
-      "tpp": "se atacarán",
-      "tps": "se atacará"
-    },
-    "gerund": "atacándose",
-    "imperative": {
-      "spp": "atacaos",
-      "sps": "atácate"
-    },
-    "imperfect": {
-      "fpp": "nos atacábamos",
-      "fps": "me atacaba",
-      "spp": "os atacabais",
-      "sps": "te atacabas",
-      "tpp": "se atacaban",
-      "tps": "se atacaba"
-    },
-    "modal": false,
-    "participle": "atacado",
-    "present": {
-      "fpp": "nos atacamos",
-      "fps": "ataque",
-      "spp": "os atacáis",
-      "sps": "te atacas",
-      "tpp": "se atacan",
-      "tps": "se ataca"
-    },
-    "preterite": {
-      "fpp": "nos atacamos",
-      "fps": "me ataqué",
-      "spp": "os atacasteis",
-      "sps": "te atacaste",
-      "tpp": "se atacaron",
-      "tps": "se atacó"
-    },
-    "reflexive": true
-  },
-  {
     "lemma": "llamada",
     "language": "es",
     "type": "noun",
@@ -11147,59 +11024,6 @@
       }
     },
     "invariable": true
-  },
-  {
-    "lemma": "apoyarse",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [
-        "lean"
-      ],
-      "es": []
-    },
-    "frequency": 0.00035571084760491905,
-    "future": {
-      "fpp": "nos apoyaremos",
-      "fps": "me apoyaré",
-      "spp": "os apoyaréis",
-      "sps": "te apoyarás",
-      "tpp": "se apoyarán",
-      "tps": "se apoyará"
-    },
-    "gerund": "apoyándose",
-    "imperative": {
-      "spp": "apoyaos",
-      "sps": "apóyate"
-    },
-    "imperfect": {
-      "fpp": "nos apoyábamos",
-      "fps": "me apoyaba",
-      "spp": "os apoyabais",
-      "sps": "te apoyabas",
-      "tpp": "se apoyaban",
-      "tps": "se apoyaba"
-    },
-    "modal": false,
-    "participle": "apoyado",
-    "present": {
-      "fpp": "nos apoyamos",
-      "fps": "apoye",
-      "spp": "os apoyáis",
-      "sps": "te apoyas",
-      "tpp": "se apoyan",
-      "tps": "se apoya"
-    },
-    "preterite": {
-      "fpp": "nos apoyamos",
-      "fps": "me apoyé",
-      "spp": "os apoyasteis",
-      "sps": "te apoyaste",
-      "tpp": "se apoyaron",
-      "tps": "se apoyó"
-    },
-    "reflexive": true
   },
   {
     "lemma": "cuerda",
@@ -11814,6 +11638,62 @@
     "gender": "m"
   },
   {
+    "lemma": "romper",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [
+        "brechen",
+        "zerstören"
+      ],
+      "en": [
+        "break"
+      ],
+      "es": []
+    },
+    "frequency": 0.00035120817864789475,
+    "future": {
+      "fpp": "romperemos",
+      "fps": "romperé",
+      "spp": "romperéis",
+      "sps": "romperás",
+      "tpp": "romperán",
+      "tps": "romperá"
+    },
+    "gerund": "rompiendo",
+    "imperative": {
+      "spp": "romped",
+      "sps": "rompe"
+    },
+    "imperfect": {
+      "fpp": "rompíamos",
+      "fps": "rompía",
+      "spp": "rompíais",
+      "sps": "rompías",
+      "tpp": "rompían",
+      "tps": "rompía"
+    },
+    "modal": false,
+    "participle": "roto",
+    "present": {
+      "fpp": "rompemos",
+      "fps": "rompo",
+      "spp": "rompéis",
+      "sps": "rompes",
+      "tpp": "rompen",
+      "tps": "rompe"
+    },
+    "preterite": {
+      "fpp": "rompimos",
+      "fps": "rompí",
+      "spp": "rompisteis",
+      "sps": "rompiste",
+      "tpp": "rompieron",
+      "tps": "rompió"
+    },
+    "reflexive": false
+  },
+  {
     "lemma": "bailarse",
     "language": "es",
     "type": "verb",
@@ -12382,6 +12262,59 @@
     "gender": "f"
   },
   {
+    "lemma": "apoyarse",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [
+        "lean"
+      ],
+      "es": []
+    },
+    "frequency": 0.0003444541752123583,
+    "future": {
+      "fpp": "nos apoyaremos",
+      "fps": "me apoyaré",
+      "spp": "os apoyaréis",
+      "sps": "te apoyarás",
+      "tpp": "se apoyarán",
+      "tps": "se apoyará"
+    },
+    "gerund": "apoyándose",
+    "imperative": {
+      "spp": "apoyaos",
+      "sps": "apóyate"
+    },
+    "imperfect": {
+      "fpp": "nos apoyábamos",
+      "fps": "me apoyaba",
+      "spp": "os apoyabais",
+      "sps": "te apoyabas",
+      "tpp": "se apoyaban",
+      "tps": "se apoyaba"
+    },
+    "modal": false,
+    "participle": "apoyado",
+    "present": {
+      "fpp": "nos apoyamos",
+      "fps": "me apoyo",
+      "spp": "os apoyáis",
+      "sps": "te apoyas",
+      "tpp": "se apoyan",
+      "tps": "se apoya"
+    },
+    "preterite": {
+      "fpp": "nos apoyamos",
+      "fps": "me apoyé",
+      "spp": "os apoyasteis",
+      "sps": "te apoyaste",
+      "tpp": "se apoyaron",
+      "tps": "se apoyó"
+    },
+    "reflexive": true
+  },
+  {
     "lemma": "área",
     "language": "es",
     "type": "noun",
@@ -12403,6 +12336,57 @@
       }
     },
     "gender": "f"
+  },
+  {
+    "lemma": "atacarse",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.0003444541752123583,
+    "future": {
+      "fpp": "nos atacaremos",
+      "fps": "me atacaré",
+      "spp": "os atacaréis",
+      "sps": "te atacarás",
+      "tpp": "se atacarán",
+      "tps": "se atacará"
+    },
+    "gerund": "atacándose",
+    "imperative": {
+      "spp": "atacaos",
+      "sps": "atácate"
+    },
+    "imperfect": {
+      "fpp": "nos atacábamos",
+      "fps": "me atacaba",
+      "spp": "os atacabais",
+      "sps": "te atacabas",
+      "tpp": "se atacaban",
+      "tps": "se atacaba"
+    },
+    "modal": false,
+    "participle": "atacado",
+    "present": {
+      "fpp": "nos atacamos",
+      "fps": "me ataco",
+      "spp": "os atacáis",
+      "sps": "te atacas",
+      "tpp": "se atacan",
+      "tps": "se ataca"
+    },
+    "preterite": {
+      "fpp": "nos atacamos",
+      "fps": "me ataqué",
+      "spp": "os atacasteis",
+      "sps": "te atacaste",
+      "tpp": "se atacaron",
+      "tps": "se atacó"
+    },
+    "reflexive": true
   },
   {
     "lemma": "cancelar",
@@ -12766,7 +12750,7 @@
     "participle": "lanzado",
     "present": {
       "fpp": "nos lanzamos",
-      "fps": "lanzo",
+      "fps": "me lanzo",
       "spp": "os lanzáis",
       "sps": "te lanzas",
       "tpp": "se lanzan",
@@ -13351,7 +13335,7 @@
     "participle": "mudado",
     "present": {
       "fpp": "nos mudamos",
-      "fps": "mudo",
+      "fps": "me mudo",
       "spp": "os mudáis",
       "sps": "te mudas",
       "tpp": "se mudan",
@@ -13817,7 +13801,7 @@
     "participle": "ordenado",
     "present": {
       "fpp": "nos ordenamos",
-      "fps": "ordeno",
+      "fps": "me ordeno",
       "spp": "os ordenáis",
       "sps": "te ordenas",
       "tpp": "se ordenan",
@@ -14332,7 +14316,7 @@
     "participle": "alimentado",
     "present": {
       "fpp": "nos alimentamos",
-      "fps": "alimento",
+      "fps": "me alimento",
       "spp": "os alimentáis",
       "sps": "te alimentas",
       "tpp": "se alimentan",
@@ -15888,7 +15872,6 @@
       "de": [],
       "en": [
         "be quiet",
-        "quiet",
         "shut up"
       ],
       "es": []
@@ -17125,7 +17108,7 @@
     "participle": "rendido",
     "present": {
       "fpp": "nos rendimos",
-      "fps": "rindo",
+      "fps": "me rindo",
       "spp": "os rendís",
       "sps": "te rindes",
       "tpp": "se rinden",
@@ -17464,7 +17447,7 @@
     "participle": "cubierto",
     "present": {
       "fpp": "nos cubrimos",
-      "fps": "cubro",
+      "fps": "me cubro",
       "spp": "os cubrís",
       "sps": "te cubres",
       "tpp": "se cubren",
@@ -21029,7 +21012,7 @@
     "participle": "burlado",
     "present": {
       "fpp": "nos burlamos",
-      "fps": "burlo",
+      "fps": "me burlo",
       "spp": "os burláis",
       "sps": "te burlas",
       "tpp": "se burlan",
@@ -22550,6 +22533,57 @@
     "reflexive": false
   },
   {
+    "lemma": "meter",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.0002724114718999695,
+    "future": {
+      "fpp": "meteremos",
+      "fps": "meteré",
+      "spp": "meteréis",
+      "sps": "meterás",
+      "tpp": "meterán",
+      "tps": "meterá"
+    },
+    "gerund": "metiendo",
+    "imperative": {
+      "spp": "meted",
+      "sps": "mete"
+    },
+    "imperfect": {
+      "fpp": "metíamos",
+      "fps": "metía",
+      "spp": "metíais",
+      "sps": "metías",
+      "tpp": "metían",
+      "tps": "metía"
+    },
+    "modal": false,
+    "participle": "metido",
+    "present": {
+      "fpp": "metemos",
+      "fps": "meta",
+      "spp": "metéis",
+      "sps": "metes",
+      "tpp": "meten",
+      "tps": "mete"
+    },
+    "preterite": {
+      "fpp": "metimos",
+      "fps": "metí",
+      "spp": "metisteis",
+      "sps": "metiste",
+      "tpp": "metieron",
+      "tps": "metió"
+    },
+    "reflexive": false
+  },
+  {
     "lemma": "músico",
     "language": "es",
     "type": "noun",
@@ -23073,7 +23107,7 @@
     "participle": "aburrido",
     "present": {
       "fpp": "nos aburrimos",
-      "fps": "aburro",
+      "fps": "me aburro",
       "spp": "os aburrís",
       "sps": "te aburres",
       "tpp": "se aburren",
@@ -23347,57 +23381,6 @@
       }
     },
     "gender": "m"
-  },
-  {
-    "lemma": "picarse",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000265657468464433,
-    "future": {
-      "fpp": "nos picaremos",
-      "fps": "me picaré",
-      "spp": "os picaréis",
-      "sps": "te picarás",
-      "tpp": "se picarán",
-      "tps": "se picará"
-    },
-    "gerund": "picándose",
-    "imperative": {
-      "spp": "picaos",
-      "sps": "pícate"
-    },
-    "imperfect": {
-      "fpp": "nos picábamos",
-      "fps": "me picaba",
-      "spp": "os picabais",
-      "sps": "te picabas",
-      "tpp": "se picaban",
-      "tps": "se picaba"
-    },
-    "modal": false,
-    "participle": "picado",
-    "present": {
-      "fpp": "nos picamos",
-      "fps": "pique",
-      "spp": "os picáis",
-      "sps": "te picas",
-      "tpp": "se pican",
-      "tps": "se pica"
-    },
-    "preterite": {
-      "fpp": "nos picamos",
-      "fps": "me piqué",
-      "spp": "os picasteis",
-      "sps": "te picaste",
-      "tpp": "se picaron",
-      "tps": "se picó"
-    },
-    "reflexive": true
   },
   {
     "lemma": "ritmo",
@@ -24198,6 +24181,57 @@
     "gender": "f"
   },
   {
+    "lemma": "picarse",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.0002611547995074087,
+    "future": {
+      "fpp": "nos picaremos",
+      "fps": "me picaré",
+      "spp": "os picaréis",
+      "sps": "te picarás",
+      "tpp": "se picarán",
+      "tps": "se picará"
+    },
+    "gerund": "picándose",
+    "imperative": {
+      "spp": "picaos",
+      "sps": "pícate"
+    },
+    "imperfect": {
+      "fpp": "nos picábamos",
+      "fps": "me picaba",
+      "spp": "os picabais",
+      "sps": "te picabas",
+      "tpp": "se picaban",
+      "tps": "se picaba"
+    },
+    "modal": false,
+    "participle": "picado",
+    "present": {
+      "fpp": "nos picamos",
+      "fps": "me pico",
+      "spp": "os picáis",
+      "sps": "te picas",
+      "tpp": "se pican",
+      "tps": "se pica"
+    },
+    "preterite": {
+      "fpp": "nos picamos",
+      "fps": "me piqué",
+      "spp": "os picasteis",
+      "sps": "te picaste",
+      "tpp": "se picaron",
+      "tps": "se picó"
+    },
+    "reflexive": true
+  },
+  {
     "lemma": "rata",
     "language": "es",
     "type": "noun",
@@ -24778,7 +24812,7 @@
     "participle": "lucido",
     "present": {
       "fpp": "nos lucimos",
-      "fps": "luzco",
+      "fps": "me luzco",
       "spp": "os lucís",
       "sps": "te luces",
       "tpp": "se lucen",
@@ -25434,7 +25468,7 @@
       "fpp": "huimos",
       "fps": "huyo",
       "spp": "huís",
-      "sps": "huyes",
+      "sps": "huis",
       "tpp": "huyen",
       "tps": "huye"
     },
@@ -25950,7 +25984,7 @@
       "fpp": "dimimos",
       "fps": "dima",
       "spp": "dimís",
-      "sps": "dimes",
+      "sps": "dimas",
       "tpp": "dimen",
       "tps": "dime"
     },
@@ -27069,57 +27103,6 @@
       }
     },
     "gender": "f"
-  },
-  {
-    "lemma": "meter",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.00024314412367931154,
-    "future": {
-      "fpp": "meteremos",
-      "fps": "meteré",
-      "spp": "meteréis",
-      "sps": "meterás",
-      "tpp": "meterán",
-      "tps": "meterá"
-    },
-    "gerund": "metiendo",
-    "imperative": {
-      "spp": "meted",
-      "sps": "mete"
-    },
-    "imperfect": {
-      "fpp": "metíamos",
-      "fps": "metía",
-      "spp": "metíais",
-      "sps": "metías",
-      "tpp": "metían",
-      "tps": "metía"
-    },
-    "modal": false,
-    "participle": "metido",
-    "present": {
-      "fpp": "metemos",
-      "fps": "meta",
-      "spp": "metéis",
-      "sps": "metes",
-      "tpp": "meten",
-      "tps": "mete"
-    },
-    "preterite": {
-      "fpp": "metimos",
-      "fps": "metí",
-      "spp": "metisteis",
-      "sps": "metiste",
-      "tpp": "metieron",
-      "tps": "metió"
-    },
-    "reflexive": false
   },
   {
     "lemma": "mosquito",
@@ -30572,7 +30555,7 @@
     "participle": "afirmado",
     "present": {
       "fpp": "nos afirmamos",
-      "fps": "afirmo",
+      "fps": "me afirmo",
       "spp": "os afirmáis",
       "sps": "te afirmas",
       "tpp": "se afirman",

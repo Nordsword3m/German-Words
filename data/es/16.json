@@ -1,74 +1,5 @@
 [
   {
-    "lemma": "guarecerse",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000004502668957024276,
-    "future": {
-      "fpp": "nos guareceremos",
-      "fps": "me guareceré",
-      "spp": "os guareceréis",
-      "sps": "te guarecerás",
-      "tpp": "se guarecerán",
-      "tps": "se guarecerá"
-    },
-    "gerund": "guareciéndose",
-    "imperative": {
-      "spp": "guareceos",
-      "sps": "guarécete"
-    },
-    "imperfect": {
-      "fpp": "nos guarecíamos",
-      "fps": "me guarecía",
-      "spp": "os guarecíais",
-      "sps": "te guarecías",
-      "tpp": "se guarecían",
-      "tps": "se guarecía"
-    },
-    "modal": false,
-    "participle": "guarecido",
-    "present": {
-      "fpp": "nos guarecemos",
-      "fps": "guarezco",
-      "spp": "os guarecéis",
-      "sps": "te guareces",
-      "tpp": "se guarecen",
-      "tps": "se guarece"
-    },
-    "preterite": {
-      "fpp": "nos guarecimos",
-      "fps": "me guarecí",
-      "spp": "os guarecisteis",
-      "sps": "te guareciste",
-      "tpp": "se guarecieron",
-      "tps": "se guareció"
-    },
-    "reflexive": true
-  },
-  {
-    "lemma": "guarrería",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000004502668957024276,
-    "cases": {
-      "na": {
-        "plural": "guarrerías",
-        "singular": "guarrería"
-      }
-    },
-    "gender": "f"
-  },
-  {
     "lemma": "guayo",
     "language": "es",
     "type": "noun",
@@ -1101,7 +1032,7 @@
     "participle": "hincado",
     "present": {
       "fpp": "nos hincamos",
-      "fps": "hinco",
+      "fps": "me hinco",
       "spp": "os hincáis",
       "sps": "te hincas",
       "tpp": "se hincan",
@@ -3779,7 +3710,7 @@
       "fpp": "indemnizamos",
       "fps": "indemnizo",
       "spp": "indemnizáis",
-      "sps": "indemnizas",
+      "sps": "indemnizás",
       "tpp": "indemnizan",
       "tps": "indemniza"
     },
@@ -3958,7 +3889,7 @@
       "fpp": "indultamos",
       "fps": "indulto",
       "spp": "indultáis",
-      "sps": "indultas",
+      "sps": "indultás",
       "tpp": "indultan",
       "tps": "indulta"
     },
@@ -4699,7 +4630,7 @@
       "fpp": "inmovilizamos",
       "fps": "inmovilizo",
       "spp": "inmovilizáis",
-      "sps": "inmovilizas",
+      "sps": "inmovilizás",
       "tpp": "inmovilizan",
       "tps": "inmoviliza"
     },
@@ -6018,7 +5949,7 @@
     "participle": "lacerado",
     "present": {
       "fpp": "nos laceramos",
-      "fps": "lacero",
+      "fps": "me lacero",
       "spp": "os laceráis",
       "sps": "te laceras",
       "tpp": "se laceran",
@@ -8337,7 +8268,7 @@
     "participle": "mamado",
     "present": {
       "fpp": "nos mamamos",
-      "fps": "mamo",
+      "fps": "me mamo",
       "spp": "os mamáis",
       "sps": "te mamas",
       "tpp": "se maman",
@@ -9679,6 +9610,60 @@
       }
     },
     "gender": "m"
+  },
+  {
+    "lemma": "menear",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [
+        "shake",
+        "wiggle"
+      ],
+      "es": []
+    },
+    "frequency": 0.000004502668957024276,
+    "future": {
+      "fpp": "menearemos",
+      "fps": "menearé",
+      "spp": "menearéis",
+      "sps": "menearás",
+      "tpp": "menearán",
+      "tps": "meneará"
+    },
+    "gerund": "meneando",
+    "imperative": {
+      "spp": "menead",
+      "sps": "menea"
+    },
+    "imperfect": {
+      "fpp": "meneábamos",
+      "fps": "meneaba",
+      "spp": "meneabais",
+      "sps": "meneabas",
+      "tpp": "meneaban",
+      "tps": "meneaba"
+    },
+    "modal": false,
+    "participle": "meneado",
+    "present": {
+      "fpp": "meneamos",
+      "fps": "meneo",
+      "spp": "meneáis",
+      "sps": "meneas",
+      "tpp": "menean",
+      "tps": "menea"
+    },
+    "preterite": {
+      "fpp": "meneamos",
+      "fps": "meneé",
+      "spp": "meneasteis",
+      "sps": "meneaste",
+      "tpp": "menearon",
+      "tps": "meneó"
+    },
+    "reflexive": false
   },
   {
     "lemma": "menguante",
@@ -11468,7 +11453,7 @@
       "fpp": "motejamos",
       "fps": "motejo",
       "spp": "motejáis",
-      "sps": "motejas",
+      "sps": "motejás",
       "tpp": "motejan",
       "tps": "moteja"
     },
@@ -11843,7 +11828,7 @@
       "fpp": "mutamos",
       "fps": "mute",
       "spp": "mutáis",
-      "sps": "mutas",
+      "sps": "mutás",
       "tpp": "mutan",
       "tps": "muta"
     },
@@ -12472,7 +12457,7 @@
       "fpp": "nivelamos",
       "fps": "nivelo",
       "spp": "niveláis",
-      "sps": "nivelas",
+      "sps": "niveles",
       "tpp": "nivelan",
       "tps": "nivela"
     },
@@ -17979,7 +17964,7 @@
       "fpp": "popularizamos",
       "fps": "popularizo",
       "spp": "popularizáis",
-      "sps": "popularizas",
+      "sps": "popularizás",
       "tpp": "popularizan",
       "tps": "populariza"
     },
@@ -18663,7 +18648,7 @@
       "fpp": "prejuzgamos",
       "fps": "prejuzgo",
       "spp": "prejuzgáis",
-      "sps": "prejuzgas",
+      "sps": "prejuzgás",
       "tpp": "prejuzgan",
       "tps": "prejuzga"
     },
@@ -19796,7 +19781,7 @@
       "fpp": "promocionamos",
       "fps": "promocione",
       "spp": "promocionáis",
-      "sps": "promocionas",
+      "sps": "promociones",
       "tpp": "promocionan",
       "tps": "promociona"
     },
@@ -19930,7 +19915,7 @@
       "fpp": "propulsamos",
       "fps": "propulso",
       "spp": "propulsáis",
-      "sps": "propulsas",
+      "sps": "propulsás",
       "tpp": "propulsan",
       "tps": "propulsa"
     },
@@ -21598,7 +21583,7 @@
       "fpp": "recalcamos",
       "fps": "recalco",
       "spp": "recalcáis",
-      "sps": "recalcas",
+      "sps": "recalcás",
       "tpp": "recalcan",
       "tps": "recalca"
     },
@@ -22483,7 +22468,7 @@
     "participle": "relamido",
     "present": {
       "fpp": "nos relamemos",
-      "fps": "relama",
+      "fps": "me relamo",
       "spp": "os relaméis",
       "sps": "te relames",
       "tpp": "se relamen",
@@ -22901,7 +22886,7 @@
       "fpp": "repateamos",
       "fps": "repateo",
       "spp": "repateáis",
-      "sps": "repateas",
+      "sps": "repateás",
       "tpp": "repatean",
       "tps": "repatea"
     },
@@ -23820,7 +23805,7 @@
       "fpp": "retorcemos",
       "fps": "retuerzo",
       "spp": "retorcéis",
-      "sps": "retuerces",
+      "sps": "retorcés",
       "tpp": "retuercen",
       "tps": "retuerce"
     },
@@ -24185,7 +24170,7 @@
     "participle": "revolcado",
     "present": {
       "fpp": "nos revolcamos",
-      "fps": "revuelque",
+      "fps": "me revuelco",
       "spp": "os revolcáis",
       "sps": "te revuelcas",
       "tpp": "se revuelcan",
@@ -24238,7 +24223,7 @@
       "fpp": "revolucionamos",
       "fps": "revoluciono",
       "spp": "revolucionáis",
-      "sps": "revolucionas",
+      "sps": "revoluciones",
       "tpp": "revolucionan",
       "tps": "revoluciona"
     },
@@ -25303,5 +25288,28 @@
       }
     },
     "gender": "f"
+  },
+  {
+    "lemma": "sañudo",
+    "language": "es",
+    "type": "adjective",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000004502668957024276,
+    "commonNouns": [
+      "agresión"
+    ],
+    "forms": {
+      "na": {
+        "f": "sañuda",
+        "fp": "sañudas",
+        "m": "sañudo",
+        "p": "sañudos"
+      }
+    },
+    "invariable": false
   }
 ]

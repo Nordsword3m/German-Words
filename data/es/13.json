@@ -1,5 +1,26 @@
 [
   {
+    "lemma": "analítico",
+    "language": "es",
+    "type": "adjective",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000006754003435536414,
+    "commonNouns": [],
+    "forms": {
+      "na": {
+        "f": "analítica",
+        "fp": "analíticas",
+        "m": "analítico",
+        "p": "analíticos"
+      }
+    },
+    "invariable": false
+  },
+  {
     "lemma": "analógico",
     "language": "es",
     "type": "adjective",
@@ -821,7 +842,7 @@
     "participle": "arqueado",
     "present": {
       "fpp": "nos arqueamos",
-      "fps": "arqueo",
+      "fps": "me arqueo",
       "spp": "os arqueáis",
       "sps": "te arqueas",
       "tpp": "se arquean",
@@ -1060,7 +1081,7 @@
     "participle": "arrinconado",
     "present": {
       "fpp": "nos arrinconamos",
-      "fps": "arrincono",
+      "fps": "me arrincono",
       "spp": "os arrinconáis",
       "sps": "te arrinconas",
       "tpp": "se arrinconan",
@@ -1188,7 +1209,7 @@
       "fpp": "arrullamos",
       "fps": "arrullo",
       "spp": "arrulláis",
-      "sps": "arrullas",
+      "sps": "arrullás",
       "tpp": "arrullan",
       "tps": "arrulla"
     },
@@ -1976,7 +1997,7 @@
     "participle": "atenido",
     "present": {
       "fpp": "nos atenemos",
-      "fps": "atengo",
+      "fps": "me atengo",
       "spp": "os atenéis",
       "sps": "te atienes",
       "tpp": "se atienen",
@@ -2235,7 +2256,7 @@
       "fpp": "atisbamos",
       "fps": "atisbe",
       "spp": "atisbáis",
-      "sps": "atisbas",
+      "sps": "atisbás",
       "tpp": "atisban",
       "tps": "atisba"
     },
@@ -2302,7 +2323,7 @@
     "participle": "atontado",
     "present": {
       "fpp": "nos atontamos",
-      "fps": "atonte",
+      "fps": "me atonto",
       "spp": "os atontáis",
       "sps": "te atontas",
       "tpp": "se atontan",
@@ -2355,7 +2376,7 @@
       "fpp": "atormentamos",
       "fps": "atormento",
       "spp": "atormentáis",
-      "sps": "atormentas",
+      "sps": "atormentás",
       "tpp": "atormentan",
       "tps": "atormenta"
     },
@@ -3338,6 +3359,59 @@
       }
     },
     "gender": "m"
+  },
+  {
+    "lemma": "basar",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [
+        "base"
+      ],
+      "es": []
+    },
+    "frequency": 0.000006754003435536414,
+    "future": {
+      "fpp": "basaremos",
+      "fps": "basaré",
+      "spp": "basaréis",
+      "sps": "basarás",
+      "tpp": "basarán",
+      "tps": "basará"
+    },
+    "gerund": "basando",
+    "imperative": {
+      "spp": "basad",
+      "sps": "basa"
+    },
+    "imperfect": {
+      "fpp": "basábamos",
+      "fps": "basaba",
+      "spp": "basabais",
+      "sps": "basabas",
+      "tpp": "basaban",
+      "tps": "basaba"
+    },
+    "modal": false,
+    "participle": "basado",
+    "present": {
+      "fpp": "basamos",
+      "fps": "base",
+      "spp": "basáis",
+      "sps": "basas",
+      "tpp": "basan",
+      "tps": "basa"
+    },
+    "preterite": {
+      "fpp": "basamos",
+      "fps": "basé",
+      "spp": "basasteis",
+      "sps": "basaste",
+      "tpp": "basaron",
+      "tps": "basó"
+    },
+    "reflexive": false
   },
   {
     "lemma": "bastar",
@@ -4727,7 +4801,7 @@
     "participle": "cacheteado",
     "present": {
       "fpp": "nos cacheteamos",
-      "fps": "cacheteo",
+      "fps": "me cacheteo",
       "spp": "os cacheteáis",
       "sps": "te cacheteas",
       "tpp": "se cachetean",
@@ -8846,7 +8920,7 @@
       "fpp": "confrontamos",
       "fps": "confronto",
       "spp": "confrontáis",
-      "sps": "confrontas",
+      "sps": "confrontás",
       "tpp": "confrontan",
       "tps": "confronta"
     },
@@ -12050,6 +12124,57 @@
     "invariable": false
   },
   {
+    "lemma": "desconcentrar",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000006754003435536414,
+    "future": {
+      "fpp": "desconcentraremos",
+      "fps": "desconcentraré",
+      "spp": "desconcentraréis",
+      "sps": "desconcentrarás",
+      "tpp": "desconcentrarán",
+      "tps": "desconcentrará"
+    },
+    "gerund": "desconcentrando",
+    "imperative": {
+      "spp": "desconcentrad",
+      "sps": "desconcentra"
+    },
+    "imperfect": {
+      "fpp": "desconcentrábamos",
+      "fps": "desconcentraba",
+      "spp": "desconcentrabais",
+      "sps": "desconcentrabas",
+      "tpp": "desconcentraban",
+      "tps": "desconcentraba"
+    },
+    "modal": false,
+    "participle": "desconcentrado",
+    "present": {
+      "fpp": "desconcentramos",
+      "fps": "desconcentro",
+      "spp": "desconcentráis",
+      "sps": "desconcentres",
+      "tpp": "desconcentran",
+      "tps": "desconcentra"
+    },
+    "preterite": {
+      "fpp": "desconcentramos",
+      "fps": "desconcentré",
+      "spp": "desconcentrasteis",
+      "sps": "desconcentraste",
+      "tpp": "desconcentraron",
+      "tps": "desconcentró"
+    },
+    "reflexive": false
+  },
+  {
     "lemma": "descorazonador",
     "language": "es",
     "type": "adjective",
@@ -13749,7 +13874,7 @@
       "fpp": "diseccionamos",
       "fps": "disecciono",
       "spp": "diseccionáis",
-      "sps": "diseccionas",
+      "sps": "disecciones",
       "tpp": "diseccionan",
       "tps": "disecciona"
     },
@@ -14623,7 +14748,7 @@
       "fpp": "emborrachamos",
       "fps": "emborrache",
       "spp": "emborracháis",
-      "sps": "emborrachas",
+      "sps": "emborrachés",
       "tpp": "emborrachan",
       "tps": "emborracha"
     },
@@ -15656,7 +15781,7 @@
     "participle": "enderezado",
     "present": {
       "fpp": "nos enderezamos",
-      "fps": "enderezo",
+      "fps": "me enderezo",
       "spp": "os enderezáis",
       "sps": "te enderezas",
       "tpp": "se enderezan",
@@ -15707,7 +15832,7 @@
     "participle": "endeudado",
     "present": {
       "fpp": "nos endeudamos",
-      "fps": "endeudo",
+      "fps": "me endeudo",
       "spp": "os endeudáis",
       "sps": "te endeudas",
       "tpp": "se endeudan",
@@ -15780,7 +15905,7 @@
       "fpp": "endulzamos",
       "fps": "endulzo",
       "spp": "endulzáis",
-      "sps": "endulzas",
+      "sps": "endulzás",
       "tpp": "endulzan",
       "tps": "endulza"
     },
@@ -15957,7 +16082,7 @@
       "fpp": "engendramos",
       "fps": "engendro",
       "spp": "engendráis",
-      "sps": "engendras",
+      "sps": "engendrás",
       "tpp": "engendran",
       "tps": "engendra"
     },
@@ -16789,7 +16914,7 @@
       "fpp": "equiparamos",
       "fps": "equiparo",
       "spp": "equiparáis",
-      "sps": "equiparas",
+      "sps": "equiparés",
       "tpp": "equiparan",
       "tps": "equipara"
     },
@@ -19163,7 +19288,7 @@
     "participle": "flagelado",
     "present": {
       "fpp": "nos flagelamos",
-      "fps": "flagelo",
+      "fps": "me flagelo",
       "spp": "os flageláis",
       "sps": "te flagelas",
       "tpp": "se flagelan",
@@ -21671,7 +21796,7 @@
       "fpp": "hechizamos",
       "fps": "hechice",
       "spp": "hechizáis",
-      "sps": "hechizas",
+      "sps": "hechizás",
       "tpp": "hechizan",
       "tps": "hechiza"
     },
@@ -22379,7 +22504,7 @@
       "fpp": "hurgamos",
       "fps": "hurgo",
       "spp": "hurgáis",
-      "sps": "hurgas",
+      "sps": "hurgás",
       "tpp": "hurgan",
       "tps": "hurga"
     },
@@ -22553,7 +22678,7 @@
       "fpp": "igualamos",
       "fps": "igualo",
       "spp": "igualáis",
-      "sps": "igualas",
+      "sps": "iguales",
       "tpp": "igualan",
       "tps": "iguala"
     },
@@ -26090,7 +26215,7 @@
       "fpp": "maestramos",
       "fps": "maestro",
       "spp": "maestráis",
-      "sps": "maestras",
+      "sps": "maestres",
       "tpp": "maestran",
       "tps": "maestra"
     },
@@ -26810,7 +26935,7 @@
       "fpp": "masacramos",
       "fps": "masacro",
       "spp": "masacráis",
-      "sps": "masacras",
+      "sps": "masacrás",
       "tpp": "masacran",
       "tps": "masacra"
     },
@@ -26859,100 +26984,5 @@
       }
     },
     "gender": "f"
-  },
-  {
-    "lemma": "masón",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000006754003435536414,
-    "cases": {
-      "na": {
-        "plural": "masones",
-        "singular": "masón"
-      }
-    },
-    "gender": "m"
-  },
-  {
-    "lemma": "masoquista",
-    "language": "es",
-    "type": "adjective",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000006754003435536414,
-    "commonNouns": [],
-    "forms": {
-      "na": {
-        "f": "masoquista",
-        "fp": "masoquistas",
-        "m": "masoquista",
-        "p": "masoquistas"
-      }
-    },
-    "invariable": true
-  },
-  {
-    "lemma": "masturbar",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [
-        "masturbieren",
-        "wichsen"
-      ],
-      "en": [
-        "masturbate"
-      ],
-      "es": []
-    },
-    "frequency": 0.000006754003435536414,
-    "future": {
-      "fpp": "masturbaremos",
-      "fps": "masturbaré",
-      "spp": "masturbaréis",
-      "sps": "masturbarás",
-      "tpp": "masturbarán",
-      "tps": "masturbará"
-    },
-    "gerund": "masturbando",
-    "imperative": {
-      "spp": "masturbad",
-      "sps": "masturba"
-    },
-    "imperfect": {
-      "fpp": "masturbábamos",
-      "fps": "masturbaba",
-      "spp": "masturbabais",
-      "sps": "masturbabas",
-      "tpp": "masturbaban",
-      "tps": "masturbaba"
-    },
-    "modal": false,
-    "participle": "masturbado",
-    "present": {
-      "fpp": "masturbamos",
-      "fps": "masturbo",
-      "spp": "masturbáis",
-      "sps": "masturbas",
-      "tpp": "masturban",
-      "tps": "masturba"
-    },
-    "preterite": {
-      "fpp": "masturbamos",
-      "fps": "masturbé",
-      "spp": "masturbasteis",
-      "sps": "masturbaste",
-      "tpp": "masturbaron",
-      "tps": "masturbó"
-    },
-    "reflexive": false
   }
 ]

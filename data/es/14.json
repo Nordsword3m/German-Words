@@ -1,5 +1,100 @@
 [
   {
+    "lemma": "masón",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000006754003435536414,
+    "cases": {
+      "na": {
+        "plural": "masones",
+        "singular": "masón"
+      }
+    },
+    "gender": "m"
+  },
+  {
+    "lemma": "masoquista",
+    "language": "es",
+    "type": "adjective",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000006754003435536414,
+    "commonNouns": [],
+    "forms": {
+      "na": {
+        "f": "masoquista",
+        "fp": "masoquistas",
+        "m": "masoquista",
+        "p": "masoquistas"
+      }
+    },
+    "invariable": true
+  },
+  {
+    "lemma": "masturbar",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [
+        "masturbieren",
+        "wichsen"
+      ],
+      "en": [
+        "masturbate"
+      ],
+      "es": []
+    },
+    "frequency": 0.000006754003435536414,
+    "future": {
+      "fpp": "masturbaremos",
+      "fps": "masturbaré",
+      "spp": "masturbaréis",
+      "sps": "masturbarás",
+      "tpp": "masturbarán",
+      "tps": "masturbará"
+    },
+    "gerund": "masturbando",
+    "imperative": {
+      "spp": "masturbad",
+      "sps": "masturba"
+    },
+    "imperfect": {
+      "fpp": "masturbábamos",
+      "fps": "masturbaba",
+      "spp": "masturbabais",
+      "sps": "masturbabas",
+      "tpp": "masturbaban",
+      "tps": "masturbaba"
+    },
+    "modal": false,
+    "participle": "masturbado",
+    "present": {
+      "fpp": "masturbamos",
+      "fps": "masturbo",
+      "spp": "masturbáis",
+      "sps": "masturbas",
+      "tpp": "masturban",
+      "tps": "masturba"
+    },
+    "preterite": {
+      "fpp": "masturbamos",
+      "fps": "masturbé",
+      "spp": "masturbasteis",
+      "sps": "masturbaste",
+      "tpp": "masturbaron",
+      "tps": "masturbó"
+    },
+    "reflexive": false
+  },
+  {
     "lemma": "maternal",
     "language": "es",
     "type": "adjective",
@@ -309,60 +404,6 @@
       }
     },
     "gender": "f"
-  },
-  {
-    "lemma": "menear",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [
-        "shake",
-        "wiggle"
-      ],
-      "es": []
-    },
-    "frequency": 0.000006754003435536414,
-    "future": {
-      "fpp": "menearemos",
-      "fps": "menearé",
-      "spp": "menearéis",
-      "sps": "menearás",
-      "tpp": "menearán",
-      "tps": "meneará"
-    },
-    "gerund": "meneando",
-    "imperative": {
-      "spp": "menead",
-      "sps": "menea"
-    },
-    "imperfect": {
-      "fpp": "meneábamos",
-      "fps": "meneaba",
-      "spp": "meneabais",
-      "sps": "meneabas",
-      "tpp": "meneaban",
-      "tps": "meneaba"
-    },
-    "modal": false,
-    "participle": "meneado",
-    "present": {
-      "fpp": "meneamos",
-      "fps": "meneo",
-      "spp": "meneáis",
-      "sps": "meneas",
-      "tpp": "menean",
-      "tps": "menea"
-    },
-    "preterite": {
-      "fpp": "meneamos",
-      "fps": "meneé",
-      "spp": "meneasteis",
-      "sps": "meneaste",
-      "tpp": "menearon",
-      "tps": "meneó"
-    },
-    "reflexive": false
   },
   {
     "lemma": "menopausia",
@@ -5891,7 +5932,7 @@
       "fpp": "polemizamos",
       "fps": "polemizo",
       "spp": "polemizáis",
-      "sps": "polemizas",
+      "sps": "polemizás",
       "tpp": "polemizan",
       "tps": "polemiza"
     },
@@ -6130,7 +6171,7 @@
       "fpp": "posibilitamos",
       "fps": "posibilito",
       "spp": "posibilitáis",
-      "sps": "posibilitas",
+      "sps": "posibilitás",
       "tpp": "posibilitan",
       "tps": "posibilita"
     },
@@ -6179,7 +6220,7 @@
     "participle": "posicionado",
     "present": {
       "fpp": "nos posicionamos",
-      "fps": "posicione",
+      "fps": "me posiciono",
       "spp": "os posicionáis",
       "sps": "te posicionas",
       "tpp": "se posicionan",
@@ -6297,7 +6338,7 @@
       "fpp": "preciamos",
       "fps": "precie",
       "spp": "preciáis",
-      "sps": "precias",
+      "sps": "preciás",
       "tpp": "precian",
       "tps": "precia"
     },
@@ -7070,7 +7111,7 @@
       "fpp": "protagonizamos",
       "fps": "protagonizo",
       "spp": "protagonizáis",
-      "sps": "protagonizas",
+      "sps": "protagonizás",
       "tpp": "protagonizan",
       "tps": "protagoniza"
     },
@@ -7227,7 +7268,7 @@
       "fpp": "publicitamos",
       "fps": "publicito",
       "spp": "publicitáis",
-      "sps": "publicitas",
+      "sps": "publicitás",
       "tpp": "publicitan",
       "tps": "publicita"
     },
@@ -8315,7 +8356,7 @@
       "fpp": "rebobinamos",
       "fps": "rebobino",
       "spp": "rebobináis",
-      "sps": "rebobinas",
+      "sps": "rebobinás",
       "tpp": "rebobinan",
       "tps": "rebobina"
     },
@@ -8658,7 +8699,7 @@
       "fpp": "reclutamos",
       "fps": "recluto",
       "spp": "reclutáis",
-      "sps": "reclutas",
+      "sps": "reclutás",
       "tpp": "reclutan",
       "tps": "recluta"
     },
@@ -9053,7 +9094,7 @@
       "fpp": "refinamos",
       "fps": "refino",
       "spp": "refináis",
-      "sps": "refinas",
+      "sps": "refinás",
       "tpp": "refinan",
       "tps": "refina"
     },
@@ -9246,7 +9287,7 @@
     "participle": "regodeado",
     "present": {
       "fpp": "nos regodeamos",
-      "fps": "regodeo",
+      "fps": "me regodeo",
       "spp": "os regodeáis",
       "sps": "te regodeas",
       "tpp": "se regodean",
@@ -10037,7 +10078,7 @@
       "fpp": "respaldamos",
       "fps": "respalde",
       "spp": "respaldáis",
-      "sps": "respaldas",
+      "sps": "respaldás",
       "tpp": "respaldan",
       "tps": "respalda"
     },
@@ -10738,7 +10779,7 @@
     "participle": "saboreado",
     "present": {
       "fpp": "nos saboreamos",
-      "fps": "saboree",
+      "fps": "me saboreo",
       "spp": "os saboreáis",
       "sps": "te saboreas",
       "tpp": "se saborean",
@@ -11100,7 +11141,7 @@
     "participle": "santiguado",
     "present": {
       "fpp": "nos santiguamos",
-      "fps": "santiguo",
+      "fps": "me santiguo",
       "spp": "os santiguáis",
       "sps": "te santiguas",
       "tpp": "se santiguan",
@@ -12524,7 +12565,7 @@
       "fpp": "subvencionamos",
       "fps": "subvencione",
       "spp": "subvencionáis",
-      "sps": "subvencionas",
+      "sps": "subvenciones",
       "tpp": "subvencionan",
       "tps": "subvenciona"
     },
@@ -12643,57 +12684,6 @@
       }
     },
     "gender": "m"
-  },
-  {
-    "lemma": "sumergir",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000006754003435536414,
-    "future": {
-      "fpp": "sumergiremos",
-      "fps": "sumergiré",
-      "spp": "sumergiréis",
-      "sps": "sumergirás",
-      "tpp": "sumergirán",
-      "tps": "sumergirá"
-    },
-    "gerund": "sumergiendo",
-    "imperative": {
-      "spp": "sumergid",
-      "sps": "sumerge"
-    },
-    "imperfect": {
-      "fpp": "sumergíamos",
-      "fps": "sumergía",
-      "spp": "sumergíais",
-      "sps": "sumergías",
-      "tpp": "sumergían",
-      "tps": "sumergía"
-    },
-    "modal": false,
-    "participle": "sumergido",
-    "present": {
-      "fpp": "sumergimos",
-      "fps": "sumerjo",
-      "spp": "sumergís",
-      "sps": "sumerges",
-      "tpp": "sumergen",
-      "tps": "sumerge"
-    },
-    "preterite": {
-      "fpp": "sumergimos",
-      "fps": "sumergí",
-      "spp": "sumergisteis",
-      "sps": "sumergiste",
-      "tpp": "sumergieron",
-      "tps": "sumergió"
-    },
-    "reflexive": false
   },
   {
     "lemma": "sumerio",
@@ -15646,7 +15636,7 @@
       "fpp": "vagabundeamos",
       "fps": "vagabundeo",
       "spp": "vagabundeáis",
-      "sps": "vagabundeas",
+      "sps": "vagabundeás",
       "tpp": "vagabundean",
       "tps": "vagabundea"
     },
@@ -15717,31 +15707,6 @@
     "gender": "m"
   },
   {
-    "lemma": "valorarse",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000006754003435536414,
-    "future": {},
-    "gerund": "",
-    "imperative": {
-      "spp": "",
-      "sps": ""
-    },
-    "imperfect": {},
-    "modal": false,
-    "participle": "",
-    "present": {
-      "fps": "valore"
-    },
-    "preterite": {},
-    "reflexive": true
-  },
-  {
     "lemma": "vandalizar",
     "language": "es",
     "type": "verb",
@@ -15778,7 +15743,7 @@
       "fpp": "vandalizamos",
       "fps": "vandalizo",
       "spp": "vandalizáis",
-      "sps": "vandalizas",
+      "sps": "vandalizás",
       "tpp": "vandalizan",
       "tps": "vandaliza"
     },
@@ -16874,7 +16839,7 @@
       "fpp": "volcamos",
       "fps": "vuelco",
       "spp": "volcáis",
-      "sps": "vuelcas",
+      "sps": "volcás",
       "tpp": "vuelcan",
       "tps": "vuelca"
     },
@@ -17303,7 +17268,7 @@
     "participle": "abanicado",
     "present": {
       "fpp": "nos abanicamos",
-      "fps": "abanico",
+      "fps": "me abanico",
       "spp": "os abanicáis",
       "sps": "te abanicas",
       "tpp": "se abanican",
@@ -18786,7 +18751,7 @@
       "fpp": "adecentamos",
       "fps": "adecento",
       "spp": "adecentáis",
-      "sps": "adecentas",
+      "sps": "adecentás",
       "tpp": "adecentan",
       "tps": "adecenta"
     },
@@ -18971,7 +18936,7 @@
     "participle": "adinerado",
     "present": {
       "fpp": "nos adineramos",
-      "fps": "adinero",
+      "fps": "me adinero",
       "spp": "os adineráis",
       "sps": "te adineras",
       "tpp": "se adineran",
@@ -19026,7 +18991,7 @@
       "fpp": "adoctrinamos",
       "fps": "adoctrino",
       "spp": "adoctrináis",
-      "sps": "adoctrinas",
+      "sps": "adoctrinás",
       "tpp": "adoctrinan",
       "tps": "adoctrina"
     },
@@ -19577,7 +19542,7 @@
     "participle": "agriado",
     "present": {
       "fpp": "nos agriamos",
-      "fps": "agrio",
+      "fps": "me agrío",
       "spp": "os agriáis",
       "sps": "te agrías",
       "tpp": "se agrían",
@@ -19924,7 +19889,7 @@
       "fpp": "aireamos",
       "fps": "airee",
       "spp": "aireáis",
-      "sps": "aireas",
+      "sps": "aireás",
       "tpp": "airean",
       "tps": "airea"
     },
@@ -20133,7 +20098,7 @@
       "fpp": "alagamos",
       "fps": "alago",
       "spp": "alagáis",
-      "sps": "alagas",
+      "sps": "alagás",
       "tpp": "alagan",
       "tps": "alaga"
     },
@@ -20254,61 +20219,6 @@
       }
     },
     "gender": "m"
-  },
-  {
-    "lemma": "alborotar",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [
-        "disturb",
-        "infect",
-        "stir"
-      ],
-      "es": []
-    },
-    "frequency": 0.000004502668957024276,
-    "future": {
-      "fpp": "alborotaremos",
-      "fps": "alborotaré",
-      "spp": "alborotaréis",
-      "sps": "alborotarás",
-      "tpp": "alborotarán",
-      "tps": "alborotará"
-    },
-    "gerund": "alborotando",
-    "imperative": {
-      "spp": "alborotad",
-      "sps": "alborota"
-    },
-    "imperfect": {
-      "fpp": "alborotábamos",
-      "fps": "alborotaba",
-      "spp": "alborotabais",
-      "sps": "alborotabas",
-      "tpp": "alborotaban",
-      "tps": "alborotaba"
-    },
-    "modal": false,
-    "participle": "alborotado",
-    "present": {
-      "fpp": "alborotamos",
-      "fps": "alboroto",
-      "spp": "alborotáis",
-      "sps": "alborotas",
-      "tpp": "alborotan",
-      "tps": "alborota"
-    },
-    "preterite": {
-      "fpp": "alborotamos",
-      "fps": "alboroté",
-      "spp": "alborotasteis",
-      "sps": "alborotaste",
-      "tpp": "alborotaron",
-      "tps": "alborotó"
-    },
-    "reflexive": false
   },
   {
     "lemma": "alborozo",
@@ -21121,7 +21031,7 @@
       "fpp": "amarilleamos",
       "fps": "amarilleo",
       "spp": "amarilleáis",
-      "sps": "amarilleas",
+      "sps": "amarilleás",
       "tpp": "amarillean",
       "tps": "amarillea"
     },
@@ -22639,57 +22549,6 @@
     "gender": "f"
   },
   {
-    "lemma": "apercibirse",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000004502668957024276,
-    "future": {
-      "fpp": "nos apercibiremos",
-      "fps": "me apercibiré",
-      "spp": "os apercibiréis",
-      "sps": "te apercibirás",
-      "tpp": "se apercibirán",
-      "tps": "se apercibirá"
-    },
-    "gerund": "apercibiéndose",
-    "imperative": {
-      "spp": "apercibíos",
-      "sps": "apercíbete"
-    },
-    "imperfect": {
-      "fpp": "nos apercibíamos",
-      "fps": "me apercibía",
-      "spp": "os apercibíais",
-      "sps": "te apercibías",
-      "tpp": "se apercibían",
-      "tps": "se apercibía"
-    },
-    "modal": false,
-    "participle": "apercibido",
-    "present": {
-      "fpp": "nos apercibimos",
-      "fps": "aperciba",
-      "spp": "os apercibís",
-      "sps": "te apercibes",
-      "tpp": "se aperciben",
-      "tps": "se apercibe"
-    },
-    "preterite": {
-      "fpp": "nos apercibimos",
-      "fps": "me apercibí",
-      "spp": "os apercibisteis",
-      "sps": "te apercibiste",
-      "tpp": "se apercibieron",
-      "tps": "se apercibió"
-    },
-    "reflexive": true
-  },
-  {
     "lemma": "aplacerse",
     "language": "es",
     "type": "verb",
@@ -23255,7 +23114,7 @@
       "fpp": "arengamos",
       "fps": "arengo",
       "spp": "arengáis",
-      "sps": "arengas",
+      "sps": "arengás",
       "tpp": "arengan",
       "tps": "arenga"
     },
@@ -23475,7 +23334,7 @@
     "participle": "arraigado",
     "present": {
       "fpp": "nos arraigamos",
-      "fps": "arraigo",
+      "fps": "me arraigo",
       "spp": "os arraigáis",
       "sps": "te arraigas",
       "tpp": "se arraigan",
@@ -23488,6 +23347,57 @@
       "sps": "te arraigaste",
       "tpp": "se arraigaron",
       "tps": "se arraigó"
+    },
+    "reflexive": true
+  },
+  {
+    "lemma": "arrecharse",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000004502668957024276,
+    "future": {
+      "fpp": "nos arrecharemos",
+      "fps": "me arrecharé",
+      "spp": "os arrecharéis",
+      "sps": "te arrecharás",
+      "tpp": "se arrecharán",
+      "tps": "se arrechará"
+    },
+    "gerund": "arrechándose",
+    "imperative": {
+      "spp": "arrechaos",
+      "sps": "arrechate"
+    },
+    "imperfect": {
+      "fpp": "nos arrechábamos",
+      "fps": "me arrechaba",
+      "spp": "os arrechabais",
+      "sps": "te arrechabas",
+      "tpp": "se arrechaban",
+      "tps": "se arrechaba"
+    },
+    "modal": false,
+    "participle": "arrechado",
+    "present": {
+      "fpp": "nos arrechamos",
+      "fps": "me arrecho",
+      "spp": "os arrecháis",
+      "sps": "te arrechas",
+      "tpp": "se arrechan",
+      "tps": "se arrecha"
+    },
+    "preterite": {
+      "fpp": "nos arrechamos",
+      "fps": "me arreché",
+      "spp": "os arrechasteis",
+      "sps": "te arrechaste",
+      "tpp": "se arrecharon",
+      "tps": "se arrechó"
     },
     "reflexive": true
   },
@@ -23955,7 +23865,7 @@
     "participle": "asesorado",
     "present": {
       "fpp": "nos asesoramos",
-      "fps": "asesoro",
+      "fps": "me asesoro",
       "spp": "os asesoráis",
       "sps": "te asesoras",
       "tpp": "se asesoran",
@@ -24013,7 +23923,7 @@
       "fpp": "asfixiamos",
       "fps": "asfixio",
       "spp": "asfixiáis",
-      "sps": "asfixias",
+      "sps": "asfixiás",
       "tpp": "asfixian",
       "tps": "asfixia"
     },
@@ -24085,7 +23995,7 @@
     "participle": "asido",
     "present": {
       "fpp": "nos asimos",
-      "fps": "asgo",
+      "fps": "me asgo",
       "spp": "os asís",
       "sps": "te ases",
       "tpp": "se asen",
@@ -24363,7 +24273,7 @@
       "fpp": "atentamos",
       "fps": "atento",
       "spp": "atentáis",
-      "sps": "atientas",
+      "sps": "atentas",
       "tpp": "atientan",
       "tps": "atienta"
     },
@@ -24745,7 +24655,7 @@
     "participle": "atrincherado",
     "present": {
       "fpp": "nos atrincheramos",
-      "fps": "atrinchero",
+      "fps": "me atrinchero",
       "spp": "os atrincheráis",
       "sps": "te atrincheras",
       "tpp": "se atrincheran",
@@ -25163,7 +25073,7 @@
     "participle": "autodenominado",
     "present": {
       "fpp": "nos autodenominamos",
-      "fps": "autodenomino",
+      "fps": "me autodenomino",
       "spp": "os autodenomináis",
       "sps": "te autodenominas",
       "tpp": "se autodenominan",
@@ -25291,7 +25201,7 @@
       "fpp": "avasallamos",
       "fps": "avasallo",
       "spp": "avasalláis",
-      "sps": "avasallas",
+      "sps": "avasallás",
       "tpp": "avasallan",
       "tps": "avasalla"
     },
@@ -25466,7 +25376,7 @@
     "participle": "avistado",
     "present": {
       "fpp": "nos avistamos",
-      "fps": "avisto",
+      "fps": "me avisto",
       "spp": "os avistáis",
       "sps": "te avistas",
       "tpp": "se avistan",
@@ -26829,5 +26739,58 @@
       }
     },
     "gender": "m"
+  },
+  {
+    "lemma": "blindar",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [
+        "panzern"
+      ],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000004502668957024276,
+    "future": {
+      "fpp": "blindaremos",
+      "fps": "blindaré",
+      "spp": "blindaréis",
+      "sps": "blindarás",
+      "tpp": "blindarán",
+      "tps": "blindará"
+    },
+    "gerund": "blindando",
+    "imperative": {
+      "spp": "blindad",
+      "sps": "blinda"
+    },
+    "imperfect": {
+      "fpp": "blindábamos",
+      "fps": "blindaba",
+      "spp": "blindabais",
+      "sps": "blindabas",
+      "tpp": "blindaban",
+      "tps": "blindaba"
+    },
+    "modal": false,
+    "participle": "blindado",
+    "present": {
+      "fpp": "blindamos",
+      "fps": "blindo",
+      "spp": "blindáis",
+      "sps": "blindas",
+      "tpp": "blindan",
+      "tps": "blinda"
+    },
+    "preterite": {
+      "fpp": "blindamos",
+      "fps": "blindé",
+      "spp": "blindasteis",
+      "sps": "blindaste",
+      "tpp": "blindaron",
+      "tps": "blindó"
+    },
+    "reflexive": false
   }
 ]

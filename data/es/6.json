@@ -1,27 +1,5 @@
 [
   {
-    "lemma": "píldora",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [
-        "Pille"
-      ],
-      "en": [
-        "pill"
-      ],
-      "es": []
-    },
-    "frequency": 0.00003827268613470634,
-    "cases": {
-      "na": {
-        "plural": "píldoras",
-        "singular": "píldora"
-      }
-    },
-    "gender": "f"
-  },
-  {
     "lemma": "pionero",
     "language": "es",
     "type": "noun",
@@ -357,7 +335,7 @@
     "participle": "refugiado",
     "present": {
       "fpp": "nos refugiamos",
-      "fps": "refugio",
+      "fps": "me refugio",
       "spp": "os refugiáis",
       "sps": "te refugias",
       "tpp": "se refugian",
@@ -484,7 +462,7 @@
       "fpp": "resonamos",
       "fps": "resueno",
       "spp": "resonáis",
-      "sps": "resuenas",
+      "sps": "resonás",
       "tpp": "resuenan",
       "tps": "resuena"
     },
@@ -1181,7 +1159,7 @@
       "fpp": "variamos",
       "fps": "varío",
       "spp": "variáis",
-      "sps": "varías",
+      "sps": "variés",
       "tpp": "varían",
       "tps": "varía"
     },
@@ -2096,7 +2074,7 @@
       "fpp": "amenizamos",
       "fps": "amenizo",
       "spp": "amenizáis",
-      "sps": "amenizas",
+      "sps": "amenizás",
       "tpp": "amenizan",
       "tps": "ameniza"
     },
@@ -2163,7 +2141,7 @@
     "participle": "apañado",
     "present": {
       "fpp": "nos apañamos",
-      "fps": "apaño",
+      "fps": "me apaño",
       "spp": "os apañáis",
       "sps": "te apañas",
       "tpp": "se apañan",
@@ -3410,9 +3388,7 @@
     "type": "verb",
     "translations": {
       "de": [],
-      "en": [
-        "debate"
-      ],
+      "en": [],
       "es": []
     },
     "frequency": 0.0000360213516561942,
@@ -3441,7 +3417,7 @@
     "participle": "debatido",
     "present": {
       "fpp": "nos debatimos",
-      "fps": "debato",
+      "fps": "me debato",
       "spp": "os debatís",
       "sps": "te debates",
       "tpp": "se debaten",
@@ -3456,57 +3432,6 @@
       "tps": "se debatió"
     },
     "reflexive": true
-  },
-  {
-    "lemma": "decepcionar",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.0000360213516561942,
-    "future": {
-      "fpp": "decepcionaremos",
-      "fps": "decepcionaré",
-      "spp": "decepcionaréis",
-      "sps": "decepcionarás",
-      "tpp": "decepcionarán",
-      "tps": "decepcionará"
-    },
-    "gerund": "decepcionando",
-    "imperative": {
-      "spp": "decepcionad",
-      "sps": "decepciona"
-    },
-    "imperfect": {
-      "fpp": "decepcionábamos",
-      "fps": "decepcionaba",
-      "spp": "decepcionabais",
-      "sps": "decepcionabas",
-      "tpp": "decepcionaban",
-      "tps": "decepcionaba"
-    },
-    "modal": false,
-    "participle": "decepcionado",
-    "present": {
-      "fpp": "decepcionamos",
-      "fps": "decepciono",
-      "spp": "decepcionáis",
-      "sps": "decepcionas",
-      "tpp": "decepcionan",
-      "tps": "decepciona"
-    },
-    "preterite": {
-      "fpp": "decepcionamos",
-      "fps": "decepcioné",
-      "spp": "decepcionasteis",
-      "sps": "decepcionaste",
-      "tpp": "decepcionaron",
-      "tps": "decepcionó"
-    },
-    "reflexive": false
   },
   {
     "lemma": "desacuerdo",
@@ -3901,7 +3826,7 @@
       "fpp": "disimulamos",
       "fps": "disimulo",
       "spp": "disimuláis",
-      "sps": "disimulas",
+      "sps": "disimulás",
       "tpp": "disimulan",
       "tps": "disimula"
     },
@@ -4202,7 +4127,7 @@
     "participle": "enloquecido",
     "present": {
       "fpp": "nos enloquecemos",
-      "fps": "enloquezco",
+      "fps": "me enloquezco",
       "spp": "os enloquecéis",
       "sps": "te enloqueces",
       "tpp": "se enloquecen",
@@ -5274,7 +5199,7 @@
     "participle": "indignado",
     "present": {
       "fpp": "nos indignamos",
-      "fps": "indigno",
+      "fps": "me indigno",
       "spp": "os indignáis",
       "sps": "te indignas",
       "tpp": "se indignan",
@@ -5673,57 +5598,6 @@
       }
     },
     "gender": "f"
-  },
-  {
-    "lemma": "marear",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.0000360213516561942,
-    "future": {
-      "fpp": "marearemos",
-      "fps": "marearé",
-      "spp": "marearéis",
-      "sps": "marearás",
-      "tpp": "marearán",
-      "tps": "mareará"
-    },
-    "gerund": "mareando",
-    "imperative": {
-      "spp": "maread",
-      "sps": "marea"
-    },
-    "imperfect": {
-      "fpp": "mareábamos",
-      "fps": "mareaba",
-      "spp": "mareabais",
-      "sps": "mareabas",
-      "tpp": "mareaban",
-      "tps": "mareaba"
-    },
-    "modal": false,
-    "participle": "mareado",
-    "present": {
-      "fpp": "mareamos",
-      "fps": "mareo",
-      "spp": "mareáis",
-      "sps": "mareas",
-      "tpp": "marean",
-      "tps": "marea"
-    },
-    "preterite": {
-      "fpp": "mareamos",
-      "fps": "mareé",
-      "spp": "mareasteis",
-      "sps": "mareaste",
-      "tpp": "marearon",
-      "tps": "mareó"
-    },
-    "reflexive": false
   },
   {
     "lemma": "matiz",
@@ -7223,59 +7097,6 @@
     "gender": "f"
   },
   {
-    "lemma": "sacrificar",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [
-        "sacrifice"
-      ],
-      "es": []
-    },
-    "frequency": 0.0000360213516561942,
-    "future": {
-      "fpp": "sacrificaremos",
-      "fps": "sacrificaré",
-      "spp": "sacrificaréis",
-      "sps": "sacrificarás",
-      "tpp": "sacrificarán",
-      "tps": "sacrificará"
-    },
-    "gerund": "sacrificando",
-    "imperative": {
-      "spp": "sacrificad",
-      "sps": "sacrifica"
-    },
-    "imperfect": {
-      "fpp": "sacrificábamos",
-      "fps": "sacrificaba",
-      "spp": "sacrificabais",
-      "sps": "sacrificabas",
-      "tpp": "sacrificaban",
-      "tps": "sacrificaba"
-    },
-    "modal": false,
-    "participle": "sacrificado",
-    "present": {
-      "fpp": "sacrificamos",
-      "fps": "sacrifico",
-      "spp": "sacrificáis",
-      "sps": "sacrificas",
-      "tpp": "sacrifican",
-      "tps": "sacrifica"
-    },
-    "preterite": {
-      "fpp": "sacrificamos",
-      "fps": "sacrifiqué",
-      "spp": "sacrificasteis",
-      "sps": "sacrificaste",
-      "tpp": "sacrificaron",
-      "tps": "sacrificó"
-    },
-    "reflexive": false
-  },
-  {
     "lemma": "sandalia",
     "language": "es",
     "type": "noun",
@@ -8305,7 +8126,7 @@
     "participle": "albergado",
     "present": {
       "fpp": "nos albergamos",
-      "fps": "albergue",
+      "fps": "me albergo",
       "spp": "os albergáis",
       "sps": "te albergas",
       "tpp": "se albergan",
@@ -9340,7 +9161,7 @@
     "participle": "ceñido",
     "present": {
       "fpp": "nos ceñimos",
-      "fps": "ciño",
+      "fps": "me ciño",
       "spp": "os ceñís",
       "sps": "te ciñes",
       "tpp": "se ciñen",
@@ -9561,7 +9382,7 @@
       "fpp": "cojeamos",
       "fps": "cojeo",
       "spp": "cojeáis",
-      "sps": "cojeas",
+      "sps": "cojeás",
       "tpp": "cojean",
       "tps": "cojea"
     },
@@ -10273,7 +10094,7 @@
       "fpp": "derramamos",
       "fps": "derrame",
       "spp": "derramáis",
-      "sps": "derramas",
+      "sps": "derramás",
       "tpp": "derraman",
       "tps": "derrama"
     },
@@ -13741,7 +13562,7 @@
       "fpp": "pronosticamos",
       "fps": "pronostico",
       "spp": "pronosticáis",
-      "sps": "pronosticas",
+      "sps": "pronosticás",
       "tpp": "pronostican",
       "tps": "pronostica"
     },
@@ -14332,6 +14153,59 @@
       }
     },
     "gender": "m"
+  },
+  {
+    "lemma": "sacrificar",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [
+        "sacrifice"
+      ],
+      "es": []
+    },
+    "frequency": 0.000033770017177682064,
+    "future": {
+      "fpp": "sacrificaremos",
+      "fps": "sacrificaré",
+      "spp": "sacrificaréis",
+      "sps": "sacrificarás",
+      "tpp": "sacrificarán",
+      "tps": "sacrificará"
+    },
+    "gerund": "sacrificando",
+    "imperative": {
+      "spp": "sacrificad",
+      "sps": "sacrifica"
+    },
+    "imperfect": {
+      "fpp": "sacrificábamos",
+      "fps": "sacrificaba",
+      "spp": "sacrificabais",
+      "sps": "sacrificabas",
+      "tpp": "sacrificaban",
+      "tps": "sacrificaba"
+    },
+    "modal": false,
+    "participle": "sacrificado",
+    "present": {
+      "fpp": "sacrificamos",
+      "fps": "sacrifico",
+      "spp": "sacrificáis",
+      "sps": "sacrificas",
+      "tpp": "sacrifican",
+      "tps": "sacrifica"
+    },
+    "preterite": {
+      "fpp": "sacrificamos",
+      "fps": "sacrifiqué",
+      "spp": "sacrificasteis",
+      "sps": "sacrificaste",
+      "tpp": "sacrificaron",
+      "tps": "sacrificó"
+    },
+    "reflexive": false
   },
   {
     "lemma": "saldo",
@@ -15494,7 +15368,7 @@
     "participle": "anticipado",
     "present": {
       "fpp": "nos anticipamos",
-      "fps": "anticipe",
+      "fps": "me anticipo",
       "spp": "os anticipáis",
       "sps": "te anticipas",
       "tpp": "se anticipan",
@@ -16807,7 +16681,7 @@
       "fpp": "confeccionamos",
       "fps": "confecciono",
       "spp": "confeccionáis",
-      "sps": "confeccionas",
+      "sps": "confecciones",
       "tpp": "confeccionan",
       "tps": "confecciona"
     },
@@ -17404,6 +17278,57 @@
     "invariable": false
   },
   {
+    "lemma": "decepcionar",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.00003151868269916993,
+    "future": {
+      "fpp": "decepcionaremos",
+      "fps": "decepcionaré",
+      "spp": "decepcionaréis",
+      "sps": "decepcionarás",
+      "tpp": "decepcionarán",
+      "tps": "decepcionará"
+    },
+    "gerund": "decepcionando",
+    "imperative": {
+      "spp": "decepcionad",
+      "sps": "decepciona"
+    },
+    "imperfect": {
+      "fpp": "decepcionábamos",
+      "fps": "decepcionaba",
+      "spp": "decepcionabais",
+      "sps": "decepcionabas",
+      "tpp": "decepcionaban",
+      "tps": "decepcionaba"
+    },
+    "modal": false,
+    "participle": "decepcionado",
+    "present": {
+      "fpp": "decepcionamos",
+      "fps": "decepciono",
+      "spp": "decepcionáis",
+      "sps": "decepciones",
+      "tpp": "decepcionan",
+      "tps": "decepciona"
+    },
+    "preterite": {
+      "fpp": "decepcionamos",
+      "fps": "decepcioné",
+      "spp": "decepcionasteis",
+      "sps": "decepcionaste",
+      "tpp": "decepcionaron",
+      "tps": "decepcionó"
+    },
+    "reflexive": false
+  },
+  {
     "lemma": "denominación",
     "language": "es",
     "type": "noun",
@@ -17768,57 +17693,6 @@
     "reflexive": false
   },
   {
-    "lemma": "distraer",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.00003151868269916993,
-    "future": {
-      "fpp": "distraeremos",
-      "fps": "distraeré",
-      "spp": "distraeréis",
-      "sps": "distraerás",
-      "tpp": "distraerán",
-      "tps": "distraerá"
-    },
-    "gerund": "distrayendo",
-    "imperative": {
-      "spp": "distraed",
-      "sps": "distrae"
-    },
-    "imperfect": {
-      "fpp": "distraíamos",
-      "fps": "distraía",
-      "spp": "distraíais",
-      "sps": "distraías",
-      "tpp": "distraían",
-      "tps": "distraía"
-    },
-    "modal": false,
-    "participle": "distraído",
-    "present": {
-      "fpp": "distraemos",
-      "fps": "distraigo",
-      "spp": "distraéis",
-      "sps": "distraes",
-      "tpp": "distraen",
-      "tps": "distrae"
-    },
-    "preterite": {
-      "fpp": "distrajimos",
-      "fps": "distraje",
-      "spp": "distrajisteis",
-      "sps": "distrajiste",
-      "tpp": "distrajeron",
-      "tps": "distrajo"
-    },
-    "reflexive": false
-  },
-  {
     "lemma": "eficacia",
     "language": "es",
     "type": "noun",
@@ -18174,63 +18048,6 @@
       }
     },
     "gender": "m"
-  },
-  {
-    "lemma": "esparcirse",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [
-        "distract",
-        "entertain",
-        "scattered",
-        "spread",
-        "to get"
-      ],
-      "es": []
-    },
-    "frequency": 0.00003151868269916993,
-    "future": {
-      "fpp": "nos esparciremos",
-      "fps": "me esparciré",
-      "spp": "os esparciréis",
-      "sps": "te esparcirás",
-      "tpp": "se esparcirán",
-      "tps": "se esparcirá"
-    },
-    "gerund": "esparciéndose",
-    "imperative": {
-      "spp": "esparcíos",
-      "sps": "espárcete"
-    },
-    "imperfect": {
-      "fpp": "nos esparcíamos",
-      "fps": "me esparcía",
-      "spp": "os esparcíais",
-      "sps": "te esparcías",
-      "tpp": "se esparcían",
-      "tps": "se esparcía"
-    },
-    "modal": false,
-    "participle": "esparcido",
-    "present": {
-      "fpp": "nos esparcimos",
-      "fps": "esparza",
-      "spp": "os esparcís",
-      "sps": "te esparces",
-      "tpp": "se esparcen",
-      "tps": "se esparce"
-    },
-    "preterite": {
-      "fpp": "nos esparcimos",
-      "fps": "me esparcí",
-      "spp": "os esparcisteis",
-      "sps": "te esparciste",
-      "tpp": "se esparcieron",
-      "tps": "se esparció"
-    },
-    "reflexive": true
   },
   {
     "lemma": "estimación",
@@ -18880,7 +18697,7 @@
     "participle": "guiñado",
     "present": {
       "fpp": "nos guiñamos",
-      "fps": "guiño",
+      "fps": "me guiño",
       "spp": "os guiñáis",
       "sps": "te guiñas",
       "tpp": "se guiñan",
@@ -20370,7 +20187,7 @@
       "fpp": "pastamos",
       "fps": "paste",
       "spp": "pastáis",
-      "sps": "pastas",
+      "sps": "pastás",
       "tpp": "pastan",
       "tps": "pasta"
     },
@@ -25312,7 +25129,7 @@
       "fpp": "costeamos",
       "fps": "costeo",
       "spp": "costeáis",
-      "sps": "costeas",
+      "sps": "costeás",
       "tpp": "costean",
       "tps": "costea"
     },
@@ -25890,6 +25707,57 @@
       "tps": "se disputó"
     },
     "reflexive": true
+  },
+  {
+    "lemma": "distraer",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000029267348220657786,
+    "future": {
+      "fpp": "distraeremos",
+      "fps": "distraeré",
+      "spp": "distraeréis",
+      "sps": "distraerás",
+      "tpp": "distraerán",
+      "tps": "distraerá"
+    },
+    "gerund": "distrayendo",
+    "imperative": {
+      "spp": "distraed",
+      "sps": "distrae"
+    },
+    "imperfect": {
+      "fpp": "distraíamos",
+      "fps": "distraía",
+      "spp": "distraíais",
+      "sps": "distraías",
+      "tpp": "distraían",
+      "tps": "distraía"
+    },
+    "modal": false,
+    "participle": "distraído",
+    "present": {
+      "fpp": "distraemos",
+      "fps": "distraigo",
+      "spp": "distraéis",
+      "sps": "distraes",
+      "tpp": "distraen",
+      "tps": "distrae"
+    },
+    "preterite": {
+      "fpp": "distrajimos",
+      "fps": "distraje",
+      "spp": "distrajisteis",
+      "sps": "distrajiste",
+      "tpp": "distrajeron",
+      "tps": "distrajo"
+    },
+    "reflexive": false
   },
   {
     "lemma": "divulgarse",
@@ -26490,6 +26358,63 @@
       "sps": "te esfumaste",
       "tpp": "se esfumaron",
       "tps": "se esfumó"
+    },
+    "reflexive": true
+  },
+  {
+    "lemma": "esparcirse",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [
+        "distract",
+        "entertain",
+        "scattered",
+        "spread",
+        "to get"
+      ],
+      "es": []
+    },
+    "frequency": 0.000029267348220657786,
+    "future": {
+      "fpp": "nos esparciremos",
+      "fps": "me esparciré",
+      "spp": "os esparciréis",
+      "sps": "te esparcirás",
+      "tpp": "se esparcirán",
+      "tps": "se esparcirá"
+    },
+    "gerund": "esparciéndose",
+    "imperative": {
+      "spp": "esparcíos",
+      "sps": "espárcete"
+    },
+    "imperfect": {
+      "fpp": "nos esparcíamos",
+      "fps": "me esparcía",
+      "spp": "os esparcíais",
+      "sps": "te esparcías",
+      "tpp": "se esparcían",
+      "tps": "se esparcía"
+    },
+    "modal": false,
+    "participle": "esparcido",
+    "present": {
+      "fpp": "nos esparcimos",
+      "fps": "me esparzo",
+      "spp": "os esparcís",
+      "sps": "te esparces",
+      "tpp": "se esparcen",
+      "tps": "se esparce"
+    },
+    "preterite": {
+      "fpp": "nos esparcimos",
+      "fps": "me esparcí",
+      "spp": "os esparcisteis",
+      "sps": "te esparciste",
+      "tpp": "se esparcieron",
+      "tps": "se esparció"
     },
     "reflexive": true
   },
@@ -28172,5 +28097,47 @@
       }
     },
     "invariable": false
+  },
+  {
+    "lemma": "intestino",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [
+        "Darm"
+      ],
+      "en": [
+        "intestine"
+      ],
+      "es": []
+    },
+    "frequency": 0.000029267348220657786,
+    "cases": {
+      "na": {
+        "plural": "intestinos",
+        "singular": "intestino"
+      }
+    },
+    "gender": "m"
+  },
+  {
+    "lemma": "intolerancia",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [
+        "intolerance"
+      ],
+      "es": []
+    },
+    "frequency": 0.000029267348220657786,
+    "cases": {
+      "na": {
+        "plural": "intolerancias",
+        "singular": "intolerancia"
+      }
+    },
+    "gender": "f"
   }
 ]

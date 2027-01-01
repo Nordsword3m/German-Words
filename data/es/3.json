@@ -138,7 +138,7 @@
     "participle": "tropezado",
     "present": {
       "fpp": "nos tropezamos",
-      "fps": "tropiezo",
+      "fps": "me tropiezo",
       "spp": "os tropezáis",
       "sps": "te tropiezas",
       "tpp": "se tropiezan",
@@ -709,7 +709,7 @@
     "participle": "introducido",
     "present": {
       "fpp": "nos introducimos",
-      "fps": "introduzco",
+      "fps": "me introduzco",
       "spp": "os introducís",
       "sps": "te introduces",
       "tpp": "se introducen",
@@ -1231,7 +1231,7 @@
     "participle": "arriesgado",
     "present": {
       "fpp": "nos arriesgamos",
-      "fps": "arriesgo",
+      "fps": "me arriesgo",
       "spp": "os arriesgáis",
       "sps": "te arriesgas",
       "tpp": "se arriesgan",
@@ -4531,57 +4531,6 @@
     "invariable": true
   },
   {
-    "lemma": "elijar",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.00011031538944709473,
-    "future": {
-      "fpp": "elijaremos",
-      "fps": "elijaré",
-      "spp": "elijaréis",
-      "sps": "elijarás",
-      "tpp": "elijarán",
-      "tps": "elijará"
-    },
-    "gerund": "elijando",
-    "imperative": {
-      "spp": "elijad",
-      "sps": "elija"
-    },
-    "imperfect": {
-      "fpp": "elijábamos",
-      "fps": "elijaba",
-      "spp": "elijabais",
-      "sps": "elijabas",
-      "tpp": "elijaban",
-      "tps": "elijaba"
-    },
-    "modal": false,
-    "participle": "elijado",
-    "present": {
-      "fpp": "elijamos",
-      "fps": "elije",
-      "spp": "elijáis",
-      "sps": "elijas",
-      "tpp": "elijan",
-      "tps": "elija"
-    },
-    "preterite": {
-      "fpp": "elijamos",
-      "fps": "elijé",
-      "spp": "elijasteis",
-      "sps": "elijaste",
-      "tpp": "elijaron",
-      "tps": "elijó"
-    },
-    "reflexive": false
-  },
-  {
     "lemma": "ensuciarse",
     "language": "es",
     "type": "verb",
@@ -7812,7 +7761,7 @@
       "fpp": "reservamos",
       "fps": "reserve",
       "spp": "reserváis",
-      "sps": "reservas",
+      "sps": "reservás",
       "tpp": "reservan",
       "tps": "reserva"
     },
@@ -9062,61 +9011,6 @@
     "gender": "m"
   },
   {
-    "lemma": "apoyar",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [
-        "unterstützen"
-      ],
-      "en": [
-        "support"
-      ],
-      "es": []
-    },
-    "frequency": 0.00010131005153304619,
-    "future": {
-      "fpp": "apoyaremos",
-      "fps": "apoyaré",
-      "spp": "apoyaréis",
-      "sps": "apoyarás",
-      "tpp": "apoyarán",
-      "tps": "apoyará"
-    },
-    "gerund": "apoyando",
-    "imperative": {
-      "spp": "apoyad",
-      "sps": "apoya"
-    },
-    "imperfect": {
-      "fpp": "apoyábamos",
-      "fps": "apoyaba",
-      "spp": "apoyabais",
-      "sps": "apoyabas",
-      "tpp": "apoyaban",
-      "tps": "apoyaba"
-    },
-    "modal": false,
-    "participle": "apoyado",
-    "present": {
-      "fpp": "apoyamos",
-      "fps": "apoyo",
-      "spp": "apoyáis",
-      "sps": "apoyas",
-      "tpp": "apoyan",
-      "tps": "apoya"
-    },
-    "preterite": {
-      "fpp": "apoyamos",
-      "fps": "apoyé",
-      "spp": "apoyasteis",
-      "sps": "apoyaste",
-      "tpp": "apoyaron",
-      "tps": "apoyó"
-    },
-    "reflexive": false
-  },
-  {
     "lemma": "as",
     "language": "es",
     "type": "noun",
@@ -9436,7 +9330,7 @@
       "fpp": "decoramos",
       "fps": "decoro",
       "spp": "decoráis",
-      "sps": "decoras",
+      "sps": "decorás",
       "tpp": "decoran",
       "tps": "decora"
     },
@@ -10037,7 +9931,7 @@
     "participle": "resfriado",
     "present": {
       "fpp": "nos resfriamos",
-      "fps": "resfrío",
+      "fps": "me resfrío",
       "spp": "os resfriáis",
       "sps": "te resfrías",
       "tpp": "se resfrían",
@@ -14873,6 +14767,61 @@
     "gender": "f"
   },
   {
+    "lemma": "apoyar",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [
+        "unterstützen"
+      ],
+      "en": [
+        "support"
+      ],
+      "es": []
+    },
+    "frequency": 0.00009230471361899764,
+    "future": {
+      "fpp": "apoyaremos",
+      "fps": "apoyaré",
+      "spp": "apoyaréis",
+      "sps": "apoyarás",
+      "tpp": "apoyarán",
+      "tps": "apoyará"
+    },
+    "gerund": "apoyando",
+    "imperative": {
+      "spp": "apoyad",
+      "sps": "apoya"
+    },
+    "imperfect": {
+      "fpp": "apoyábamos",
+      "fps": "apoyaba",
+      "spp": "apoyabais",
+      "sps": "apoyabas",
+      "tpp": "apoyaban",
+      "tps": "apoyaba"
+    },
+    "modal": false,
+    "participle": "apoyado",
+    "present": {
+      "fpp": "apoyamos",
+      "fps": "apoyo",
+      "spp": "apoyáis",
+      "sps": "apoyas",
+      "tpp": "apoyan",
+      "tps": "apoya"
+    },
+    "preterite": {
+      "fpp": "apoyamos",
+      "fps": "apoyé",
+      "spp": "apoyasteis",
+      "sps": "apoyaste",
+      "tpp": "apoyaron",
+      "tps": "apoyó"
+    },
+    "reflexive": false
+  },
+  {
     "lemma": "arquitecto",
     "language": "es",
     "type": "noun",
@@ -15305,6 +15254,57 @@
       "sps": "ejecutaste",
       "tpp": "ejecutaron",
       "tps": "ejecutó"
+    },
+    "reflexive": false
+  },
+  {
+    "lemma": "elijar",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.00009230471361899764,
+    "future": {
+      "fpp": "elijaremos",
+      "fps": "elijaré",
+      "spp": "elijaréis",
+      "sps": "elijarás",
+      "tpp": "elijarán",
+      "tps": "elijará"
+    },
+    "gerund": "elijando",
+    "imperative": {
+      "spp": "elijad",
+      "sps": "elija"
+    },
+    "imperfect": {
+      "fpp": "elijábamos",
+      "fps": "elijaba",
+      "spp": "elijabais",
+      "sps": "elijabas",
+      "tpp": "elijaban",
+      "tps": "elijaba"
+    },
+    "modal": false,
+    "participle": "elijado",
+    "present": {
+      "fpp": "elijamos",
+      "fps": "elije",
+      "spp": "elijáis",
+      "sps": "elijés",
+      "tpp": "elijan",
+      "tps": "elija"
+    },
+    "preterite": {
+      "fpp": "elijamos",
+      "fps": "elijé",
+      "spp": "elijasteis",
+      "sps": "elijaste",
+      "tpp": "elijaron",
+      "tps": "elijó"
     },
     "reflexive": false
   },
@@ -16710,7 +16710,7 @@
     "participle": "conmovido",
     "present": {
       "fpp": "nos conmovemos",
-      "fps": "conmuevo",
+      "fps": "me conmuevo",
       "spp": "os conmovéis",
       "sps": "te conmueves",
       "tpp": "se conmueven",
@@ -17022,7 +17022,7 @@
       "fpp": "evolucionamos",
       "fps": "evoluciono",
       "spp": "evolucionáis",
-      "sps": "evolucionas",
+      "sps": "evoluciones",
       "tpp": "evolucionan",
       "tps": "evoluciona"
     },
@@ -17540,7 +17540,7 @@
     "participle": "sacrificado",
     "present": {
       "fpp": "nos sacrificamos",
-      "fps": "sacrifique",
+      "fps": "me sacrifico",
       "spp": "os sacrificáis",
       "sps": "te sacrificas",
       "tpp": "se sacrifican",
@@ -18843,7 +18843,7 @@
     "participle": "encajado",
     "present": {
       "fpp": "nos encajamos",
-      "fps": "encajo",
+      "fps": "me encajo",
       "spp": "os encajáis",
       "sps": "te encajas",
       "tpp": "se encajan",
@@ -19169,7 +19169,7 @@
       "fpp": "influimos",
       "fps": "influyo",
       "spp": "influís",
-      "sps": "influyes",
+      "sps": "influís",
       "tpp": "influyen",
       "tps": "influye"
     },
@@ -19342,7 +19342,7 @@
       "fpp": "ocasionamos",
       "fps": "ocasiono",
       "spp": "ocasionáis",
-      "sps": "ocasionas",
+      "sps": "ocasiones",
       "tpp": "ocasionan",
       "tps": "ocasiona"
     },
@@ -22014,6 +22014,57 @@
     "reflexive": false
   },
   {
+    "lemma": "ejercer",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.00008329937570494909,
+    "future": {
+      "fpp": "ejerceremos",
+      "fps": "ejerceré",
+      "spp": "ejerceréis",
+      "sps": "ejercerás",
+      "tpp": "ejercerán",
+      "tps": "ejercerá"
+    },
+    "gerund": "ejerciendo",
+    "imperative": {
+      "spp": "ejerced",
+      "sps": "ejerce"
+    },
+    "imperfect": {
+      "fpp": "ejercíamos",
+      "fps": "ejercía",
+      "spp": "ejercíais",
+      "sps": "ejercías",
+      "tpp": "ejercían",
+      "tps": "ejercía"
+    },
+    "modal": false,
+    "participle": "ejercido",
+    "present": {
+      "fpp": "ejercemos",
+      "fps": "ejerzo",
+      "spp": "ejercéis",
+      "sps": "ejerces",
+      "tpp": "ejercen",
+      "tps": "ejerce"
+    },
+    "preterite": {
+      "fpp": "ejercimos",
+      "fps": "ejercí",
+      "spp": "ejercisteis",
+      "sps": "ejerciste",
+      "tpp": "ejercieron",
+      "tps": "ejerció"
+    },
+    "reflexive": false
+  },
+  {
     "lemma": "emperador",
     "language": "es",
     "type": "noun",
@@ -23096,7 +23147,7 @@
     "participle": "torcido",
     "present": {
       "fpp": "nos torcemos",
-      "fps": "tuerzo",
+      "fps": "me tuerzo",
       "spp": "os torcéis",
       "sps": "te tuerces",
       "tpp": "se tuercen",
@@ -23457,7 +23508,7 @@
       "fpp": "afrontamos",
       "fps": "afronto",
       "spp": "afrontáis",
-      "sps": "afrontas",
+      "sps": "afrontás",
       "tpp": "afrontan",
       "tps": "afronta"
     },
@@ -24233,57 +24284,6 @@
       }
     },
     "gender": "f"
-  },
-  {
-    "lemma": "ejercer",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.00008104804122643695,
-    "future": {
-      "fpp": "ejerceremos",
-      "fps": "ejerceré",
-      "spp": "ejerceréis",
-      "sps": "ejercerás",
-      "tpp": "ejercerán",
-      "tps": "ejercerá"
-    },
-    "gerund": "ejerciendo",
-    "imperative": {
-      "spp": "ejerced",
-      "sps": "ejerce"
-    },
-    "imperfect": {
-      "fpp": "ejercíamos",
-      "fps": "ejercía",
-      "spp": "ejercíais",
-      "sps": "ejercías",
-      "tpp": "ejercían",
-      "tps": "ejercía"
-    },
-    "modal": false,
-    "participle": "ejercido",
-    "present": {
-      "fpp": "ejercemos",
-      "fps": "ejerzo",
-      "spp": "ejercéis",
-      "sps": "ejerces",
-      "tpp": "ejercen",
-      "tps": "ejerce"
-    },
-    "preterite": {
-      "fpp": "ejercimos",
-      "fps": "ejercí",
-      "spp": "ejercisteis",
-      "sps": "ejerciste",
-      "tpp": "ejercieron",
-      "tps": "ejerció"
-    },
-    "reflexive": false
   },
   {
     "lemma": "embajador",
@@ -25230,63 +25230,6 @@
     "gender": "f"
   },
   {
-    "lemma": "aplicar",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [
-        "anwenden",
-        "gebrauchen"
-      ],
-      "en": [
-        "apply",
-        "use"
-      ],
-      "es": []
-    },
-    "frequency": 0.00007879670674792481,
-    "future": {
-      "fpp": "aplicaremos",
-      "fps": "aplicaré",
-      "spp": "aplicaréis",
-      "sps": "aplicarás",
-      "tpp": "aplicarán",
-      "tps": "aplicará"
-    },
-    "gerund": "aplicando",
-    "imperative": {
-      "spp": "aplicad",
-      "sps": "aplica"
-    },
-    "imperfect": {
-      "fpp": "aplicábamos",
-      "fps": "aplicaba",
-      "spp": "aplicabais",
-      "sps": "aplicabas",
-      "tpp": "aplicaban",
-      "tps": "aplicaba"
-    },
-    "modal": false,
-    "participle": "aplicado",
-    "present": {
-      "fpp": "aplicamos",
-      "fps": "aplico",
-      "spp": "aplicáis",
-      "sps": "aplicas",
-      "tpp": "aplican",
-      "tps": "aplica"
-    },
-    "preterite": {
-      "fpp": "aplicamos",
-      "fps": "apliqué",
-      "spp": "aplicasteis",
-      "sps": "aplicaste",
-      "tpp": "aplicaron",
-      "tps": "aplicó"
-    },
-    "reflexive": false
-  },
-  {
     "lemma": "apurado",
     "language": "es",
     "type": "adjective",
@@ -25344,7 +25287,7 @@
     "participle": "asomado",
     "present": {
       "fpp": "nos asomamos",
-      "fps": "asomo",
+      "fps": "me asomo",
       "spp": "os asomáis",
       "sps": "te asomas",
       "tpp": "se asoman",
@@ -25817,7 +25760,7 @@
     "participle": "devorado",
     "present": {
       "fpp": "nos devoramos",
-      "fps": "devoro",
+      "fps": "me devoro",
       "spp": "os devoráis",
       "sps": "te devoras",
       "tpp": "se devoran",
@@ -27458,7 +27401,7 @@
     "participle": "aferrado",
     "present": {
       "fpp": "nos aferramos",
-      "fps": "aferro",
+      "fps": "me aferro",
       "spp": "os aferráis",
       "sps": "te aferras",
       "tpp": "se aferran",
@@ -27560,7 +27503,7 @@
     "participle": "aliviado",
     "present": {
       "fpp": "nos aliviamos",
-      "fps": "alivio",
+      "fps": "me alivio",
       "spp": "os aliviáis",
       "sps": "te alivias",
       "tpp": "se alivian",
@@ -27875,7 +27818,7 @@
     "participle": "batido",
     "present": {
       "fpp": "nos batimos",
-      "fps": "bata",
+      "fps": "me bato",
       "spp": "os batís",
       "sps": "te bates",
       "tpp": "se baten",
@@ -29143,6 +29086,63 @@
       }
     },
     "invariable": true
+  },
+  {
+    "lemma": "aplicar",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [
+        "anwenden",
+        "gebrauchen"
+      ],
+      "en": [
+        "apply",
+        "use"
+      ],
+      "es": []
+    },
+    "frequency": 0.00007429403779090054,
+    "future": {
+      "fpp": "aplicaremos",
+      "fps": "aplicaré",
+      "spp": "aplicaréis",
+      "sps": "aplicarás",
+      "tpp": "aplicarán",
+      "tps": "aplicará"
+    },
+    "gerund": "aplicando",
+    "imperative": {
+      "spp": "aplicad",
+      "sps": "aplica"
+    },
+    "imperfect": {
+      "fpp": "aplicábamos",
+      "fps": "aplicaba",
+      "spp": "aplicabais",
+      "sps": "aplicabas",
+      "tpp": "aplicaban",
+      "tps": "aplicaba"
+    },
+    "modal": false,
+    "participle": "aplicado",
+    "present": {
+      "fpp": "aplicamos",
+      "fps": "aplico",
+      "spp": "aplicáis",
+      "sps": "aplicas",
+      "tpp": "aplican",
+      "tps": "aplica"
+    },
+    "preterite": {
+      "fpp": "aplicamos",
+      "fps": "apliqué",
+      "spp": "aplicasteis",
+      "sps": "aplicaste",
+      "tpp": "aplicaron",
+      "tps": "aplicó"
+    },
+    "reflexive": false
   },
   {
     "lemma": "apostar",
