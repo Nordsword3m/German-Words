@@ -1,154 +1,5 @@
 [
   {
-    "lemma": "inexactitud",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.00001125667239256069,
-    "cases": {
-      "na": {
-        "plural": "inexactitudes",
-        "singular": "inexactitud"
-      }
-    },
-    "gender": "f"
-  },
-  {
-    "lemma": "inexcusable",
-    "language": "es",
-    "type": "adjective",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.00001125667239256069,
-    "commonNouns": [],
-    "forms": {
-      "na": {
-        "f": "inexcusable",
-        "fp": "inexcusables",
-        "m": "inexcusable",
-        "p": "inexcusables"
-      }
-    },
-    "invariable": true
-  },
-  {
-    "lemma": "inexistente",
-    "language": "es",
-    "type": "adjective",
-    "translations": {
-      "de": [
-        "nichtexistierend"
-      ],
-      "en": [
-        "inexistent",
-        "nonexistent",
-        "unexistent"
-      ],
-      "es": []
-    },
-    "frequency": 0.00001125667239256069,
-    "commonNouns": [],
-    "forms": {
-      "na": {
-        "f": "inexistente",
-        "fp": "inexistentes",
-        "m": "inexistente",
-        "p": "inexistentes"
-      }
-    },
-    "invariable": true
-  },
-  {
-    "lemma": "infecto",
-    "language": "es",
-    "type": "adjective",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.00001125667239256069,
-    "commonNouns": [],
-    "forms": {
-      "na": {
-        "f": "infecta",
-        "fp": "infectas",
-        "m": "infecto",
-        "p": "infectos"
-      }
-    },
-    "invariable": false
-  },
-  {
-    "lemma": "inferir",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [
-        "entnehmen",
-        "ersehen",
-        "folgern",
-        "schliessen",
-        "zufügen"
-      ],
-      "en": [
-        "cause",
-        "deduce",
-        "infer",
-        "inflict"
-      ],
-      "es": []
-    },
-    "frequency": 0.00001125667239256069,
-    "future": {
-      "fpp": "inferiremos",
-      "fps": "inferiré",
-      "spp": "inferiréis",
-      "sps": "inferirás",
-      "tpp": "inferirán",
-      "tps": "inferirá"
-    },
-    "gerund": "infiriendo",
-    "imperative": {
-      "spp": "inferid",
-      "sps": "infiere"
-    },
-    "imperfect": {
-      "fpp": "inferíamos",
-      "fps": "infería",
-      "spp": "inferíais",
-      "sps": "inferías",
-      "tpp": "inferían",
-      "tps": "infería"
-    },
-    "modal": false,
-    "participle": "inferido",
-    "present": {
-      "fpp": "inferimos",
-      "fps": "infiero",
-      "spp": "inferís",
-      "sps": "infieres",
-      "tpp": "infieren",
-      "tps": "infiere"
-    },
-    "preterite": {
-      "fpp": "inferimos",
-      "fps": "inferí",
-      "spp": "inferisteis",
-      "sps": "inferiste",
-      "tpp": "infirieron",
-      "tps": "infirió"
-    },
-    "pronomial": false
-  },
-  {
     "lemma": "infértil",
     "language": "es",
     "type": "adjective",
@@ -28054,5 +27905,142 @@
       }
     },
     "gender": "m"
+  },
+  {
+    "lemma": "este",
+    "language": "es",
+    "type": "adjective",
+    "translations": {
+      "de": [
+        "dies",
+        "diese",
+        "dieser",
+        "dieses"
+      ],
+      "en": [
+        "this"
+      ],
+      "es": []
+    },
+    "frequency": 0.000009005337914048552,
+    "commonNouns": [],
+    "forms": {
+      "na": {
+        "f": "esta",
+        "fp": "estas",
+        "m": "este",
+        "p": "estos"
+      }
+    },
+    "invariable": false
+  },
+  {
+    "lemma": "estéreo",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000009005337914048552,
+    "cases": {
+      "na": {
+        "plural": "estéreos",
+        "singular": "estéreo"
+      }
+    },
+    "gender": "m"
+  },
+  {
+    "lemma": "estimulación",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [
+        "stimulation"
+      ],
+      "es": []
+    },
+    "frequency": 0.000009005337914048552,
+    "cases": {
+      "na": {
+        "plural": "estimulaciones",
+        "singular": "estimulación"
+      }
+    },
+    "gender": "f"
+  },
+  {
+    "lemma": "estofado",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000009005337914048552,
+    "cases": {
+      "na": {
+        "plural": "estofados",
+        "singular": "estofado"
+      }
+    },
+    "gender": "m"
+  },
+  {
+    "lemma": "estresar",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [
+        "stress"
+      ],
+      "es": []
+    },
+    "frequency": 0.000009005337914048552,
+    "future": {
+      "fpp": "estresaremos",
+      "fps": "estresaré",
+      "spp": "estresaréis",
+      "sps": "estresarás",
+      "tpp": "estresarán",
+      "tps": "estresará"
+    },
+    "gerund": "estresando",
+    "imperative": {
+      "spp": "estresad",
+      "sps": "estresa"
+    },
+    "imperfect": {
+      "fpp": "estresábamos",
+      "fps": "estresaba",
+      "spp": "estresabais",
+      "sps": "estresabas",
+      "tpp": "estresaban",
+      "tps": "estresaba"
+    },
+    "modal": false,
+    "participle": "estresado",
+    "present": {
+      "fpp": "estresamos",
+      "fps": "estreso",
+      "spp": "estresáis",
+      "sps": "estresas",
+      "tpp": "estresan",
+      "tps": "estresa"
+    },
+    "preterite": {
+      "fpp": "estresamos",
+      "fps": "estresé",
+      "spp": "estresasteis",
+      "sps": "estresaste",
+      "tpp": "estresaron",
+      "tps": "estresó"
+    },
+    "pronomial": false
   }
 ]

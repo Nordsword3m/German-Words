@@ -6231,6 +6231,63 @@
     "gender": "f"
   },
   {
+    "lemma": "poner",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [
+        "legen",
+        "setzen",
+        "stellen"
+      ],
+      "en": [
+        "put"
+      ],
+      "es": []
+    },
+    "frequency": 0.004597225005121678,
+    "future": {
+      "fpp": "pondremos",
+      "fps": "pondré",
+      "spp": "pondréis",
+      "sps": "pondrás",
+      "tpp": "pondrán",
+      "tps": "pondrá"
+    },
+    "gerund": "poniendo",
+    "imperative": {
+      "spp": "poned",
+      "sps": "pon"
+    },
+    "imperfect": {
+      "fpp": "poníamos",
+      "fps": "ponía",
+      "spp": "poníais",
+      "sps": "ponías",
+      "tpp": "ponían",
+      "tps": "ponía"
+    },
+    "modal": false,
+    "participle": "puesto",
+    "present": {
+      "fpp": "ponemos",
+      "fps": "pongo",
+      "spp": "ponéis",
+      "sps": "pones",
+      "tpp": "ponen",
+      "tps": "pone"
+    },
+    "preterite": {
+      "fpp": "pusimos",
+      "fps": "puse",
+      "spp": "pusisteis",
+      "sps": "pusiste",
+      "tpp": "pusieron",
+      "tps": "puso"
+    },
+    "pronomial": false
+  },
+  {
     "lemma": "entender",
     "language": "es",
     "type": "verb",
@@ -7163,63 +7220,6 @@
       "sps": "vestiste",
       "tpp": "vistieron",
       "tps": "vistió"
-    },
-    "pronomial": false
-  },
-  {
-    "lemma": "poner",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [
-        "legen",
-        "setzen",
-        "stellen"
-      ],
-      "en": [
-        "put"
-      ],
-      "es": []
-    },
-    "frequency": 0.004041145388929284,
-    "future": {
-      "fpp": "pondremos",
-      "fps": "pondré",
-      "spp": "pondréis",
-      "sps": "pondrás",
-      "tpp": "pondrán",
-      "tps": "pondrá"
-    },
-    "gerund": "poniendo",
-    "imperative": {
-      "spp": "poned",
-      "sps": "pon"
-    },
-    "imperfect": {
-      "fpp": "poníamos",
-      "fps": "ponía",
-      "spp": "poníais",
-      "sps": "ponías",
-      "tpp": "ponían",
-      "tps": "ponía"
-    },
-    "modal": false,
-    "participle": "puesto",
-    "present": {
-      "fpp": "ponemos",
-      "fps": "pongo",
-      "spp": "ponéis",
-      "sps": "pones",
-      "tpp": "ponen",
-      "tps": "pone"
-    },
-    "preterite": {
-      "fpp": "pusimos",
-      "fps": "puse",
-      "spp": "pusisteis",
-      "sps": "pusiste",
-      "tpp": "pusieron",
-      "tps": "puso"
     },
     "pronomial": false
   },
@@ -9005,6 +9005,77 @@
       }
     },
     "gender": "m"
+  },
+  {
+    "lemma": "cambiar",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [
+        "abändern",
+        "anders machen",
+        "anders werden",
+        "sich ändern",
+        "tauschen",
+        "umgestalten",
+        "umtauschen",
+        "umwandeln",
+        "umwechseln",
+        "umändern",
+        "wechseln",
+        "ändern"
+      ],
+      "en": [
+        "alter",
+        "amend",
+        "change",
+        "convert",
+        "shift",
+        "turn"
+      ],
+      "es": []
+    },
+    "frequency": 0.0031090929148252793,
+    "future": {
+      "fpp": "cambiaremos",
+      "fps": "cambiaré",
+      "spp": "cambiaréis",
+      "sps": "cambiarás",
+      "tpp": "cambiarán",
+      "tps": "cambiará"
+    },
+    "gerund": "cambiando",
+    "imperative": {
+      "spp": "cambiad",
+      "sps": "cambia"
+    },
+    "imperfect": {
+      "fpp": "cambiábamos",
+      "fps": "cambiaba",
+      "spp": "cambiabais",
+      "sps": "cambiabas",
+      "tpp": "cambiaban",
+      "tps": "cambiaba"
+    },
+    "modal": false,
+    "participle": "cambiado",
+    "present": {
+      "fpp": "cambiamos",
+      "fps": "cambio",
+      "spp": "cambiáis",
+      "sps": "cambias",
+      "tpp": "cambian",
+      "tps": "cambia"
+    },
+    "preterite": {
+      "fpp": "cambiamos",
+      "fps": "cambié",
+      "spp": "cambiasteis",
+      "sps": "cambiaste",
+      "tpp": "cambiaron",
+      "tps": "cambió"
+    },
+    "pronomial": false
   },
   {
     "lemma": "carta",
@@ -10911,77 +10982,6 @@
       "tps": "se puso"
     },
     "pronomial": true
-  },
-  {
-    "lemma": "cambiar",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [
-        "abändern",
-        "anders machen",
-        "anders werden",
-        "sich ändern",
-        "tauschen",
-        "umgestalten",
-        "umtauschen",
-        "umwandeln",
-        "umwechseln",
-        "umändern",
-        "wechseln",
-        "ändern"
-      ],
-      "en": [
-        "alter",
-        "amend",
-        "change",
-        "convert",
-        "shift",
-        "turn"
-      ],
-      "es": []
-    },
-    "frequency": 0.002613799329552606,
-    "future": {
-      "fpp": "cambiaremos",
-      "fps": "cambiaré",
-      "spp": "cambiaréis",
-      "sps": "cambiarás",
-      "tpp": "cambiarán",
-      "tps": "cambiará"
-    },
-    "gerund": "cambiando",
-    "imperative": {
-      "spp": "cambiad",
-      "sps": "cambia"
-    },
-    "imperfect": {
-      "fpp": "cambiábamos",
-      "fps": "cambiaba",
-      "spp": "cambiabais",
-      "sps": "cambiabas",
-      "tpp": "cambiaban",
-      "tps": "cambiaba"
-    },
-    "modal": false,
-    "participle": "cambiado",
-    "present": {
-      "fpp": "cambiamos",
-      "fps": "cambio",
-      "spp": "cambiáis",
-      "sps": "cambias",
-      "tpp": "cambian",
-      "tps": "cambia"
-    },
-    "preterite": {
-      "fpp": "cambiamos",
-      "fps": "cambié",
-      "spp": "cambiasteis",
-      "sps": "cambiaste",
-      "tpp": "cambiaron",
-      "tps": "cambió"
-    },
-    "pronomial": false
   },
   {
     "lemma": "preguntar",
@@ -26178,6 +26178,61 @@
     "gender": "m"
   },
   {
+    "lemma": "cortar",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [
+        "schneiden"
+      ],
+      "en": [
+        "cut"
+      ],
+      "es": []
+    },
+    "frequency": 0.0008442504294420558,
+    "future": {
+      "fpp": "cortaremos",
+      "fps": "cortaré",
+      "spp": "cortaréis",
+      "sps": "cortarás",
+      "tpp": "cortarán",
+      "tps": "cortará"
+    },
+    "gerund": "cortando",
+    "imperative": {
+      "spp": "cortad",
+      "sps": "corta"
+    },
+    "imperfect": {
+      "fpp": "cortábamos",
+      "fps": "cortaba",
+      "spp": "cortabais",
+      "sps": "cortabas",
+      "tpp": "cortaban",
+      "tps": "cortaba"
+    },
+    "modal": false,
+    "participle": "cortado",
+    "present": {
+      "fpp": "cortamos",
+      "fps": "corto",
+      "spp": "cortáis",
+      "sps": "cortas",
+      "tpp": "cortan",
+      "tps": "corta"
+    },
+    "preterite": {
+      "fpp": "cortamos",
+      "fps": "corté",
+      "spp": "cortasteis",
+      "sps": "cortaste",
+      "tpp": "cortaron",
+      "tps": "cortó"
+    },
+    "pronomial": false
+  },
+  {
     "lemma": "despertar",
     "language": "es",
     "type": "verb",
@@ -30114,61 +30169,6 @@
       }
     },
     "gender": "m"
-  },
-  {
-    "lemma": "cortar",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [
-        "schneiden"
-      ],
-      "en": [
-        "cut"
-      ],
-      "es": []
-    },
-    "frequency": 0.0007091703607313267,
-    "future": {
-      "fpp": "cortaremos",
-      "fps": "cortaré",
-      "spp": "cortaréis",
-      "sps": "cortarás",
-      "tpp": "cortarán",
-      "tps": "cortará"
-    },
-    "gerund": "cortando",
-    "imperative": {
-      "spp": "cortad",
-      "sps": "corta"
-    },
-    "imperfect": {
-      "fpp": "cortábamos",
-      "fps": "cortaba",
-      "spp": "cortabais",
-      "sps": "cortabas",
-      "tpp": "cortaban",
-      "tps": "cortaba"
-    },
-    "modal": false,
-    "participle": "cortado",
-    "present": {
-      "fpp": "cortamos",
-      "fps": "corto",
-      "spp": "cortáis",
-      "sps": "cortas",
-      "tpp": "cortan",
-      "tps": "corta"
-    },
-    "preterite": {
-      "fpp": "cortamos",
-      "fps": "corté",
-      "spp": "cortasteis",
-      "sps": "cortaste",
-      "tpp": "cortaron",
-      "tps": "cortó"
-    },
-    "pronomial": false
   },
   {
     "lemma": "mitad",
@@ -34250,6 +34250,59 @@
     "pronomial": false
   },
   {
+    "lemma": "pegar",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [
+        "fasten"
+      ],
+      "es": []
+    },
+    "frequency": 0.0005898496333701827,
+    "future": {
+      "fpp": "pegaremos",
+      "fps": "pegaré",
+      "spp": "pegaréis",
+      "sps": "pegarás",
+      "tpp": "pegarán",
+      "tps": "pegará"
+    },
+    "gerund": "pegando",
+    "imperative": {
+      "spp": "pegad",
+      "sps": "pega"
+    },
+    "imperfect": {
+      "fpp": "pegábamos",
+      "fps": "pegaba",
+      "spp": "pegabais",
+      "sps": "pegabas",
+      "tpp": "pegaban",
+      "tps": "pegaba"
+    },
+    "modal": false,
+    "participle": "pegado",
+    "present": {
+      "fpp": "pegamos",
+      "fps": "pego",
+      "spp": "pegáis",
+      "sps": "pegas",
+      "tpp": "pegan",
+      "tps": "pega"
+    },
+    "preterite": {
+      "fpp": "pegamos",
+      "fps": "pegué",
+      "spp": "pegasteis",
+      "sps": "pegaste",
+      "tpp": "pegaron",
+      "tps": "pegó"
+    },
+    "pronomial": false
+  },
+  {
     "lemma": "regalar",
     "language": "es",
     "type": "verb",
@@ -34447,57 +34500,6 @@
       "tps": "se conoció"
     },
     "pronomial": true
-  },
-  {
-    "lemma": "ponerla",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.0005875982988916706,
-    "future": {
-      "fpp": "la pondremos",
-      "fps": "la pondré",
-      "spp": "la pondréis",
-      "sps": "la pondrás",
-      "tpp": "la pondrán",
-      "tps": "la pondrá"
-    },
-    "gerund": "poniéndola",
-    "imperative": {
-      "spp": "ponedla",
-      "sps": "ponla"
-    },
-    "imperfect": {
-      "fpp": "la poníamos",
-      "fps": "la ponía",
-      "spp": "la poníais",
-      "sps": "la ponías",
-      "tpp": "la ponían",
-      "tps": "la ponía"
-    },
-    "modal": false,
-    "participle": "puesto",
-    "present": {
-      "fpp": "la ponemos",
-      "fps": "la pongo",
-      "spp": "la ponéis",
-      "sps": "la pones",
-      "tpp": "la ponen",
-      "tps": "la pone"
-    },
-    "preterite": {
-      "fpp": "la pusimos",
-      "fps": "la puse",
-      "spp": "la pusisteis",
-      "sps": "la pusiste",
-      "tpp": "la pusieron",
-      "tps": "la puso"
-    },
-    "pronomial": false
   },
   {
     "lemma": "hablarse",
@@ -37953,57 +37955,6 @@
     "gender": "f"
   },
   {
-    "lemma": "cambiarla",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.0005110529266222575,
-    "future": {
-      "fpp": "la cambiaremos",
-      "fps": "la cambiaré",
-      "spp": "la cambiaréis",
-      "sps": "la cambiarás",
-      "tpp": "la cambiarán",
-      "tps": "la cambiará"
-    },
-    "gerund": "cambiándola",
-    "imperative": {
-      "spp": "cambiadla",
-      "sps": "cámbiala"
-    },
-    "imperfect": {
-      "fpp": "la cambiábamos",
-      "fps": "la cambiaba",
-      "spp": "la cambiabais",
-      "sps": "la cambiabas",
-      "tpp": "la cambiaban",
-      "tps": "la cambiaba"
-    },
-    "modal": false,
-    "participle": "cambiado",
-    "present": {
-      "fpp": "la cambiamos",
-      "fps": "la cambio",
-      "spp": "la cambiáis",
-      "sps": "la cambias",
-      "tpp": "la cambian",
-      "tps": "la cambia"
-    },
-    "preterite": {
-      "fpp": "la cambiamos",
-      "fps": "la cambié",
-      "spp": "la cambiasteis",
-      "sps": "la cambiaste",
-      "tpp": "la cambiaron",
-      "tps": "la cambió"
-    },
-    "pronomial": false
-  },
-  {
     "lemma": "necesidad",
     "language": "es",
     "type": "noun",
@@ -38025,59 +37976,6 @@
       }
     },
     "gender": "f"
-  },
-  {
-    "lemma": "pegar",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [
-        "fasten"
-      ],
-      "es": []
-    },
-    "frequency": 0.0005110529266222575,
-    "future": {
-      "fpp": "pegaremos",
-      "fps": "pegaré",
-      "spp": "pegaréis",
-      "sps": "pegarás",
-      "tpp": "pegarán",
-      "tps": "pegará"
-    },
-    "gerund": "pegando",
-    "imperative": {
-      "spp": "pegad",
-      "sps": "pega"
-    },
-    "imperfect": {
-      "fpp": "pegábamos",
-      "fps": "pegaba",
-      "spp": "pegabais",
-      "sps": "pegabas",
-      "tpp": "pegaban",
-      "tps": "pegaba"
-    },
-    "modal": false,
-    "participle": "pegado",
-    "present": {
-      "fpp": "pegamos",
-      "fps": "pego",
-      "spp": "pegáis",
-      "sps": "pegas",
-      "tpp": "pegan",
-      "tps": "pega"
-    },
-    "preterite": {
-      "fpp": "pegamos",
-      "fps": "pegué",
-      "spp": "pegasteis",
-      "sps": "pegaste",
-      "tpp": "pegaron",
-      "tps": "pegó"
-    },
-    "pronomial": false
   },
   {
     "lemma": "placer",
@@ -39857,5 +39755,48 @@
       }
     },
     "gender": "m"
+  },
+  {
+    "lemma": "oso",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [
+        "Bär/Bärin"
+      ],
+      "en": [
+        "bear"
+      ],
+      "es": []
+    },
+    "frequency": 0.0004885395818371359,
+    "cases": {
+      "na": {
+        "plural": "osas",
+        "singular": "osa"
+      }
+    },
+    "gender": "f"
+  },
+  {
+    "lemma": "religión",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [
+        "Gottesverehrung",
+        "Religion"
+      ],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.0004885395818371359,
+    "cases": {
+      "na": {
+        "plural": "religiones",
+        "singular": "religión"
+      }
+    },
+    "gender": "f"
   }
 ]

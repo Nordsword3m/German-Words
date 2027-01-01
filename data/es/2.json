@@ -1,98 +1,5 @@
 [
   {
-    "lemma": "dicho",
-    "language": "es",
-    "type": "adjective",
-    "translations": {
-      "de": [
-        "Ausspruch"
-      ],
-      "en": [
-        "saying"
-      ],
-      "es": []
-    },
-    "frequency": 0.00020937410650162928,
-    "commonNouns": [
-      "actividad",
-      "alimento",
-      "animal",
-      "año",
-      "corto",
-      "favorito",
-      "frase",
-      "norma",
-      "orden",
-      "palabra",
-      "país",
-      "persona",
-      "popular",
-      "posibilidad",
-      "suceso",
-      "vacuna"
-    ],
-    "forms": {
-      "na": {
-        "f": "dicha",
-        "fp": "dichas",
-        "m": "dicho",
-        "p": "dichos"
-      }
-    },
-    "invariable": false
-  },
-  {
-    "lemma": "disculparse",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.00020937410650162928,
-    "future": {
-      "fpp": "nos disculparemos",
-      "fps": "me disculparé",
-      "spp": "os disculparéis",
-      "sps": "te disculparás",
-      "tpp": "se disculparán",
-      "tps": "se disculpará"
-    },
-    "gerund": "disculpándose",
-    "imperative": {
-      "spp": "disculpaos",
-      "sps": "discúlpate"
-    },
-    "imperfect": {
-      "fpp": "nos disculpábamos",
-      "fps": "me disculpaba",
-      "spp": "os disculpabais",
-      "sps": "te disculpabas",
-      "tpp": "se disculpaban",
-      "tps": "se disculpaba"
-    },
-    "modal": false,
-    "participle": "disculpado",
-    "present": {
-      "fpp": "nos disculpamos",
-      "fps": "me disculpo",
-      "spp": "os disculpáis",
-      "sps": "te disculpas",
-      "tpp": "se disculpan",
-      "tps": "se disculpa"
-    },
-    "preterite": {
-      "fpp": "nos disculpamos",
-      "fps": "me disculpé",
-      "spp": "os disculpasteis",
-      "sps": "te disculpaste",
-      "tpp": "se disculparon",
-      "tps": "se disculpó"
-    },
-    "pronomial": true
-  },
-  {
     "lemma": "exacto",
     "language": "es",
     "type": "adjective",
@@ -19432,57 +19339,6 @@
     "gender": "f"
   },
   {
-    "lemma": "cortarla",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.00014183407214626476,
-    "future": {
-      "fpp": "la cortaremos",
-      "fps": "la cortaré",
-      "spp": "la cortaréis",
-      "sps": "la cortarás",
-      "tpp": "la cortarán",
-      "tps": "la cortará"
-    },
-    "gerund": "cortándola",
-    "imperative": {
-      "spp": "cortadla",
-      "sps": "córtala"
-    },
-    "imperfect": {
-      "fpp": "la cortábamos",
-      "fps": "la cortaba",
-      "spp": "la cortabais",
-      "sps": "la cortabas",
-      "tpp": "la cortaban",
-      "tps": "la cortaba"
-    },
-    "modal": false,
-    "participle": "cortado",
-    "present": {
-      "fpp": "la cortamos",
-      "fps": "la corto",
-      "spp": "la cortáis",
-      "sps": "la cortas",
-      "tpp": "la cortan",
-      "tps": "la corta"
-    },
-    "preterite": {
-      "fpp": "la cortamos",
-      "fps": "la corté",
-      "spp": "la cortasteis",
-      "sps": "la cortaste",
-      "tpp": "la cortaron",
-      "tps": "la cortó"
-    },
-    "pronomial": false
-  },
-  {
     "lemma": "derribar",
     "language": "es",
     "type": "verb",
@@ -31572,5 +31428,74 @@
       "tps": "se asustó"
     },
     "pronomial": true
+  },
+  {
+    "lemma": "carbono",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [
+        "Kohlenstoff"
+      ],
+      "en": [
+        "carbon"
+      ],
+      "es": []
+    },
+    "frequency": 0.00011481805840411901,
+    "cases": {
+      "na": {
+        "plural": "carbonos",
+        "singular": "carbono"
+      }
+    },
+    "gender": "m"
+  },
+  {
+    "lemma": "cifra",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [
+        "Chiffre",
+        "Zahlzeichen",
+        "Ziffer",
+        "zeffo"
+      ],
+      "en": [
+        "cipher"
+      ],
+      "es": []
+    },
+    "frequency": 0.00011481805840411901,
+    "cases": {
+      "na": {
+        "plural": "cifras",
+        "singular": "cifra"
+      }
+    },
+    "gender": "f"
+  },
+  {
+    "lemma": "comedor",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [
+        "Esszimmer"
+      ],
+      "en": [
+        "eater"
+      ],
+      "es": []
+    },
+    "frequency": 0.00011481805840411901,
+    "cases": {
+      "na": {
+        "plural": "comedores",
+        "singular": "comedor"
+      }
+    },
+    "gender": "m"
   }
 ]

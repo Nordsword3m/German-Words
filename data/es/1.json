@@ -1,48 +1,5 @@
 [
   {
-    "lemma": "oso",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [
-        "Bär/Bärin"
-      ],
-      "en": [
-        "bear"
-      ],
-      "es": []
-    },
-    "frequency": 0.0004885395818371359,
-    "cases": {
-      "na": {
-        "plural": "osas",
-        "singular": "osa"
-      }
-    },
-    "gender": "f"
-  },
-  {
-    "lemma": "religión",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [
-        "Gottesverehrung",
-        "Religion"
-      ],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.0004885395818371359,
-    "cases": {
-      "na": {
-        "plural": "religiones",
-        "singular": "religión"
-      }
-    },
-    "gender": "f"
-  },
-  {
     "lemma": "rojo",
     "language": "es",
     "type": "noun",
@@ -30899,5 +30856,98 @@
       }
     },
     "invariable": false
+  },
+  {
+    "lemma": "dicho",
+    "language": "es",
+    "type": "adjective",
+    "translations": {
+      "de": [
+        "Ausspruch"
+      ],
+      "en": [
+        "saying"
+      ],
+      "es": []
+    },
+    "frequency": 0.00020937410650162928,
+    "commonNouns": [
+      "actividad",
+      "alimento",
+      "animal",
+      "año",
+      "corto",
+      "favorito",
+      "frase",
+      "norma",
+      "orden",
+      "palabra",
+      "país",
+      "persona",
+      "popular",
+      "posibilidad",
+      "suceso",
+      "vacuna"
+    ],
+    "forms": {
+      "na": {
+        "f": "dicha",
+        "fp": "dichas",
+        "m": "dicho",
+        "p": "dichos"
+      }
+    },
+    "invariable": false
+  },
+  {
+    "lemma": "disculparse",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.00020937410650162928,
+    "future": {
+      "fpp": "nos disculparemos",
+      "fps": "me disculparé",
+      "spp": "os disculparéis",
+      "sps": "te disculparás",
+      "tpp": "se disculparán",
+      "tps": "se disculpará"
+    },
+    "gerund": "disculpándose",
+    "imperative": {
+      "spp": "disculpaos",
+      "sps": "discúlpate"
+    },
+    "imperfect": {
+      "fpp": "nos disculpábamos",
+      "fps": "me disculpaba",
+      "spp": "os disculpabais",
+      "sps": "te disculpabas",
+      "tpp": "se disculpaban",
+      "tps": "se disculpaba"
+    },
+    "modal": false,
+    "participle": "disculpado",
+    "present": {
+      "fpp": "nos disculpamos",
+      "fps": "me disculpo",
+      "spp": "os disculpáis",
+      "sps": "te disculpas",
+      "tpp": "se disculpan",
+      "tps": "se disculpa"
+    },
+    "preterite": {
+      "fpp": "nos disculpamos",
+      "fps": "me disculpé",
+      "spp": "os disculpasteis",
+      "sps": "te disculpaste",
+      "tpp": "se disculparon",
+      "tps": "se disculpó"
+    },
+    "pronomial": true
   }
 ]

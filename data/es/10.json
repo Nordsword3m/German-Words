@@ -1,115 +1,5 @@
 [
   {
-    "lemma": "esmoquin",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [
-        "tuxedo"
-      ],
-      "es": []
-    },
-    "frequency": 0.000013508006871072826,
-    "cases": {
-      "na": {
-        "plural": "esmóquines",
-        "singular": "esmoquin"
-      }
-    },
-    "gender": "m"
-  },
-  {
-    "lemma": "espartano",
-    "language": "es",
-    "type": "adjective",
-    "translations": {
-      "de": [],
-      "en": [
-        "Spartan"
-      ],
-      "es": []
-    },
-    "frequency": 0.000013508006871072826,
-    "commonNouns": [
-      "celda"
-    ],
-    "forms": {
-      "na": {
-        "f": "espartana",
-        "fp": "espartanas",
-        "m": "espartano",
-        "p": "espartanos"
-      }
-    },
-    "invariable": false
-  },
-  {
-    "lemma": "espátula",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [
-        "Spachtel"
-      ],
-      "en": [
-        "spatula"
-      ],
-      "es": []
-    },
-    "frequency": 0.000013508006871072826,
-    "cases": {
-      "na": {
-        "plural": "espátulas",
-        "singular": "espátula"
-      }
-    },
-    "gender": "f"
-  },
-  {
-    "lemma": "espectral",
-    "language": "es",
-    "type": "adjective",
-    "translations": {
-      "de": [],
-      "en": [
-        "spectral"
-      ],
-      "es": []
-    },
-    "frequency": 0.000013508006871072826,
-    "commonNouns": [],
-    "forms": {
-      "na": {
-        "f": "espectral",
-        "fp": "espectrales",
-        "m": "espectral",
-        "p": "espectrales"
-      }
-    },
-    "invariable": true
-  },
-  {
-    "lemma": "especulación",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [
-        "speculation"
-      ],
-      "es": []
-    },
-    "frequency": 0.000013508006871072826,
-    "cases": {
-      "na": {
-        "plural": "especulaciones",
-        "singular": "especulación"
-      }
-    },
-    "gender": "f"
-  },
-  {
     "lemma": "esperanzado",
     "language": "es",
     "type": "adjective",
@@ -26343,5 +26233,154 @@
       }
     },
     "gender": "f"
+  },
+  {
+    "lemma": "inexactitud",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.00001125667239256069,
+    "cases": {
+      "na": {
+        "plural": "inexactitudes",
+        "singular": "inexactitud"
+      }
+    },
+    "gender": "f"
+  },
+  {
+    "lemma": "inexcusable",
+    "language": "es",
+    "type": "adjective",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.00001125667239256069,
+    "commonNouns": [],
+    "forms": {
+      "na": {
+        "f": "inexcusable",
+        "fp": "inexcusables",
+        "m": "inexcusable",
+        "p": "inexcusables"
+      }
+    },
+    "invariable": true
+  },
+  {
+    "lemma": "inexistente",
+    "language": "es",
+    "type": "adjective",
+    "translations": {
+      "de": [
+        "nichtexistierend"
+      ],
+      "en": [
+        "inexistent",
+        "nonexistent",
+        "unexistent"
+      ],
+      "es": []
+    },
+    "frequency": 0.00001125667239256069,
+    "commonNouns": [],
+    "forms": {
+      "na": {
+        "f": "inexistente",
+        "fp": "inexistentes",
+        "m": "inexistente",
+        "p": "inexistentes"
+      }
+    },
+    "invariable": true
+  },
+  {
+    "lemma": "infecto",
+    "language": "es",
+    "type": "adjective",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.00001125667239256069,
+    "commonNouns": [],
+    "forms": {
+      "na": {
+        "f": "infecta",
+        "fp": "infectas",
+        "m": "infecto",
+        "p": "infectos"
+      }
+    },
+    "invariable": false
+  },
+  {
+    "lemma": "inferir",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [
+        "entnehmen",
+        "ersehen",
+        "folgern",
+        "schliessen",
+        "zufügen"
+      ],
+      "en": [
+        "cause",
+        "deduce",
+        "infer",
+        "inflict"
+      ],
+      "es": []
+    },
+    "frequency": 0.00001125667239256069,
+    "future": {
+      "fpp": "inferiremos",
+      "fps": "inferiré",
+      "spp": "inferiréis",
+      "sps": "inferirás",
+      "tpp": "inferirán",
+      "tps": "inferirá"
+    },
+    "gerund": "infiriendo",
+    "imperative": {
+      "spp": "inferid",
+      "sps": "infiere"
+    },
+    "imperfect": {
+      "fpp": "inferíamos",
+      "fps": "infería",
+      "spp": "inferíais",
+      "sps": "inferías",
+      "tpp": "inferían",
+      "tps": "infería"
+    },
+    "modal": false,
+    "participle": "inferido",
+    "present": {
+      "fpp": "inferimos",
+      "fps": "infiero",
+      "spp": "inferís",
+      "sps": "infieres",
+      "tpp": "infieren",
+      "tps": "infiere"
+    },
+    "preterite": {
+      "fpp": "inferimos",
+      "fps": "inferí",
+      "spp": "inferisteis",
+      "sps": "inferiste",
+      "tpp": "infirieron",
+      "tps": "infirió"
+    },
+    "pronomial": false
   }
 ]

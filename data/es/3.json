@@ -1,74 +1,5 @@
 [
   {
-    "lemma": "carbono",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [
-        "Kohlenstoff"
-      ],
-      "en": [
-        "carbon"
-      ],
-      "es": []
-    },
-    "frequency": 0.00011481805840411901,
-    "cases": {
-      "na": {
-        "plural": "carbonos",
-        "singular": "carbono"
-      }
-    },
-    "gender": "m"
-  },
-  {
-    "lemma": "cifra",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [
-        "Chiffre",
-        "Zahlzeichen",
-        "Ziffer",
-        "zeffo"
-      ],
-      "en": [
-        "cipher"
-      ],
-      "es": []
-    },
-    "frequency": 0.00011481805840411901,
-    "cases": {
-      "na": {
-        "plural": "cifras",
-        "singular": "cifra"
-      }
-    },
-    "gender": "f"
-  },
-  {
-    "lemma": "comedor",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [
-        "Esszimmer"
-      ],
-      "en": [
-        "eater"
-      ],
-      "es": []
-    },
-    "frequency": 0.00011481805840411901,
-    "cases": {
-      "na": {
-        "plural": "comedores",
-        "singular": "comedor"
-      }
-    },
-    "gender": "m"
-  },
-  {
     "lemma": "conquistar",
     "language": "es",
     "type": "verb",
@@ -21929,57 +21860,6 @@
     "pronomial": false
   },
   {
-    "lemma": "pegarla",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.00008104804122643695,
-    "future": {
-      "fpp": "la pegaremos",
-      "fps": "la pegaré",
-      "spp": "la pegaréis",
-      "sps": "la pegarás",
-      "tpp": "la pegarán",
-      "tps": "la pegará"
-    },
-    "gerund": "pegándola",
-    "imperative": {
-      "spp": "pegadla",
-      "sps": "pégala"
-    },
-    "imperfect": {
-      "fpp": "la pegábamos",
-      "fps": "la pegaba",
-      "spp": "la pegabais",
-      "sps": "la pegabas",
-      "tpp": "la pegaban",
-      "tps": "la pegaba"
-    },
-    "modal": false,
-    "participle": "pegado",
-    "present": {
-      "fpp": "la pegamos",
-      "fps": "la pego",
-      "spp": "la pegáis",
-      "sps": "la pegas",
-      "tpp": "la pegan",
-      "tps": "la pega"
-    },
-    "preterite": {
-      "fpp": "la pegamos",
-      "fps": "la pegué",
-      "spp": "la pegasteis",
-      "sps": "la pegaste",
-      "tpp": "la pegaron",
-      "tps": "la pegó"
-    },
-    "pronomial": false
-  },
-  {
     "lemma": "pollera",
     "language": "es",
     "type": "noun",
@@ -29213,5 +29093,155 @@
       "tps": "quebró"
     },
     "pronomial": false
+  },
+  {
+    "lemma": "rascarse",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [
+        "jucken",
+        "kratzen",
+        "radieren",
+        "ritzen",
+        "schaben",
+        "schrapen"
+      ],
+      "en": [
+        "itch",
+        "scrape",
+        "scratch",
+        "squawk"
+      ],
+      "es": []
+    },
+    "frequency": 0.0000720427033123884,
+    "future": {
+      "fpp": "nos rascaremos",
+      "fps": "me rascaré",
+      "spp": "os rascaréis",
+      "sps": "te rascarás",
+      "tpp": "se rascarán",
+      "tps": "se rascará"
+    },
+    "gerund": "rascándose",
+    "imperative": {
+      "spp": "rascaos",
+      "sps": "ráscate"
+    },
+    "imperfect": {
+      "fpp": "nos rascábamos",
+      "fps": "me rascaba",
+      "spp": "os rascabais",
+      "sps": "te rascabas",
+      "tpp": "se rascaban",
+      "tps": "se rascaba"
+    },
+    "modal": false,
+    "participle": "rascado",
+    "present": {
+      "fpp": "nos rascamos",
+      "fps": "me rasco",
+      "spp": "os rascáis",
+      "sps": "te rascas",
+      "tpp": "se rascan",
+      "tps": "se rasca"
+    },
+    "preterite": {
+      "fpp": "nos rascamos",
+      "fps": "me rasqué",
+      "spp": "os rascasteis",
+      "sps": "te rascaste",
+      "tpp": "se rascaron",
+      "tps": "se rascó"
+    },
+    "pronomial": true
+  },
+  {
+    "lemma": "refrescar",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.0000720427033123884,
+    "future": {
+      "fpp": "refrescaremos",
+      "fps": "refrescaré",
+      "spp": "refrescaréis",
+      "sps": "refrescarás",
+      "tpp": "refrescarán",
+      "tps": "refrescará"
+    },
+    "gerund": "refrescando",
+    "imperative": {
+      "spp": "refrescad",
+      "sps": "refresca"
+    },
+    "imperfect": {
+      "fpp": "refrescábamos",
+      "fps": "refrescaba",
+      "spp": "refrescabais",
+      "sps": "refrescabas",
+      "tpp": "refrescaban",
+      "tps": "refrescaba"
+    },
+    "modal": false,
+    "participle": "refrescado",
+    "present": {
+      "fpp": "refrescamos",
+      "fps": "refresco",
+      "spp": "refrescáis",
+      "sps": "refrescas",
+      "tpp": "refrescan",
+      "tps": "refresca"
+    },
+    "preterite": {
+      "fpp": "refrescamos",
+      "fps": "refresqué",
+      "spp": "refrescasteis",
+      "sps": "refrescaste",
+      "tpp": "refrescaron",
+      "tps": "refrescó"
+    },
+    "pronomial": false
+  },
+  {
+    "lemma": "repúblico",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.0000720427033123884,
+    "cases": {
+      "na": {
+        "plural": "repúblicos",
+        "singular": "repúblico"
+      }
+    },
+    "gender": "m"
+  },
+  {
+    "lemma": "repúblico",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.0000720427033123884,
+    "cases": {
+      "na": {
+        "plural": "repúblicas",
+        "singular": "república"
+      }
+    },
+    "gender": "f"
   }
 ]

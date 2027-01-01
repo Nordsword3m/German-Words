@@ -1,140 +1,5 @@
 [
   {
-    "lemma": "pillo",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [
-        "Bengel",
-        "Racker",
-        "Stricher"
-      ],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000022513344785121375,
-    "cases": {
-      "na": {
-        "plural": "pillos",
-        "singular": "pillo"
-      }
-    },
-    "gender": "m"
-  },
-  {
-    "lemma": "pillo",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [
-        "Bengel",
-        "Racker",
-        "Stricher"
-      ],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000022513344785121375,
-    "cases": {
-      "na": {
-        "plural": "pillas",
-        "singular": "pilla"
-      }
-    },
-    "gender": "f"
-  },
-  {
-    "lemma": "pisotear",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000022513344785121375,
-    "future": {
-      "fpp": "pisotearemos",
-      "fps": "pisotearé",
-      "spp": "pisotearéis",
-      "sps": "pisotearás",
-      "tpp": "pisotearán",
-      "tps": "pisoteará"
-    },
-    "gerund": "pisoteando",
-    "imperative": {
-      "spp": "pisotead",
-      "sps": "pisotea"
-    },
-    "imperfect": {
-      "fpp": "pisoteábamos",
-      "fps": "pisoteaba",
-      "spp": "pisoteabais",
-      "sps": "pisoteabas",
-      "tpp": "pisoteaban",
-      "tps": "pisoteaba"
-    },
-    "modal": false,
-    "participle": "pisoteado",
-    "present": {
-      "fpp": "pisoteamos",
-      "fps": "pisoteo",
-      "spp": "pisoteáis",
-      "sps": "pisoteas",
-      "tpp": "pisotean",
-      "tps": "pisotea"
-    },
-    "preterite": {
-      "fpp": "pisoteamos",
-      "fps": "pisoteé",
-      "spp": "pisoteasteis",
-      "sps": "pisoteaste",
-      "tpp": "pisotearon",
-      "tps": "pisoteó"
-    },
-    "pronomial": false
-  },
-  {
-    "lemma": "pistacho",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000022513344785121375,
-    "cases": {
-      "na": {
-        "plural": "pistachos",
-        "singular": "pistacho"
-      }
-    },
-    "gender": "m"
-  },
-  {
-    "lemma": "pito",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [
-        "Pfeife"
-      ],
-      "en": [
-        "whistle"
-      ],
-      "es": []
-    },
-    "frequency": 0.000022513344785121375,
-    "cases": {
-      "na": {
-        "plural": "pitos",
-        "singular": "pito"
-      }
-    },
-    "gender": "m"
-  },
-  {
     "lemma": "pizarrón",
     "language": "es",
     "type": "noun",
@@ -28450,6 +28315,122 @@
       "na": {
         "plural": "tabús",
         "singular": "tabú"
+      }
+    },
+    "gender": "m"
+  },
+  {
+    "lemma": "táctica",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [
+        "Taktik"
+      ],
+      "en": [
+        "tactics"
+      ],
+      "es": []
+    },
+    "frequency": 0.0000180106758280971,
+    "cases": {
+      "na": {
+        "plural": "tácticas",
+        "singular": "táctica"
+      }
+    },
+    "gender": "f"
+  },
+  {
+    "lemma": "tamaño",
+    "language": "es",
+    "type": "adjective",
+    "translations": {
+      "de": [
+        "Größe"
+      ],
+      "en": [
+        "size"
+      ],
+      "es": []
+    },
+    "frequency": 0.0000180106758280971,
+    "commonNouns": [
+      "acusación",
+      "afrenta",
+      "barbaridad",
+      "cantidad",
+      "estupidez",
+      "insensatez"
+    ],
+    "forms": {
+      "na": {
+        "f": "tamaña",
+        "fp": "tamañas",
+        "m": "tamaño",
+        "p": "tamaños"
+      }
+    },
+    "invariable": false
+  },
+  {
+    "lemma": "tamarindo",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [
+        "Tamarinden"
+      ],
+      "en": [
+        "tamarind"
+      ],
+      "es": []
+    },
+    "frequency": 0.0000180106758280971,
+    "cases": {
+      "na": {
+        "plural": "tamarindos",
+        "singular": "tamarindo"
+      }
+    },
+    "gender": "m"
+  },
+  {
+    "lemma": "tenderete",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.0000180106758280971,
+    "cases": {
+      "na": {
+        "plural": "tenderetes",
+        "singular": "tenderete"
+      }
+    },
+    "gender": "m"
+  },
+  {
+    "lemma": "ternero",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [
+        "Kalb"
+      ],
+      "en": [
+        "calf"
+      ],
+      "es": []
+    },
+    "frequency": 0.0000180106758280971,
+    "cases": {
+      "na": {
+        "plural": "terneros",
+        "singular": "ternero"
       }
     },
     "gender": "m"

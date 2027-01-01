@@ -1,175 +1,5 @@
 [
   {
-    "lemma": "tocino",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [
-        "Speck"
-      ],
-      "en": [
-        "bacon"
-      ],
-      "es": []
-    },
-    "frequency": 0.000029267348220657786,
-    "cases": {
-      "na": {
-        "plural": "tocinos",
-        "singular": "tocino"
-      }
-    },
-    "gender": "m"
-  },
-  {
-    "lemma": "tontorrón",
-    "language": "es",
-    "type": "adjective",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000029267348220657786,
-    "commonNouns": [],
-    "forms": {
-      "na": {
-        "f": "tontorrona",
-        "fp": "tontorronas",
-        "m": "tontorrón",
-        "p": "tontorrones"
-      }
-    },
-    "invariable": false
-  },
-  {
-    "lemma": "traidor",
-    "language": "es",
-    "type": "adjective",
-    "translations": {
-      "de": [],
-      "en": [
-        "traitor"
-      ],
-      "es": []
-    },
-    "frequency": 0.000029267348220657786,
-    "commonNouns": [
-      "rastrero"
-    ],
-    "forms": {
-      "na": {
-        "f": "traidora",
-        "fp": "traidoras",
-        "m": "traidor",
-        "p": "traidores"
-      }
-    },
-    "invariable": false
-  },
-  {
-    "lemma": "transmitirse",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000029267348220657786,
-    "future": {
-      "fpp": "nos transmitiremos",
-      "fps": "me transmitiré",
-      "spp": "os transmitiréis",
-      "sps": "te transmitirás",
-      "tpp": "se transmitirán",
-      "tps": "se transmitirá"
-    },
-    "gerund": "transmitiéndose",
-    "imperative": {
-      "spp": "transmitíos",
-      "sps": "transmítete"
-    },
-    "imperfect": {
-      "fpp": "nos transmitíamos",
-      "fps": "me transmitía",
-      "spp": "os transmitíais",
-      "sps": "te transmitías",
-      "tpp": "se transmitían",
-      "tps": "se transmitía"
-    },
-    "modal": false,
-    "participle": "transmitido",
-    "present": {
-      "fpp": "nos transmitimos",
-      "fps": "me transmito",
-      "spp": "os transmitís",
-      "sps": "te transmites",
-      "tpp": "se transmiten",
-      "tps": "se transmite"
-    },
-    "preterite": {
-      "fpp": "nos transmitimos",
-      "fps": "me transmití",
-      "spp": "os transmitisteis",
-      "sps": "te transmitiste",
-      "tpp": "se transmitieron",
-      "tps": "se transmitió"
-    },
-    "pronomial": true
-  },
-  {
-    "lemma": "traspasar",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000029267348220657786,
-    "future": {
-      "fpp": "traspasaremos",
-      "fps": "traspasaré",
-      "spp": "traspasaréis",
-      "sps": "traspasarás",
-      "tpp": "traspasarán",
-      "tps": "traspasará"
-    },
-    "gerund": "traspasando",
-    "imperative": {
-      "spp": "traspasad",
-      "sps": "traspasa"
-    },
-    "imperfect": {
-      "fpp": "traspasábamos",
-      "fps": "traspasaba",
-      "spp": "traspasabais",
-      "sps": "traspasabas",
-      "tpp": "traspasaban",
-      "tps": "traspasaba"
-    },
-    "modal": false,
-    "participle": "traspasado",
-    "present": {
-      "fpp": "traspasamos",
-      "fps": "traspaso",
-      "spp": "traspasáis",
-      "sps": "traspasas",
-      "tpp": "traspasan",
-      "tps": "traspasa"
-    },
-    "preterite": {
-      "fpp": "traspasamos",
-      "fps": "traspasé",
-      "spp": "traspasasteis",
-      "sps": "traspasaste",
-      "tpp": "traspasaron",
-      "tps": "traspasó"
-    },
-    "pronomial": false
-  },
-  {
     "lemma": "tumor",
     "language": "es",
     "type": "noun",
@@ -27036,6 +26866,141 @@
       "na": {
         "plural": "picores",
         "singular": "picor"
+      }
+    },
+    "gender": "m"
+  },
+  {
+    "lemma": "pillo",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [
+        "Bengel",
+        "Racker",
+        "Stricher"
+      ],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000022513344785121375,
+    "cases": {
+      "na": {
+        "plural": "pillos",
+        "singular": "pillo"
+      }
+    },
+    "gender": "m"
+  },
+  {
+    "lemma": "pillo",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [
+        "Bengel",
+        "Racker",
+        "Stricher"
+      ],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000022513344785121375,
+    "cases": {
+      "na": {
+        "plural": "pillas",
+        "singular": "pilla"
+      }
+    },
+    "gender": "f"
+  },
+  {
+    "lemma": "pisotear",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000022513344785121375,
+    "future": {
+      "fpp": "pisotearemos",
+      "fps": "pisotearé",
+      "spp": "pisotearéis",
+      "sps": "pisotearás",
+      "tpp": "pisotearán",
+      "tps": "pisoteará"
+    },
+    "gerund": "pisoteando",
+    "imperative": {
+      "spp": "pisotead",
+      "sps": "pisotea"
+    },
+    "imperfect": {
+      "fpp": "pisoteábamos",
+      "fps": "pisoteaba",
+      "spp": "pisoteabais",
+      "sps": "pisoteabas",
+      "tpp": "pisoteaban",
+      "tps": "pisoteaba"
+    },
+    "modal": false,
+    "participle": "pisoteado",
+    "present": {
+      "fpp": "pisoteamos",
+      "fps": "pisoteo",
+      "spp": "pisoteáis",
+      "sps": "pisoteas",
+      "tpp": "pisotean",
+      "tps": "pisotea"
+    },
+    "preterite": {
+      "fpp": "pisoteamos",
+      "fps": "pisoteé",
+      "spp": "pisoteasteis",
+      "sps": "pisoteaste",
+      "tpp": "pisotearon",
+      "tps": "pisoteó"
+    },
+    "pronomial": false
+  },
+  {
+    "lemma": "pistacho",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000022513344785121375,
+    "cases": {
+      "na": {
+        "plural": "pistachos",
+        "singular": "pistacho"
+      }
+    },
+    "gender": "m"
+  },
+  {
+    "lemma": "pito",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [
+        "Pfeife"
+      ],
+      "en": [
+        "whistle"
+      ],
+      "es": []
+    },
+    "frequency": 0.000022513344785121375,
+    "cases": {
+      "na": {
+        "plural": "pitos",
+        "singular": "pito"
       }
     },
     "gender": "m"

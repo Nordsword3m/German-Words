@@ -1,155 +1,5 @@
 [
   {
-    "lemma": "rascarse",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [
-        "jucken",
-        "kratzen",
-        "radieren",
-        "ritzen",
-        "schaben",
-        "schrapen"
-      ],
-      "en": [
-        "itch",
-        "scrape",
-        "scratch",
-        "squawk"
-      ],
-      "es": []
-    },
-    "frequency": 0.0000720427033123884,
-    "future": {
-      "fpp": "nos rascaremos",
-      "fps": "me rascaré",
-      "spp": "os rascaréis",
-      "sps": "te rascarás",
-      "tpp": "se rascarán",
-      "tps": "se rascará"
-    },
-    "gerund": "rascándose",
-    "imperative": {
-      "spp": "rascaos",
-      "sps": "ráscate"
-    },
-    "imperfect": {
-      "fpp": "nos rascábamos",
-      "fps": "me rascaba",
-      "spp": "os rascabais",
-      "sps": "te rascabas",
-      "tpp": "se rascaban",
-      "tps": "se rascaba"
-    },
-    "modal": false,
-    "participle": "rascado",
-    "present": {
-      "fpp": "nos rascamos",
-      "fps": "me rasco",
-      "spp": "os rascáis",
-      "sps": "te rascas",
-      "tpp": "se rascan",
-      "tps": "se rasca"
-    },
-    "preterite": {
-      "fpp": "nos rascamos",
-      "fps": "me rasqué",
-      "spp": "os rascasteis",
-      "sps": "te rascaste",
-      "tpp": "se rascaron",
-      "tps": "se rascó"
-    },
-    "pronomial": true
-  },
-  {
-    "lemma": "refrescar",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.0000720427033123884,
-    "future": {
-      "fpp": "refrescaremos",
-      "fps": "refrescaré",
-      "spp": "refrescaréis",
-      "sps": "refrescarás",
-      "tpp": "refrescarán",
-      "tps": "refrescará"
-    },
-    "gerund": "refrescando",
-    "imperative": {
-      "spp": "refrescad",
-      "sps": "refresca"
-    },
-    "imperfect": {
-      "fpp": "refrescábamos",
-      "fps": "refrescaba",
-      "spp": "refrescabais",
-      "sps": "refrescabas",
-      "tpp": "refrescaban",
-      "tps": "refrescaba"
-    },
-    "modal": false,
-    "participle": "refrescado",
-    "present": {
-      "fpp": "refrescamos",
-      "fps": "refresco",
-      "spp": "refrescáis",
-      "sps": "refrescas",
-      "tpp": "refrescan",
-      "tps": "refresca"
-    },
-    "preterite": {
-      "fpp": "refrescamos",
-      "fps": "refresqué",
-      "spp": "refrescasteis",
-      "sps": "refrescaste",
-      "tpp": "refrescaron",
-      "tps": "refrescó"
-    },
-    "pronomial": false
-  },
-  {
-    "lemma": "repúblico",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.0000720427033123884,
-    "cases": {
-      "na": {
-        "plural": "repúblicos",
-        "singular": "repúblico"
-      }
-    },
-    "gender": "m"
-  },
-  {
-    "lemma": "repúblico",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.0000720427033123884,
-    "cases": {
-      "na": {
-        "plural": "repúblicas",
-        "singular": "república"
-      }
-    },
-    "gender": "f"
-  },
-  {
     "lemma": "salvarse",
     "language": "es",
     "type": "verb",
@@ -28636,5 +28486,123 @@
       "tps": "se mezcló"
     },
     "pronomial": true
+  },
+  {
+    "lemma": "minúsculo",
+    "language": "es",
+    "type": "adjective",
+    "translations": {
+      "de": [],
+      "en": [
+        "minuscule"
+      ],
+      "es": []
+    },
+    "frequency": 0.000049529358527267024,
+    "commonNouns": [
+      "cantidad"
+    ],
+    "forms": {
+      "na": {
+        "f": "minúscula",
+        "fp": "minúsculas",
+        "m": "minúsculo",
+        "p": "minúsculos"
+      }
+    },
+    "invariable": false
+  },
+  {
+    "lemma": "montarse",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000049529358527267024,
+    "future": {
+      "fpp": "nos montaremos",
+      "fps": "me montaré",
+      "spp": "os montaréis",
+      "sps": "te montarás",
+      "tpp": "se montarán",
+      "tps": "se montará"
+    },
+    "gerund": "montándose",
+    "imperative": {
+      "spp": "montaos",
+      "sps": "móntate"
+    },
+    "imperfect": {
+      "fpp": "nos montábamos",
+      "fps": "me montaba",
+      "spp": "os montabais",
+      "sps": "te montabas",
+      "tpp": "se montaban",
+      "tps": "se montaba"
+    },
+    "modal": false,
+    "participle": "montado",
+    "present": {
+      "fpp": "nos montamos",
+      "fps": "me monto",
+      "spp": "os montáis",
+      "sps": "te montas",
+      "tpp": "se montan",
+      "tps": "se monta"
+    },
+    "preterite": {
+      "fpp": "nos montamos",
+      "fps": "me monté",
+      "spp": "os montasteis",
+      "sps": "te montaste",
+      "tpp": "se montaron",
+      "tps": "se montó"
+    },
+    "pronomial": true
+  },
+  {
+    "lemma": "mudanza",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [
+        "Umzug"
+      ],
+      "en": [
+        "removal"
+      ],
+      "es": []
+    },
+    "frequency": 0.000049529358527267024,
+    "cases": {
+      "na": {
+        "plural": "mudanzas",
+        "singular": "mudanza"
+      }
+    },
+    "gender": "f"
+  },
+  {
+    "lemma": "muelle",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [
+        "dock"
+      ],
+      "es": []
+    },
+    "frequency": 0.000049529358527267024,
+    "cases": {
+      "na": {
+        "plural": "muelles",
+        "singular": "muelle"
+      }
+    },
+    "gender": "m"
   }
 ]
