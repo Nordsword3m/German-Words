@@ -1,5 +1,44 @@
 [
   {
+    "lemma": "carcinógeno",
+    "language": "es",
+    "type": "adjective",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000004502668957024276,
+    "commonNouns": [],
+    "forms": {
+      "na": {
+        "f": "carcinógena",
+        "fp": "carcinógenas",
+        "m": "carcinógeno",
+        "p": "carcinógenos"
+      }
+    },
+    "invariable": false
+  },
+  {
+    "lemma": "carcoma",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000004502668957024276,
+    "cases": {
+      "na": {
+        "plural": "carcomas",
+        "singular": "carcoma"
+      }
+    },
+    "gender": "f"
+  },
+  {
     "lemma": "carcomer",
     "language": "es",
     "type": "verb",
@@ -4284,7 +4323,7 @@
     "frequency": 0.000004502668957024276,
     "future": {
       "fpp": "confinaremos",
-      "fps": "confinaré",
+      "fps": "confinare",
       "spp": "confinaréis",
       "sps": "confinarás",
       "tpp": "confinarán",
@@ -4475,7 +4514,7 @@
     },
     "imperfect": {
       "fpp": "congregábamos",
-      "fps": "congregaba",
+      "fps": "congregara",
       "spp": "congregabais",
       "sps": "congregabas",
       "tpp": "congregaban",
@@ -4488,7 +4527,7 @@
       "fps": "congrego",
       "spp": "congregáis",
       "sps": "congregás",
-      "tpp": "congregan",
+      "tpp": "congreguen",
       "tps": "congrega"
     },
     "preterite": {
@@ -7687,7 +7726,7 @@
     "frequency": 0.000004502668957024276,
     "future": {
       "fpp": "declamaremos",
-      "fps": "declamaré",
+      "fps": "declamare",
       "spp": "declamaréis",
       "sps": "declamarás",
       "tpp": "declamarán",
@@ -7904,7 +7943,7 @@
     "frequency": 0.000004502668957024276,
     "future": {
       "fpp": "deformaremos",
-      "fps": "deformaré",
+      "fps": "deformare",
       "spp": "deformaréis",
       "sps": "deformarás",
       "tpp": "deformarán",
@@ -8166,7 +8205,7 @@
     "frequency": 0.000004502668957024276,
     "future": {
       "fpp": "delimitaremos",
-      "fps": "delimitaré",
+      "fps": "delimitare",
       "spp": "delimitaréis",
       "sps": "delimitarás",
       "tpp": "delimitarán",
@@ -8580,57 +8619,6 @@
       }
     },
     "invariable": false
-  },
-  {
-    "lemma": "desaguar",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000004502668957024276,
-    "future": {
-      "fpp": "desaguaremos",
-      "fps": "desaguaré",
-      "spp": "desaguaréis",
-      "sps": "desaguarás",
-      "tpp": "desaguarán",
-      "tps": "desaguará"
-    },
-    "gerund": "desaguando",
-    "imperative": {
-      "spp": "desaguad",
-      "sps": "desagua"
-    },
-    "imperfect": {
-      "fpp": "desaguábamos",
-      "fps": "desaguaba",
-      "spp": "desaguabais",
-      "sps": "desaguabas",
-      "tpp": "desaguaban",
-      "tps": "desaguaba"
-    },
-    "modal": false,
-    "participle": "desaguado",
-    "present": {
-      "fpp": "desaguamos",
-      "fps": "desagüe",
-      "spp": "desaguáis",
-      "sps": "desaguas",
-      "tpp": "desaguan",
-      "tps": "desagua"
-    },
-    "preterite": {
-      "fpp": "desaguamos",
-      "fps": "desagüé",
-      "spp": "desaguasteis",
-      "sps": "desaguaste",
-      "tpp": "desaguaron",
-      "tps": "desaguó"
-    },
-    "pronomial": false
   },
   {
     "lemma": "desalentar",
@@ -9694,57 +9682,6 @@
     "gender": "f"
   },
   {
-    "lemma": "desembuchar",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000004502668957024276,
-    "future": {
-      "fpp": "desembucharemos",
-      "fps": "desembucharé",
-      "spp": "desembucharéis",
-      "sps": "desembucharás",
-      "tpp": "desembucharán",
-      "tps": "desembuchará"
-    },
-    "gerund": "desembuchando",
-    "imperative": {
-      "spp": "desembuchad",
-      "sps": "desembucha"
-    },
-    "imperfect": {
-      "fpp": "desembuchábamos",
-      "fps": "desembuchaba",
-      "spp": "desembuchabais",
-      "sps": "desembuchabas",
-      "tpp": "desembuchaban",
-      "tps": "desembuchaba"
-    },
-    "modal": false,
-    "participle": "desembuchado",
-    "present": {
-      "fpp": "desembuchamos",
-      "fps": "desembucho",
-      "spp": "desembucháis",
-      "sps": "desembuchás",
-      "tpp": "desembuchan",
-      "tps": "desembucha"
-    },
-    "preterite": {
-      "fpp": "desembuchamos",
-      "fps": "desembuché",
-      "spp": "desembuchasteis",
-      "sps": "desembuchaste",
-      "tpp": "desembucharon",
-      "tps": "desembuchó"
-    },
-    "pronomial": false
-  },
-  {
     "lemma": "desencajar",
     "language": "es",
     "type": "verb",
@@ -9808,11 +9745,11 @@
     },
     "frequency": 0.000004502668957024276,
     "future": {
-      "fpp": "desencuadernaremos",
+      "fpp": "desencuadernáremos",
       "fps": "desencuadernaré",
       "spp": "desencuadernaréis",
       "sps": "desencuadernarás",
-      "tpp": "desencuadernarán",
+      "tpp": "desencuadernaren",
       "tps": "desencuadernará"
     },
     "gerund": "desencuadernando",
@@ -9822,7 +9759,7 @@
     },
     "imperfect": {
       "fpp": "desencuadernábamos",
-      "fps": "desencuadernaba",
+      "fps": "desencuadernase",
       "spp": "desencuadernabais",
       "sps": "desencuadernabas",
       "tpp": "desencuadernaban",
@@ -9835,7 +9772,7 @@
       "fps": "desencuaderno",
       "spp": "desencuadernáis",
       "sps": "desencuadernas",
-      "tpp": "desencuadernan",
+      "tpp": "desencuadernen",
       "tps": "desencuaderna"
     },
     "preterite": {
@@ -9920,9 +9857,9 @@
     "future": {
       "fpp": "desenredaremos",
       "fps": "desenredaré",
-      "spp": "desenredaréis",
-      "sps": "desenredarás",
-      "tpp": "desenredarán",
+      "spp": "desenredareis",
+      "sps": "desenredares",
+      "tpp": "desenredaren",
       "tps": "desenredará"
     },
     "gerund": "desenredando",
@@ -9931,10 +9868,10 @@
       "sps": "desenreda"
     },
     "imperfect": {
-      "fpp": "desenredábamos",
-      "fps": "desenredaba",
-      "spp": "desenredabais",
-      "sps": "desenredabas",
+      "fpp": "desenredáramos",
+      "fps": "desenredara",
+      "spp": "desenredarais",
+      "sps": "desenredases",
       "tpp": "desenredaban",
       "tps": "desenredaba"
     },
@@ -9945,7 +9882,7 @@
       "fps": "desenrede",
       "spp": "desenredáis",
       "sps": "desenredas",
-      "tpp": "desenredan",
+      "tpp": "desenreden",
       "tps": "desenreda"
     },
     "preterite": {
@@ -10234,11 +10171,11 @@
     },
     "frequency": 0.000004502668957024276,
     "future": {
-      "fpp": "desgastaremos",
+      "fpp": "desgastáremos",
       "fps": "desgastaré",
-      "spp": "desgastaréis",
+      "spp": "desgastareis",
       "sps": "desgastarás",
-      "tpp": "desgastarán",
+      "tpp": "desgastaren",
       "tps": "desgastará"
     },
     "gerund": "desgastando",
@@ -10247,11 +10184,11 @@
       "sps": "desgasta"
     },
     "imperfect": {
-      "fpp": "desgastábamos",
-      "fps": "desgastaba",
+      "fpp": "desgastáramos",
+      "fps": "desgastara",
       "spp": "desgastabais",
       "sps": "desgastabas",
-      "tpp": "desgastaban",
+      "tpp": "desgastaran",
       "tps": "desgastaba"
     },
     "modal": false,
@@ -10259,7 +10196,7 @@
     "present": {
       "fpp": "desgastamos",
       "fps": "desgasto",
-      "spp": "desgastáis",
+      "spp": "desgastéis",
       "sps": "desgastas",
       "tpp": "desgastan",
       "tps": "desgasta"
@@ -10286,7 +10223,7 @@
     "frequency": 0.000004502668957024276,
     "future": {
       "fpp": "desglosaremos",
-      "fps": "desglosaré",
+      "fps": "desglosare",
       "spp": "desglosaréis",
       "sps": "desglosarás",
       "tpp": "desglosarán",
@@ -10298,21 +10235,21 @@
       "sps": "desglosa"
     },
     "imperfect": {
-      "fpp": "desglosábamos",
+      "fpp": "desglosáramos",
       "fps": "desglosaba",
-      "spp": "desglosabais",
+      "spp": "desglosarais",
       "sps": "desglosabas",
-      "tpp": "desglosaban",
+      "tpp": "desglosasen",
       "tps": "desglosaba"
     },
     "modal": false,
     "participle": "desglosado",
     "present": {
-      "fpp": "desglosamos",
+      "fpp": "desglosemos",
       "fps": "desglose",
       "spp": "desglosáis",
       "sps": "desglosás",
-      "tpp": "desglosan",
+      "tpp": "desglosen",
       "tps": "desglosa"
     },
     "preterite": {
@@ -10336,10 +10273,10 @@
     },
     "frequency": 0.000004502668957024276,
     "future": {
-      "fpp": "desgranaremos",
-      "fps": "desgranaré",
-      "spp": "desgranaréis",
-      "sps": "desgranarás",
+      "fpp": "desgranáremos",
+      "fps": "desgranare",
+      "spp": "desgranareis",
+      "sps": "desgranares",
       "tpp": "desgranarán",
       "tps": "desgranará"
     },
@@ -10349,21 +10286,21 @@
       "sps": "desgrana"
     },
     "imperfect": {
-      "fpp": "desgranábamos",
-      "fps": "desgranaba",
+      "fpp": "desgranásemos",
+      "fps": "desgranara",
       "spp": "desgranabais",
       "sps": "desgranabas",
-      "tpp": "desgranaban",
+      "tpp": "desgranasen",
       "tps": "desgranaba"
     },
     "modal": false,
     "participle": "desgranado",
     "present": {
-      "fpp": "desgranamos",
+      "fpp": "desgranemos",
       "fps": "desgrano",
       "spp": "desgranáis",
       "sps": "desgranas",
-      "tpp": "desgranan",
+      "tpp": "desgranen",
       "tps": "desgrana"
     },
     "preterite": {
@@ -10407,7 +10344,7 @@
     },
     "frequency": 0.000004502668957024276,
     "future": {
-      "fpp": "desheredaremos",
+      "fpp": "desheredáremos",
       "fps": "desheredaré",
       "spp": "desheredaréis",
       "sps": "desheredarás",
@@ -10420,17 +10357,17 @@
       "sps": "deshereda"
     },
     "imperfect": {
-      "fpp": "desheredábamos",
+      "fpp": "desheredáramos",
       "fps": "desheredaba",
-      "spp": "desheredabais",
-      "sps": "desheredabas",
-      "tpp": "desheredaban",
+      "spp": "desheredarais",
+      "sps": "desheredaras",
+      "tpp": "desheredaran",
       "tps": "desheredaba"
     },
     "modal": false,
     "participle": "desheredado",
     "present": {
-      "fpp": "desheredamos",
+      "fpp": "desheredemos",
       "fps": "desheredo",
       "spp": "desheredáis",
       "sps": "desheredés",
@@ -10474,7 +10411,7 @@
       "fpp": "deshidratábamos",
       "fps": "deshidrataba",
       "spp": "deshidratabais",
-      "sps": "deshidratabas",
+      "sps": "deshidratases",
       "tpp": "deshidrataban",
       "tps": "deshidrataba"
     },
@@ -10679,7 +10616,7 @@
     },
     "frequency": 0.000004502668957024276,
     "future": {
-      "fpp": "desligaremos",
+      "fpp": "desligáremos",
       "fps": "desligaré",
       "spp": "desligaréis",
       "sps": "desligarás",
@@ -11034,10 +10971,10 @@
     },
     "frequency": 0.000004502668957024276,
     "future": {
-      "fpp": "desorientaremos",
-      "fps": "desorientaré",
+      "fpp": "desorientáremos",
+      "fps": "desorientare",
       "spp": "desorientaréis",
-      "sps": "desorientarás",
+      "sps": "desorientares",
       "tpp": "desorientarán",
       "tps": "desorientará"
     },
@@ -11047,17 +10984,17 @@
       "sps": "desorienta"
     },
     "imperfect": {
-      "fpp": "desorientábamos",
+      "fpp": "desorientásemos",
       "fps": "desorientaba",
-      "spp": "desorientabais",
-      "sps": "desorientabas",
+      "spp": "desorientarais",
+      "sps": "desorientaras",
       "tpp": "desorientaban",
       "tps": "desorientaba"
     },
     "modal": false,
     "participle": "desorientado",
     "present": {
-      "fpp": "desorientamos",
+      "fpp": "desorientemos",
       "fps": "desoriento",
       "spp": "desorientáis",
       "sps": "desorientás",
@@ -11139,7 +11076,7 @@
       "fpp": "despabilaremos",
       "fps": "despabilaré",
       "spp": "despabilaréis",
-      "sps": "despabilarás",
+      "sps": "despabilares",
       "tpp": "despabilarán",
       "tps": "despabilará"
     },
@@ -11485,7 +11422,7 @@
     "future": {
       "fpp": "desperdigaremos",
       "fps": "desperdigaré",
-      "spp": "desperdigaréis",
+      "spp": "desperdigareis",
       "sps": "desperdigarás",
       "tpp": "desperdigarán",
       "tps": "desperdigará"
@@ -11919,7 +11856,7 @@
     "frequency": 0.000004502668957024276,
     "future": {
       "fpp": "desquitaremos",
-      "fps": "desquitaré",
+      "fps": "desquitare",
       "spp": "desquitaréis",
       "sps": "desquitarás",
       "tpp": "desquitarán",
@@ -13975,7 +13912,7 @@
     "frequency": 0.000004502668957024276,
     "future": {
       "fpp": "doraremos",
-      "fps": "doraré",
+      "fps": "dorare",
       "spp": "doraréis",
       "sps": "dorarás",
       "tpp": "dorarán",
@@ -15767,11 +15704,11 @@
     },
     "frequency": 0.000004502668957024276,
     "future": {
-      "fpp": "encaminaremos",
+      "fpp": "encamináremos",
       "fps": "encaminaré",
       "spp": "encaminaréis",
-      "sps": "encaminarás",
-      "tpp": "encaminarán",
+      "sps": "encaminares",
+      "tpp": "encaminaren",
       "tps": "encaminará"
     },
     "gerund": "encaminando",
@@ -15782,8 +15719,8 @@
     "imperfect": {
       "fpp": "encaminábamos",
       "fps": "encaminaba",
-      "spp": "encaminabais",
-      "sps": "encaminabas",
+      "spp": "encaminarais",
+      "sps": "encaminases",
       "tpp": "encaminaban",
       "tps": "encaminaba"
     },
@@ -15794,7 +15731,7 @@
       "fps": "encamino",
       "spp": "encamináis",
       "sps": "encaminás",
-      "tpp": "encaminan",
+      "tpp": "encaminen",
       "tps": "encamina"
     },
     "preterite": {
@@ -17819,7 +17756,7 @@
     "frequency": 0.000004502668957024276,
     "future": {
       "fpp": "erosionaremos",
-      "fps": "erosionaré",
+      "fps": "erosionare",
       "spp": "erosionaréis",
       "sps": "erosionarás",
       "tpp": "erosionarán",
@@ -17834,7 +17771,7 @@
       "fpp": "erosionábamos",
       "fps": "erosionaba",
       "spp": "erosionabais",
-      "sps": "erosionabas",
+      "sps": "erosionases",
       "tpp": "erosionaban",
       "tps": "erosionaba"
     },
@@ -17934,7 +17871,7 @@
     },
     "imperfect": {
       "fpp": "escaldábamos",
-      "fps": "escaldaba",
+      "fps": "escaldara",
       "spp": "escaldabais",
       "sps": "escaldabas",
       "tpp": "escaldaban",
@@ -18007,7 +17944,7 @@
       "fpp": "escamondábamos",
       "fps": "escamondaba",
       "spp": "escamondabais",
-      "sps": "escamondabas",
+      "sps": "escamondaras",
       "tpp": "escamondaban",
       "tps": "escamondaba"
     },
@@ -18876,7 +18813,7 @@
     },
     "imperfect": {
       "fpp": "espesábamos",
-      "fps": "espesaba",
+      "fps": "espesara",
       "spp": "espesabais",
       "sps": "espesabas",
       "tpp": "espesaban",
@@ -20759,7 +20696,7 @@
     "present": {
       "fpp": "fanfarroneamos",
       "fps": "fanfarroneo",
-      "spp": "fanfarroneáis",
+      "spp": "fanfarroneéis",
       "sps": "fanfarroneas",
       "tpp": "fanfarronean",
       "tps": "fanfarronea"
@@ -25050,7 +24987,7 @@
     "imperfect": {
       "fpp": "herbábamos",
       "fps": "herbaba",
-      "spp": "herbabais",
+      "spp": "herbarais",
       "sps": "herbabas",
       "tpp": "herbaban",
       "tps": "herbaba"
@@ -25062,7 +24999,7 @@
       "fps": "hierbo",
       "spp": "herbáis",
       "sps": "hierbas",
-      "tpp": "hierban",
+      "tpp": "hierben",
       "tps": "hierba"
     },
     "preterite": {
@@ -25932,8 +25869,8 @@
     "frequency": 0.000004502668957024276,
     "future": {
       "fpp": "honestaremos",
-      "fps": "honestaré",
-      "spp": "honestaréis",
+      "fps": "honestare",
+      "spp": "honestareis",
       "sps": "honestarás",
       "tpp": "honestarán",
       "tps": "honestará"
@@ -26918,7 +26855,7 @@
     "frequency": 0.000004502668957024276,
     "future": {
       "fpp": "impregnaremos",
-      "fps": "impregnaré",
+      "fps": "impregnare",
       "spp": "impregnaréis",
       "sps": "impregnarás",
       "tpp": "impregnarán",
@@ -27213,7 +27150,7 @@
     "frequency": 0.000004502668957024276,
     "future": {
       "fpp": "imputaremos",
-      "fps": "imputaré",
+      "fps": "imputare",
       "spp": "imputaréis",
       "sps": "imputarás",
       "tpp": "imputarán",

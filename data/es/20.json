@@ -558,7 +558,7 @@
       "fps": "litigo",
       "spp": "litigáis",
       "sps": "litigás",
-      "tpp": "litigan",
+      "tpp": "litiguen",
       "tps": "litiga"
     },
     "preterite": {
@@ -1182,7 +1182,7 @@
     "frequency": 0.000002251334478512138,
     "future": {
       "fpp": "lucraremos",
-      "fps": "lucraré",
+      "fps": "lucrare",
       "spp": "lucraréis",
       "sps": "lucrarás",
       "tpp": "lucrarán",
@@ -4450,7 +4450,7 @@
     },
     "frequency": 0.000002251334478512138,
     "future": {
-      "fpp": "menoscabaremos",
+      "fpp": "menoscabáremos",
       "fps": "menoscabaré",
       "spp": "menoscabaréis",
       "sps": "menoscabarás",
@@ -4473,7 +4473,7 @@
     "modal": false,
     "participle": "menoscabado",
     "present": {
-      "fpp": "menoscabamos",
+      "fpp": "menoscabemos",
       "fps": "menoscabo",
       "spp": "menoscabáis",
       "sps": "menoscabas",
@@ -8808,6 +8808,41 @@
     "gender": "m"
   },
   {
+    "lemma": "neviscar",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000002251334478512138,
+    "future": {
+      "tpp": "neviscarán",
+      "tps": "neviscará"
+    },
+    "gerund": "neviscando",
+    "imperative": {
+      "spp": "",
+      "sps": ""
+    },
+    "imperfect": {
+      "tpp": "neviscaban",
+      "tps": "neviscaba"
+    },
+    "modal": false,
+    "participle": "neviscado",
+    "present": {
+      "tpp": "neviscan",
+      "tps": "nevisca"
+    },
+    "preterite": {
+      "tpp": "neviscaron",
+      "tps": "neviscó"
+    },
+    "pronomial": false
+  },
+  {
     "lemma": "nexo",
     "language": "es",
     "type": "noun",
@@ -10207,7 +10242,7 @@
     "present": {
       "fpp": "olisqueamos",
       "fps": "olisqueo",
-      "spp": "olisqueáis",
+      "spp": "olisqueéis",
       "sps": "olisqueas",
       "tpp": "olisquean",
       "tps": "olisquea"
@@ -10494,7 +10529,7 @@
     "frequency": 0.000002251334478512138,
     "future": {
       "fpp": "ondularemos",
-      "fps": "ondularé",
+      "fps": "ondulare",
       "spp": "ondularéis",
       "sps": "ondularás",
       "tpp": "ondularán",
@@ -12014,7 +12049,7 @@
     "modal": false,
     "participle": "pajeado",
     "present": {
-      "fpp": "pajeamos",
+      "fpp": "pajeemos",
       "fps": "pajeo",
       "spp": "pajeáis",
       "sps": "pajeas",
@@ -14859,7 +14894,7 @@
       "sps": "pelotudea"
     },
     "imperfect": {
-      "fpp": "pelotudeábamos",
+      "fpp": "pelotudeáramos",
       "fps": "pelotudeaba",
       "spp": "pelotudeabais",
       "sps": "pelotudeabas",
@@ -15976,7 +16011,7 @@
     "present": {
       "fpp": "pervertimos",
       "fps": "pervierto",
-      "spp": "pervertís",
+      "spp": "pervirtáis",
       "sps": "perviertes",
       "tpp": "pervierten",
       "tps": "pervierte"
@@ -16893,10 +16928,10 @@
     "frequency": 0.000002251334478512138,
     "future": {
       "fpp": "pilotearemos",
-      "fps": "pilotearé",
-      "spp": "pilotearéis",
+      "fps": "piloteare",
+      "spp": "piloteareis",
       "sps": "pilotearás",
-      "tpp": "pilotearán",
+      "tpp": "pilotearen",
       "tps": "piloteará"
     },
     "gerund": "piloteando",
@@ -16906,7 +16941,7 @@
     },
     "imperfect": {
       "fpp": "piloteábamos",
-      "fps": "piloteaba",
+      "fps": "piloteara",
       "spp": "piloteabais",
       "sps": "piloteabas",
       "tpp": "piloteaban",
@@ -16915,7 +16950,7 @@
     "modal": false,
     "participle": "piloteado",
     "present": {
-      "fpp": "piloteamos",
+      "fpp": "piloteemos",
       "fps": "piloteo",
       "spp": "piloteáis",
       "sps": "piloteás",
@@ -17061,6 +17096,41 @@
       }
     },
     "gender": "f"
+  },
+  {
+    "lemma": "pintear",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000002251334478512138,
+    "future": {
+      "tpp": "pintearán",
+      "tps": "pinteará"
+    },
+    "gerund": "pinteando",
+    "imperative": {
+      "spp": "",
+      "sps": ""
+    },
+    "imperfect": {
+      "tpp": "pinteaban",
+      "tps": "pinteaba"
+    },
+    "modal": false,
+    "participle": "pinteado",
+    "present": {
+      "tpp": "pintean",
+      "tps": "pintea"
+    },
+    "preterite": {
+      "tpp": "pintearon",
+      "tps": "pinteó"
+    },
+    "pronomial": false
   },
   {
     "lemma": "pinturero",
@@ -19004,8 +19074,8 @@
     },
     "imperfect": {
       "fpp": "posicionábamos",
-      "fps": "posicionaba",
-      "spp": "posicionabais",
+      "fps": "posicionara",
+      "spp": "posicionarais",
       "sps": "posicionabas",
       "tpp": "posicionaban",
       "tps": "posicionaba"
@@ -19017,7 +19087,7 @@
       "fps": "posiciono",
       "spp": "posicionáis",
       "sps": "posiciones",
-      "tpp": "posicionan",
+      "tpp": "posicionen",
       "tps": "posiciona"
     },
     "preterite": {
@@ -19346,7 +19416,7 @@
       "sps": "potabiliza"
     },
     "imperfect": {
-      "fpp": "potabilizábamos",
+      "fpp": "potabilizáramos",
       "fps": "potabilizaba",
       "spp": "potabilizabais",
       "sps": "potabilizabas",
@@ -19409,7 +19479,7 @@
     "frequency": 0.000002251334478512138,
     "future": {
       "fpp": "potaremos",
-      "fps": "potaré",
+      "fps": "potare",
       "spp": "potaréis",
       "sps": "potarás",
       "tpp": "potarán",
@@ -20873,10 +20943,10 @@
     "frequency": 0.000002251334478512138,
     "future": {
       "fpp": "prologaremos",
-      "fps": "prologaré",
+      "fps": "prologare",
       "spp": "prologaréis",
       "sps": "prologarás",
-      "tpp": "prologarán",
+      "tpp": "prologaren",
       "tps": "prologará"
     },
     "gerund": "prologando",
@@ -20888,18 +20958,18 @@
       "fpp": "prologábamos",
       "fps": "prologaba",
       "spp": "prologabais",
-      "sps": "prologabas",
+      "sps": "prologaras",
       "tpp": "prologaban",
       "tps": "prologaba"
     },
     "modal": false,
     "participle": "prologado",
     "present": {
-      "fpp": "prologamos",
+      "fpp": "prologuemos",
       "fps": "prologo",
       "spp": "prologáis",
       "sps": "prologás",
-      "tpp": "prologan",
+      "tpp": "prologuen",
       "tps": "prologa"
     },
     "preterite": {
@@ -21036,7 +21106,7 @@
       "fps": "propaso",
       "spp": "propasáis",
       "sps": "propasas",
-      "tpp": "propasan",
+      "tpp": "propasen",
       "tps": "propasa"
     },
     "preterite": {
@@ -21197,8 +21267,8 @@
     "imperfect": {
       "fpp": "prorrogábamos",
       "fps": "prorrogaba",
-      "spp": "prorrogabais",
-      "sps": "prorrogabas",
+      "spp": "prorrogarais",
+      "sps": "prorrogaras",
       "tpp": "prorrogaban",
       "tps": "prorrogaba"
     },
@@ -21258,7 +21328,7 @@
     "present": {
       "fpp": "proscribimos",
       "fps": "proscribo",
-      "spp": "proscribís",
+      "spp": "proscribáis",
       "sps": "proscribís",
       "tpp": "proscriben",
       "tps": "proscribe"
@@ -22191,7 +22261,7 @@
       "fps": "punte",
       "spp": "puntáis",
       "sps": "puntas",
-      "tpp": "puntan",
+      "tpp": "punten",
       "tps": "punta"
     },
     "preterite": {
@@ -22259,9 +22329,9 @@
     },
     "frequency": 0.000002251334478512138,
     "future": {
-      "fpp": "puntualizaremos",
+      "fpp": "puntualizáremos",
       "fps": "puntualizaré",
-      "spp": "puntualizaréis",
+      "spp": "puntualizareis",
       "sps": "puntualizarás",
       "tpp": "puntualizarán",
       "tps": "puntualizará"
@@ -22274,7 +22344,7 @@
     "imperfect": {
       "fpp": "puntualizábamos",
       "fps": "puntualizaba",
-      "spp": "puntualizabais",
+      "spp": "puntualizarais",
       "sps": "puntualizabas",
       "tpp": "puntualizaban",
       "tps": "puntualizaba"
@@ -23508,11 +23578,11 @@
     "modal": false,
     "participle": "raído",
     "present": {
-      "fpp": "raemos",
+      "fpp": "raigamos",
       "fps": "raigo",
-      "spp": "raéis",
+      "spp": "rayáis",
       "sps": "rayas",
-      "tpp": "raen",
+      "tpp": "rayan",
       "tps": "rae"
     },
     "preterite": {
@@ -24204,9 +24274,9 @@
     },
     "imperfect": {
       "fpp": "rebalsábamos",
-      "fps": "rebalsaba",
+      "fps": "rebalsara",
       "spp": "rebalsabais",
-      "sps": "rebalsabas",
+      "sps": "rebalsaras",
       "tpp": "rebalsaban",
       "tps": "rebalsaba"
     },
@@ -24229,74 +24299,5 @@
       "tps": "rebalsó"
     },
     "pronomial": false
-  },
-  {
-    "lemma": "rebatar",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000002251334478512138,
-    "future": {
-      "fpp": "rebataremos",
-      "fps": "rebataré",
-      "spp": "rebataréis",
-      "sps": "rebatarás",
-      "tpp": "rebatarán",
-      "tps": "rebatará"
-    },
-    "gerund": "rebatando",
-    "imperative": {
-      "spp": "rebatad",
-      "sps": "rebata"
-    },
-    "imperfect": {
-      "fpp": "rebatábamos",
-      "fps": "rebataba",
-      "spp": "rebatabais",
-      "sps": "rebatabas",
-      "tpp": "rebataban",
-      "tps": "rebataba"
-    },
-    "modal": false,
-    "participle": "rebatado",
-    "present": {
-      "fpp": "rebatamos",
-      "fps": "rebato",
-      "spp": "rebatáis",
-      "sps": "rebatas",
-      "tpp": "rebatan",
-      "tps": "rebata"
-    },
-    "preterite": {
-      "fpp": "rebatamos",
-      "fps": "rebaté",
-      "spp": "rebatasteis",
-      "sps": "rebataste",
-      "tpp": "rebataron",
-      "tps": "rebató"
-    },
-    "pronomial": false
-  },
-  {
-    "lemma": "rebatiña",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000002251334478512138,
-    "cases": {
-      "na": {
-        "plural": "rebatiñas",
-        "singular": "rebatiña"
-      }
-    },
-    "gender": "f"
   }
 ]

@@ -1,45 +1,5 @@
 [
   {
-    "lemma": "marioneta",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.0000720427033123884,
-    "cases": {
-      "na": {
-        "plural": "marionetas",
-        "singular": "marioneta"
-      }
-    },
-    "gender": "f"
-  },
-  {
-    "lemma": "miga",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [
-        "Krümel"
-      ],
-      "en": [
-        "crumb"
-      ],
-      "es": []
-    },
-    "frequency": 0.0000720427033123884,
-    "cases": {
-      "na": {
-        "plural": "migas",
-        "singular": "miga"
-      }
-    },
-    "gender": "f"
-  },
-  {
     "lemma": "molino",
     "language": "es",
     "type": "noun",
@@ -1005,7 +965,7 @@
     "frequency": 0.00006979136883387627,
     "future": {
       "fpp": "burlaremos",
-      "fps": "burlaré",
+      "fps": "burlare",
       "spp": "burlaréis",
       "sps": "burlarás",
       "tpp": "burlarán",
@@ -1668,6 +1628,60 @@
       "tps": "se extinguió"
     },
     "pronomial": true
+  },
+  {
+    "lemma": "facilitar",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [
+        "enable",
+        "facilitate"
+      ],
+      "es": []
+    },
+    "frequency": 0.00006979136883387627,
+    "future": {
+      "fpp": "facilitaremos",
+      "fps": "facilitare",
+      "spp": "facilitaréis",
+      "sps": "facilitarás",
+      "tpp": "facilitarán",
+      "tps": "facilitará"
+    },
+    "gerund": "facilitando",
+    "imperative": {
+      "spp": "facilitad",
+      "sps": "facilita"
+    },
+    "imperfect": {
+      "fpp": "facilitábamos",
+      "fps": "facilitaba",
+      "spp": "facilitabais",
+      "sps": "facilitabas",
+      "tpp": "facilitaban",
+      "tps": "facilitaba"
+    },
+    "modal": false,
+    "participle": "facilitado",
+    "present": {
+      "fpp": "facilitamos",
+      "fps": "facilito",
+      "spp": "facilitáis",
+      "sps": "facilitas",
+      "tpp": "facilitan",
+      "tps": "facilita"
+    },
+    "preterite": {
+      "fpp": "facilitamos",
+      "fps": "facilité",
+      "spp": "facilitasteis",
+      "sps": "facilitaste",
+      "tpp": "facilitaron",
+      "tps": "facilitó"
+    },
+    "pronomial": false
   },
   {
     "lemma": "feroz",
@@ -4510,7 +4524,7 @@
     "future": {
       "fpp": "prevaleceremos",
       "fps": "prevaleceré",
-      "spp": "prevaleceréis",
+      "spp": "prevaleciereis",
       "sps": "prevalecerás",
       "tpp": "prevalecerán",
       "tps": "prevalecerá"
@@ -4567,61 +4581,6 @@
       }
     },
     "gender": "m"
-  },
-  {
-    "lemma": "reclamar",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [
-        "anspruch"
-      ],
-      "en": [
-        "demand"
-      ],
-      "es": []
-    },
-    "frequency": 0.00006754003435536413,
-    "future": {
-      "fpp": "reclamaremos",
-      "fps": "reclamaré",
-      "spp": "reclamaréis",
-      "sps": "reclamarás",
-      "tpp": "reclamarán",
-      "tps": "reclamará"
-    },
-    "gerund": "reclamando",
-    "imperative": {
-      "spp": "reclamad",
-      "sps": "reclama"
-    },
-    "imperfect": {
-      "fpp": "reclamábamos",
-      "fps": "reclamaba",
-      "spp": "reclamabais",
-      "sps": "reclamabas",
-      "tpp": "reclamaban",
-      "tps": "reclamaba"
-    },
-    "modal": false,
-    "participle": "reclamado",
-    "present": {
-      "fpp": "reclamamos",
-      "fps": "reclamo",
-      "spp": "reclamáis",
-      "sps": "reclamas",
-      "tpp": "reclaman",
-      "tps": "reclama"
-    },
-    "preterite": {
-      "fpp": "reclamamos",
-      "fps": "reclamé",
-      "spp": "reclamasteis",
-      "sps": "reclamaste",
-      "tpp": "reclamaron",
-      "tps": "reclamó"
-    },
-    "pronomial": false
   },
   {
     "lemma": "regañar",
@@ -5927,7 +5886,7 @@
     "frequency": 0.00006528869987685199,
     "future": {
       "fpp": "consolaremos",
-      "fps": "consolaré",
+      "fps": "consolare",
       "spp": "consolaréis",
       "sps": "consolarás",
       "tpp": "consolarán",
@@ -6073,7 +6032,7 @@
     "present": {
       "fpp": "debatimos",
       "fps": "debato",
-      "spp": "debatís",
+      "spp": "debatáis",
       "sps": "debates",
       "tpp": "debaten",
       "tps": "debate"
@@ -6334,6 +6293,57 @@
     "pronomial": true
   },
   {
+    "lemma": "elijar",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.00006528869987685199,
+    "future": {
+      "fpp": "elijaremos",
+      "fps": "elijaré",
+      "spp": "elijaréis",
+      "sps": "elijarás",
+      "tpp": "elijarán",
+      "tps": "elijará"
+    },
+    "gerund": "elijando",
+    "imperative": {
+      "spp": "elijad",
+      "sps": "elija"
+    },
+    "imperfect": {
+      "fpp": "elijábamos",
+      "fps": "elijaba",
+      "spp": "elijabais",
+      "sps": "elijabas",
+      "tpp": "elijaban",
+      "tps": "elijaba"
+    },
+    "modal": false,
+    "participle": "elijado",
+    "present": {
+      "fpp": "elijemos",
+      "fps": "elije",
+      "spp": "elijéis",
+      "sps": "elijés",
+      "tpp": "elijen",
+      "tps": "elija"
+    },
+    "preterite": {
+      "fpp": "elijamos",
+      "fps": "elijé",
+      "spp": "elijasteis",
+      "sps": "elijaste",
+      "tpp": "elijaron",
+      "tps": "elijó"
+    },
+    "pronomial": false
+  },
+  {
     "lemma": "entendimiento",
     "language": "es",
     "type": "noun",
@@ -6381,7 +6391,7 @@
       "sps": "entristece"
     },
     "imperfect": {
-      "fpp": "entristecíamos",
+      "fpp": "entristeciéramos",
       "fps": "entristecía",
       "spp": "entristecíais",
       "sps": "entristecías",
@@ -9019,57 +9029,6 @@
     "pronomial": true
   },
   {
-    "lemma": "elevar",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.00006303736539833985,
-    "future": {
-      "fpp": "elevaremos",
-      "fps": "elevaré",
-      "spp": "elevaréis",
-      "sps": "elevarás",
-      "tpp": "elevarán",
-      "tps": "elevará"
-    },
-    "gerund": "elevando",
-    "imperative": {
-      "spp": "elevad",
-      "sps": "eleva"
-    },
-    "imperfect": {
-      "fpp": "elevábamos",
-      "fps": "elevaba",
-      "spp": "elevabais",
-      "sps": "elevabas",
-      "tpp": "elevaban",
-      "tps": "elevaba"
-    },
-    "modal": false,
-    "participle": "elevado",
-    "present": {
-      "fpp": "elevamos",
-      "fps": "elevo",
-      "spp": "eleváis",
-      "sps": "elevas",
-      "tpp": "elevan",
-      "tps": "eleva"
-    },
-    "preterite": {
-      "fpp": "elevamos",
-      "fps": "elevé",
-      "spp": "elevasteis",
-      "sps": "elevaste",
-      "tpp": "elevaron",
-      "tps": "elevó"
-    },
-    "pronomial": false
-  },
-  {
     "lemma": "empate",
     "language": "es",
     "type": "noun",
@@ -10010,7 +9969,7 @@
     "frequency": 0.00006303736539833985,
     "future": {
       "fpp": "portaremos",
-      "fps": "portaré",
+      "fps": "portare",
       "spp": "portaréis",
       "sps": "portarás",
       "tpp": "portarán",
@@ -10547,7 +10506,7 @@
     "present": {
       "fpp": "transcurrimos",
       "fps": "transcurro",
-      "spp": "transcurrís",
+      "spp": "transcurráis",
       "sps": "transcurres",
       "tpp": "transcurren",
       "tps": "transcurre"
@@ -12711,57 +12670,6 @@
     "gender": "f"
   },
   {
-    "lemma": "orar",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.00006078603091982771,
-    "future": {
-      "fpp": "oraremos",
-      "fps": "oraré",
-      "spp": "oraréis",
-      "sps": "orarás",
-      "tpp": "orarán",
-      "tps": "orará"
-    },
-    "gerund": "orando",
-    "imperative": {
-      "spp": "orad",
-      "sps": "ora"
-    },
-    "imperfect": {
-      "fpp": "orábamos",
-      "fps": "oraba",
-      "spp": "orabais",
-      "sps": "orabas",
-      "tpp": "oraban",
-      "tps": "oraba"
-    },
-    "modal": false,
-    "participle": "orado",
-    "present": {
-      "fpp": "oramos",
-      "fps": "oro",
-      "spp": "oráis",
-      "sps": "oras",
-      "tpp": "oran",
-      "tps": "ora"
-    },
-    "preterite": {
-      "fpp": "oramos",
-      "fps": "oré",
-      "spp": "orasteis",
-      "sps": "oraste",
-      "tpp": "oraron",
-      "tps": "oró"
-    },
-    "pronomial": false
-  },
-  {
     "lemma": "ordinario",
     "language": "es",
     "type": "adjective",
@@ -14311,57 +14219,6 @@
       }
     },
     "gender": "m"
-  },
-  {
-    "lemma": "citar",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.00005853469644131557,
-    "future": {
-      "fpp": "citaremos",
-      "fps": "citaré",
-      "spp": "citaréis",
-      "sps": "citarás",
-      "tpp": "citarán",
-      "tps": "citará"
-    },
-    "gerund": "citando",
-    "imperative": {
-      "spp": "citad",
-      "sps": "cita"
-    },
-    "imperfect": {
-      "fpp": "citábamos",
-      "fps": "citaba",
-      "spp": "citabais",
-      "sps": "citabas",
-      "tpp": "citaban",
-      "tps": "citaba"
-    },
-    "modal": false,
-    "participle": "citado",
-    "present": {
-      "fpp": "citamos",
-      "fps": "cite",
-      "spp": "citáis",
-      "sps": "citas",
-      "tpp": "citan",
-      "tps": "cita"
-    },
-    "preterite": {
-      "fpp": "citamos",
-      "fps": "cité",
-      "spp": "citasteis",
-      "sps": "citaste",
-      "tpp": "citaron",
-      "tps": "citó"
-    },
-    "pronomial": false
   },
   {
     "lemma": "clínica",
@@ -16142,61 +15999,6 @@
     "gender": "f"
   },
   {
-    "lemma": "perecer",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [
-        "die",
-        "pass away",
-        "perish"
-      ],
-      "es": []
-    },
-    "frequency": 0.00005853469644131557,
-    "future": {
-      "fpp": "pereceremos",
-      "fps": "pereceré",
-      "spp": "pereceréis",
-      "sps": "perecerás",
-      "tpp": "perecerán",
-      "tps": "perecerá"
-    },
-    "gerund": "pereciendo",
-    "imperative": {
-      "spp": "pereced",
-      "sps": "perece"
-    },
-    "imperfect": {
-      "fpp": "perecíamos",
-      "fps": "perecía",
-      "spp": "perecíais",
-      "sps": "perecías",
-      "tpp": "perecían",
-      "tps": "perecía"
-    },
-    "modal": false,
-    "participle": "perecido",
-    "present": {
-      "fpp": "perecemos",
-      "fps": "perezco",
-      "spp": "perecéis",
-      "sps": "pereces",
-      "tpp": "perecen",
-      "tps": "perece"
-    },
-    "preterite": {
-      "fpp": "perecimos",
-      "fps": "perecí",
-      "spp": "perecisteis",
-      "sps": "pereciste",
-      "tpp": "perecieron",
-      "tps": "pereció"
-    },
-    "pronomial": false
-  },
-  {
     "lemma": "persiana",
     "language": "es",
     "type": "noun",
@@ -16412,6 +16214,61 @@
       "tps": "se quebró"
     },
     "pronomial": true
+  },
+  {
+    "lemma": "reclamar",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [
+        "anspruch"
+      ],
+      "en": [
+        "demand"
+      ],
+      "es": []
+    },
+    "frequency": 0.00005853469644131557,
+    "future": {
+      "fpp": "reclamaremos",
+      "fps": "reclamare",
+      "spp": "reclamaréis",
+      "sps": "reclamarás",
+      "tpp": "reclamarán",
+      "tps": "reclamará"
+    },
+    "gerund": "reclamando",
+    "imperative": {
+      "spp": "reclamad",
+      "sps": "reclama"
+    },
+    "imperfect": {
+      "fpp": "reclamábamos",
+      "fps": "reclamaba",
+      "spp": "reclamabais",
+      "sps": "reclamabas",
+      "tpp": "reclamaban",
+      "tps": "reclamaba"
+    },
+    "modal": false,
+    "participle": "reclamado",
+    "present": {
+      "fpp": "reclamamos",
+      "fps": "reclamo",
+      "spp": "reclamáis",
+      "sps": "reclamas",
+      "tpp": "reclaman",
+      "tps": "reclama"
+    },
+    "preterite": {
+      "fpp": "reclamamos",
+      "fps": "reclamé",
+      "spp": "reclamasteis",
+      "sps": "reclamaste",
+      "tpp": "reclamaron",
+      "tps": "reclamó"
+    },
+    "pronomial": false
   },
   {
     "lemma": "regular",
@@ -17942,6 +17799,57 @@
     "gender": "f"
   },
   {
+    "lemma": "citar",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000056283361962803436,
+    "future": {
+      "fpp": "citaremos",
+      "fps": "citare",
+      "spp": "citaréis",
+      "sps": "citarás",
+      "tpp": "citarán",
+      "tps": "citará"
+    },
+    "gerund": "citando",
+    "imperative": {
+      "spp": "citad",
+      "sps": "cita"
+    },
+    "imperfect": {
+      "fpp": "citábamos",
+      "fps": "citaba",
+      "spp": "citabais",
+      "sps": "citabas",
+      "tpp": "citaban",
+      "tps": "citaba"
+    },
+    "modal": false,
+    "participle": "citado",
+    "present": {
+      "fpp": "citamos",
+      "fps": "cite",
+      "spp": "citáis",
+      "sps": "citas",
+      "tpp": "citan",
+      "tps": "cita"
+    },
+    "preterite": {
+      "fpp": "citamos",
+      "fps": "cité",
+      "spp": "citasteis",
+      "sps": "citaste",
+      "tpp": "citaron",
+      "tps": "citó"
+    },
+    "pronomial": false
+  },
+  {
     "lemma": "cochera",
     "language": "es",
     "type": "noun",
@@ -18053,7 +17961,7 @@
     "frequency": 0.000056283361962803436,
     "future": {
       "fpp": "concordaremos",
-      "fps": "concordaré",
+      "fps": "concordare",
       "spp": "concordaréis",
       "sps": "concordarás",
       "tpp": "concordarán",
@@ -18242,6 +18150,57 @@
       }
     },
     "invariable": false
+  },
+  {
+    "lemma": "elevar",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000056283361962803436,
+    "future": {
+      "fpp": "elevaremos",
+      "fps": "elevare",
+      "spp": "elevaréis",
+      "sps": "elevarás",
+      "tpp": "elevarán",
+      "tps": "elevará"
+    },
+    "gerund": "elevando",
+    "imperative": {
+      "spp": "elevad",
+      "sps": "eleva"
+    },
+    "imperfect": {
+      "fpp": "elevábamos",
+      "fps": "elevaba",
+      "spp": "elevabais",
+      "sps": "elevabas",
+      "tpp": "elevaban",
+      "tps": "elevaba"
+    },
+    "modal": false,
+    "participle": "elevado",
+    "present": {
+      "fpp": "elevamos",
+      "fps": "elevo",
+      "spp": "eleváis",
+      "sps": "elevas",
+      "tpp": "eleven",
+      "tps": "eleva"
+    },
+    "preterite": {
+      "fpp": "elevamos",
+      "fps": "elevé",
+      "spp": "elevasteis",
+      "sps": "elevaste",
+      "tpp": "elevaron",
+      "tps": "elevó"
+    },
+    "pronomial": false
   },
   {
     "lemma": "elogiar",
@@ -19293,6 +19252,57 @@
     "gender": "f"
   },
   {
+    "lemma": "orar",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000056283361962803436,
+    "future": {
+      "fpp": "oraremos",
+      "fps": "orare",
+      "spp": "oraréis",
+      "sps": "orarás",
+      "tpp": "orarán",
+      "tps": "orará"
+    },
+    "gerund": "orando",
+    "imperative": {
+      "spp": "orad",
+      "sps": "ora"
+    },
+    "imperfect": {
+      "fpp": "orábamos",
+      "fps": "oraba",
+      "spp": "orabais",
+      "sps": "orabas",
+      "tpp": "oraban",
+      "tps": "oraba"
+    },
+    "modal": false,
+    "participle": "orado",
+    "present": {
+      "fpp": "oramos",
+      "fps": "oro",
+      "spp": "oráis",
+      "sps": "oras",
+      "tpp": "oran",
+      "tps": "ora"
+    },
+    "preterite": {
+      "fpp": "oramos",
+      "fps": "oré",
+      "spp": "orasteis",
+      "sps": "oraste",
+      "tpp": "oraron",
+      "tps": "oró"
+    },
+    "pronomial": false
+  },
+  {
     "lemma": "padrastro",
     "language": "es",
     "type": "noun",
@@ -19478,6 +19488,61 @@
       }
     },
     "gender": "m"
+  },
+  {
+    "lemma": "perecer",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [
+        "die",
+        "pass away",
+        "perish"
+      ],
+      "es": []
+    },
+    "frequency": 0.000056283361962803436,
+    "future": {
+      "fpp": "pereceremos",
+      "fps": "pereceré",
+      "spp": "pereceréis",
+      "sps": "perecerás",
+      "tpp": "perecerán",
+      "tps": "perecerá"
+    },
+    "gerund": "pereciendo",
+    "imperative": {
+      "spp": "pereced",
+      "sps": "perece"
+    },
+    "imperfect": {
+      "fpp": "perecíamos",
+      "fps": "perecía",
+      "spp": "perecíais",
+      "sps": "perecías",
+      "tpp": "perecían",
+      "tps": "perecía"
+    },
+    "modal": false,
+    "participle": "perecido",
+    "present": {
+      "fpp": "perecemos",
+      "fps": "perezco",
+      "spp": "perecéis",
+      "sps": "pereces",
+      "tpp": "perezcan",
+      "tps": "perece"
+    },
+    "preterite": {
+      "fpp": "perecimos",
+      "fps": "perecí",
+      "spp": "perecisteis",
+      "sps": "pereciste",
+      "tpp": "perecieron",
+      "tps": "pereció"
+    },
+    "pronomial": false
   },
   {
     "lemma": "pinar",
@@ -19772,7 +19837,7 @@
     "frequency": 0.000056283361962803436,
     "future": {
       "fpp": "recitaremos",
-      "fps": "recitaré",
+      "fps": "recitare",
       "spp": "recitaréis",
       "sps": "recitarás",
       "tpp": "recitarán",
@@ -19912,7 +19977,7 @@
     "present": {
       "fpp": "remitimos",
       "fps": "remito",
-      "spp": "remitís",
+      "spp": "remitáis",
       "sps": "remites",
       "tpp": "remiten",
       "tps": "remite"
@@ -21341,62 +21406,6 @@
       }
     },
     "gender": "f"
-  },
-  {
-    "lemma": "corromper",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [
-        "bestechen",
-        "schmieren"
-      ],
-      "en": [
-        "corrupt"
-      ],
-      "es": []
-    },
-    "frequency": 0.0000540320274842913,
-    "future": {
-      "fpp": "corromperemos",
-      "fps": "corromperé",
-      "spp": "corromperéis",
-      "sps": "corromperás",
-      "tpp": "corromperán",
-      "tps": "corromperá"
-    },
-    "gerund": "corrompiendo",
-    "imperative": {
-      "spp": "corromped",
-      "sps": "corrompe"
-    },
-    "imperfect": {
-      "fpp": "corrompíamos",
-      "fps": "corrompía",
-      "spp": "corrompíais",
-      "sps": "corrompías",
-      "tpp": "corrompían",
-      "tps": "corrompía"
-    },
-    "modal": false,
-    "participle": "corrompido",
-    "present": {
-      "fpp": "corrompemos",
-      "fps": "corrompo",
-      "spp": "corrompéis",
-      "sps": "corrompés",
-      "tpp": "corrompen",
-      "tps": "corrompe"
-    },
-    "preterite": {
-      "fpp": "corrompimos",
-      "fps": "corrompí",
-      "spp": "corrompisteis",
-      "sps": "corrompiste",
-      "tpp": "corrompieron",
-      "tps": "corrompió"
-    },
-    "pronomial": false
   },
   {
     "lemma": "cortesía",
@@ -24343,6 +24352,62 @@
     "pronomial": false
   },
   {
+    "lemma": "corromper",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [
+        "bestechen",
+        "schmieren"
+      ],
+      "en": [
+        "corrupt"
+      ],
+      "es": []
+    },
+    "frequency": 0.00005178069300577916,
+    "future": {
+      "fpp": "corromperemos",
+      "fps": "corromperé",
+      "spp": "corromperéis",
+      "sps": "corromperás",
+      "tpp": "corromperán",
+      "tps": "corromperá"
+    },
+    "gerund": "corrompiendo",
+    "imperative": {
+      "spp": "corromped",
+      "sps": "corrompe"
+    },
+    "imperfect": {
+      "fpp": "corrompíamos",
+      "fps": "corrompía",
+      "spp": "corrompíais",
+      "sps": "corrompías",
+      "tpp": "corrompían",
+      "tps": "corrompía"
+    },
+    "modal": false,
+    "participle": "corrompido",
+    "present": {
+      "fpp": "corrompemos",
+      "fps": "corrompo",
+      "spp": "corrompéis",
+      "sps": "corrompés",
+      "tpp": "corrompan",
+      "tps": "corrompe"
+    },
+    "preterite": {
+      "fpp": "corrompimos",
+      "fps": "corrompí",
+      "spp": "corrompisteis",
+      "sps": "corrompiste",
+      "tpp": "corrompieron",
+      "tps": "corrompió"
+    },
+    "pronomial": false
+  },
+  {
     "lemma": "creciente",
     "language": "es",
     "type": "adjective",
@@ -26861,6 +26926,48 @@
     "gender": "m"
   },
   {
+    "lemma": "acontecer",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [
+        "geschehen",
+        "stattfinden"
+      ],
+      "en": [
+        "befall",
+        "happen",
+        "occur"
+      ],
+      "es": []
+    },
+    "frequency": 0.000049529358527267024,
+    "future": {
+      "tpp": "acontecerán",
+      "tps": "acontecerá"
+    },
+    "gerund": "aconteciendo",
+    "imperative": {
+      "spp": "",
+      "sps": ""
+    },
+    "imperfect": {
+      "tpp": "acontecían",
+      "tps": "acontecía"
+    },
+    "modal": false,
+    "participle": "acontecido",
+    "present": {
+      "tpp": "acontecen",
+      "tps": "acontece"
+    },
+    "preterite": {
+      "tpp": "acontecieron",
+      "tps": "aconteció"
+    },
+    "pronomial": false
+  },
+  {
     "lemma": "adelantarse",
     "language": "es",
     "type": "verb",
@@ -27543,7 +27650,7 @@
     "imperfect": {
       "fpp": "convivíamos",
       "fps": "convivía",
-      "spp": "convivíais",
+      "spp": "convivierais",
       "sps": "convivías",
       "tpp": "convivían",
       "tps": "convivía"
@@ -27553,7 +27660,7 @@
     "present": {
       "fpp": "convivimos",
       "fps": "conviva",
-      "spp": "convivís",
+      "spp": "conviváis",
       "sps": "convives",
       "tpp": "conviven",
       "tps": "convive"
@@ -28559,23 +28666,5 @@
       }
     },
     "invariable": false
-  },
-  {
-    "lemma": "flota",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000049529358527267024,
-    "cases": {
-      "na": {
-        "plural": "flotas",
-        "singular": "flota"
-      }
-    },
-    "gender": "f"
   }
 ]

@@ -1,5 +1,46 @@
 [
   {
+    "lemma": "elegido",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000013508006871072826,
+    "cases": {
+      "na": {
+        "plural": "elegidos",
+        "singular": "elegido"
+      }
+    },
+    "gender": "m"
+  },
+  {
+    "lemma": "elemental",
+    "language": "es",
+    "type": "adjective",
+    "translations": {
+      "de": [],
+      "en": [
+        "elemental"
+      ],
+      "es": []
+    },
+    "frequency": 0.000013508006871072826,
+    "commonNouns": [],
+    "forms": {
+      "na": {
+        "f": "elemental",
+        "fp": "elementales",
+        "m": "elemental",
+        "p": "elementales"
+      }
+    },
+    "invariable": true
+  },
+  {
     "lemma": "elle",
     "language": "es",
     "type": "noun",
@@ -3771,7 +3812,7 @@
     },
     "imperfect": {
       "fpp": "incidíamos",
-      "fps": "incidía",
+      "fps": "incidiese",
       "spp": "incidíais",
       "sps": "incidías",
       "tpp": "incidían",
@@ -3782,7 +3823,7 @@
     "present": {
       "fpp": "incidimos",
       "fps": "incido",
-      "spp": "incidís",
+      "spp": "incidáis",
       "sps": "incides",
       "tpp": "inciden",
       "tps": "incide"
@@ -4407,64 +4448,6 @@
     "pronomial": false
   },
   {
-    "lemma": "instaurar",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [
-        "begründen",
-        "errichten",
-        "wiederherstellen"
-      ],
-      "en": [
-        "establish",
-        "set up"
-      ],
-      "es": []
-    },
-    "frequency": 0.000013508006871072826,
-    "future": {
-      "fpp": "instauraremos",
-      "fps": "instauraré",
-      "spp": "instauraréis",
-      "sps": "instaurarás",
-      "tpp": "instaurarán",
-      "tps": "instaurará"
-    },
-    "gerund": "instaurando",
-    "imperative": {
-      "spp": "instaurad",
-      "sps": "instaura"
-    },
-    "imperfect": {
-      "fpp": "instaurábamos",
-      "fps": "instauraba",
-      "spp": "instaurabais",
-      "sps": "instaurabas",
-      "tpp": "instauraban",
-      "tps": "instauraba"
-    },
-    "modal": false,
-    "participle": "instaurado",
-    "present": {
-      "fpp": "instauramos",
-      "fps": "instauro",
-      "spp": "instauráis",
-      "sps": "instauras",
-      "tpp": "instauran",
-      "tps": "instaura"
-    },
-    "preterite": {
-      "fpp": "instauramos",
-      "fps": "instauré",
-      "spp": "instaurasteis",
-      "sps": "instauraste",
-      "tpp": "instauraron",
-      "tps": "instauró"
-    },
-    "pronomial": false
-  },
-  {
     "lemma": "institucional",
     "language": "es",
     "type": "adjective",
@@ -4521,8 +4504,8 @@
     "frequency": 0.000013508006871072826,
     "future": {
       "fpp": "integraremos",
-      "fps": "integraré",
-      "spp": "integraréis",
+      "fps": "integrare",
+      "spp": "integrareis",
       "sps": "integrarás",
       "tpp": "integrarán",
       "tps": "integrará"
@@ -5205,7 +5188,7 @@
     "frequency": 0.000013508006871072826,
     "future": {
       "fpp": "listaremos",
-      "fps": "listaré",
+      "fps": "listare",
       "spp": "listaréis",
       "sps": "listarás",
       "tpp": "listarán",
@@ -5231,7 +5214,7 @@
       "fps": "listo",
       "spp": "listáis",
       "sps": "listas",
-      "tpp": "listan",
+      "tpp": "listen",
       "tps": "lista"
     },
     "preterite": {
@@ -6911,57 +6894,6 @@
     "invariable": false
   },
   {
-    "lemma": "obsesionar",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000013508006871072826,
-    "future": {
-      "fpp": "obsesionaremos",
-      "fps": "obsesionaré",
-      "spp": "obsesionaréis",
-      "sps": "obsesionarás",
-      "tpp": "obsesionarán",
-      "tps": "obsesionará"
-    },
-    "gerund": "obsesionando",
-    "imperative": {
-      "spp": "obsesionad",
-      "sps": "obsesiona"
-    },
-    "imperfect": {
-      "fpp": "obsesionábamos",
-      "fps": "obsesionaba",
-      "spp": "obsesionabais",
-      "sps": "obsesionabas",
-      "tpp": "obsesionaban",
-      "tps": "obsesionaba"
-    },
-    "modal": false,
-    "participle": "obsesionado",
-    "present": {
-      "fpp": "obsesionamos",
-      "fps": "obsesiono",
-      "spp": "obsesionáis",
-      "sps": "obsesiones",
-      "tpp": "obsesionan",
-      "tps": "obsesiona"
-    },
-    "preterite": {
-      "fpp": "obsesionamos",
-      "fps": "obsesioné",
-      "spp": "obsesionasteis",
-      "sps": "obsesionaste",
-      "tpp": "obsesionaron",
-      "tps": "obsesionó"
-    },
-    "pronomial": false
-  },
-  {
     "lemma": "occitano",
     "language": "es",
     "type": "noun",
@@ -7213,7 +7145,7 @@
     "frequency": 0.000013508006871072826,
     "future": {
       "fpp": "ostentaremos",
-      "fps": "ostentaré",
+      "fps": "ostentare",
       "spp": "ostentaréis",
       "sps": "ostentarás",
       "tpp": "ostentarán",
@@ -7327,7 +7259,7 @@
     "frequency": 0.000013508006871072826,
     "future": {
       "fpp": "palparemos",
-      "fps": "palparé",
+      "fps": "palpare",
       "spp": "palparéis",
       "sps": "palparás",
       "tpp": "palparán",
@@ -8759,7 +8691,7 @@
     "present": {
       "fpp": "presidimos",
       "fps": "presido",
-      "spp": "presidís",
+      "spp": "presidáis",
       "sps": "presidís",
       "tpp": "presiden",
       "tps": "preside"
@@ -9502,7 +9434,7 @@
     "future": {
       "fpp": "reanudaremos",
       "fps": "reanudaré",
-      "spp": "reanudaréis",
+      "spp": "reanudareis",
       "sps": "reanudarás",
       "tpp": "reanudarán",
       "tps": "reanudará"
@@ -10106,57 +10038,6 @@
     "gender": "f"
   },
   {
-    "lemma": "remplazar",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000013508006871072826,
-    "future": {
-      "fpp": "remplazaremos",
-      "fps": "remplazaré",
-      "spp": "remplazaréis",
-      "sps": "remplazarás",
-      "tpp": "remplazarán",
-      "tps": "remplazará"
-    },
-    "gerund": "remplazando",
-    "imperative": {
-      "spp": "remplazad",
-      "sps": "remplaza"
-    },
-    "imperfect": {
-      "fpp": "remplazábamos",
-      "fps": "remplazaba",
-      "spp": "remplazabais",
-      "sps": "remplazabas",
-      "tpp": "remplazaban",
-      "tps": "remplazaba"
-    },
-    "modal": false,
-    "participle": "remplazado",
-    "present": {
-      "fpp": "remplazamos",
-      "fps": "remplazo",
-      "spp": "remplazáis",
-      "sps": "remplazas",
-      "tpp": "remplazan",
-      "tps": "remplaza"
-    },
-    "preterite": {
-      "fpp": "remplazamos",
-      "fps": "remplacé",
-      "spp": "remplazasteis",
-      "sps": "remplazaste",
-      "tpp": "remplazaron",
-      "tps": "remplazó"
-    },
-    "pronomial": false
-  },
-  {
     "lemma": "renacer",
     "language": "es",
     "type": "verb",
@@ -10295,7 +10176,7 @@
       "fps": "repeleré",
       "spp": "repeleréis",
       "sps": "repelerás",
-      "tpp": "repelerán",
+      "tpp": "repelieren",
       "tps": "repelerá"
     },
     "gerund": "repeliendo",
@@ -10304,7 +10185,7 @@
       "sps": "repele"
     },
     "imperfect": {
-      "fpp": "repelíamos",
+      "fpp": "repeliésemos",
       "fps": "repelía",
       "spp": "repelíais",
       "sps": "repelías",
@@ -11268,8 +11149,8 @@
     "frequency": 0.000013508006871072826,
     "future": {
       "fpp": "sopesaremos",
-      "fps": "sopesaré",
-      "spp": "sopesaréis",
+      "fps": "sopesare",
+      "spp": "sopesareis",
       "sps": "sopesarás",
       "tpp": "sopesarán",
       "tps": "sopesará"
@@ -11283,14 +11164,14 @@
       "fpp": "sopesábamos",
       "fps": "sopesaba",
       "spp": "sopesabais",
-      "sps": "sopesabas",
+      "sps": "sopesaras",
       "tpp": "sopesaban",
       "tps": "sopesaba"
     },
     "modal": false,
     "participle": "sopesado",
     "present": {
-      "fpp": "sopesamos",
+      "fpp": "sopesemos",
       "fps": "sopese",
       "spp": "sopesáis",
       "sps": "sopesas",
@@ -12381,7 +12262,7 @@
     "frequency": 0.000013508006871072826,
     "future": {
       "fpp": "tornaremos",
-      "fps": "tornaré",
+      "fps": "tornare",
       "spp": "tornaréis",
       "sps": "tornarás",
       "tpp": "tornarán",
@@ -13680,36 +13561,6 @@
       "tpp": "acometieron",
       "tps": "acometió"
     },
-    "pronomial": false
-  },
-  {
-    "lemma": "acontecer",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [
-        "geschehen",
-        "stattfinden"
-      ],
-      "en": [
-        "befall",
-        "happen",
-        "occur"
-      ],
-      "es": []
-    },
-    "frequency": 0.00001125667239256069,
-    "future": {},
-    "gerund": "aconteciendo",
-    "imperative": {
-      "spp": "",
-      "sps": ""
-    },
-    "imperfect": {},
-    "modal": false,
-    "participle": "acontecido",
-    "present": {},
-    "preterite": {},
     "pronomial": false
   },
   {
@@ -19127,9 +18978,9 @@
     "future": {
       "fpp": "coexistiremos",
       "fps": "coexistiré",
-      "spp": "coexistiréis",
+      "spp": "coexistiereis",
       "sps": "coexistirás",
-      "tpp": "coexistirán",
+      "tpp": "coexistieren",
       "tps": "coexistirá"
     },
     "gerund": "coexistiendo",
@@ -19142,7 +18993,7 @@
       "fps": "coexistía",
       "spp": "coexistíais",
       "sps": "coexistías",
-      "tpp": "coexistían",
+      "tpp": "coexistiesen",
       "tps": "coexistía"
     },
     "modal": false,
@@ -19150,7 +19001,7 @@
     "present": {
       "fpp": "coexistimos",
       "fps": "coexisto",
-      "spp": "coexistís",
+      "spp": "coexistáis",
       "sps": "coexistís",
       "tpp": "coexisten",
       "tps": "coexiste"
@@ -19393,7 +19244,7 @@
     "present": {
       "fpp": "comprimimos",
       "fps": "comprima",
-      "spp": "comprimís",
+      "spp": "comprimáis",
       "sps": "comprimes",
       "tpp": "comprimen",
       "tps": "comprime"
@@ -19907,6 +19758,57 @@
       }
     },
     "gender": "m"
+  },
+  {
+    "lemma": "consumar",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.00001125667239256069,
+    "future": {
+      "fpp": "consumaremos",
+      "fps": "consumare",
+      "spp": "consumaréis",
+      "sps": "consumarás",
+      "tpp": "consumarán",
+      "tps": "consumará"
+    },
+    "gerund": "consumando",
+    "imperative": {
+      "spp": "consumad",
+      "sps": "consuma"
+    },
+    "imperfect": {
+      "fpp": "consumábamos",
+      "fps": "consumaba",
+      "spp": "consumabais",
+      "sps": "consumabas",
+      "tpp": "consumaban",
+      "tps": "consumaba"
+    },
+    "modal": false,
+    "participle": "consumado",
+    "present": {
+      "fpp": "consumamos",
+      "fps": "consume",
+      "spp": "consumáis",
+      "sps": "consumes",
+      "tpp": "consumen",
+      "tps": "consuma"
+    },
+    "preterite": {
+      "fpp": "consumamos",
+      "fps": "consumé",
+      "spp": "consumasteis",
+      "sps": "consumaste",
+      "tpp": "consumaron",
+      "tps": "consumó"
+    },
+    "pronomial": false
   },
   {
     "lemma": "contagiarse",
@@ -20767,7 +20669,7 @@
     "frequency": 0.00001125667239256069,
     "future": {
       "fpp": "decretaremos",
-      "fps": "decretaré",
+      "fps": "decretare",
       "spp": "decretaréis",
       "sps": "decretarás",
       "tpp": "decretarán",
@@ -21352,11 +21254,11 @@
     },
     "frequency": 0.00001125667239256069,
     "future": {
-      "fpp": "desenfundaremos",
-      "fps": "desenfundaré",
-      "spp": "desenfundaréis",
+      "fpp": "desenfundáremos",
+      "fps": "desenfundare",
+      "spp": "desenfundareis",
       "sps": "desenfundarás",
-      "tpp": "desenfundarán",
+      "tpp": "desenfundaren",
       "tps": "desenfundará"
     },
     "gerund": "desenfundando",
@@ -21365,7 +21267,7 @@
       "sps": "desenfunda"
     },
     "imperfect": {
-      "fpp": "desenfundábamos",
+      "fpp": "desenfundáramos",
       "fps": "desenfundaba",
       "spp": "desenfundabais",
       "sps": "desenfundabas",
@@ -21377,7 +21279,7 @@
     "present": {
       "fpp": "desenfundamos",
       "fps": "desenfundo",
-      "spp": "desenfundáis",
+      "spp": "desenfundéis",
       "sps": "desenfundás",
       "tpp": "desenfundan",
       "tps": "desenfunda"
@@ -21525,8 +21427,8 @@
     "future": {
       "fpp": "desfilaremos",
       "fps": "desfilaré",
-      "spp": "desfilaréis",
-      "sps": "desfilarás",
+      "spp": "desfilareis",
+      "sps": "desfilares",
       "tpp": "desfilarán",
       "tps": "desfilará"
     },
@@ -21536,10 +21438,10 @@
       "sps": "desfila"
     },
     "imperfect": {
-      "fpp": "desfilábamos",
+      "fpp": "desfiláramos",
       "fps": "desfilaba",
       "spp": "desfilabais",
-      "sps": "desfilabas",
+      "sps": "desfilases",
       "tpp": "desfilaban",
       "tps": "desfilaba"
     },
@@ -21690,7 +21592,7 @@
     },
     "frequency": 0.00001125667239256069,
     "future": {
-      "fpp": "desocuparemos",
+      "fpp": "desocupáremos",
       "fps": "desocuparé",
       "spp": "desocuparéis",
       "sps": "desocuparás",
@@ -21703,10 +21605,10 @@
       "sps": "desocupa"
     },
     "imperfect": {
-      "fpp": "desocupábamos",
+      "fpp": "desocupásemos",
       "fps": "desocupaba",
       "spp": "desocupabais",
-      "sps": "desocupabas",
+      "sps": "desocuparas",
       "tpp": "desocupaban",
       "tps": "desocupaba"
     },
@@ -21715,9 +21617,9 @@
     "present": {
       "fpp": "desocupamos",
       "fps": "desocupo",
-      "spp": "desocupáis",
+      "spp": "desocupéis",
       "sps": "desocupas",
-      "tpp": "desocupan",
+      "tpp": "desocupen",
       "tps": "desocupa"
     },
     "preterite": {
@@ -22190,17 +22092,25 @@
       "es": []
     },
     "frequency": 0.00001125667239256069,
-    "future": {},
+    "future": {
+      "tps": "diluviará"
+    },
     "gerund": "diluviando",
     "imperative": {
       "spp": "",
       "sps": ""
     },
-    "imperfect": {},
+    "imperfect": {
+      "tps": "diluviaba"
+    },
     "modal": false,
     "participle": "diluviado",
-    "present": {},
-    "preterite": {},
+    "present": {
+      "tps": "diluvia"
+    },
+    "preterite": {
+      "tps": "diluvió"
+    },
     "pronomial": false
   },
   {
@@ -22578,7 +22488,7 @@
     "frequency": 0.00001125667239256069,
     "future": {
       "fpp": "dotaremos",
-      "fps": "dotaré",
+      "fps": "dotare",
       "spp": "dotaréis",
       "sps": "dotarás",
       "tpp": "dotarán",
@@ -22592,7 +22502,7 @@
     "imperfect": {
       "fpp": "dotábamos",
       "fps": "dotaba",
-      "spp": "dotabais",
+      "spp": "dotarais",
       "sps": "dotabas",
       "tpp": "dotaban",
       "tps": "dotaba"
@@ -22600,7 +22510,7 @@
     "modal": false,
     "participle": "dotado",
     "present": {
-      "fpp": "dotamos",
+      "fpp": "dotemos",
       "fps": "doto",
       "spp": "dotáis",
       "sps": "dotás",
@@ -22836,7 +22746,7 @@
     "imperfect": {
       "fpp": "embargábamos",
       "fps": "embargaba",
-      "spp": "embargabais",
+      "spp": "embargarais",
       "sps": "embargabas",
       "tpp": "embargaban",
       "tps": "embargaba"
@@ -22958,7 +22868,7 @@
     "frequency": 0.00001125667239256069,
     "future": {
       "fpp": "empañaremos",
-      "fps": "empañaré",
+      "fps": "empañare",
       "spp": "empañaréis",
       "sps": "empañarás",
       "tpp": "empañarán",
@@ -22982,7 +22892,7 @@
     "present": {
       "fpp": "empañamos",
       "fps": "empaño",
-      "spp": "empañáis",
+      "spp": "empañéis",
       "sps": "empañas",
       "tpp": "empañan",
       "tps": "empaña"
@@ -23159,7 +23069,7 @@
     "present": {
       "fpp": "enceramos",
       "fps": "encero",
-      "spp": "enceráis",
+      "spp": "enceréis",
       "sps": "enceras",
       "tpp": "enceran",
       "tps": "encera"
@@ -23868,10 +23778,10 @@
     },
     "frequency": 0.00001125667239256069,
     "future": {
-      "fpp": "entreveremos",
-      "fps": "entreveré",
+      "fpp": "entreviéremos",
+      "fps": "entreviere",
       "spp": "entreveréis",
-      "sps": "entreverás",
+      "sps": "entrevieres",
       "tpp": "entreverán",
       "tps": "entreverá"
     },
@@ -24185,7 +24095,7 @@
       "fps": "esculpiré",
       "spp": "esculpiréis",
       "sps": "esculpirás",
-      "tpp": "esculpirán",
+      "tpp": "esculpieren",
       "tps": "esculpirá"
     },
     "gerund": "esculpiendo",
@@ -24197,7 +24107,7 @@
       "fpp": "esculpíamos",
       "fps": "esculpía",
       "spp": "esculpíais",
-      "sps": "esculpías",
+      "sps": "esculpieses",
       "tpp": "esculpían",
       "tps": "esculpía"
     },
@@ -24206,7 +24116,7 @@
     "present": {
       "fpp": "esculpimos",
       "fps": "esculpo",
-      "spp": "esculpís",
+      "spp": "esculpáis",
       "sps": "esculpes",
       "tpp": "esculpen",
       "tps": "esculpe"
@@ -26718,5 +26628,30 @@
       }
     },
     "invariable": true
+  },
+  {
+    "lemma": "imperativo",
+    "language": "es",
+    "type": "adjective",
+    "translations": {
+      "de": [
+        "Imperativ"
+      ],
+      "en": [
+        "imperative"
+      ],
+      "es": []
+    },
+    "frequency": 0.00001125667239256069,
+    "commonNouns": [],
+    "forms": {
+      "na": {
+        "f": "imperativa",
+        "fp": "imperativas",
+        "m": "imperativo",
+        "p": "imperativos"
+      }
+    },
+    "invariable": false
   }
 ]

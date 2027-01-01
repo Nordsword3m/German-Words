@@ -1,5 +1,28 @@
 [
   {
+    "lemma": "entendible",
+    "language": "es",
+    "type": "adjective",
+    "translations": {
+      "de": [],
+      "en": [
+        "understandable"
+      ],
+      "es": []
+    },
+    "frequency": 0.000009005337914048552,
+    "commonNouns": [],
+    "forms": {
+      "na": {
+        "f": "entendible",
+        "fp": "entendibles",
+        "m": "entendible",
+        "p": "entendibles"
+      }
+    },
+    "invariable": true
+  },
+  {
     "lemma": "enternecedor",
     "language": "es",
     "type": "adjective",
@@ -2572,7 +2595,7 @@
     "frequency": 0.000009005337914048552,
     "future": {
       "fpp": "frustraremos",
-      "fps": "frustraré",
+      "fps": "frustrare",
       "spp": "frustraréis",
       "sps": "frustrarás",
       "tpp": "frustrarán",
@@ -3992,8 +4015,8 @@
     "frequency": 0.000009005337914048552,
     "future": {
       "fpp": "homenajearemos",
-      "fps": "homenajearé",
-      "spp": "homenajearéis",
+      "fps": "homenajeare",
+      "spp": "homenajeareis",
       "sps": "homenajearás",
       "tpp": "homenajearán",
       "tps": "homenajeará"
@@ -4128,9 +4151,9 @@
     "frequency": 0.000009005337914048552,
     "future": {
       "fpp": "humearemos",
-      "fps": "humearé",
-      "spp": "humearéis",
-      "sps": "humearás",
+      "fps": "humeare",
+      "spp": "humeareis",
+      "sps": "humeares",
       "tpp": "humearán",
       "tps": "humeará"
     },
@@ -4193,7 +4216,7 @@
     "imperfect": {
       "fpp": "humedecíamos",
       "fps": "humedecía",
-      "spp": "humedecíais",
+      "spp": "humedecierais",
       "sps": "humedecías",
       "tpp": "humedecían",
       "tps": "humedecía"
@@ -4201,9 +4224,9 @@
     "modal": false,
     "participle": "humedecido",
     "present": {
-      "fpp": "humedecemos",
+      "fpp": "humedezcamos",
       "fps": "humedezco",
-      "spp": "humedecéis",
+      "spp": "humedezcáis",
       "sps": "humedeces",
       "tpp": "humedecen",
       "tps": "humedece"
@@ -4534,7 +4557,7 @@
     "frequency": 0.000009005337914048552,
     "future": {
       "fpp": "impugnaremos",
-      "fps": "impugnaré",
+      "fps": "impugnare",
       "spp": "impugnaréis",
       "sps": "impugnarás",
       "tpp": "impugnarán",
@@ -4751,7 +4774,7 @@
     "present": {
       "fpp": "incurrimos",
       "fps": "incurro",
-      "spp": "incurrís",
+      "spp": "incurráis",
       "sps": "incurres",
       "tpp": "incurren",
       "tps": "incurre"
@@ -6268,7 +6291,7 @@
     "frequency": 0.000009005337914048552,
     "future": {
       "fpp": "legaremos",
-      "fps": "legaré",
+      "fps": "legare",
       "spp": "legaréis",
       "sps": "legarás",
       "tpp": "legarán",
@@ -6892,20 +6915,43 @@
       "es": []
     },
     "frequency": 0.000009005337914048552,
-    "future": {},
+    "future": {
+      "fpp": "lloviznaremos",
+      "fps": "lloviznaré",
+      "spp": "lloviznaréis",
+      "sps": "lloviznarás",
+      "tpp": "lloviznarán",
+      "tps": "lloviznará"
+    },
     "gerund": "lloviznando",
     "imperative": {
       "spp": "",
       "sps": ""
     },
-    "imperfect": {},
+    "imperfect": {
+      "fpp": "lloviznábamos",
+      "fps": "lloviznaba",
+      "spp": "lloviznabais",
+      "sps": "lloviznabas",
+      "tpp": "lloviznaban"
+    },
     "modal": false,
     "participle": "lloviznado",
     "present": {
+      "fpp": "lloviznamos",
       "fps": "llovizno",
-      "sps": "lloviznas"
+      "spp": "lloviznáis",
+      "sps": "lloviznas",
+      "tpp": "lloviznan",
+      "tps": "llovizna"
     },
-    "preterite": {},
+    "preterite": {
+      "fps": "llovizné",
+      "spp": "lloviznasteis",
+      "sps": "lloviznaste",
+      "tpp": "lloviznaron",
+      "tps": "lloviznó"
+    },
     "pronomial": false
   },
   {
@@ -9247,7 +9293,7 @@
     "frequency": 0.000009005337914048552,
     "future": {
       "fpp": "nominaremos",
-      "fps": "nominaré",
+      "fps": "nominare",
       "spp": "nominaréis",
       "sps": "nominarás",
       "tpp": "nominarán",
@@ -9371,7 +9417,7 @@
     },
     "frequency": 0.000009005337914048552,
     "future": {
-      "fpp": "noviaremos",
+      "fpp": "noviáremos",
       "fps": "noviaré",
       "spp": "noviaréis",
       "sps": "noviarás",
@@ -9387,7 +9433,7 @@
       "fpp": "noviábamos",
       "fps": "noviaba",
       "spp": "noviabais",
-      "sps": "noviabas",
+      "sps": "noviaras",
       "tpp": "noviaban",
       "tps": "noviaba"
     },
@@ -9936,6 +9982,60 @@
       }
     },
     "gender": "m"
+  },
+  {
+    "lemma": "otear",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [
+        "size up",
+        "survey"
+      ],
+      "es": []
+    },
+    "frequency": 0.000009005337914048552,
+    "future": {
+      "fpp": "otearemos",
+      "fps": "otearé",
+      "spp": "otearéis",
+      "sps": "otearás",
+      "tpp": "otearán",
+      "tps": "oteará"
+    },
+    "gerund": "oteando",
+    "imperative": {
+      "spp": "otead",
+      "sps": "otea"
+    },
+    "imperfect": {
+      "fpp": "oteábamos",
+      "fps": "oteaba",
+      "spp": "oteabais",
+      "sps": "oteabas",
+      "tpp": "oteaban",
+      "tps": "oteaba"
+    },
+    "modal": false,
+    "participle": "oteado",
+    "present": {
+      "fpp": "oteamos",
+      "fps": "oteo",
+      "spp": "oteáis",
+      "sps": "oteas",
+      "tpp": "oteen",
+      "tps": "otea"
+    },
+    "preterite": {
+      "fpp": "oteamos",
+      "fps": "oteé",
+      "spp": "oteasteis",
+      "sps": "oteaste",
+      "tpp": "otearon",
+      "tps": "oteó"
+    },
+    "pronomial": false
   },
   {
     "lemma": "ovacionar",
@@ -12443,6 +12543,60 @@
     "gender": "f"
   },
   {
+    "lemma": "promocionar",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [
+        "promote",
+        "publicise"
+      ],
+      "es": []
+    },
+    "frequency": 0.000009005337914048552,
+    "future": {
+      "fpp": "promocionaremos",
+      "fps": "promocionare",
+      "spp": "promocionareis",
+      "sps": "promocionares",
+      "tpp": "promocionarán",
+      "tps": "promocionará"
+    },
+    "gerund": "promocionando",
+    "imperative": {
+      "spp": "promocionad",
+      "sps": "promociona"
+    },
+    "imperfect": {
+      "fpp": "promocionábamos",
+      "fps": "promocionaba",
+      "spp": "promocionarais",
+      "sps": "promocionabas",
+      "tpp": "promocionaban",
+      "tps": "promocionaba"
+    },
+    "modal": false,
+    "participle": "promocionado",
+    "present": {
+      "fpp": "promocionamos",
+      "fps": "promocione",
+      "spp": "promocionáis",
+      "sps": "promociones",
+      "tpp": "promocionen",
+      "tps": "promociona"
+    },
+    "preterite": {
+      "fpp": "promocionamos",
+      "fps": "promocioné",
+      "spp": "promocionasteis",
+      "sps": "promocionaste",
+      "tpp": "promocionaron",
+      "tps": "promocionó"
+    },
+    "pronomial": false
+  },
+  {
     "lemma": "propagandístico",
     "language": "es",
     "type": "adjective",
@@ -13749,8 +13903,8 @@
       "fpp": "redistribuiremos",
       "fps": "redistribuiré",
       "spp": "redistribuiréis",
-      "sps": "redistribuirás",
-      "tpp": "redistribuirán",
+      "sps": "redistribuyeres",
+      "tpp": "redistribuyeren",
       "tps": "redistribuirá"
     },
     "gerund": "redistribuyendo",
@@ -13763,7 +13917,7 @@
       "fps": "redistribuía",
       "spp": "redistribuíais",
       "sps": "redistribuías",
-      "tpp": "redistribuían",
+      "tpp": "redistribuyeran",
       "tps": "redistribuía"
     },
     "modal": false,
@@ -13771,7 +13925,7 @@
     "present": {
       "fpp": "redistribuimos",
       "fps": "redistribuyo",
-      "spp": "redistribuís",
+      "spp": "redistribuyáis",
       "sps": "redistribuyes",
       "tpp": "redistribuyen",
       "tps": "redistribuye"
@@ -14099,7 +14253,7 @@
       "fps": "reorganizo",
       "spp": "reorganizáis",
       "sps": "reorganizas",
-      "tpp": "reorganizan",
+      "tpp": "reorganicen",
       "tps": "reorganiza"
     },
     "preterite": {
@@ -14632,7 +14786,7 @@
     "present": {
       "fpp": "retribuimos",
       "fps": "retribuyo",
-      "spp": "retribuís",
+      "spp": "retribuyáis",
       "sps": "retribuyes",
       "tpp": "retribuyen",
       "tps": "retribuye"
@@ -15258,7 +15412,7 @@
     "frequency": 0.000009005337914048552,
     "future": {
       "fpp": "sedaremos",
-      "fps": "sedaré",
+      "fps": "sedare",
       "spp": "sedaréis",
       "sps": "sedarás",
       "tpp": "sedarán",
@@ -15436,7 +15590,7 @@
     "present": {
       "fpp": "sesteamos",
       "fps": "sesteo",
-      "spp": "sesteáis",
+      "spp": "sesteéis",
       "sps": "sesteás",
       "tpp": "sestean",
       "tps": "sestea"
@@ -20132,6 +20286,48 @@
     "pronomial": false
   },
   {
+    "lemma": "acaecer",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [
+        "ereignen",
+        "geschehen",
+        "vorfallen"
+      ],
+      "en": [
+        "happen",
+        "occur"
+      ],
+      "es": []
+    },
+    "frequency": 0.000006754003435536414,
+    "future": {
+      "tpp": "acaecerán",
+      "tps": "acaecerá"
+    },
+    "gerund": "acaeciendo",
+    "imperative": {
+      "spp": "",
+      "sps": ""
+    },
+    "imperfect": {
+      "tpp": "acaecían",
+      "tps": "acaeciera"
+    },
+    "modal": false,
+    "participle": "acaecido",
+    "present": {
+      "tpp": "acaecen",
+      "tps": "acaece"
+    },
+    "preterite": {
+      "tpp": "acaecieron",
+      "tps": "acaeció"
+    },
+    "pronomial": false
+  },
+  {
     "lemma": "acantilado",
     "language": "es",
     "type": "adjective",
@@ -20616,7 +20812,7 @@
     "present": {
       "fpp": "adherimos",
       "fps": "adhiero",
-      "spp": "adherís",
+      "spp": "adhiráis",
       "sps": "adhieres",
       "tpp": "adhieren",
       "tps": "adhiere"
@@ -20782,7 +20978,7 @@
     "present": {
       "fpp": "aducimos",
       "fps": "aduzco",
-      "spp": "aducís",
+      "spp": "aduzcáis",
       "sps": "aduces",
       "tpp": "aducen",
       "tps": "aduce"
@@ -24729,7 +24925,7 @@
       "fps": "arroparé",
       "spp": "arroparéis",
       "sps": "arroparás",
-      "tpp": "arroparán",
+      "tpp": "arroparen",
       "tps": "arropará"
     },
     "gerund": "arropando",
@@ -25471,59 +25667,6 @@
     "invariable": false
   },
   {
-    "lemma": "aterrar",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [
-        "terrify"
-      ],
-      "es": []
-    },
-    "frequency": 0.000006754003435536414,
-    "future": {
-      "fpp": "aterraremos",
-      "fps": "aterraré",
-      "spp": "aterraréis",
-      "sps": "aterrarás",
-      "tpp": "aterrarán",
-      "tps": "aterrará"
-    },
-    "gerund": "aterrando",
-    "imperative": {
-      "spp": "aterrad",
-      "sps": "atierra"
-    },
-    "imperfect": {
-      "fpp": "aterrábamos",
-      "fps": "aterraba",
-      "spp": "aterrabais",
-      "sps": "aterrabas",
-      "tpp": "aterraban",
-      "tps": "aterraba"
-    },
-    "modal": false,
-    "participle": "aterrado",
-    "present": {
-      "fpp": "aterramos",
-      "fps": "aterro",
-      "spp": "aterráis",
-      "sps": "aterrás",
-      "tpp": "atierran",
-      "tps": "atierra"
-    },
-    "preterite": {
-      "fpp": "aterramos",
-      "fps": "aterré",
-      "spp": "aterrasteis",
-      "sps": "aterraste",
-      "tpp": "aterraron",
-      "tps": "aterró"
-    },
-    "pronomial": false
-  },
-  {
     "lemma": "atesorar",
     "language": "es",
     "type": "verb",
@@ -26217,6 +26360,61 @@
     "gender": "f"
   },
   {
+    "lemma": "avasallar",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [
+        "subdue",
+        "subject",
+        "subjugate"
+      ],
+      "es": []
+    },
+    "frequency": 0.000006754003435536414,
+    "future": {
+      "fpp": "avasallaremos",
+      "fps": "avasallaré",
+      "spp": "avasallaréis",
+      "sps": "avasallarás",
+      "tpp": "avasallarán",
+      "tps": "avasallará"
+    },
+    "gerund": "avasallando",
+    "imperative": {
+      "spp": "avasallad",
+      "sps": "avasalla"
+    },
+    "imperfect": {
+      "fpp": "avasallábamos",
+      "fps": "avasallaba",
+      "spp": "avasallabais",
+      "sps": "avasallabas",
+      "tpp": "avasallaban",
+      "tps": "avasallaba"
+    },
+    "modal": false,
+    "participle": "avasallado",
+    "present": {
+      "fpp": "avasallamos",
+      "fps": "avasallo",
+      "spp": "avasalléis",
+      "sps": "avasallás",
+      "tpp": "avasallan",
+      "tps": "avasalla"
+    },
+    "preterite": {
+      "fpp": "avasallamos",
+      "fps": "avasallé",
+      "spp": "avasallasteis",
+      "sps": "avasallaste",
+      "tpp": "avasallaron",
+      "tps": "avasalló"
+    },
+    "pronomial": false
+  },
+  {
     "lemma": "avatar",
     "language": "es",
     "type": "noun",
@@ -26402,121 +26600,5 @@
       }
     },
     "invariable": true
-  },
-  {
-    "lemma": "azuzar",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000006754003435536414,
-    "future": {
-      "fpp": "azuzaremos",
-      "fps": "azuzaré",
-      "spp": "azuzaréis",
-      "sps": "azuzarás",
-      "tpp": "azuzarán",
-      "tps": "azuzará"
-    },
-    "gerund": "azuzando",
-    "imperative": {
-      "spp": "azuzad",
-      "sps": "azuza"
-    },
-    "imperfect": {
-      "fpp": "azuzábamos",
-      "fps": "azuzaba",
-      "spp": "azuzabais",
-      "sps": "azuzabas",
-      "tpp": "azuzaban",
-      "tps": "azuzaba"
-    },
-    "modal": false,
-    "participle": "azuzado",
-    "present": {
-      "fpp": "azuzamos",
-      "fps": "azuzo",
-      "spp": "azuzáis",
-      "sps": "azuzas",
-      "tpp": "azuzan",
-      "tps": "azuza"
-    },
-    "preterite": {
-      "fpp": "azuzamos",
-      "fps": "azucé",
-      "spp": "azuzasteis",
-      "sps": "azuzaste",
-      "tpp": "azuzaron",
-      "tps": "azuzó"
-    },
-    "pronomial": false
-  },
-  {
-    "lemma": "babero",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [
-        "bib"
-      ],
-      "es": []
-    },
-    "frequency": 0.000006754003435536414,
-    "cases": {
-      "na": {
-        "plural": "baberos",
-        "singular": "babero"
-      }
-    },
-    "gender": "m"
-  },
-  {
-    "lemma": "badén",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000006754003435536414,
-    "cases": {
-      "na": {
-        "plural": "badenes",
-        "singular": "badén"
-      }
-    },
-    "gender": "m"
-  },
-  {
-    "lemma": "bagatela",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [
-        "Bagatelle",
-        "Kleinigkeit",
-        "Lappalie",
-        "Nichtigkeit"
-      ],
-      "en": [
-        "bagatelle",
-        "bauble",
-        "trifle"
-      ],
-      "es": []
-    },
-    "frequency": 0.000006754003435536414,
-    "cases": {
-      "na": {
-        "plural": "bagatelas",
-        "singular": "bagatela"
-      }
-    },
-    "gender": "f"
   }
 ]
