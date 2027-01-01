@@ -1,26 +1,5 @@
 [
   {
-    "lemma": "urna",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [
-        "ballot box",
-        "urn"
-      ],
-      "es": []
-    },
-    "frequency": 0.000029267348220657786,
-    "cases": {
-      "na": {
-        "plural": "urnas",
-        "singular": "urna"
-      }
-    },
-    "gender": "f"
-  },
-  {
     "lemma": "vano",
     "language": "es",
     "type": "adjective",
@@ -27011,5 +26990,30 @@
       }
     },
     "gender": "m"
+  },
+  {
+    "lemma": "plateado",
+    "language": "es",
+    "type": "adjective",
+    "translations": {
+      "de": [
+        "silberfarbig"
+      ],
+      "en": [
+        "silvery"
+      ],
+      "es": []
+    },
+    "frequency": 0.000022513344785121375,
+    "commonNouns": [],
+    "forms": {
+      "na": {
+        "f": "plateada",
+        "fp": "plateadas",
+        "m": "plateado",
+        "p": "plateados"
+      }
+    },
+    "invariable": false
   }
 ]

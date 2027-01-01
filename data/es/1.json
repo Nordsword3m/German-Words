@@ -1,28 +1,5 @@
 [
   {
-    "lemma": "alimento",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [
-        "Lebensmittel",
-        "Nahrungsmittel"
-      ],
-      "en": [
-        "food"
-      ],
-      "es": []
-    },
-    "frequency": 0.0004862882473586238,
-    "cases": {
-      "na": {
-        "plural": "alimentos",
-        "singular": "alimento"
-      }
-    },
-    "gender": "m"
-  },
-  {
     "lemma": "bandera",
     "language": "es",
     "type": "noun",
@@ -30924,5 +30901,56 @@
       }
     },
     "gender": "f"
+  },
+  {
+    "lemma": "gobernar",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.00020937410650162928,
+    "future": {
+      "fpp": "gobernaremos",
+      "fps": "gobernaré",
+      "spp": "gobernaréis",
+      "sps": "gobernarás",
+      "tpp": "gobernarán",
+      "tps": "gobernará"
+    },
+    "gerund": "gobernando",
+    "imperative": {
+      "spp": "gobernad",
+      "sps": "gobierna"
+    },
+    "imperfect": {
+      "fpp": "gobernábamos",
+      "fps": "gobernaba",
+      "spp": "gobernabais",
+      "sps": "gobernabas",
+      "tpp": "gobernaban",
+      "tps": "gobernaba"
+    },
+    "modal": false,
+    "participle": "gobernado",
+    "present": {
+      "fpp": "gobernamos",
+      "fps": "gobierno",
+      "spp": "gobernáis",
+      "sps": "gobiernas",
+      "tpp": "gobiernan",
+      "tps": "gobierna"
+    },
+    "preterite": {
+      "fpp": "gobernamos",
+      "fps": "goberné",
+      "spp": "gobernasteis",
+      "sps": "gobernaste",
+      "tpp": "gobernaron",
+      "tps": "gobernó"
+    },
+    "pronomial": false
   }
 ]

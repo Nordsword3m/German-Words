@@ -4934,6 +4934,63 @@
     "pronomial": false
   },
   {
+    "lemma": "volver",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [
+        "umdrehen",
+        "zurückgehen"
+      ],
+      "en": [
+        "return",
+        "turn over"
+      ],
+      "es": []
+    },
+    "frequency": 0.0063307525535757,
+    "future": {
+      "fpp": "volveremos",
+      "fps": "volveré",
+      "spp": "volveréis",
+      "sps": "volverás",
+      "tpp": "volverán",
+      "tps": "volverá"
+    },
+    "gerund": "volviendo",
+    "imperative": {
+      "spp": "volved",
+      "sps": "vuelve"
+    },
+    "imperfect": {
+      "fpp": "volvíamos",
+      "fps": "volvía",
+      "spp": "volvíais",
+      "sps": "volvías",
+      "tpp": "volvían",
+      "tps": "volvía"
+    },
+    "modal": false,
+    "participle": "vuelto",
+    "present": {
+      "fpp": "volvemos",
+      "fps": "vuelvo",
+      "spp": "volvéis",
+      "sps": "vuelves",
+      "tpp": "vuelven",
+      "tps": "vuelve"
+    },
+    "preterite": {
+      "fpp": "volvimos",
+      "fps": "volví",
+      "spp": "volvisteis",
+      "sps": "volviste",
+      "tpp": "volvieron",
+      "tps": "volvió"
+    },
+    "pronomial": false
+  },
+  {
     "lemma": "noche",
     "language": "es",
     "type": "noun",
@@ -5249,63 +5306,6 @@
       }
     },
     "gender": "f"
-  },
-  {
-    "lemma": "volver",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [
-        "umdrehen",
-        "zurückgehen"
-      ],
-      "en": [
-        "return",
-        "turn over"
-      ],
-      "es": []
-    },
-    "frequency": 0.005576555503274275,
-    "future": {
-      "fpp": "volveremos",
-      "fps": "volveré",
-      "spp": "volveréis",
-      "sps": "volverás",
-      "tpp": "volverán",
-      "tps": "volverá"
-    },
-    "gerund": "volviendo",
-    "imperative": {
-      "spp": "volved",
-      "sps": "vuelve"
-    },
-    "imperfect": {
-      "fpp": "volvíamos",
-      "fps": "volvía",
-      "spp": "volvíais",
-      "sps": "volvías",
-      "tpp": "volvían",
-      "tps": "volvía"
-    },
-    "modal": false,
-    "participle": "vuelto",
-    "present": {
-      "fpp": "volvemos",
-      "fps": "vuelvo",
-      "spp": "volvéis",
-      "sps": "vuelves",
-      "tpp": "vuelven",
-      "tps": "vuelve"
-    },
-    "preterite": {
-      "fpp": "volvimos",
-      "fps": "volví",
-      "spp": "volvisteis",
-      "sps": "volviste",
-      "tpp": "volvieron",
-      "tps": "volvió"
-    },
-    "pronomial": false
   },
   {
     "lemma": "perder",
@@ -28717,17 +28717,6 @@
     "pronomial": false
   },
   {
-    "lemma": "vuelto",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.0007541970503015697
-  },
-  {
     "lemma": "guapo",
     "language": "es",
     "type": "adjective",
@@ -39792,6 +39781,29 @@
       "na": {
         "plural": "rojos",
         "singular": "rojo"
+      }
+    },
+    "gender": "m"
+  },
+  {
+    "lemma": "alimento",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [
+        "Lebensmittel",
+        "Nahrungsmittel"
+      ],
+      "en": [
+        "food"
+      ],
+      "es": []
+    },
+    "frequency": 0.0004862882473586238,
+    "cases": {
+      "na": {
+        "plural": "alimentos",
+        "singular": "alimento"
       }
     },
     "gender": "m"

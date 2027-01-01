@@ -1,27 +1,5 @@
 [
   {
-    "lemma": "sílaba",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [
-        "Silbe"
-      ],
-      "en": [
-        "syllable"
-      ],
-      "es": []
-    },
-    "frequency": 0.0000720427033123884,
-    "cases": {
-      "na": {
-        "plural": "sílabas",
-        "singular": "sílaba"
-      }
-    },
-    "gender": "f"
-  },
-  {
     "lemma": "sinónimo",
     "language": "es",
     "type": "adjective",
@@ -12303,6 +12281,61 @@
     "gender": "f"
   },
   {
+    "lemma": "perecer",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [
+        "die",
+        "pass away",
+        "perish"
+      ],
+      "es": []
+    },
+    "frequency": 0.00006078603091982771,
+    "future": {
+      "fpp": "pereceremos",
+      "fps": "pereceré",
+      "spp": "pereceréis",
+      "sps": "perecerás",
+      "tpp": "perecerán",
+      "tps": "perecerá"
+    },
+    "gerund": "pereciendo",
+    "imperative": {
+      "spp": "pereced",
+      "sps": "perece"
+    },
+    "imperfect": {
+      "fpp": "perecíamos",
+      "fps": "perecía",
+      "spp": "perecíais",
+      "sps": "perecías",
+      "tpp": "perecían",
+      "tps": "perecía"
+    },
+    "modal": false,
+    "participle": "perecido",
+    "present": {
+      "fpp": "perecemos",
+      "fps": "perezco",
+      "spp": "perecéis",
+      "sps": "pereces",
+      "tpp": "perecen",
+      "tps": "perece"
+    },
+    "preterite": {
+      "fpp": "perecimos",
+      "fps": "perecí",
+      "spp": "perecisteis",
+      "sps": "pereciste",
+      "tpp": "perecieron",
+      "tps": "pereció"
+    },
+    "pronomial": false
+  },
+  {
     "lemma": "persuadir",
     "language": "es",
     "type": "verb",
@@ -15441,61 +15474,6 @@
       }
     },
     "gender": "f"
-  },
-  {
-    "lemma": "perecer",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [
-        "die",
-        "pass away",
-        "perish"
-      ],
-      "es": []
-    },
-    "frequency": 0.00005853469644131557,
-    "future": {
-      "fpp": "pereceremos",
-      "fps": "pereceré",
-      "spp": "pereceréis",
-      "sps": "perecerás",
-      "tpp": "perecerán",
-      "tps": "perecerá"
-    },
-    "gerund": "pereciendo",
-    "imperative": {
-      "spp": "pereced",
-      "sps": "perece"
-    },
-    "imperfect": {
-      "fpp": "perecíamos",
-      "fps": "perecía",
-      "spp": "perecíais",
-      "sps": "perecías",
-      "tpp": "perecían",
-      "tps": "perecía"
-    },
-    "modal": false,
-    "participle": "perecido",
-    "present": {
-      "fpp": "perecemos",
-      "fps": "perezco",
-      "spp": "perecéis",
-      "sps": "pereces",
-      "tpp": "perecen",
-      "tps": "perece"
-    },
-    "preterite": {
-      "fpp": "perecimos",
-      "fps": "perecí",
-      "spp": "perecisteis",
-      "sps": "pereciste",
-      "tpp": "perecieron",
-      "tps": "pereció"
-    },
-    "pronomial": false
   },
   {
     "lemma": "persiana",
@@ -28570,5 +28548,30 @@
       }
     },
     "gender": "f"
+  },
+  {
+    "lemma": "nocivo",
+    "language": "es",
+    "type": "adjective",
+    "translations": {
+      "de": [],
+      "en": [
+        "hurtful",
+        "injurious",
+        "nocive"
+      ],
+      "es": []
+    },
+    "frequency": 0.000049529358527267024,
+    "commonNouns": [],
+    "forms": {
+      "na": {
+        "f": "nociva",
+        "fp": "nocivas",
+        "m": "nocivo",
+        "p": "nocivos"
+      }
+    },
+    "invariable": false
   }
 ]

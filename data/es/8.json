@@ -1,30 +1,5 @@
 [
   {
-    "lemma": "plateado",
-    "language": "es",
-    "type": "adjective",
-    "translations": {
-      "de": [
-        "silberfarbig"
-      ],
-      "en": [
-        "silvery"
-      ],
-      "es": []
-    },
-    "frequency": 0.000022513344785121375,
-    "commonNouns": [],
-    "forms": {
-      "na": {
-        "f": "plateada",
-        "fp": "plateadas",
-        "m": "plateado",
-        "p": "plateados"
-      }
-    },
-    "invariable": false
-  },
-  {
     "lemma": "plural",
     "language": "es",
     "type": "noun",
@@ -28403,5 +28378,56 @@
       }
     },
     "invariable": false
+  },
+  {
+    "lemma": "tranquilizarse",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.0000180106758280971,
+    "future": {
+      "fpp": "nos tranquilizaremos",
+      "fps": "me tranquilizaré",
+      "spp": "os tranquilizaréis",
+      "sps": "te tranquilizarás",
+      "tpp": "se tranquilizarán",
+      "tps": "se tranquilizará"
+    },
+    "gerund": "tranquilizándose",
+    "imperative": {
+      "spp": "tranquilizaos",
+      "sps": "tranquilízate"
+    },
+    "imperfect": {
+      "fpp": "nos tranquilizábamos",
+      "fps": "me tranquilizaba",
+      "spp": "os tranquilizabais",
+      "sps": "te tranquilizabas",
+      "tpp": "se tranquilizaban",
+      "tps": "se tranquilizaba"
+    },
+    "modal": false,
+    "participle": "tranquilizado",
+    "present": {
+      "fpp": "nos tranquilizamos",
+      "fps": "me tranquilizo",
+      "spp": "os tranquilizáis",
+      "sps": "te tranquilizas",
+      "tpp": "se tranquilizan",
+      "tps": "se tranquiliza"
+    },
+    "preterite": {
+      "fpp": "nos tranquilizamos",
+      "fps": "me tranquilicé",
+      "spp": "os tranquilizasteis",
+      "sps": "te tranquilizaste",
+      "tpp": "se tranquilizaron",
+      "tps": "se tranquilizó"
+    },
+    "pronomial": true
   }
 ]
