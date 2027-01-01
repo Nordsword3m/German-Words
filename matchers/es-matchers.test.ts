@@ -16,6 +16,7 @@ import {
   WordType
 } from '../types.ts';
 import { matchSpanishSentence, SpanishPosTag } from './es-matchers.ts';
+import { getLookupTables } from '../wordLookup.ts';
 import type { LookupTables } from '../wordLookup.ts';
 
 const translations: WordBase['translations'] = {
@@ -44,7 +45,7 @@ const makeVerb = (lemma: string): SpanishVerb => ({
   type: WordType.Verb,
   translations,
   modal: false,
-  reflexive: false,
+  pronomial: false,
   present: {},
   imperative: {
     [Pronoun.SecondPersonSingular]: '',
@@ -112,8 +113,47 @@ const conjugatedVerb: SpanishVerb = {
 };
 const reflexiveVerb: SpanishVerb = {
   ...makeVerb('lavarse'),
-  present: { [Pronoun.SecondPersonSingular]: 'te lavas' }
+  pronomial: true,
+  present: {
+    [Pronoun.FirstPersonSingular]: 'me lavo',
+    [Pronoun.SecondPersonSingular]: 'te lavas',
+    [Pronoun.ThirdPersonSingular]: 'se lava',
+    [Pronoun.FirstPersonPlural]: 'nos lavamos',
+    [Pronoun.SecondPersonPlural]: 'os laváis',
+    [Pronoun.ThirdPersonPlural]: 'se lavan'
+  }
 };
+const lavar: SpanishVerb = {
+  ...makeVerb('lavar'),
+  present: {
+    [Pronoun.FirstPersonSingular]: 'lavo',
+    [Pronoun.SecondPersonSingular]: 'lavas',
+    [Pronoun.ThirdPersonSingular]: 'lava',
+    [Pronoun.FirstPersonPlural]: 'lavamos',
+    [Pronoun.SecondPersonPlural]: 'laváis',
+    [Pronoun.ThirdPersonPlural]: 'lavan'
+  }
+};
+const tener: SpanishVerb = {
+  ...makeVerb('tener'),
+  present: { [Pronoun.FirstPersonSingular]: 'tengo', [Pronoun.ThirdPersonSingular]: 'tiene' },
+  gerund: 'teniendo',
+  participle: 'tenido'
+};
+const tenerse: SpanishVerb = {
+  ...makeVerb('tenerse'),
+  pronomial: true,
+  present: { [Pronoun.FirstPersonSingular]: 'me tengo' },
+  gerund: 'teniéndose',
+  participle: 'tenido'
+};
+const verbLookups = getLookupTables<LanguageCode.Spanish>([
+  conjugatedVerb,
+  lavar,
+  reflexiveVerb,
+  tener,
+  tenerse
+]);
 const rojo: SpanishAdjective = {
   ...makeAdjective('rojo'),
   invariable: false,
@@ -146,9 +186,8 @@ const lookupTables: LookupTables<LanguageCode.Spanish> = {
     casas: pluralNoun
   },
   [WordType.Verb]: {
-    ...lookupTablesWithoutInflections[WordType.Verb],
-    comes: conjugatedVerb,
-    lavas: reflexiveVerb
+    ...verbLookups[WordType.Verb],
+    ...lookupTablesWithoutInflections[WordType.Verb]
   },
   [WordType.Adjective]: {
     ...lookupTablesWithoutInflections[WordType.Adjective],
@@ -312,6 +351,89 @@ const cases: {
     name: 'matches a reflexive verb when its clitic is a separate token',
     sentence: [token('te', SpanishPosTag.Pronoun), token('lavas', SpanishPosTag.Verb)],
     expected: [undefined, reflexiveVerb]
+  },
+  ...[
+    ['me', 'lavo'],
+    ['se', 'lava'],
+    ['nos', 'lavamos'],
+    ['os', 'laváis'],
+    ['se', 'lavan']
+  ].map(([clitic, form]) => ({
+    name: `matches the pronominal form ${clitic} ${form}`,
+    sentence: [token(clitic, SpanishPosTag.Pronoun), token(form, SpanishPosTag.Verb)],
+    expected: [undefined, reflexiveVerb]
+  })),
+  {
+    name: 'matches the non-pronominal form without a clitic',
+    sentence: [token('lavas', SpanishPosTag.Verb)],
+    expected: [lavar]
+  },
+  {
+    name: 'matches a bare verb instead of its pronominal counterpart',
+    sentence: [token('tengo', SpanishPosTag.Verb)],
+    expected: [tener]
+  },
+  {
+    name: 'matches a pronominal verb with an adjacent clitic',
+    sentence: [token('me', SpanishPosTag.Pronoun), token('tengo', SpanishPosTag.Verb)],
+    expected: [undefined, tenerse]
+  },
+  {
+    name: 'does not match the bare form of a pronominal verb on its own',
+    sentence: [
+      token('tengo', SpanishPosTag.Verb),
+      token('me', SpanishPosTag.Pronoun),
+      token('tengo', SpanishPosTag.Verb)
+    ],
+    expected: [undefined, undefined, tenerse],
+    lookupTables: getLookupTables<LanguageCode.Spanish>([tenerse])
+  },
+  {
+    name: 'matches a pronominal auxiliary with case-insensitive tokens',
+    sentence: [token('ME', SpanishPosTag.Pronoun), token('TENGO', SpanishPosTag.Auxiliary)],
+    expected: [undefined, tenerse]
+  },
+  {
+    name: 'falls back to the bare verb when the clitic phrase is not a form',
+    sentence: [token('me', SpanishPosTag.Pronoun), token('tiene', SpanishPosTag.Verb)],
+    expected: [undefined, tener]
+  },
+  {
+    name: 'ignores a preceding pronoun that is not a clitic',
+    sentence: [token('yo', SpanishPosTag.Pronoun), token('tengo', SpanishPosTag.Verb)],
+    expected: [undefined, tener]
+  },
+  {
+    name: 'leaves an unknown verb unmatched after a clitic',
+    sentence: [token('me', SpanishPosTag.Pronoun), token('desconocido', SpanishPosTag.Verb)],
+    expected: [undefined, undefined]
+  },
+  {
+    name: 'matches the pronominal infinitive',
+    sentence: [token('tenerse', SpanishPosTag.Verb)],
+    expected: [tenerse]
+  },
+  {
+    name: 'matches the non-pronominal gerund',
+    sentence: [token('teniendo', SpanishPosTag.Verb)],
+    expected: [tener]
+  },
+  {
+    name: 'does not index pronominal gerunds or participles',
+    sentence: [token('teniéndose', SpanishPosTag.Verb), token('tenido', SpanishPosTag.Verb)],
+    expected: [undefined, undefined],
+    lookupTables: getLookupTables<LanguageCode.Spanish>([tenerse])
+  },
+  {
+    name: 'matches a shared participle to the non-pronominal verb',
+    sentence: [token('he', SpanishPosTag.Auxiliary), token('tenido', SpanishPosTag.Verb)],
+    expected: [undefined, tener]
+  },
+  {
+    name: 'matches a shared participle regardless of verb insertion order',
+    sentence: [token('tenido', SpanishPosTag.Verb)],
+    expected: [tener],
+    lookupTables: getLookupTables<LanguageCode.Spanish>([tenerse, tener])
   }
 ];
 

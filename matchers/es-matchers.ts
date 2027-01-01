@@ -28,15 +28,23 @@ export const matchSpanishSentence = (
   sentence: SpacyToken[],
   lookupTables: LookupTables<LanguageCode.Spanish>
 ): (LanguageWord<LanguageCode.Spanish> | undefined)[] =>
-  sentence.map((token) => {
+  sentence.map((token, i) => {
     const word = token.text.toLowerCase();
 
     switch (token.tag) {
       case SpanishPosTag.Noun:
         return lookupTables[WordType.Noun][word];
       case SpanishPosTag.Verb:
-      case SpanishPosTag.Auxiliary:
+      case SpanishPosTag.Auxiliary: {
+        const previous = sentence[i - 1]?.text.toLowerCase();
+
+        if (['me', 'te', 'se', 'nos', 'os'].includes(previous)) {
+          const pronomial = lookupTables[WordType.Verb][`${previous} ${word}`];
+          if (pronomial) return pronomial;
+        }
+
         return lookupTables[WordType.Verb][word];
+      }
       case SpanishPosTag.Adjective:
         return lookupTables[WordType.Adjective][word];
       default:

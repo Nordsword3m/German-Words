@@ -113,12 +113,12 @@ export type Imperative = {
 
 export type BaseVerb = WordBase & {
   modal: boolean;
-  reflexive: boolean;
   present: Conjugation;
   imperative: Imperative;
   gerund: string; // German: Partizip I (essend) | Spanish: Gerundio (comiendo)
 };
 export type GermanVerb = BaseVerb & {
+  reflexive: boolean;
   separable: boolean;
   superSeparable: boolean;
   simple: Conjugation; // Präteritum
@@ -127,6 +127,7 @@ export type GermanVerb = BaseVerb & {
   withSein: boolean; // Auxiliary flag (haben vs. sein)
 };
 export type SpanishVerb = BaseVerb & {
+  pronomial: boolean;
   preterite: Conjugation; // Pretérito indefinido (comí)
   imperfect: Conjugation; // Pretérito imperfecto (comía)
   future: Conjugation; // Futuro simple (comeré)

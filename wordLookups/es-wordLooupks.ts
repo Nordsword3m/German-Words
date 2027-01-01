@@ -21,28 +21,19 @@ export const getSpanishNounLookups: LookupGetter<LanguageCode.Spanish, WordType.
 export const getSpanishVerbLookups: LookupGetter<LanguageCode.Spanish, WordType.Verb> = (
   verb: SpanishVerb
 ): string[] => {
-  const forms = [
+  const forms = collectLookups(
     verb.lemma,
     ...Object.values(verb.present ?? {}),
     ...Object.values(verb.preterite ?? {}),
     ...Object.values(verb.imperfect ?? {}),
     ...Object.values(verb.future ?? {}),
-    ...Object.values(verb.imperative ?? {}),
-    verb.gerund,
-    verb.participle
-  ];
-  const reflexiveForms = forms.flatMap((form) => {
-    if (!form) {
-      return [];
-    }
+    ...Object.values(verb.imperative ?? {})
+  );
 
-    const [clitic, verbForm, ...remaining] = form.split(' ');
-    return remaining.length === 0 && ['me', 'te', 'se', 'nos', 'os'].includes(clitic)
-      ? [verbForm]
-      : [];
-  });
-
-  return collectLookups(...forms, ...reflexiveForms);
+  if (!verb.pronomial) {
+    forms.push(...collectLookups(verb.gerund, verb.participle));
+  }
+  return forms;
 };
 
 export const getSpanishAdjectiveLookups: LookupGetter<LanguageCode.Spanish, WordType.Adjective> = (
