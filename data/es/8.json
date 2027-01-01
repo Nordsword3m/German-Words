@@ -1,5 +1,27 @@
 [
   {
+    "lemma": "pito",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [
+        "Pfeife"
+      ],
+      "en": [
+        "whistle"
+      ],
+      "es": []
+    },
+    "frequency": 0.000022513344785121375,
+    "cases": {
+      "na": {
+        "plural": "pitos",
+        "singular": "pito"
+      }
+    },
+    "gender": "m"
+  },
+  {
     "lemma": "pizarrón",
     "language": "es",
     "type": "noun",
@@ -7234,61 +7256,6 @@
       }
     },
     "invariable": true
-  },
-  {
-    "lemma": "devastar",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [
-        "verwüsten"
-      ],
-      "en": [
-        "devastate"
-      ],
-      "es": []
-    },
-    "frequency": 0.000020262010306609238,
-    "future": {
-      "fpp": "devastaremos",
-      "fps": "devastaré",
-      "spp": "devastaréis",
-      "sps": "devastarás",
-      "tpp": "devastarán",
-      "tps": "devastará"
-    },
-    "gerund": "devastando",
-    "imperative": {
-      "spp": "devastad",
-      "sps": "devasta"
-    },
-    "imperfect": {
-      "fpp": "devastábamos",
-      "fps": "devastaba",
-      "spp": "devastabais",
-      "sps": "devastabas",
-      "tpp": "devastaban",
-      "tps": "devastaba"
-    },
-    "modal": false,
-    "participle": "devastado",
-    "present": {
-      "fpp": "devastamos",
-      "fps": "devasto",
-      "spp": "devastáis",
-      "sps": "devastas",
-      "tpp": "devastan",
-      "tps": "devasta"
-    },
-    "preterite": {
-      "fpp": "devastamos",
-      "fps": "devasté",
-      "spp": "devastasteis",
-      "sps": "devastaste",
-      "tpp": "devastaron",
-      "tps": "devastó"
-    },
-    "pronomial": false
   },
   {
     "lemma": "didáctico",
