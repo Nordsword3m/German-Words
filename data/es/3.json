@@ -1,417 +1,5 @@
 [
   {
-    "lemma": "profesión",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [
-        "profession"
-      ],
-      "es": []
-    },
-    "frequency": 0.00011706939288263115,
-    "cases": {
-      "na": {
-        "plural": "profesiones",
-        "singular": "profesión"
-      }
-    },
-    "gender": "f"
-  },
-  {
-    "lemma": "pulso",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.00011706939288263115,
-    "cases": {
-      "na": {
-        "plural": "pulsos",
-        "singular": "pulso"
-      }
-    },
-    "gender": "m"
-  },
-  {
-    "lemma": "separarse",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.00011706939288263115,
-    "future": {
-      "fpp": "nos separaremos",
-      "fps": "me separaré",
-      "spp": "os separaréis",
-      "sps": "te separarás",
-      "tpp": "se separarán",
-      "tps": "se separará"
-    },
-    "gerund": "separándose",
-    "imperative": {
-      "spp": "separaos",
-      "sps": "sepárate"
-    },
-    "imperfect": {
-      "fpp": "nos separábamos",
-      "fps": "me separaba",
-      "spp": "os separabais",
-      "sps": "te separabas",
-      "tpp": "se separaban",
-      "tps": "se separaba"
-    },
-    "modal": false,
-    "participle": "separado",
-    "present": {
-      "fpp": "nos separamos",
-      "fps": "me separo",
-      "spp": "os separáis",
-      "sps": "te separas",
-      "tpp": "se separan",
-      "tps": "se separa"
-    },
-    "preterite": {
-      "fpp": "nos separamos",
-      "fps": "me separé",
-      "spp": "os separasteis",
-      "sps": "te separaste",
-      "tpp": "se separaron",
-      "tps": "se separó"
-    },
-    "pronomial": true
-  },
-  {
-    "lemma": "transmitir",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [
-        "übertragen"
-      ],
-      "en": [
-        "transmit"
-      ],
-      "es": []
-    },
-    "frequency": 0.00011706939288263115,
-    "future": {
-      "fpp": "transmitiremos",
-      "fps": "transmitiré",
-      "spp": "transmitiréis",
-      "sps": "transmitirás",
-      "tpp": "transmitirán",
-      "tps": "transmitirá"
-    },
-    "gerund": "transmitiendo",
-    "imperative": {
-      "spp": "transmitid",
-      "sps": "transmite"
-    },
-    "imperfect": {
-      "fpp": "transmitíamos",
-      "fps": "transmitía",
-      "spp": "transmitíais",
-      "sps": "transmitías",
-      "tpp": "transmitían",
-      "tps": "transmitía"
-    },
-    "modal": false,
-    "participle": "transmitido",
-    "present": {
-      "fpp": "transmitimos",
-      "fps": "transmito",
-      "spp": "transmitís",
-      "sps": "transmites",
-      "tpp": "transmiten",
-      "tps": "transmite"
-    },
-    "preterite": {
-      "fpp": "transmitimos",
-      "fps": "transmití",
-      "spp": "transmitisteis",
-      "sps": "transmitiste",
-      "tpp": "transmitieron",
-      "tps": "transmitió"
-    },
-    "pronomial": false
-  },
-  {
-    "lemma": "tranvía",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [
-        "Straßenbahn"
-      ],
-      "en": [
-        "tramway"
-      ],
-      "es": []
-    },
-    "frequency": 0.00011706939288263115,
-    "cases": {
-      "na": {
-        "plural": "tranvías",
-        "singular": "tranvía"
-      }
-    },
-    "gender": "m"
-  },
-  {
-    "lemma": "tubo",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [
-        "Rohr",
-        "Röhre"
-      ],
-      "en": [
-        "pipe",
-        "tube"
-      ],
-      "es": []
-    },
-    "frequency": 0.00011706939288263115,
-    "cases": {
-      "na": {
-        "plural": "tubos",
-        "singular": "tubo"
-      }
-    },
-    "gender": "m"
-  },
-  {
-    "lemma": "acero",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [
-        "Stahl"
-      ],
-      "en": [
-        "steel"
-      ],
-      "es": []
-    },
-    "frequency": 0.00011481805840411901,
-    "cases": {
-      "na": {
-        "plural": "aceros",
-        "singular": "acero"
-      }
-    },
-    "gender": "m"
-  },
-  {
-    "lemma": "acumular",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [
-        "akkumulieren"
-      ],
-      "en": [
-        "accumulate"
-      ],
-      "es": []
-    },
-    "frequency": 0.00011481805840411901,
-    "future": {
-      "fpp": "acumularemos",
-      "fps": "acumularé",
-      "spp": "acumularéis",
-      "sps": "acumularás",
-      "tpp": "acumularán",
-      "tps": "acumulará"
-    },
-    "gerund": "acumulando",
-    "imperative": {
-      "spp": "acumulad",
-      "sps": "acumula"
-    },
-    "imperfect": {
-      "fpp": "acumulábamos",
-      "fps": "acumulaba",
-      "spp": "acumulabais",
-      "sps": "acumulabas",
-      "tpp": "acumulaban",
-      "tps": "acumulaba"
-    },
-    "modal": false,
-    "participle": "acumulado",
-    "present": {
-      "fpp": "acumulamos",
-      "fps": "acumulo",
-      "spp": "acumuláis",
-      "sps": "acumulas",
-      "tpp": "acumulan",
-      "tps": "acumula"
-    },
-    "preterite": {
-      "fpp": "acumulamos",
-      "fps": "acumulé",
-      "spp": "acumulasteis",
-      "sps": "acumulaste",
-      "tpp": "acumularon",
-      "tps": "acumuló"
-    },
-    "pronomial": false
-  },
-  {
-    "lemma": "álbum",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.00011481805840411901,
-    "cases": {
-      "na": {
-        "plural": "álbumes",
-        "singular": "álbum"
-      }
-    },
-    "gender": "m"
-  },
-  {
-    "lemma": "aliviar",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.00011481805840411901,
-    "future": {
-      "fpp": "aliviaremos",
-      "fps": "aliviaré",
-      "spp": "aliviaréis",
-      "sps": "aliviarás",
-      "tpp": "aliviarán",
-      "tps": "aliviará"
-    },
-    "gerund": "aliviando",
-    "imperative": {
-      "spp": "aliviad",
-      "sps": "alivia"
-    },
-    "imperfect": {
-      "fpp": "aliviábamos",
-      "fps": "aliviaba",
-      "spp": "aliviabais",
-      "sps": "aliviabas",
-      "tpp": "aliviaban",
-      "tps": "aliviaba"
-    },
-    "modal": false,
-    "participle": "aliviado",
-    "present": {
-      "fpp": "aliviamos",
-      "fps": "alivio",
-      "spp": "aliviáis",
-      "sps": "alivias",
-      "tpp": "alivian",
-      "tps": "alivia"
-    },
-    "preterite": {
-      "fpp": "aliviamos",
-      "fps": "alivié",
-      "spp": "aliviasteis",
-      "sps": "aliviaste",
-      "tpp": "aliviaron",
-      "tps": "alivió"
-    },
-    "pronomial": false
-  },
-  {
-    "lemma": "asqueroso",
-    "language": "es",
-    "type": "adjective",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.00011481805840411901,
-    "commonNouns": [
-      "animal",
-      "hijo",
-      "tirano"
-    ],
-    "forms": {
-      "na": {
-        "f": "asquerosa",
-        "fp": "asquerosas",
-        "m": "asqueroso",
-        "p": "asquerosos"
-      }
-    },
-    "invariable": false
-  },
-  {
-    "lemma": "asustarse",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.00011481805840411901,
-    "future": {
-      "fpp": "nos asustaremos",
-      "fps": "me asustaré",
-      "spp": "os asustaréis",
-      "sps": "te asustarás",
-      "tpp": "se asustarán",
-      "tps": "se asustará"
-    },
-    "gerund": "asustándose",
-    "imperative": {
-      "spp": "asustaos",
-      "sps": "asústate"
-    },
-    "imperfect": {
-      "fpp": "nos asustábamos",
-      "fps": "me asustaba",
-      "spp": "os asustabais",
-      "sps": "te asustabas",
-      "tpp": "se asustaban",
-      "tps": "se asustaba"
-    },
-    "modal": false,
-    "participle": "asustado",
-    "present": {
-      "fpp": "nos asustamos",
-      "fps": "me asusto",
-      "spp": "os asustáis",
-      "sps": "te asustas",
-      "tpp": "se asustan",
-      "tps": "se asusta"
-    },
-    "preterite": {
-      "fpp": "nos asustamos",
-      "fps": "me asusté",
-      "spp": "os asustasteis",
-      "sps": "te asustaste",
-      "tpp": "se asustaron",
-      "tps": "se asustó"
-    },
-    "pronomial": true
-  },
-  {
     "lemma": "carbono",
     "language": "es",
     "type": "noun",
@@ -642,8 +230,8 @@
     "frequency": 0.00011481805840411901,
     "cases": {
       "na": {
-        "plural": "",
-        "singular": ""
+        "plural": "especialistas",
+        "singular": "especialista"
       }
     },
     "gender": "f"
@@ -3977,24 +3565,6 @@
     "frequency": 0.0001080640549685826,
     "cases": {
       "na": {
-        "plural": "",
-        "singular": ""
-      }
-    },
-    "gender": "f"
-  },
-  {
-    "lemma": "espía",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.0001080640549685826,
-    "cases": {
-      "na": {
         "plural": "espías",
         "singular": "espía"
       }
@@ -5139,8 +4709,8 @@
     "frequency": 0.00010581272049007046,
     "cases": {
       "na": {
-        "plural": "",
-        "singular": ""
+        "plural": "asistentes",
+        "singular": "asistente"
       }
     },
     "gender": "f"
@@ -6274,8 +5844,8 @@
     "frequency": 0.00010581272049007046,
     "cases": {
       "na": {
-        "plural": "",
-        "singular": ""
+        "plural": "terroristas",
+        "singular": "terrorista"
       }
     },
     "gender": "f"
@@ -6884,8 +6454,8 @@
     "frequency": 0.00010356138601155832,
     "cases": {
       "na": {
-        "plural": "",
-        "singular": ""
+        "plural": "intérpretes",
+        "singular": "intérprete"
       }
     },
     "gender": "f"
@@ -7193,8 +6763,8 @@
     "frequency": 0.00010356138601155832,
     "cases": {
       "na": {
-        "plural": "",
-        "singular": ""
+        "plural": "sinvergüenzas",
+        "singular": "sinvergüenza"
       }
     },
     "gender": "f"
@@ -8404,8 +7974,8 @@
     "frequency": 0.00010131005153304619,
     "cases": {
       "na": {
-        "plural": "",
-        "singular": ""
+        "plural": "particulares",
+        "singular": "particular"
       }
     },
     "gender": "f"
@@ -8715,24 +8285,6 @@
       }
     },
     "gender": "m"
-  },
-  {
-    "lemma": "valija",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.00010131005153304619,
-    "cases": {
-      "na": {
-        "plural": "",
-        "singular": ""
-      }
-    },
-    "gender": "f"
   },
   {
     "lemma": "veloz",
@@ -12136,8 +11688,8 @@
     "frequency": 0.00009455604809750977,
     "cases": {
       "na": {
-        "plural": "",
-        "singular": ""
+        "plural": "futbolistas",
+        "singular": "futbolista"
       }
     },
     "gender": "f"
@@ -12994,8 +12546,8 @@
     "frequency": 0.00009230471361899764,
     "cases": {
       "na": {
-        "plural": "",
-        "singular": ""
+        "plural": "astronautas",
+        "singular": "astronauta"
       }
     },
     "gender": "f"
@@ -13235,8 +12787,8 @@
     "frequency": 0.00009230471361899764,
     "cases": {
       "na": {
-        "plural": "",
-        "singular": ""
+        "plural": "delincuentes",
+        "singular": "delincuente"
       }
     },
     "gender": "f"
@@ -14154,26 +13706,6 @@
     "gender": "m"
   },
   {
-    "lemma": "raqueta",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [
-        "racket"
-      ],
-      "es": []
-    },
-    "frequency": 0.00009230471361899764,
-    "cases": {
-      "na": {
-        "plural": "",
-        "singular": ""
-      }
-    },
-    "gender": "f"
-  },
-  {
     "lemma": "sentencia",
     "language": "es",
     "type": "noun",
@@ -14476,28 +14008,6 @@
       }
     },
     "gender": "m"
-  },
-  {
-    "lemma": "bestia",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [
-        "Viech"
-      ],
-      "en": [
-        "beast"
-      ],
-      "es": []
-    },
-    "frequency": 0.0000900533791404855,
-    "cases": {
-      "na": {
-        "plural": "",
-        "singular": ""
-      }
-    },
-    "gender": "f"
   },
   {
     "lemma": "bocadillo",
@@ -15505,8 +15015,8 @@
     "frequency": 0.0000900533791404855,
     "cases": {
       "na": {
-        "plural": "",
-        "singular": ""
+        "plural": "volantes",
+        "singular": "volante"
       }
     },
     "gender": "f"
@@ -17395,8 +16905,8 @@
     "frequency": 0.00008555071018346123,
     "cases": {
       "na": {
-        "plural": "",
-        "singular": ""
+        "plural": "acróbatas",
+        "singular": "acróbata"
       }
     },
     "gender": "f"
@@ -19982,8 +19492,8 @@
     "frequency": 0.00008329937570494909,
     "cases": {
       "na": {
-        "plural": "",
-        "singular": ""
+        "plural": "familiares",
+        "singular": "familiar"
       }
     },
     "gender": "f"
@@ -26320,8 +25830,8 @@
     "frequency": 0.00007429403779090054,
     "cases": {
       "na": {
-        "plural": "",
-        "singular": ""
+        "plural": "canguros",
+        "singular": "canguro"
       }
     },
     "gender": "f"
@@ -27253,8 +26763,8 @@
     "frequency": 0.00007429403779090054,
     "cases": {
       "na": {
-        "plural": "",
-        "singular": ""
+        "plural": "novelistas",
+        "singular": "novelista"
       }
     },
     "gender": "f"
@@ -27728,8 +27238,8 @@
     "frequency": 0.00007429403779090054,
     "cases": {
       "na": {
-        "plural": "",
-        "singular": ""
+        "plural": "rehenes",
+        "singular": "rehén"
       }
     },
     "gender": "f"
@@ -28298,8 +27808,8 @@
     "frequency": 0.0000720427033123884,
     "cases": {
       "na": {
-        "plural": "",
-        "singular": ""
+        "plural": "alienígenas",
+        "singular": "alienígena"
       }
     },
     "gender": "f"
@@ -29303,5 +28813,405 @@
       }
     },
     "invariable": false
+  },
+  {
+    "lemma": "librarse",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.0000720427033123884,
+    "future": {
+      "fpp": "nos libraremos",
+      "fps": "me libraré",
+      "spp": "os libraréis",
+      "sps": "te librarás",
+      "tpp": "se librarán",
+      "tps": "se librará"
+    },
+    "gerund": "librándose",
+    "imperative": {
+      "spp": "libraos",
+      "sps": "líbrate"
+    },
+    "imperfect": {
+      "fpp": "nos librábamos",
+      "fps": "me libraba",
+      "spp": "os librabais",
+      "sps": "te librabas",
+      "tpp": "se libraban",
+      "tps": "se libraba"
+    },
+    "modal": false,
+    "participle": "librado",
+    "present": {
+      "fpp": "nos libramos",
+      "fps": "me libro",
+      "spp": "os libráis",
+      "sps": "te libras",
+      "tpp": "se libran",
+      "tps": "se libra"
+    },
+    "preterite": {
+      "fpp": "nos libramos",
+      "fps": "me libré",
+      "spp": "os librasteis",
+      "sps": "te libraste",
+      "tpp": "se libraron",
+      "tps": "se libró"
+    },
+    "pronomial": true
+  },
+  {
+    "lemma": "marioneta",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.0000720427033123884,
+    "cases": {
+      "na": {
+        "plural": "marionetas",
+        "singular": "marioneta"
+      }
+    },
+    "gender": "f"
+  },
+  {
+    "lemma": "miga",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [
+        "Krümel"
+      ],
+      "en": [
+        "crumb"
+      ],
+      "es": []
+    },
+    "frequency": 0.0000720427033123884,
+    "cases": {
+      "na": {
+        "plural": "migas",
+        "singular": "miga"
+      }
+    },
+    "gender": "f"
+  },
+  {
+    "lemma": "molino",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [
+        "Mühle"
+      ],
+      "en": [
+        "mill"
+      ],
+      "es": []
+    },
+    "frequency": 0.0000720427033123884,
+    "cases": {
+      "na": {
+        "plural": "molinos",
+        "singular": "molino"
+      }
+    },
+    "gender": "m"
+  },
+  {
+    "lemma": "morado",
+    "language": "es",
+    "type": "adjective",
+    "translations": {
+      "de": [
+        "Strieme",
+        "blauer Fleck",
+        "violett"
+      ],
+      "en": [
+        "bruise"
+      ],
+      "es": []
+    },
+    "frequency": 0.0000720427033123884,
+    "commonNouns": [],
+    "forms": {
+      "na": {
+        "f": "morada",
+        "fp": "moradas",
+        "m": "morado",
+        "p": "morados"
+      }
+    },
+    "invariable": false
+  },
+  {
+    "lemma": "niñita",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.0000720427033123884,
+    "cases": {
+      "na": {
+        "plural": "niñitas",
+        "singular": "niñita"
+      }
+    },
+    "gender": "f"
+  },
+  {
+    "lemma": "palomita",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [
+        "Puffmais"
+      ],
+      "en": [
+        "popcorn"
+      ],
+      "es": []
+    },
+    "frequency": 0.0000720427033123884,
+    "cases": {
+      "na": {
+        "plural": "palomitas",
+        "singular": "palomita"
+      }
+    },
+    "gender": "f"
+  },
+  {
+    "lemma": "pandemia",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [
+        "pandemia"
+      ],
+      "es": []
+    },
+    "frequency": 0.0000720427033123884,
+    "cases": {
+      "na": {
+        "plural": "pandemias",
+        "singular": "pandemia"
+      }
+    },
+    "gender": "f"
+  },
+  {
+    "lemma": "pertenencia",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [
+        "ownership"
+      ],
+      "es": []
+    },
+    "frequency": 0.0000720427033123884,
+    "cases": {
+      "na": {
+        "plural": "pertenencias",
+        "singular": "pertenencia"
+      }
+    },
+    "gender": "f"
+  },
+  {
+    "lemma": "pizca",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [
+        "pinch"
+      ],
+      "es": []
+    },
+    "frequency": 0.0000720427033123884,
+    "cases": {
+      "na": {
+        "plural": "pizcas",
+        "singular": "pizca"
+      }
+    },
+    "gender": "f"
+  },
+  {
+    "lemma": "placa",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.0000720427033123884,
+    "cases": {
+      "na": {
+        "plural": "placas",
+        "singular": "placa"
+      }
+    },
+    "gender": "f"
+  },
+  {
+    "lemma": "plaga",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [
+        "Landplage"
+      ],
+      "en": [
+        "plague"
+      ],
+      "es": []
+    },
+    "frequency": 0.0000720427033123884,
+    "cases": {
+      "na": {
+        "plural": "plagas",
+        "singular": "plaga"
+      }
+    },
+    "gender": "f"
+  },
+  {
+    "lemma": "porcentaje",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [
+        "Prozentsatz"
+      ],
+      "en": [
+        "percentage"
+      ],
+      "es": []
+    },
+    "frequency": 0.0000720427033123884,
+    "cases": {
+      "na": {
+        "plural": "porcentajes",
+        "singular": "porcentaje"
+      }
+    },
+    "gender": "m"
+  },
+  {
+    "lemma": "portazo",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.0000720427033123884,
+    "cases": {
+      "na": {
+        "plural": "portazos",
+        "singular": "portazo"
+      }
+    },
+    "gender": "m"
+  },
+  {
+    "lemma": "precaución",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [
+        "Vorsicht"
+      ],
+      "en": [
+        "caution",
+        "precaution"
+      ],
+      "es": []
+    },
+    "frequency": 0.0000720427033123884,
+    "cases": {
+      "na": {
+        "plural": "precauciones",
+        "singular": "precaución"
+      }
+    },
+    "gender": "f"
+  },
+  {
+    "lemma": "quebrar",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [
+        "brechen",
+        "durchbrechen",
+        "kaputtgehen",
+        "spalten",
+        "zerbrechen"
+      ],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.0000720427033123884,
+    "future": {
+      "fpp": "quebraremos",
+      "fps": "quebraré",
+      "spp": "quebraréis",
+      "sps": "quebrarás",
+      "tpp": "quebrarán",
+      "tps": "quebrará"
+    },
+    "gerund": "quebrando",
+    "imperative": {
+      "spp": "quebrad",
+      "sps": "quiebra"
+    },
+    "imperfect": {
+      "fpp": "quebrábamos",
+      "fps": "quebraba",
+      "spp": "quebrabais",
+      "sps": "quebrabas",
+      "tpp": "quebraban",
+      "tps": "quebraba"
+    },
+    "modal": false,
+    "participle": "quebrado",
+    "present": {
+      "fpp": "quebramos",
+      "fps": "quiebro",
+      "spp": "quebráis",
+      "sps": "quiebras",
+      "tpp": "quiebran",
+      "tps": "quiebra"
+    },
+    "preterite": {
+      "fpp": "quebramos",
+      "fps": "quebré",
+      "spp": "quebrasteis",
+      "sps": "quebraste",
+      "tpp": "quebraron",
+      "tps": "quebró"
+    },
+    "pronomial": false
   }
 ]

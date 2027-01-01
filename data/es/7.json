@@ -1,621 +1,5 @@
 [
   {
-    "lemma": "saciar",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [
-        "sättigen"
-      ],
-      "en": [
-        "satiate"
-      ],
-      "es": []
-    },
-    "frequency": 0.000029267348220657786,
-    "future": {
-      "fpp": "saciaremos",
-      "fps": "saciaré",
-      "spp": "saciaréis",
-      "sps": "saciarás",
-      "tpp": "saciarán",
-      "tps": "saciará"
-    },
-    "gerund": "saciando",
-    "imperative": {
-      "spp": "saciad",
-      "sps": "sacia"
-    },
-    "imperfect": {
-      "fpp": "saciábamos",
-      "fps": "saciaba",
-      "spp": "saciabais",
-      "sps": "saciabas",
-      "tpp": "saciaban",
-      "tps": "saciaba"
-    },
-    "modal": false,
-    "participle": "saciado",
-    "present": {
-      "fpp": "saciamos",
-      "fps": "sacio",
-      "spp": "saciáis",
-      "sps": "sacias",
-      "tpp": "sacian",
-      "tps": "sacia"
-    },
-    "preterite": {
-      "fpp": "saciamos",
-      "fps": "sacié",
-      "spp": "saciasteis",
-      "sps": "saciaste",
-      "tpp": "saciaron",
-      "tps": "sació"
-    },
-    "pronomial": false
-  },
-  {
-    "lemma": "sacrificarse",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000029267348220657786,
-    "future": {
-      "fpp": "nos sacrificaremos",
-      "fps": "me sacrificaré",
-      "spp": "os sacrificaréis",
-      "sps": "te sacrificarás",
-      "tpp": "se sacrificarán",
-      "tps": "se sacrificará"
-    },
-    "gerund": "sacrificándose",
-    "imperative": {
-      "spp": "sacrificaos",
-      "sps": "sacrifícate"
-    },
-    "imperfect": {
-      "fpp": "nos sacrificábamos",
-      "fps": "me sacrificaba",
-      "spp": "os sacrificabais",
-      "sps": "te sacrificabas",
-      "tpp": "se sacrificaban",
-      "tps": "se sacrificaba"
-    },
-    "modal": false,
-    "participle": "sacrificado",
-    "present": {
-      "fpp": "nos sacrificamos",
-      "fps": "me sacrifico",
-      "spp": "os sacrificáis",
-      "sps": "te sacrificas",
-      "tpp": "se sacrifican",
-      "tps": "se sacrifica"
-    },
-    "preterite": {
-      "fpp": "nos sacrificamos",
-      "fps": "me sacrifiqué",
-      "spp": "os sacrificasteis",
-      "sps": "te sacrificaste",
-      "tpp": "se sacrificaron",
-      "tps": "se sacrificó"
-    },
-    "pronomial": true
-  },
-  {
-    "lemma": "sake",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000029267348220657786,
-    "cases": {
-      "na": {
-        "plural": "sakes",
-        "singular": "sake"
-      }
-    },
-    "gender": "m"
-  },
-  {
-    "lemma": "salido",
-    "language": "es",
-    "type": "adjective",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000029267348220657786,
-    "commonNouns": [],
-    "forms": {
-      "na": {
-        "f": "salida",
-        "fp": "salidas",
-        "m": "salido",
-        "p": "salidos"
-      }
-    },
-    "invariable": false
-  },
-  {
-    "lemma": "sarcasmo",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [
-        "sarcasm"
-      ],
-      "es": []
-    },
-    "frequency": 0.000029267348220657786,
-    "cases": {
-      "na": {
-        "plural": "sarcasmos",
-        "singular": "sarcasmo"
-      }
-    },
-    "gender": "m"
-  },
-  {
-    "lemma": "serenidad",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [
-        "Gelassenheit"
-      ],
-      "en": [
-        "serenity"
-      ],
-      "es": []
-    },
-    "frequency": 0.000029267348220657786,
-    "cases": {
-      "na": {
-        "plural": "serenidades",
-        "singular": "serenidad"
-      }
-    },
-    "gender": "f"
-  },
-  {
-    "lemma": "shopping",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000029267348220657786,
-    "cases": {
-      "na": {
-        "plural": "shoppings",
-        "singular": "shopping"
-      }
-    },
-    "gender": "m"
-  },
-  {
-    "lemma": "soberano",
-    "language": "es",
-    "type": "adjective",
-    "translations": {
-      "de": [
-        "Souverän"
-      ],
-      "en": [
-        "sovereign"
-      ],
-      "es": []
-    },
-    "frequency": 0.000029267348220657786,
-    "commonNouns": [
-      "error",
-      "gilipollez",
-      "paliza",
-      "pérdida",
-      "tontería"
-    ],
-    "forms": {
-      "na": {
-        "f": "soberana",
-        "fp": "soberanas",
-        "m": "soberano",
-        "p": "soberanos"
-      }
-    },
-    "invariable": false
-  },
-  {
-    "lemma": "sobremesa",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [
-        "Tischdecke"
-      ],
-      "en": [
-        "table carpet"
-      ],
-      "es": []
-    },
-    "frequency": 0.000029267348220657786,
-    "cases": {
-      "na": {
-        "plural": "sobremesas",
-        "singular": "sobremesa"
-      }
-    },
-    "gender": "f"
-  },
-  {
-    "lemma": "soez",
-    "language": "es",
-    "type": "adjective",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000029267348220657786,
-    "commonNouns": [],
-    "forms": {
-      "na": {
-        "f": "soez",
-        "fp": "soeces",
-        "m": "soez",
-        "p": "soeces"
-      }
-    },
-    "invariable": true
-  },
-  {
-    "lemma": "soga",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000029267348220657786,
-    "cases": {
-      "na": {
-        "plural": "sogas",
-        "singular": "soga"
-      }
-    },
-    "gender": "f"
-  },
-  {
-    "lemma": "soviético",
-    "language": "es",
-    "type": "adjective",
-    "translations": {
-      "de": [],
-      "en": [
-        "Soviet"
-      ],
-      "es": []
-    },
-    "frequency": 0.000029267348220657786,
-    "commonNouns": [],
-    "forms": {
-      "na": {
-        "f": "soviética",
-        "fp": "soviéticas",
-        "m": "soviético",
-        "p": "soviéticos"
-      }
-    },
-    "invariable": false
-  },
-  {
-    "lemma": "subasta",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000029267348220657786,
-    "cases": {
-      "na": {
-        "plural": "subastas",
-        "singular": "subasta"
-      }
-    },
-    "gender": "f"
-  },
-  {
-    "lemma": "superioridad",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [
-        "Überlegenheit"
-      ],
-      "en": [
-        "superiority"
-      ],
-      "es": []
-    },
-    "frequency": 0.000029267348220657786,
-    "cases": {
-      "na": {
-        "plural": "superioridades",
-        "singular": "superioridad"
-      }
-    },
-    "gender": "f"
-  },
-  {
-    "lemma": "taberna",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [
-        "Gasthaus",
-        "Kneipe",
-        "Schankwirtschaft",
-        "Wirtschaft",
-        "Wirtshaus"
-      ],
-      "en": [
-        "pub",
-        "tavern"
-      ],
-      "es": []
-    },
-    "frequency": 0.000029267348220657786,
-    "cases": {
-      "na": {
-        "plural": "tabernas",
-        "singular": "taberna"
-      }
-    },
-    "gender": "f"
-  },
-  {
-    "lemma": "táctico",
-    "language": "es",
-    "type": "adjective",
-    "translations": {
-      "de": [
-        "taktisch"
-      ],
-      "en": [
-        "tactical"
-      ],
-      "es": []
-    },
-    "frequency": 0.000029267348220657786,
-    "commonNouns": [],
-    "forms": {
-      "na": {
-        "f": "táctica",
-        "fp": "tácticas",
-        "m": "táctico",
-        "p": "tácticos"
-      }
-    },
-    "invariable": false
-  },
-  {
-    "lemma": "tapón",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000029267348220657786,
-    "cases": {
-      "na": {
-        "plural": "tapones",
-        "singular": "tapón"
-      }
-    },
-    "gender": "m"
-  },
-  {
-    "lemma": "temperamento",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000029267348220657786,
-    "cases": {
-      "na": {
-        "plural": "temperamentos",
-        "singular": "temperamento"
-      }
-    },
-    "gender": "m"
-  },
-  {
-    "lemma": "terrorismo",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [
-        "Terrorismus"
-      ],
-      "en": [
-        "terrorism"
-      ],
-      "es": []
-    },
-    "frequency": 0.000029267348220657786,
-    "cases": {
-      "na": {
-        "plural": "terrorismos",
-        "singular": "terrorismo"
-      }
-    },
-    "gender": "m"
-  },
-  {
-    "lemma": "textura",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [
-        "texture"
-      ],
-      "es": []
-    },
-    "frequency": 0.000029267348220657786,
-    "cases": {
-      "na": {
-        "plural": "texturas",
-        "singular": "textura"
-      }
-    },
-    "gender": "f"
-  },
-  {
-    "lemma": "tinglado",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000029267348220657786,
-    "cases": {
-      "na": {
-        "plural": "tinglados",
-        "singular": "tinglado"
-      }
-    },
-    "gender": "m"
-  },
-  {
-    "lemma": "titubear",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000029267348220657786,
-    "future": {
-      "fpp": "titubearemos",
-      "fps": "titubearé",
-      "spp": "titubearéis",
-      "sps": "titubearás",
-      "tpp": "titubearán",
-      "tps": "titubeará"
-    },
-    "gerund": "titubeando",
-    "imperative": {
-      "spp": "titubead",
-      "sps": "titubea"
-    },
-    "imperfect": {
-      "fpp": "titubeábamos",
-      "fps": "titubeaba",
-      "spp": "titubeabais",
-      "sps": "titubeabas",
-      "tpp": "titubeaban",
-      "tps": "titubeaba"
-    },
-    "modal": false,
-    "participle": "titubeado",
-    "present": {
-      "fpp": "titubeamos",
-      "fps": "titubeo",
-      "spp": "titubeáis",
-      "sps": "titubeas",
-      "tpp": "titubean",
-      "tps": "titubea"
-    },
-    "preterite": {
-      "fpp": "titubeamos",
-      "fps": "titubeé",
-      "spp": "titubeasteis",
-      "sps": "titubeaste",
-      "tpp": "titubearon",
-      "tps": "titubeó"
-    },
-    "pronomial": false
-  },
-  {
-    "lemma": "titular",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000029267348220657786,
-    "cases": {
-      "na": {
-        "plural": "titulares",
-        "singular": "titular"
-      }
-    },
-    "gender": "m"
-  },
-  {
-    "lemma": "titular",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000029267348220657786,
-    "cases": {
-      "na": {
-        "plural": "titulares",
-        "singular": "titular"
-      }
-    },
-    "gender": "f"
-  },
-  {
-    "lemma": "tocado",
-    "language": "es",
-    "type": "adjective",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000029267348220657786,
-    "commonNouns": [],
-    "forms": {
-      "na": {
-        "f": "tocada",
-        "fp": "tocadas",
-        "m": "tocado",
-        "p": "tocados"
-      }
-    },
-    "invariable": false
-  },
-  {
     "lemma": "tocino",
     "language": "es",
     "type": "noun",
@@ -6110,8 +5494,8 @@
     "frequency": 0.00002701601374214565,
     "cases": {
       "na": {
-        "plural": "",
-        "singular": ""
+        "plural": "intendentes",
+        "singular": "intendente"
       }
     },
     "gender": "f"
@@ -7423,8 +6807,8 @@
     "frequency": 0.00002701601374214565,
     "cases": {
       "na": {
-        "plural": "",
-        "singular": ""
+        "plural": "oyentes",
+        "singular": "oyente"
       }
     },
     "gender": "f"
@@ -10170,8 +9554,8 @@
     "frequency": 0.000024764679263633512,
     "cases": {
       "na": {
-        "plural": "",
-        "singular": ""
+        "plural": "alquimistas",
+        "singular": "alquimista"
       }
     },
     "gender": "f"
@@ -10413,8 +9797,8 @@
     "frequency": 0.000024764679263633512,
     "cases": {
       "na": {
-        "plural": "",
-        "singular": ""
+        "plural": "aristócratas",
+        "singular": "aristócrata"
       }
     },
     "gender": "f"
@@ -16167,8 +15551,8 @@
     "frequency": 0.000024764679263633512,
     "cases": {
       "na": {
-        "plural": "",
-        "singular": ""
+        "plural": "narcotraficantes",
+        "singular": "narcotraficante"
       }
     },
     "gender": "f"
@@ -18682,8 +18066,8 @@
     "frequency": 0.000024764679263633512,
     "cases": {
       "na": {
-        "plural": "",
-        "singular": ""
+        "plural": "terapeutas",
+        "singular": "terapeuta"
       }
     },
     "gender": "f"
@@ -18931,8 +18315,8 @@
     "frequency": 0.000024764679263633512,
     "cases": {
       "na": {
-        "plural": "",
-        "singular": ""
+        "plural": "topes",
+        "singular": "tope"
       }
     },
     "gender": "f"
@@ -21453,30 +20837,6 @@
       }
     },
     "gender": "m"
-  },
-  {
-    "lemma": "canalla",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [
-        "Schuft",
-        "Schurke"
-      ],
-      "en": [
-        "rogue",
-        "scoundrel"
-      ],
-      "es": []
-    },
-    "frequency": 0.000022513344785121375,
-    "cases": {
-      "na": {
-        "plural": "",
-        "singular": ""
-      }
-    },
-    "gender": "f"
   },
   {
     "lemma": "canalla",
@@ -25171,28 +24531,6 @@
     "frequency": 0.000022513344785121375,
     "cases": {
       "na": {
-        "plural": "",
-        "singular": ""
-      }
-    },
-    "gender": "f"
-  },
-  {
-    "lemma": "hincha",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [
-        "fan",
-        "hooligan",
-        "supporter"
-      ],
-      "es": []
-    },
-    "frequency": 0.000022513344785121375,
-    "cases": {
-      "na": {
         "plural": "hinchas",
         "singular": "hincha"
       }
@@ -27045,5 +26383,661 @@
       }
     },
     "invariable": false
+  },
+  {
+    "lemma": "neerlandés",
+    "language": "es",
+    "type": "adjective",
+    "translations": {
+      "de": [
+        "Niederländisch"
+      ],
+      "en": [
+        "Dutch",
+        "Dutchman"
+      ],
+      "es": []
+    },
+    "frequency": 0.000022513344785121375,
+    "commonNouns": [],
+    "forms": {
+      "na": {
+        "f": "neerlandesa",
+        "fp": "neerlandesas",
+        "m": "neerlandés",
+        "p": "neerlandeses"
+      }
+    },
+    "invariable": false
+  },
+  {
+    "lemma": "normalidad",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [
+        "normality"
+      ],
+      "es": []
+    },
+    "frequency": 0.000022513344785121375,
+    "cases": {
+      "na": {
+        "plural": "normalidades",
+        "singular": "normalidad"
+      }
+    },
+    "gender": "f"
+  },
+  {
+    "lemma": "okapi",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [
+        "okapi"
+      ],
+      "es": []
+    },
+    "frequency": 0.000022513344785121375,
+    "cases": {
+      "na": {
+        "plural": "okapis",
+        "singular": "okapi"
+      }
+    },
+    "gender": "m"
+  },
+  {
+    "lemma": "operador",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000022513344785121375,
+    "cases": {
+      "na": {
+        "plural": "operadores",
+        "singular": "operador"
+      }
+    },
+    "gender": "m"
+  },
+  {
+    "lemma": "operador",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000022513344785121375,
+    "cases": {
+      "na": {
+        "plural": "operadoras",
+        "singular": "operadora"
+      }
+    },
+    "gender": "f"
+  },
+  {
+    "lemma": "orinal",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000022513344785121375,
+    "cases": {
+      "na": {
+        "plural": "orinales",
+        "singular": "orinal"
+      }
+    },
+    "gender": "m"
+  },
+  {
+    "lemma": "oxidarse",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000022513344785121375,
+    "future": {
+      "fpp": "nos oxidaremos",
+      "fps": "me oxidaré",
+      "spp": "os oxidaréis",
+      "sps": "te oxidarás",
+      "tpp": "se oxidarán",
+      "tps": "se oxidará"
+    },
+    "gerund": "oxidándose",
+    "imperative": {
+      "spp": "oxidaos",
+      "sps": "oxídate"
+    },
+    "imperfect": {
+      "fpp": "nos oxidábamos",
+      "fps": "me oxidaba",
+      "spp": "os oxidabais",
+      "sps": "te oxidabas",
+      "tpp": "se oxidaban",
+      "tps": "se oxidaba"
+    },
+    "modal": false,
+    "participle": "oxidado",
+    "present": {
+      "fpp": "nos oxidamos",
+      "fps": "me oxido",
+      "spp": "os oxidáis",
+      "sps": "te oxidas",
+      "tpp": "se oxidan",
+      "tps": "se oxida"
+    },
+    "preterite": {
+      "fpp": "nos oxidamos",
+      "fps": "me oxidé",
+      "spp": "os oxidasteis",
+      "sps": "te oxidaste",
+      "tpp": "se oxidaron",
+      "tps": "se oxidó"
+    },
+    "pronomial": true
+  },
+  {
+    "lemma": "ozono",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [
+        "Ozon"
+      ],
+      "en": [
+        "ozone"
+      ],
+      "es": []
+    },
+    "frequency": 0.000022513344785121375,
+    "cases": {
+      "na": {
+        "plural": "ozonos",
+        "singular": "ozono"
+      }
+    },
+    "gender": "m"
+  },
+  {
+    "lemma": "pabellón",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [
+        "Flagge"
+      ],
+      "en": [
+        "accessory",
+        "flag",
+        "pavilion",
+        "pinna",
+        "tent"
+      ],
+      "es": []
+    },
+    "frequency": 0.000022513344785121375,
+    "cases": {
+      "na": {
+        "plural": "pabellones",
+        "singular": "pabellón"
+      }
+    },
+    "gender": "f"
+  },
+  {
+    "lemma": "pandereta",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [
+        "Tamburin"
+      ],
+      "en": [
+        "tambourine"
+      ],
+      "es": []
+    },
+    "frequency": 0.000022513344785121375,
+    "cases": {
+      "na": {
+        "plural": "panderetas",
+        "singular": "pandereta"
+      }
+    },
+    "gender": "f"
+  },
+  {
+    "lemma": "papi",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [
+        "daddy"
+      ],
+      "es": []
+    },
+    "frequency": 0.000022513344785121375,
+    "cases": {
+      "na": {
+        "plural": "papis",
+        "singular": "papi"
+      }
+    },
+    "gender": "m"
+  },
+  {
+    "lemma": "par",
+    "language": "es",
+    "type": "adjective",
+    "translations": {
+      "de": [
+        "Paar",
+        "gerade",
+        "gleich",
+        "identisch"
+      ],
+      "en": [
+        "equal",
+        "even",
+        "pair",
+        "same"
+      ],
+      "es": []
+    },
+    "frequency": 0.000022513344785121375,
+    "commonNouns": [],
+    "forms": {
+      "na": {
+        "f": "par",
+        "fp": "pares",
+        "m": "par",
+        "p": "pares"
+      }
+    },
+    "invariable": true
+  },
+  {
+    "lemma": "paradoja",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [
+        "Paradoxon"
+      ],
+      "en": [
+        "paradox"
+      ],
+      "es": []
+    },
+    "frequency": 0.000022513344785121375,
+    "cases": {
+      "na": {
+        "plural": "paradojas",
+        "singular": "paradoja"
+      }
+    },
+    "gender": "f"
+  },
+  {
+    "lemma": "parlante",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [
+        "speaker"
+      ],
+      "es": []
+    },
+    "frequency": 0.000022513344785121375,
+    "cases": {
+      "na": {
+        "plural": "parlantes",
+        "singular": "parlante"
+      }
+    },
+    "gender": "m"
+  },
+  {
+    "lemma": "patita",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000022513344785121375,
+    "cases": {
+      "na": {
+        "plural": "patitas",
+        "singular": "patita"
+      }
+    },
+    "gender": "f"
+  },
+  {
+    "lemma": "pega",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000022513344785121375,
+    "cases": {
+      "na": {
+        "plural": "pegas",
+        "singular": "pega"
+      }
+    },
+    "gender": "f"
+  },
+  {
+    "lemma": "penetrante",
+    "language": "es",
+    "type": "adjective",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000022513344785121375,
+    "commonNouns": [
+      "mirada"
+    ],
+    "forms": {
+      "na": {
+        "f": "penetrante",
+        "fp": "penetrantes",
+        "m": "penetrante",
+        "p": "penetrantes"
+      }
+    },
+    "invariable": true
+  },
+  {
+    "lemma": "penuria",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000022513344785121375,
+    "cases": {
+      "na": {
+        "plural": "penurias",
+        "singular": "penuria"
+      }
+    },
+    "gender": "f"
+  },
+  {
+    "lemma": "percatar",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000022513344785121375,
+    "future": {
+      "fpp": "percataremos",
+      "fps": "percataré",
+      "spp": "percataréis",
+      "sps": "percatarás",
+      "tpp": "percatarán",
+      "tps": "percatará"
+    },
+    "gerund": "percatando",
+    "imperative": {
+      "spp": "percatad",
+      "sps": "percata"
+    },
+    "imperfect": {
+      "fpp": "percatábamos",
+      "fps": "percataba",
+      "spp": "percatabais",
+      "sps": "percatabas",
+      "tpp": "percataban",
+      "tps": "percataba"
+    },
+    "modal": false,
+    "participle": "percatado",
+    "present": {
+      "fpp": "percatamos",
+      "fps": "percato",
+      "spp": "percatáis",
+      "sps": "percatas",
+      "tpp": "percatan",
+      "tps": "percata"
+    },
+    "preterite": {
+      "fpp": "percatamos",
+      "fps": "percaté",
+      "spp": "percatasteis",
+      "sps": "percataste",
+      "tpp": "percataron",
+      "tps": "percató"
+    },
+    "pronomial": false
+  },
+  {
+    "lemma": "perdiz",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [
+        "Rebhuhn"
+      ],
+      "en": [
+        "partridge"
+      ],
+      "es": []
+    },
+    "frequency": 0.000022513344785121375,
+    "cases": {
+      "na": {
+        "plural": "perdices",
+        "singular": "perdiz"
+      }
+    },
+    "gender": "f"
+  },
+  {
+    "lemma": "perdurar",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [
+        "last",
+        "to"
+      ],
+      "es": []
+    },
+    "frequency": 0.000022513344785121375,
+    "future": {
+      "fpp": "perduraremos",
+      "fps": "perduraré",
+      "spp": "perduraréis",
+      "sps": "perdurarás",
+      "tpp": "perdurarán",
+      "tps": "perdurará"
+    },
+    "gerund": "perdurando",
+    "imperative": {
+      "spp": "perdurad",
+      "sps": "perdura"
+    },
+    "imperfect": {
+      "fpp": "perdurábamos",
+      "fps": "perduraba",
+      "spp": "perdurabais",
+      "sps": "perdurabas",
+      "tpp": "perduraban",
+      "tps": "perduraba"
+    },
+    "modal": false,
+    "participle": "perdurado",
+    "present": {
+      "fpp": "perduramos",
+      "fps": "perduro",
+      "spp": "perduráis",
+      "sps": "perduras",
+      "tpp": "perduran",
+      "tps": "perdura"
+    },
+    "preterite": {
+      "fpp": "perduramos",
+      "fps": "perduré",
+      "spp": "perdurasteis",
+      "sps": "perduraste",
+      "tpp": "perduraron",
+      "tps": "perduró"
+    },
+    "pronomial": false
+  },
+  {
+    "lemma": "pesquero",
+    "language": "es",
+    "type": "adjective",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000022513344785121375,
+    "commonNouns": [],
+    "forms": {
+      "na": {
+        "f": "pesquera",
+        "fp": "pesqueras",
+        "m": "pesquero",
+        "p": "pesqueros"
+      }
+    },
+    "invariable": false
+  },
+  {
+    "lemma": "pezón",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [
+        "nipple"
+      ],
+      "es": []
+    },
+    "frequency": 0.000022513344785121375,
+    "cases": {
+      "na": {
+        "plural": "pezones",
+        "singular": "pezón"
+      }
+    },
+    "gender": "m"
+  },
+  {
+    "lemma": "piadoso",
+    "language": "es",
+    "type": "adjective",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000022513344785121375,
+    "commonNouns": [],
+    "forms": {
+      "na": {
+        "f": "piadosa",
+        "fp": "piadosas",
+        "m": "piadoso",
+        "p": "piadosos"
+      }
+    },
+    "invariable": false
+  },
+  {
+    "lemma": "pichón",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000022513344785121375,
+    "cases": {
+      "na": {
+        "plural": "pichones",
+        "singular": "pichón"
+      }
+    },
+    "gender": "m"
+  },
+  {
+    "lemma": "pichón",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000022513344785121375,
+    "cases": {
+      "na": {
+        "plural": "pichonas",
+        "singular": "pichona"
+      }
+    },
+    "gender": "f"
+  },
+  {
+    "lemma": "picor",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [
+        "itchiness"
+      ],
+      "es": []
+    },
+    "frequency": 0.000022513344785121375,
+    "cases": {
+      "na": {
+        "plural": "picores",
+        "singular": "picor"
+      }
+    },
+    "gender": "m"
   }
 ]

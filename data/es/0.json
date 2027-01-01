@@ -12961,30 +12961,6 @@
     "gender": "m"
   },
   {
-    "lemma": "policía",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [
-        "Polizei",
-        "Polizist/Polizistin"
-      ],
-      "en": [
-        "police",
-        "police officer"
-      ],
-      "es": []
-    },
-    "frequency": 0.0020532170444030806,
-    "cases": {
-      "na": {
-        "plural": "",
-        "singular": ""
-      }
-    },
-    "gender": "f"
-  },
-  {
     "lemma": "manera",
     "language": "es",
     "type": "noun",
@@ -18882,8 +18858,8 @@
     "frequency": 0.0012584959734882914,
     "cases": {
       "na": {
-        "plural": "",
-        "singular": ""
+        "plural": "bebés",
+        "singular": "bebé"
       }
     },
     "gender": "f"
@@ -23395,8 +23371,8 @@
     "frequency": 0.0009950898395023697,
     "cases": {
       "na": {
-        "plural": "",
-        "singular": ""
+        "plural": "jóvenes",
+        "singular": "joven"
       }
     },
     "gender": "f"
@@ -23644,35 +23620,6 @@
       }
     },
     "gender": "m"
-  },
-  {
-    "lemma": "cámara",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [
-        "Filmkamera",
-        "Fotoapparat",
-        "Kamera",
-        "Kameramann",
-        "Kammer"
-      ],
-      "en": [
-        "bladder",
-        "camera",
-        "cameraman",
-        "chamber"
-      ],
-      "es": []
-    },
-    "frequency": 0.0009815818326312968,
-    "cases": {
-      "na": {
-        "plural": "",
-        "singular": ""
-      }
-    },
-    "gender": "f"
   },
   {
     "lemma": "cena",
@@ -25647,8 +25594,8 @@
     "frequency": 0.0008690151087056894,
     "cases": {
       "na": {
-        "plural": "",
-        "singular": ""
+        "plural": "artes",
+        "singular": "arte"
       }
     },
     "gender": "f"
@@ -31193,24 +31140,6 @@
     "gender": "f"
   },
   {
-    "lemma": "radio",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.0006708976745966202,
-    "cases": {
-      "na": {
-        "plural": "",
-        "singular": ""
-      }
-    },
-    "gender": "f"
-  },
-  {
     "lemma": "huir",
     "language": "es",
     "type": "verb",
@@ -32786,28 +32715,6 @@
       }
     },
     "gender": "m"
-  },
-  {
-    "lemma": "línea",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [
-        "Linie"
-      ],
-      "en": [
-        "line"
-      ],
-      "es": []
-    },
-    "frequency": 0.0006258709850263771,
-    "cases": {
-      "na": {
-        "plural": "",
-        "singular": ""
-      }
-    },
-    "gender": "f"
   },
   {
     "lemma": "memoria",
@@ -34681,8 +34588,8 @@
     "frequency": 0.0005853469644131584,
     "cases": {
       "na": {
-        "plural": "",
-        "singular": ""
+        "plural": "pacientes",
+        "singular": "paciente"
       }
     },
     "gender": "f"
@@ -35608,8 +35515,8 @@
     "frequency": 0.0005650849541065491,
     "cases": {
       "na": {
-        "plural": "",
-        "singular": ""
+        "plural": "soldados",
+        "singular": "soldado"
       }
     },
     "gender": "f"
@@ -39264,8 +39171,8 @@
     "frequency": 0.0004952935852726724,
     "cases": {
       "na": {
-        "plural": "",
-        "singular": ""
+        "plural": "artistas",
+        "singular": "artista"
       }
     },
     "gender": "f"
@@ -39861,5 +39768,94 @@
       }
     },
     "gender": "f"
+  },
+  {
+    "lemma": "tarjeta",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [
+        "Karte"
+      ],
+      "en": [
+        "card"
+      ],
+      "es": []
+    },
+    "frequency": 0.0004907909163156481,
+    "cases": {
+      "na": {
+        "plural": "tarjetas",
+        "singular": "tarjeta"
+      }
+    },
+    "gender": "f"
+  },
+  {
+    "lemma": "cercano",
+    "language": "es",
+    "type": "adjective",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.0004885395818371359,
+    "commonNouns": [
+      "amigo",
+      "muro",
+      "similitud"
+    ],
+    "forms": {
+      "na": {
+        "f": "cercana",
+        "fp": "cercanas",
+        "m": "cercano",
+        "p": "cercanos"
+      }
+    },
+    "invariable": false
+  },
+  {
+    "lemma": "efecto",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [
+        "effect"
+      ],
+      "es": []
+    },
+    "frequency": 0.0004885395818371359,
+    "cases": {
+      "na": {
+        "plural": "efectos",
+        "singular": "efecto"
+      }
+    },
+    "gender": "m"
+  },
+  {
+    "lemma": "oso",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [
+        "Bär/Bärin"
+      ],
+      "en": [
+        "bear"
+      ],
+      "es": []
+    },
+    "frequency": 0.0004885395818371359,
+    "cases": {
+      "na": {
+        "plural": "osos",
+        "singular": "oso"
+      }
+    },
+    "gender": "m"
   }
 ]

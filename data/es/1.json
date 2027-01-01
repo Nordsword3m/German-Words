@@ -1,94 +1,5 @@
 [
   {
-    "lemma": "tarjeta",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [
-        "Karte"
-      ],
-      "en": [
-        "card"
-      ],
-      "es": []
-    },
-    "frequency": 0.0004907909163156481,
-    "cases": {
-      "na": {
-        "plural": "tarjetas",
-        "singular": "tarjeta"
-      }
-    },
-    "gender": "f"
-  },
-  {
-    "lemma": "cercano",
-    "language": "es",
-    "type": "adjective",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.0004885395818371359,
-    "commonNouns": [
-      "amigo",
-      "muro",
-      "similitud"
-    ],
-    "forms": {
-      "na": {
-        "f": "cercana",
-        "fp": "cercanas",
-        "m": "cercano",
-        "p": "cercanos"
-      }
-    },
-    "invariable": false
-  },
-  {
-    "lemma": "efecto",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [
-        "effect"
-      ],
-      "es": []
-    },
-    "frequency": 0.0004885395818371359,
-    "cases": {
-      "na": {
-        "plural": "efectos",
-        "singular": "efecto"
-      }
-    },
-    "gender": "m"
-  },
-  {
-    "lemma": "oso",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [
-        "Bär/Bärin"
-      ],
-      "en": [
-        "bear"
-      ],
-      "es": []
-    },
-    "frequency": 0.0004885395818371359,
-    "cases": {
-      "na": {
-        "plural": "osos",
-        "singular": "oso"
-      }
-    },
-    "gender": "m"
-  },
-  {
     "lemma": "oso",
     "language": "es",
     "type": "noun",
@@ -1660,28 +1571,6 @@
       }
     },
     "gender": "m"
-  },
-  {
-    "lemma": "pelota",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [
-        "Ball"
-      ],
-      "en": [
-        "ball"
-      ],
-      "es": []
-    },
-    "frequency": 0.0004637749025735023,
-    "cases": {
-      "na": {
-        "plural": "",
-        "singular": ""
-      }
-    },
-    "gender": "f"
   },
   {
     "lemma": "quejarse",
@@ -5064,24 +4953,6 @@
       }
     },
     "gender": "m"
-  },
-  {
-    "lemma": "maleta",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.0004119942095677228,
-    "cases": {
-      "na": {
-        "plural": "",
-        "singular": ""
-      }
-    },
-    "gender": "f"
   },
   {
     "lemma": "rechazar",
@@ -8823,32 +8694,6 @@
       }
     },
     "gender": "m"
-  },
-  {
-    "lemma": "gallina",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [
-        "Angsthase",
-        "Feigling",
-        "Henne",
-        "Huhn"
-      ],
-      "en": [
-        "chicken",
-        "hen"
-      ],
-      "es": []
-    },
-    "frequency": 0.00036921885447599196,
-    "cases": {
-      "na": {
-        "plural": "",
-        "singular": ""
-      }
-    },
-    "gender": "f"
   },
   {
     "lemma": "nevar",
@@ -12640,29 +12485,6 @@
       }
     },
     "gender": "m"
-  },
-  {
-    "lemma": "base",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [
-        "base",
-        "basis",
-        "point guard",
-        "socket"
-      ],
-      "es": []
-    },
-    "frequency": 0.00032869483386277324,
-    "cases": {
-      "na": {
-        "plural": "",
-        "singular": ""
-      }
-    },
-    "gender": "f"
   },
   {
     "lemma": "impuesto",
@@ -17796,8 +17618,8 @@
     "frequency": 0.0002904221477280667,
     "cases": {
       "na": {
-        "plural": "",
-        "singular": ""
+        "plural": "responsables",
+        "singular": "responsable"
       }
     },
     "gender": "f"
@@ -18772,8 +18594,8 @@
     "frequency": 0.0002859194787710424,
     "cases": {
       "na": {
-        "plural": "",
-        "singular": ""
+        "plural": "turistas",
+        "singular": "turista"
       }
     },
     "gender": "f"
@@ -23492,8 +23314,8 @@
     "frequency": 0.00024989812711484797,
     "cases": {
       "na": {
-        "plural": "",
-        "singular": ""
+        "plural": "colegas",
+        "singular": "colega"
       }
     },
     "gender": "f"
@@ -26880,8 +26702,8 @@
     "frequency": 0.0002318874512867508,
     "cases": {
       "na": {
-        "plural": "",
-        "singular": ""
+        "plural": "ochos",
+        "singular": "ocho"
       }
     },
     "gender": "f"
@@ -27465,8 +27287,8 @@
     "frequency": 0.00022963611680823864,
     "cases": {
       "na": {
-        "plural": "",
-        "singular": ""
+        "plural": "testigos",
+        "singular": "testigo"
       }
     },
     "gender": "f"
@@ -30883,6 +30705,197 @@
         "fp": "químicas",
         "m": "químico",
         "p": "químicos"
+      }
+    },
+    "invariable": false
+  },
+  {
+    "lemma": "responsable",
+    "language": "es",
+    "type": "adjective",
+    "translations": {
+      "de": [
+        "Verantwortliche",
+        "Verantwortlicher",
+        "verantwortlich"
+      ],
+      "en": [
+        "responsible"
+      ],
+      "es": []
+    },
+    "frequency": 0.00021162544098014143,
+    "commonNouns": [],
+    "forms": {
+      "na": {
+        "f": "responsable",
+        "fp": "responsables",
+        "m": "responsable",
+        "p": "responsables"
+      }
+    },
+    "invariable": true
+  },
+  {
+    "lemma": "tigre",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [
+        "Tiger"
+      ],
+      "en": [
+        "tiger"
+      ],
+      "es": []
+    },
+    "frequency": 0.00021162544098014143,
+    "cases": {
+      "na": {
+        "plural": "tigres",
+        "singular": "tigre"
+      }
+    },
+    "gender": "m"
+  },
+  {
+    "lemma": "tigre",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [
+        "Tiger"
+      ],
+      "en": [
+        "tiger"
+      ],
+      "es": []
+    },
+    "frequency": 0.00021162544098014143,
+    "cases": {
+      "na": {
+        "plural": "tigresas",
+        "singular": "tigresa"
+      }
+    },
+    "gender": "f"
+  },
+  {
+    "lemma": "toro",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [
+        "Bulle",
+        "Stier",
+        "Torus"
+      ],
+      "en": [
+        "bull",
+        "steer",
+        "torus"
+      ],
+      "es": []
+    },
+    "frequency": 0.00021162544098014143,
+    "cases": {
+      "na": {
+        "plural": "toros",
+        "singular": "toro"
+      }
+    },
+    "gender": "m"
+  },
+  {
+    "lemma": "alternativa",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [
+        "option"
+      ],
+      "es": []
+    },
+    "frequency": 0.00020937410650162928,
+    "cases": {
+      "na": {
+        "plural": "alternativas",
+        "singular": "alternativa"
+      }
+    },
+    "gender": "f"
+  },
+  {
+    "lemma": "aparato",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [
+        "Apparat"
+      ],
+      "en": [
+        "apparatus",
+        "appliance",
+        "machine"
+      ],
+      "es": []
+    },
+    "frequency": 0.00020937410650162928,
+    "cases": {
+      "na": {
+        "plural": "aparatos",
+        "singular": "aparato"
+      }
+    },
+    "gender": "m"
+  },
+  {
+    "lemma": "boleto",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [
+        "Billett",
+        "Eintrittskarte",
+        "Ticket"
+      ],
+      "en": [
+        "ticket"
+      ],
+      "es": []
+    },
+    "frequency": 0.00020937410650162928,
+    "cases": {
+      "na": {
+        "plural": "boletos",
+        "singular": "boleto"
+      }
+    },
+    "gender": "m"
+  },
+  {
+    "lemma": "desconocido",
+    "language": "es",
+    "type": "adjective",
+    "translations": {
+      "de": [],
+      "en": [
+        "stranger",
+        "unknown"
+      ],
+      "es": []
+    },
+    "frequency": 0.00020937410650162928,
+    "commonNouns": [
+      "parada"
+    ],
+    "forms": {
+      "na": {
+        "f": "desconocida",
+        "fp": "desconocidas",
+        "m": "desconocido",
+        "p": "desconocidos"
       }
     },
     "invariable": false
