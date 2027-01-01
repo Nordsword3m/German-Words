@@ -1,5 +1,38 @@
 [
   {
+    "lemma": "Schwarze",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.00005452687160316613,
+    "cases": {
+      "accusative": {
+        "plural": "Schwarzen",
+        "singular": "Schwarze"
+      },
+      "dative": {
+        "plural": "Schwarzen",
+        "singular": "Schwarzen"
+      },
+      "genitive": {
+        "plural": "Schwarzen",
+        "singular": "Schwarzen"
+      },
+      "nominative": {
+        "plural": "Schwarzen",
+        "singular": "Schwarze"
+      }
+    },
+    "gender": "f",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false
+  },
+  {
     "lemma": "streuen",
     "language": "de",
     "type": "verb",
@@ -151,6 +184,7 @@
       "Wachsamkeit",
       "Windstoß"
     ],
+    "comparative": "unablässiger",
     "mixed": {
       "accusative": {
         "f": "unablässige",
@@ -206,6 +240,7 @@
         "p": "unablässige"
       }
     },
+    "superlative": "am unablässigsten",
     "weak": {
       "accusative": {
         "f": "unablässige",
@@ -586,6 +621,7 @@
       "Rechtfertigung",
       "Zahl"
     ],
+    "comparative": "wertloser",
     "mixed": {
       "accusative": {
         "f": "wertlose",
@@ -641,6 +677,7 @@
         "p": "wertlose"
       }
     },
+    "superlative": "am wertlosesten",
     "weak": {
       "accusative": {
         "f": "wertlose",
@@ -776,6 +813,7 @@
       "Vertreter",
       "Zustand"
     ],
+    "comparative": "würdiger",
     "mixed": {
       "accusative": {
         "f": "würdige",
@@ -831,6 +869,7 @@
         "p": "würdige"
       }
     },
+    "superlative": "am würdigsten",
     "weak": {
       "accusative": {
         "f": "würdige",
@@ -885,6 +924,7 @@
       "Weib",
       "Wind"
     ],
+    "comparative": "zorniger",
     "mixed": {
       "accusative": {
         "f": "zornige",
@@ -940,6 +980,7 @@
         "p": "zornige"
       }
     },
+    "superlative": "am zornigsten",
     "weak": {
       "accusative": {
         "f": "zornige",
@@ -1107,6 +1148,7 @@
     },
     "frequency": 0.00005452687160316613,
     "commonNouns": [],
+    "comparative": "zuversichtlicher",
     "mixed": {
       "accusative": {
         "f": "zuversichtliche",
@@ -1162,6 +1204,7 @@
         "p": "zuversichtliche"
       }
     },
+    "superlative": "am zuversichtlichsten",
     "weak": {
       "accusative": {
         "f": "zuversichtliche",
@@ -1912,6 +1955,7 @@
       "Wasser",
       "Zustand"
     ],
+    "comparative": "einwandfreier",
     "mixed": {
       "accusative": {
         "f": "einwandfreie",
@@ -1967,7 +2011,7 @@
         "p": "einwandfreie"
       }
     },
-    "superlative": "einwandfreiesten",
+    "superlative": "am einwandfreiesten",
     "weak": {
       "accusative": {
         "f": "einwandfreie",
@@ -2531,6 +2575,7 @@
         "p": "gruselige"
       }
     },
+    "superlative": "am gruseligsten",
     "weak": {
       "accusative": {
         "f": "gruselige",
@@ -3195,6 +3240,7 @@
       "Wohlstand",
       "Wunder"
     ],
+    "comparative": "materieller",
     "mixed": {
       "accusative": {
         "f": "materielle",
@@ -3250,6 +3296,7 @@
         "p": "materielle"
       }
     },
+    "superlative": "am materiellsten",
     "weak": {
       "accusative": {
         "f": "materielle",
@@ -3449,6 +3496,7 @@
       "Eindruck",
       "Mensch"
     ],
+    "comparative": "pessimistischer",
     "mixed": {
       "accusative": {
         "f": "pessimistische",
@@ -3504,6 +3552,7 @@
         "p": "pessimistische"
       }
     },
+    "superlative": "am pessimistischsten",
     "weak": {
       "accusative": {
         "f": "pessimistische",
@@ -3699,6 +3748,7 @@
       "Wunder",
       "Äußerung"
     ],
+    "comparative": "rätselhafter",
     "mixed": {
       "accusative": {
         "f": "rätselhafte",
@@ -3754,6 +3804,7 @@
         "p": "rätselhafte"
       }
     },
+    "superlative": "am rätselhaftesten",
     "weak": {
       "accusative": {
         "f": "rätselhafte",
@@ -3804,6 +3855,7 @@
       "Sache",
       "Spiel"
     ],
+    "comparative": "riskanter",
     "mixed": {
       "accusative": {
         "f": "riskante",
@@ -3859,6 +3911,7 @@
         "p": "riskante"
       }
     },
+    "superlative": "am riskantesten",
     "weak": {
       "accusative": {
         "f": "riskante",
@@ -4007,6 +4060,7 @@
       "Macht",
       "Suppe"
     ],
+    "comparative": "schmackhafter",
     "mixed": {
       "accusative": {
         "f": "schmackhafte",
@@ -4062,6 +4116,7 @@
         "p": "schmackhafte"
       }
     },
+    "superlative": "am schmackhaftesten",
     "weak": {
       "accusative": {
         "f": "schmackhafte",
@@ -4159,6 +4214,7 @@
       "Verdachtsmoment",
       "Vergehen"
     ],
+    "comparative": "schwerwiegender",
     "mixed": {
       "accusative": {
         "f": "schwerwiegende",
@@ -4214,6 +4270,7 @@
         "p": "schwerwiegende"
       }
     },
+    "superlative": "am schwerwiegendsten",
     "weak": {
       "accusative": {
         "f": "schwerwiegende",
@@ -4929,6 +4986,7 @@
       "Verbeugung",
       "Weise"
     ],
+    "comparative": "ungeschickter",
     "mixed": {
       "accusative": {
         "f": "ungeschickte",
@@ -4984,6 +5042,7 @@
         "p": "ungeschickte"
       }
     },
+    "superlative": "am ungeschicktesten",
     "weak": {
       "accusative": {
         "f": "ungeschickte",
@@ -5038,6 +5097,7 @@
       "Zunahme",
       "Übersetzung"
     ],
+    "comparative": "unnatürlicher",
     "mixed": {
       "accusative": {
         "f": "unnatürliche",
@@ -5093,6 +5153,7 @@
         "p": "unnatürliche"
       }
     },
+    "superlative": "am unnatürlichsten",
     "weak": {
       "accusative": {
         "f": "unnatürliche",
@@ -5288,6 +5349,7 @@
       "Schlussfolgerung",
       "Tier"
     ],
+    "comparative": "unvernünftiger",
     "mixed": {
       "accusative": {
         "f": "unvernünftige",
@@ -5343,6 +5405,7 @@
         "p": "unvernünftige"
       }
     },
+    "superlative": "am unvernünftigsten",
     "weak": {
       "accusative": {
         "f": "unvernünftige",
@@ -5398,6 +5461,7 @@
       "Vorbereitung",
       "Vorschrift"
     ],
+    "comparative": "unzureichender",
     "mixed": {
       "accusative": {
         "f": "unzureichende",
@@ -5453,6 +5517,7 @@
         "p": "unzureichende"
       }
     },
+    "superlative": "am unzureichendsten",
     "weak": {
       "accusative": {
         "f": "unzureichende",
@@ -6003,6 +6068,7 @@
       "Umgangssprache",
       "Verhalten"
     ],
+    "comparative": "alltäglicher",
     "mixed": {
       "accusative": {
         "f": "alltägliche",
@@ -6058,6 +6124,7 @@
         "p": "alltägliche"
       }
     },
+    "superlative": "am alltäglichsten",
     "weak": {
       "accusative": {
         "f": "alltägliche",
@@ -7764,6 +7831,7 @@
       "Wahnsinn",
       "Wesen"
     ],
+    "comparative": "liebenswürdiger",
     "mixed": {
       "accusative": {
         "f": "liebenswürdige",
@@ -7819,6 +7887,7 @@
         "p": "liebenswürdige"
       }
     },
+    "superlative": "am liebenswürdigsten",
     "weak": {
       "accusative": {
         "f": "liebenswürdige",
@@ -8403,6 +8472,7 @@
       "Sinn",
       "Waffe"
     ],
+    "comparative": "stumpfer",
     "mixed": {
       "accusative": {
         "f": "stumpfe",
@@ -8458,6 +8528,7 @@
         "p": "stumpfe"
       }
     },
+    "superlative": "am stumpfsten",
     "weak": {
       "accusative": {
         "f": "stumpfe",
@@ -8859,6 +8930,7 @@
       "Spiel",
       "Weise"
     ],
+    "comparative": "unterhaltsamer",
     "mixed": {
       "accusative": {
         "f": "unterhaltsame",
@@ -8914,6 +8986,7 @@
         "p": "unterhaltsame"
       }
     },
+    "superlative": "am unterhaltsamsten",
     "weak": {
       "accusative": {
         "f": "unterhaltsame",
@@ -9156,6 +9229,7 @@
       "Puzzle",
       "Stil"
     ],
+    "comparative": "verwirrender",
     "mixed": {
       "accusative": {
         "f": "verwirrende",
@@ -9211,6 +9285,7 @@
         "p": "verwirrende"
       }
     },
+    "superlative": "am verwirrendsten",
     "weak": {
       "accusative": {
         "f": "verwirrende",
@@ -9351,6 +9426,7 @@
       "Auge",
       "Hund"
     ],
+    "comparative": "wachsamer",
     "mixed": {
       "accusative": {
         "f": "wachsame",
@@ -9406,6 +9482,7 @@
         "p": "wachsame"
       }
     },
+    "superlative": "am wachsamsten",
     "weak": {
       "accusative": {
         "f": "wachsame",
@@ -9732,6 +9809,7 @@
       "Säule",
       "Tempel"
     ],
+    "comparative": "ägyptischer",
     "mixed": {
       "accusative": {
         "f": "ägyptische",
@@ -9787,6 +9865,7 @@
         "p": "ägyptische"
       }
     },
+    "superlative": "am ägyptischsten",
     "weak": {
       "accusative": {
         "f": "ägyptische",
@@ -10789,6 +10868,7 @@
       "Weite",
       "Wüste"
     ],
+    "comparative": "fruchtbarer",
     "mixed": {
       "accusative": {
         "f": "fruchtbare",
@@ -10844,6 +10924,7 @@
         "p": "fruchtbare"
       }
     },
+    "superlative": "am fruchtbarsten",
     "weak": {
       "accusative": {
         "f": "fruchtbare",
@@ -11083,6 +11164,7 @@
       "Student",
       "Studentin"
     ],
+    "comparative": "gewissenhafter",
     "mixed": {
       "accusative": {
         "f": "gewissenhafte",
@@ -11138,6 +11220,7 @@
         "p": "gewissenhafte"
       }
     },
+    "superlative": "am gewissenhaftesten",
     "weak": {
       "accusative": {
         "f": "gewissenhafte",
@@ -11287,6 +11370,7 @@
       "Wesen",
       "Zelt"
     ],
+    "comparative": "himmlischer",
     "mixed": {
       "accusative": {
         "f": "himmlische",
@@ -11342,6 +11426,7 @@
         "p": "himmlische"
       }
     },
+    "superlative": "am himmlischsten",
     "weak": {
       "accusative": {
         "f": "himmlische",
@@ -11553,6 +11638,7 @@
       "Tier",
       "Wesen"
     ],
+    "comparative": "launischer",
     "mixed": {
       "accusative": {
         "f": "launische",
@@ -11608,6 +11694,7 @@
         "p": "launische"
       }
     },
+    "superlative": "am launischsten",
     "weak": {
       "accusative": {
         "f": "launische",
@@ -11932,6 +12019,7 @@
       "Untergruppe",
       "Wort"
     ],
+    "comparative": "romanischer",
     "mixed": {
       "accusative": {
         "f": "romanische",
@@ -11987,6 +12075,7 @@
         "p": "romanische"
       }
     },
+    "superlative": "am romanischsten",
     "weak": {
       "accusative": {
         "f": "romanische",
@@ -12400,6 +12489,7 @@
       "Trieb",
       "Ursprung"
     ],
+    "comparative": "tierischer",
     "mixed": {
       "accusative": {
         "f": "tierische",
@@ -12455,6 +12545,7 @@
         "p": "tierische"
       }
     },
+    "superlative": "am tierischsten",
     "weak": {
       "accusative": {
         "f": "tierische",
@@ -12538,6 +12629,7 @@
       "Mann",
       "Witz"
     ],
+    "comparative": "umwerfender",
     "mixed": {
       "accusative": {
         "f": "umwerfende",
@@ -12593,6 +12685,7 @@
         "p": "umwerfende"
       }
     },
+    "superlative": "am umwerfendsten",
     "weak": {
       "accusative": {
         "f": "umwerfende",
@@ -12683,6 +12776,7 @@
       "Neuwort",
       "Unterkunft"
     ],
+    "comparative": "unbequemer",
     "mixed": {
       "accusative": {
         "f": "unbequeme",
@@ -12738,6 +12832,7 @@
         "p": "unbequeme"
       }
     },
+    "superlative": "am unbequemsten",
     "weak": {
       "accusative": {
         "f": "unbequeme",
@@ -12794,6 +12889,7 @@
       "Zuckermelone",
       "Zustand"
     ],
+    "comparative": "unreifer",
     "mixed": {
       "accusative": {
         "f": "unreife",
@@ -12849,6 +12945,7 @@
         "p": "unreife"
       }
     },
+    "superlative": "am unreifsten",
     "weak": {
       "accusative": {
         "f": "unreife",
@@ -13176,6 +13273,7 @@
       "Mensch",
       "Polizist"
     ],
+    "comparative": "verständnisvoller",
     "mixed": {
       "accusative": {
         "f": "verständnisvolle",
@@ -13231,6 +13329,7 @@
         "p": "verständnisvolle"
       }
     },
+    "superlative": "am verständnisvollsten",
     "weak": {
       "accusative": {
         "f": "verständnisvolle",
@@ -13886,6 +13985,7 @@
       "Herz",
       "Mensch"
     ],
+    "comparative": "aufrechter",
     "mixed": {
       "accusative": {
         "f": "aufrechte",
@@ -13941,6 +14041,7 @@
         "p": "aufrechte"
       }
     },
+    "superlative": "am aufrechtesten",
     "weak": {
       "accusative": {
         "f": "aufrechte",
@@ -14284,6 +14385,7 @@
       "Weigerung",
       "Willen"
     ],
+    "comparative": "beharrlicher",
     "mixed": {
       "accusative": {
         "f": "beharrliche",
@@ -14339,6 +14441,7 @@
         "p": "beharrliche"
       }
     },
+    "superlative": "am beharrlichsten",
     "weak": {
       "accusative": {
         "f": "beharrliche",
@@ -14642,6 +14745,7 @@
       "Spruch",
       "Vorschau"
     ],
+    "comparative": "dämlicher",
     "mixed": {
       "accusative": {
         "f": "dämliche",
@@ -14697,6 +14801,7 @@
         "p": "dämliche"
       }
     },
+    "superlative": "am dämlichsten",
     "weak": {
       "accusative": {
         "f": "dämliche",
@@ -14902,6 +15007,7 @@
       "Winter",
       "Zwergplanet"
     ],
+    "comparative": "eisiger",
     "mixed": {
       "accusative": {
         "f": "eisige",
@@ -14957,6 +15063,7 @@
         "p": "eisige"
       }
     },
+    "superlative": "am eisigsten",
     "weak": {
       "accusative": {
         "f": "eisige",
@@ -15017,6 +15124,7 @@
       "Welt",
       "Wesen"
     ],
+    "comparative": "entwickelter",
     "mixed": {
       "accusative": {
         "f": "entwickelte",
@@ -15072,6 +15180,7 @@
         "p": "entwickelte"
       }
     },
+    "superlative": "am entwickeltsten",
     "weak": {
       "accusative": {
         "f": "entwickelte",
@@ -15521,6 +15630,7 @@
       "Wortspiel",
       "Übersetzung"
     ],
+    "comparative": "geistreicher",
     "mixed": {
       "accusative": {
         "f": "geistreiche",
@@ -15576,6 +15686,7 @@
         "p": "geistreiche"
       }
     },
+    "superlative": "am geistreichsten",
     "weak": {
       "accusative": {
         "f": "geistreiche",
@@ -15980,6 +16091,7 @@
       "Frage",
       "Griff"
     ],
+    "comparative": "hastiger",
     "mixed": {
       "accusative": {
         "f": "hastige",
@@ -16035,6 +16147,7 @@
         "p": "hastige"
       }
     },
+    "superlative": "am hastigsten",
     "weak": {
       "accusative": {
         "f": "hastige",
@@ -16830,7 +16943,7 @@
         "p": "scheußliche"
       }
     },
-    "superlative": "scheußlichsten",
+    "superlative": "am scheußlichsten",
     "weak": {
       "accusative": {
         "f": "scheußliche",
@@ -16929,6 +17042,7 @@
       "Weise",
       "Überraschung"
     ],
+    "comparative": "schmerzlicher",
     "mixed": {
       "accusative": {
         "f": "schmerzliche",
@@ -16984,6 +17098,7 @@
         "p": "schmerzliche"
       }
     },
+    "superlative": "am schmerzlichsten",
     "weak": {
       "accusative": {
         "f": "schmerzliche",
@@ -17634,7 +17749,7 @@
         "p": "unvergessliche"
       }
     },
-    "superlative": "unvergesslichsten",
+    "superlative": "am unvergesslichsten",
     "weak": {
       "accusative": {
         "f": "unvergessliche",
@@ -17685,6 +17800,7 @@
       "Tsunami",
       "Weise"
     ],
+    "comparative": "unwiderstehlicher",
     "mixed": {
       "accusative": {
         "f": "unwiderstehliche",
@@ -17740,6 +17856,7 @@
         "p": "unwiderstehliche"
       }
     },
+    "superlative": "am unwiderstehlichsten",
     "weak": {
       "accusative": {
         "f": "unwiderstehliche",
@@ -19013,6 +19130,7 @@
       "Unterschied",
       "Wirkung"
     ],
+    "comparative": "bedeutsamer",
     "mixed": {
       "accusative": {
         "f": "bedeutsame",
@@ -19068,6 +19186,7 @@
         "p": "bedeutsame"
       }
     },
+    "superlative": "am bedeutsamsten",
     "weak": {
       "accusative": {
         "f": "bedeutsame",
@@ -19933,6 +20052,7 @@
       "Taktik",
       "Zeitplan"
     ],
+    "comparative": "flexibler",
     "mixed": {
       "accusative": {
         "f": "flexible",
@@ -19988,6 +20108,7 @@
         "p": "flexible"
       }
     },
+    "superlative": "am flexibelsten",
     "weak": {
       "accusative": {
         "f": "flexible",
@@ -20213,6 +20334,7 @@
     "commonNouns": [
       "Vater"
     ],
+    "comparative": "geiziger",
     "mixed": {
       "accusative": {
         "f": "geizige",
@@ -20268,6 +20390,7 @@
         "p": "geizige"
       }
     },
+    "superlative": "am geizigsten",
     "weak": {
       "accusative": {
         "f": "geizige",
@@ -20355,6 +20478,7 @@
       "Vater",
       "Zusammenstoß"
     ],
+    "comparative": "gewalttätiger",
     "mixed": {
       "accusative": {
         "f": "gewalttätige",
@@ -20410,6 +20534,7 @@
         "p": "gewalttätige"
       }
     },
+    "superlative": "am gewalttätigsten",
     "weak": {
       "accusative": {
         "f": "gewalttätige",
@@ -20981,6 +21106,7 @@
       "Zwecke",
       "Überwachung"
     ],
+    "comparative": "militärischer",
     "mixed": {
       "accusative": {
         "f": "militärische",
@@ -21036,6 +21162,7 @@
         "p": "militärische"
       }
     },
+    "superlative": "am militärischsten",
     "weak": {
       "accusative": {
         "f": "militärische",
@@ -21221,6 +21348,7 @@
       "Volksglauben",
       "Wort"
     ],
+    "comparative": "niederländischer",
     "mixed": {
       "accusative": {
         "f": "niederländische",
@@ -21276,6 +21404,7 @@
         "p": "niederländische"
       }
     },
+    "superlative": "am niederländischsten",
     "weak": {
       "accusative": {
         "f": "niederländische",
@@ -21974,6 +22103,7 @@
       "Winde",
       "Zeit"
     ],
+    "comparative": "stürmischer",
     "mixed": {
       "accusative": {
         "f": "stürmische",
@@ -22029,6 +22159,7 @@
         "p": "stürmische"
       }
     },
+    "superlative": "am stürmischsten",
     "weak": {
       "accusative": {
         "f": "stürmische",
@@ -22192,6 +22323,7 @@
       "Wasser",
       "Wetter"
     ],
+    "comparative": "trüber",
     "mixed": {
       "accusative": {
         "f": "trübe",
@@ -22247,6 +22379,7 @@
         "p": "trübe"
       }
     },
+    "superlative": "am trübsten",
     "weak": {
       "accusative": {
         "f": "trübe",
@@ -22303,6 +22436,7 @@
       "Zeit",
       "Zeitpunkt"
     ],
+    "comparative": "ungünstiger",
     "mixed": {
       "accusative": {
         "f": "ungünstige",
@@ -22358,6 +22492,7 @@
         "p": "ungünstige"
       }
     },
+    "superlative": "am ungünstigsten",
     "weak": {
       "accusative": {
         "f": "ungünstige",
@@ -22516,6 +22651,7 @@
       "Zerstörung",
       "Überschwemmung"
     ],
+    "comparative": "verheerender",
     "mixed": {
       "accusative": {
         "f": "verheerende",
@@ -22571,6 +22707,7 @@
         "p": "verheerende"
       }
     },
+    "superlative": "am verheerendsten",
     "weak": {
       "accusative": {
         "f": "verheerende",
@@ -23351,6 +23488,7 @@
       "Kind",
       "Mädchen"
     ],
+    "comparative": "artiger",
     "mixed": {
       "accusative": {
         "f": "artige",
@@ -23406,6 +23544,7 @@
         "p": "artige"
       }
     },
+    "superlative": "am artigsten",
     "weak": {
       "accusative": {
         "f": "artige",
@@ -23948,6 +24087,7 @@
       "Land",
       "Prediger"
     ],
+    "comparative": "entschiedener",
     "mixed": {
       "accusative": {
         "f": "entschiedene",
@@ -24003,6 +24143,7 @@
         "p": "entschiedene"
       }
     },
+    "superlative": "am entschiedensten",
     "weak": {
       "accusative": {
         "f": "entschiedene",
@@ -24106,6 +24247,7 @@
       "Weise",
       "Zustand"
     ],
+    "comparative": "erschreckender",
     "mixed": {
       "accusative": {
         "f": "erschreckende",
@@ -24161,6 +24303,7 @@
         "p": "erschreckende"
       }
     },
+    "superlative": "am erschreckendsten",
     "weak": {
       "accusative": {
         "f": "erschreckende",
@@ -25032,6 +25175,7 @@
       "Weißwein",
       "Wesen"
     ],
+    "comparative": "lieblicher",
     "mixed": {
       "accusative": {
         "f": "liebliche",
@@ -25087,6 +25231,7 @@
         "p": "liebliche"
       }
     },
+    "superlative": "am lieblichsten",
     "weak": {
       "accusative": {
         "f": "liebliche",
@@ -25150,6 +25295,7 @@
       "Versagen",
       "Zulauf"
     ],
+    "comparative": "massiver",
     "mixed": {
       "accusative": {
         "f": "massive",
@@ -25205,6 +25351,7 @@
         "p": "massive"
       }
     },
+    "superlative": "am massivsten",
     "weak": {
       "accusative": {
         "f": "massive",
@@ -25837,6 +25984,7 @@
       "Zustand",
       "Überleben"
     ],
+    "comparative": "physischer",
     "mixed": {
       "accusative": {
         "f": "physische",
@@ -25892,6 +26040,7 @@
         "p": "physische"
       }
     },
+    "superlative": "am physischsten",
     "weak": {
       "accusative": {
         "f": "physische",
@@ -26204,6 +26353,7 @@
       "Willenskraft",
       "Zufall"
     ],
+    "comparative": "purer",
     "mixed": {
       "accusative": {
         "f": "pure",
@@ -26259,6 +26409,7 @@
         "p": "pure"
       }
     },
+    "superlative": "am pursten",
     "weak": {
       "accusative": {
         "f": "pure",
@@ -26352,6 +26503,7 @@
       "Veränderung",
       "Wechsel"
     ],
+    "comparative": "radikaler",
     "mixed": {
       "accusative": {
         "f": "radikale",
@@ -26407,6 +26559,7 @@
         "p": "radikale"
       }
     },
+    "superlative": "am radikalsten",
     "weak": {
       "accusative": {
         "f": "radikale",
@@ -27530,7 +27683,7 @@
       "Tunnel",
       "Wagen"
     ],
-    "comparative": "verlassner",
+    "comparative": "verlassener",
     "mixed": {
       "accusative": {
         "f": "verlassene",
@@ -27586,6 +27739,7 @@
         "p": "verlassene"
       }
     },
+    "superlative": "am verlassensten",
     "weak": {
       "accusative": {
         "f": "verlassene",
@@ -28402,6 +28556,7 @@
       "Tat",
       "Wunde"
     ],
+    "comparative": "blutiger",
     "mixed": {
       "accusative": {
         "f": "blutige",
@@ -28457,6 +28612,7 @@
         "p": "blutige"
       }
     },
+    "superlative": "am blutigsten",
     "weak": {
       "accusative": {
         "f": "blutige",
@@ -28643,6 +28799,7 @@
       "Störung",
       "Verstopfung"
     ],
+    "comparative": "chronischer",
     "mixed": {
       "accusative": {
         "f": "chronische",
@@ -28698,6 +28855,7 @@
         "p": "chronische"
       }
     },
+    "superlative": "am chronischsten",
     "weak": {
       "accusative": {
         "f": "chronische",
@@ -28778,6 +28936,7 @@
       "Stimmung",
       "Zeit"
     ],
+    "comparative": "depressiver",
     "mixed": {
       "accusative": {
         "f": "depressive",
@@ -28833,6 +28992,7 @@
         "p": "depressive"
       }
     },
+    "superlative": "am depressivsten",
     "weak": {
       "accusative": {
         "f": "depressive",
@@ -29287,6 +29447,7 @@
       "Hoffnung",
       "Ägypter"
     ],
+    "comparative": "enttäuschter",
     "mixed": {
       "accusative": {
         "f": "enttäuschte",
@@ -29342,6 +29503,7 @@
         "p": "enttäuschte"
       }
     },
+    "superlative": "am enttäuschtesten",
     "weak": {
       "accusative": {
         "f": "enttäuschte",
@@ -29599,6 +29761,7 @@
       "Verhältnis",
       "Weise"
     ],
+    "comparative": "freundschaftlicher",
     "mixed": {
       "accusative": {
         "f": "freundschaftliche",
@@ -29654,6 +29817,7 @@
         "p": "freundschaftliche"
       }
     },
+    "superlative": "am freundschaftlichsten",
     "weak": {
       "accusative": {
         "f": "freundschaftliche",
@@ -29995,6 +30159,7 @@
       "Wert",
       "Zug"
     ],
+    "comparative": "individueller",
     "mixed": {
       "accusative": {
         "f": "individuelle",
@@ -30050,6 +30215,7 @@
         "p": "individuelle"
       }
     },
+    "superlative": "am individuellsten",
     "weak": {
       "accusative": {
         "f": "individuelle",
@@ -30187,6 +30353,7 @@
       "Tanz",
       "Whiskey"
     ],
+    "comparative": "irischer",
     "mixed": {
       "accusative": {
         "f": "irische",
@@ -30242,6 +30409,7 @@
         "p": "irische"
       }
     },
+    "superlative": "am irischsten",
     "weak": {
       "accusative": {
         "f": "irische",
@@ -30338,6 +30506,7 @@
       "Wissenschaft",
       "Zeit"
     ],
+    "comparative": "kommunistischer",
     "mixed": {
       "accusative": {
         "f": "kommunistische",
@@ -30393,6 +30562,7 @@
         "p": "kommunistische"
       }
     },
+    "superlative": "am kommunistischsten",
     "weak": {
       "accusative": {
         "f": "kommunistische",
@@ -30591,6 +30761,7 @@
       "Mensch",
       "Person"
     ],
+    "comparative": "liebenswerter",
     "mixed": {
       "accusative": {
         "f": "liebenswerte",
@@ -30646,6 +30817,7 @@
         "p": "liebenswerte"
       }
     },
+    "superlative": "am liebenswertesten",
     "weak": {
       "accusative": {
         "f": "liebenswerte",
@@ -30802,6 +30974,7 @@
     "commonNouns": [
       "Präsident"
     ],
+    "comparative": "machtloser",
     "mixed": {
       "accusative": {
         "f": "machtlose",
@@ -30857,6 +31030,7 @@
         "p": "machtlose"
       }
     },
+    "superlative": "am machtlosesten",
     "weak": {
       "accusative": {
         "f": "machtlose",
@@ -30960,6 +31134,7 @@
       "Winter",
       "Ziegenkäse"
     ],
+    "comparative": "norwegischer",
     "mixed": {
       "accusative": {
         "f": "norwegische",
@@ -31015,6 +31190,7 @@
         "p": "norwegische"
       }
     },
+    "superlative": "am norwegischsten",
     "weak": {
       "accusative": {
         "f": "norwegische",
@@ -31424,6 +31600,7 @@
       "Witz",
       "Überzeugung"
     ],
+    "comparative": "rassistischer",
     "mixed": {
       "accusative": {
         "f": "rassistische",
@@ -31479,6 +31656,7 @@
         "p": "rassistische"
       }
     },
+    "superlative": "am rassistischsten",
     "weak": {
       "accusative": {
         "f": "rassistische",
@@ -31792,6 +31970,7 @@
     },
     "frequency": 0.000045650404132883264,
     "commonNouns": [],
+    "comparative": "schwindeliger",
     "mixed": {
       "accusative": {
         "f": "schwindelige",
@@ -31847,6 +32026,7 @@
         "p": "schwindelige"
       }
     },
+    "superlative": "am schwindeligsten",
     "weak": {
       "accusative": {
         "f": "schwindelige",
@@ -32014,6 +32194,7 @@
       "Tag",
       "Woche"
     ],
+    "comparative": "stressiger",
     "mixed": {
       "accusative": {
         "f": "stressige",
@@ -32069,6 +32250,7 @@
         "p": "stressige"
       }
     },
+    "superlative": "am stressigsten",
     "weak": {
       "accusative": {
         "f": "stressige",
@@ -32204,6 +32386,7 @@
       "Weise",
       "Zustand"
     ],
+    "comparative": "unbeschreiblicher",
     "mixed": {
       "accusative": {
         "f": "unbeschreibliche",
@@ -32259,6 +32442,7 @@
         "p": "unbeschreibliche"
       }
     },
+    "superlative": "am unbeschreiblichsten",
     "weak": {
       "accusative": {
         "f": "unbeschreibliche",
@@ -32303,6 +32487,7 @@
     "commonNouns": [
       "Arbeit"
     ],
+    "comparative": "undenkbarer",
     "mixed": {
       "accusative": {
         "f": "undenkbare",
@@ -32358,6 +32543,7 @@
         "p": "undenkbare"
       }
     },
+    "superlative": "am undenkbarsten",
     "weak": {
       "accusative": {
         "f": "undenkbare",
@@ -32862,6 +33048,7 @@
     },
     "frequency": 0.000045650404132883264,
     "commonNouns": [],
+    "comparative": "zweckloser",
     "mixed": {
       "accusative": {
         "f": "zwecklose",
@@ -32917,6 +33104,7 @@
         "p": "zwecklose"
       }
     },
+    "superlative": "am zwecklosesten",
     "weak": {
       "accusative": {
         "f": "zwecklose",
@@ -33503,6 +33691,7 @@
       "Wanderung",
       "Zufall"
     ],
+    "comparative": "beachtlicher",
     "mixed": {
       "accusative": {
         "f": "beachtliche",
@@ -33558,6 +33747,7 @@
         "p": "beachtliche"
       }
     },
+    "superlative": "am beachtlichsten",
     "weak": {
       "accusative": {
         "f": "beachtliche",
@@ -34070,6 +34260,7 @@
       "Weg",
       "Zeichen"
     ],
+    "comparative": "erkennbarer",
     "mixed": {
       "accusative": {
         "f": "erkennbare",
@@ -34125,6 +34316,7 @@
         "p": "erkennbare"
       }
     },
+    "superlative": "am erkennbarsten",
     "weak": {
       "accusative": {
         "f": "erkennbare",
@@ -34314,6 +34506,7 @@
       "Versprechen",
       "Zeremonie"
     ],
+    "comparative": "feierlicher",
     "mixed": {
       "accusative": {
         "f": "feierliche",
@@ -34369,6 +34562,7 @@
         "p": "feierliche"
       }
     },
+    "superlative": "am feierlichsten",
     "weak": {
       "accusative": {
         "f": "feierliche",
@@ -34461,6 +34655,7 @@
       "Tochter",
       "Volk"
     ],
+    "comparative": "gehorsamer",
     "mixed": {
       "accusative": {
         "f": "gehorsame",
@@ -34516,6 +34711,7 @@
         "p": "gehorsame"
       }
     },
+    "superlative": "am gehorsamsten",
     "weak": {
       "accusative": {
         "f": "gehorsame",
@@ -35011,6 +35207,7 @@
       "Warnung",
       "Zaun"
     ],
+    "comparative": "hölzerner",
     "mixed": {
       "accusative": {
         "f": "hölzerne",
@@ -35066,6 +35263,7 @@
         "p": "hölzerne"
       }
     },
+    "superlative": "am hölzernsten",
     "weak": {
       "accusative": {
         "f": "hölzerne",
@@ -35115,6 +35313,7 @@
       "Korrektur",
       "Laune"
     ],
+    "comparative": "ironischer",
     "mixed": {
       "accusative": {
         "f": "ironische",
@@ -35170,6 +35369,7 @@
         "p": "ironische"
       }
     },
+    "superlative": "am ironischsten",
     "weak": {
       "accusative": {
         "f": "ironische",
@@ -36245,7 +36445,7 @@
       "Frau",
       "Mann"
     ],
-    "comparative": "selbstsichrer",
+    "comparative": "selbstsicherer",
     "mixed": {
       "accusative": {
         "f": "selbstsichere",
@@ -36301,6 +36501,7 @@
         "p": "selbstsichere"
       }
     },
+    "superlative": "am selbstsichersten",
     "weak": {
       "accusative": {
         "f": "selbstsichere",
@@ -36754,6 +36955,7 @@
       "Vorfall",
       "Ziel"
     ],
+    "comparative": "unbedeutender",
     "mixed": {
       "accusative": {
         "f": "unbedeutende",
@@ -36809,6 +37011,7 @@
         "p": "unbedeutende"
       }
     },
+    "superlative": "am unbedeutendsten",
     "weak": {
       "accusative": {
         "f": "unbedeutende",
@@ -37150,6 +37353,7 @@
       "Studentin",
       "Technologie"
     ],
+    "comparative": "vielversprechender",
     "mixed": {
       "accusative": {
         "f": "vielversprechende",
@@ -37205,6 +37409,7 @@
         "p": "vielversprechende"
       }
     },
+    "superlative": "am vielversprechendsten",
     "weak": {
       "accusative": {
         "f": "vielversprechende",
@@ -37295,6 +37500,7 @@
       "Selbstversorger",
       "Sprache"
     ],
+    "comparative": "weitgehender",
     "mixed": {
       "accusative": {
         "f": "weitgehende",
@@ -37350,6 +37556,7 @@
         "p": "weitgehende"
       }
     },
+    "superlative": "am weitgehendsten",
     "weak": {
       "accusative": {
         "f": "weitgehende",
@@ -37482,6 +37689,7 @@
       "Mädchen",
       "Wort"
     ],
+    "comparative": "zärtlicher",
     "mixed": {
       "accusative": {
         "f": "zärtliche",
@@ -37537,6 +37745,7 @@
         "p": "zärtliche"
       }
     },
+    "superlative": "am zärtlichsten",
     "weak": {
       "accusative": {
         "f": "zärtliche",
@@ -37803,6 +38012,7 @@
         "p": "zweitgrößte"
       }
     },
+    "superlative": "am zweitgrößten",
     "weak": {
       "accusative": {
         "f": "zweitgrößte",
@@ -38538,6 +38748,7 @@
     },
     "frequency": 0.0000431142705699453,
     "commonNouns": [],
+    "comparative": "bereitwilliger",
     "mixed": {
       "accusative": {
         "f": "bereitwillige",
@@ -38593,6 +38804,7 @@
         "p": "bereitwillige"
       }
     },
+    "superlative": "am bereitwilligsten",
     "weak": {
       "accusative": {
         "f": "bereitwillige",
@@ -38693,6 +38905,7 @@
       "Zimmerwand",
       "Überleben"
     ],
+    "comparative": "blanker",
     "mixed": {
       "accusative": {
         "f": "blanke",
@@ -38748,7 +38961,7 @@
         "p": "blanke"
       }
     },
-    "superlative": "blanksten",
+    "superlative": "am blanksten",
     "weak": {
       "accusative": {
         "f": "blanke",
@@ -39001,6 +39214,7 @@
       "Frosch",
       "Verhalten"
     ],
+    "comparative": "ekelhafter",
     "mixed": {
       "accusative": {
         "f": "ekelhafte",
@@ -39056,6 +39270,7 @@
         "p": "ekelhafte"
       }
     },
+    "superlative": "am ekelhaftesten",
     "weak": {
       "accusative": {
         "f": "ekelhafte",
@@ -39138,6 +39353,7 @@
     "commonNouns": [
       "Ton"
     ],
+    "comparative": "empörter",
     "mixed": {
       "accusative": {
         "f": "empörte",
@@ -39193,6 +39409,7 @@
         "p": "empörte"
       }
     },
+    "superlative": "am empörtesten",
     "weak": {
       "accusative": {
         "f": "empörte",
@@ -39715,6 +39932,7 @@
       "Traumwelt",
       "Welt"
     ],
+    "comparative": "heiler",
     "mixed": {
       "accusative": {
         "f": "heile",
@@ -39770,6 +39988,7 @@
         "p": "heile"
       }
     },
+    "superlative": "am heilsten",
     "weak": {
       "accusative": {
         "f": "heile",
@@ -40325,6 +40544,7 @@
       "Wohlergehen",
       "Ziel"
     ],
+    "comparative": "langfristiger",
     "mixed": {
       "accusative": {
         "f": "langfristige",
@@ -40380,6 +40600,7 @@
         "p": "langfristige"
       }
     },
+    "superlative": "am langfristigsten",
     "weak": {
       "accusative": {
         "f": "langfristige",
@@ -40529,6 +40750,7 @@
     },
     "frequency": 0.0000431142705699453,
     "commonNouns": [],
+    "comparative": "machbarer",
     "mixed": {
       "accusative": {
         "f": "machbare",
@@ -40584,6 +40806,7 @@
         "p": "machbare"
       }
     },
+    "superlative": "am machbarsten",
     "weak": {
       "accusative": {
         "f": "machbare",
@@ -40760,6 +40983,7 @@
       "Tag",
       "Zeit"
     ],
+    "comparative": "mieser",
     "mixed": {
       "accusative": {
         "f": "miese",
@@ -40815,6 +41039,7 @@
         "p": "miese"
       }
     },
+    "superlative": "am miesesten",
     "weak": {
       "accusative": {
         "f": "miese",
@@ -42325,6 +42550,7 @@
       "Pökelfleisch",
       "Regierungschef"
     ],
+    "comparative": "unbeliebter",
     "mixed": {
       "accusative": {
         "f": "unbeliebte",
@@ -42380,6 +42606,7 @@
         "p": "unbeliebte"
       }
     },
+    "superlative": "am unbeliebtesten",
     "weak": {
       "accusative": {
         "f": "unbeliebte",
@@ -42436,6 +42663,7 @@
       "Symbol",
       "Wert"
     ],
+    "comparative": "universeller",
     "mixed": {
       "accusative": {
         "f": "universelle",
@@ -42491,6 +42719,7 @@
         "p": "universelle"
       }
     },
+    "superlative": "am universellsten",
     "weak": {
       "accusative": {
         "f": "universelle",
@@ -43779,6 +44008,7 @@
       "Wortschatz",
       "Zeit"
     ],
+    "comparative": "begrenzter",
     "mixed": {
       "accusative": {
         "f": "begrenzte",
@@ -43834,6 +44064,7 @@
         "p": "begrenzte"
       }
     },
+    "superlative": "am begrenztesten",
     "weak": {
       "accusative": {
         "f": "begrenzte",
@@ -43883,6 +44114,7 @@
       "Wirkung",
       "Wort"
     ],
+    "comparative": "beruhigender",
     "mixed": {
       "accusative": {
         "f": "beruhigende",
@@ -43938,6 +44170,7 @@
         "p": "beruhigende"
       }
     },
+    "superlative": "am beruhigendsten",
     "weak": {
       "accusative": {
         "f": "beruhigende",
@@ -44037,6 +44270,7 @@
       "Volk",
       "Wesen"
     ],
+    "comparative": "beschränkter",
     "mixed": {
       "accusative": {
         "f": "beschränkte",
@@ -44092,6 +44326,7 @@
         "p": "beschränkte"
       }
     },
+    "superlative": "am beschränktesten",
     "weak": {
       "accusative": {
         "f": "beschränkte",
@@ -44574,6 +44809,7 @@
       "Kleid",
       "Taschenspielertrick"
     ],
+    "comparative": "durchsichtiger",
     "mixed": {
       "accusative": {
         "f": "durchsichtige",
@@ -44629,6 +44865,7 @@
         "p": "durchsichtige"
       }
     },
+    "superlative": "am durchsichtigsten",
     "weak": {
       "accusative": {
         "f": "durchsichtige",
@@ -44944,6 +45181,7 @@
     },
     "frequency": 0.00004184620378847632,
     "commonNouns": [],
+    "comparative": "erleichterter",
     "mixed": {
       "accusative": {
         "f": "erleichterte",
@@ -44999,6 +45237,7 @@
         "p": "erleichterte"
       }
     },
+    "superlative": "am erleichtertsten",
     "weak": {
       "accusative": {
         "f": "erleichterte",
@@ -45717,6 +45956,7 @@
       "Ton",
       "Tüte"
     ],
+    "comparative": "gewünschter",
     "mixed": {
       "accusative": {
         "f": "gewünschte",
@@ -45772,6 +46012,7 @@
         "p": "gewünschte"
       }
     },
+    "superlative": "am gewünschtesten",
     "weak": {
       "accusative": {
         "f": "gewünschte",
@@ -46147,6 +46388,7 @@
       "Verteidigungsminister",
       "Wort"
     ],
+    "comparative": "isländischer",
     "mixed": {
       "accusative": {
         "f": "isländische",
@@ -46202,6 +46444,7 @@
         "p": "isländische"
       }
     },
+    "superlative": "am isländischsten",
     "weak": {
       "accusative": {
         "f": "isländische",
@@ -46606,6 +46849,7 @@
       "Spanisch",
       "Speise"
     ],
+    "comparative": "mexikanischer",
     "mixed": {
       "accusative": {
         "f": "mexikanische",
@@ -46661,6 +46905,7 @@
         "p": "mexikanische"
       }
     },
+    "superlative": "am mexikanischsten",
     "weak": {
       "accusative": {
         "f": "mexikanische",
@@ -46746,6 +46991,7 @@
       "Prozedur",
       "Unterhaltung"
     ],
+    "comparative": "mühsamer",
     "mixed": {
       "accusative": {
         "f": "mühsame",
@@ -46801,6 +47047,7 @@
         "p": "mühsame"
       }
     },
+    "superlative": "am mühsamsten",
     "weak": {
       "accusative": {
         "f": "mühsame",
@@ -47091,6 +47338,7 @@
       "Schriftsteller",
       "Zustand"
     ],
+    "comparative": "produktiver",
     "mixed": {
       "accusative": {
         "f": "produktive",
@@ -47146,6 +47394,7 @@
         "p": "produktive"
       }
     },
+    "superlative": "am produktivsten",
     "weak": {
       "accusative": {
         "f": "produktive",
@@ -47236,6 +47485,7 @@
       "Wesen",
       "Zahl"
     ],
+    "comparative": "rationaler",
     "mixed": {
       "accusative": {
         "f": "rationale",
@@ -47291,6 +47541,7 @@
         "p": "rationale"
       }
     },
+    "superlative": "am rationalsten",
     "weak": {
       "accusative": {
         "f": "rationale",
@@ -47805,6 +48056,7 @@
       "Mensch",
       "Mädchen"
     ],
+    "comparative": "selbstbewusster",
     "mixed": {
       "accusative": {
         "f": "selbstbewusste",
@@ -47860,7 +48112,7 @@
         "p": "selbstbewusste"
       }
     },
-    "superlative": "selbstbewusstesten",
+    "superlative": "am selbstbewusstesten",
     "weak": {
       "accusative": {
         "f": "selbstbewusste",
@@ -47944,6 +48196,7 @@
       "Pflege",
       "Vorbereitung"
     ],
+    "comparative": "sorgsamer",
     "mixed": {
       "accusative": {
         "f": "sorgsame",
@@ -47999,6 +48252,7 @@
         "p": "sorgsame"
       }
     },
+    "superlative": "am sorgsamsten",
     "weak": {
       "accusative": {
         "f": "sorgsame",
@@ -48066,6 +48320,7 @@
       "Wissenschaftler",
       "Zeichentrickserie"
     ],
+    "comparative": "sowjetischer",
     "mixed": {
       "accusative": {
         "f": "sowjetische",
@@ -48121,6 +48376,7 @@
         "p": "sowjetische"
       }
     },
+    "superlative": "am sowjetischsten",
     "weak": {
       "accusative": {
         "f": "sowjetische",
@@ -48567,6 +48823,7 @@
       "Straßenbahnnetz",
       "Studium"
     ],
+    "comparative": "umfassender",
     "mixed": {
       "accusative": {
         "f": "umfassende",
@@ -48622,6 +48879,7 @@
         "p": "umfassende"
       }
     },
+    "superlative": "am umfassendsten",
     "weak": {
       "accusative": {
         "f": "umfassende",
@@ -48726,7 +48984,7 @@
         "p": "ungenießbare"
       }
     },
-    "superlative": "ungenießbarsten",
+    "superlative": "am ungenießbarsten",
     "weak": {
       "accusative": {
         "f": "ungenießbare",
@@ -49143,6 +49401,7 @@
       "Verhandlung",
       "Volk"
     ],
+    "comparative": "zäher",
     "mixed": {
       "accusative": {
         "f": "zähe",
@@ -49198,7 +49457,7 @@
         "p": "zähe"
       }
     },
-    "superlative": "zähsten",
+    "superlative": "am zähsten",
     "weak": {
       "accusative": {
         "f": "zähe",
@@ -49846,6 +50105,7 @@
       "Weise",
       "Wesen"
     ],
+    "comparative": "aufgeschlossener",
     "mixed": {
       "accusative": {
         "f": "aufgeschlossene",
@@ -49901,6 +50161,7 @@
         "p": "aufgeschlossene"
       }
     },
+    "superlative": "am aufgeschlossensten",
     "weak": {
       "accusative": {
         "f": "aufgeschlossene",
@@ -50235,6 +50496,7 @@
     },
     "frequency": 0.00004057813700700734,
     "commonNouns": [],
+    "comparative": "beschämter",
     "mixed": {
       "accusative": {
         "f": "beschämte",
@@ -50290,6 +50552,7 @@
         "p": "beschämte"
       }
     },
+    "superlative": "am beschämtesten",
     "weak": {
       "accusative": {
         "f": "beschämte",
@@ -50749,6 +51012,7 @@
       "Wissen",
       "Überlegung"
     ],
+    "comparative": "eingehender",
     "mixed": {
       "accusative": {
         "f": "eingehende",
@@ -50804,6 +51068,7 @@
         "p": "eingehende"
       }
     },
+    "superlative": "am eingehendsten",
     "weak": {
       "accusative": {
         "f": "eingehende",
@@ -50891,6 +51156,7 @@
       "Mann",
       "Mensch"
     ],
+    "comparative": "energischer",
     "mixed": {
       "accusative": {
         "f": "energische",
@@ -50946,6 +51212,7 @@
         "p": "energische"
       }
     },
+    "superlative": "am energischsten",
     "weak": {
       "accusative": {
         "f": "energische",
@@ -51194,6 +51461,7 @@
       "Idee",
       "Zusage"
     ],
+    "comparative": "fixer",
     "mixed": {
       "accusative": {
         "f": "fixe",
@@ -51249,6 +51517,7 @@
         "p": "fixe"
       }
     },
+    "superlative": "am fixesten",
     "weak": {
       "accusative": {
         "f": "fixe",
@@ -51772,43 +52041,5 @@
         "p": "geplanten"
       }
     }
-  },
-  {
-    "lemma": "Geschwätz",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [
-        "gossip",
-        "twaddle"
-      ],
-      "es": [
-        "follaje"
-      ]
-    },
-    "frequency": 0.00004057813700700734,
-    "cases": {
-      "accusative": {
-        "plural": null,
-        "singular": "Geschwätz"
-      },
-      "dative": {
-        "plural": null,
-        "singular": "Geschwätz"
-      },
-      "genitive": {
-        "plural": null,
-        "singular": "Geschwätzes"
-      },
-      "nominative": {
-        "plural": null,
-        "singular": "Geschwätz"
-      }
-    },
-    "gender": "n",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": true
   }
 ]

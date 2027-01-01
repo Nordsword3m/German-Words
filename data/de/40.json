@@ -1,5 +1,228 @@
 [
   {
+    "lemma": "Lobrede",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [
+        "eulogy",
+        "panegyric"
+      ],
+      "es": [
+        "elogio",
+        "panegírico"
+      ]
+    },
+    "frequency": 0.0000012680667814689793,
+    "cases": {
+      "accusative": {
+        "plural": "Lobreden",
+        "singular": "Lobrede"
+      },
+      "dative": {
+        "plural": "Lobreden",
+        "singular": "Lobrede"
+      },
+      "genitive": {
+        "plural": "Lobreden",
+        "singular": "Lobrede"
+      },
+      "nominative": {
+        "plural": "Lobreden",
+        "singular": "Lobrede"
+      }
+    },
+    "gender": "f",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false
+  },
+  {
+    "lemma": "lochen",
+    "language": "de",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [
+        "hole",
+        "perforate",
+        "pierce"
+      ],
+      "es": []
+    },
+    "frequency": 0.0000012680667814689793,
+    "gerund": "lochend",
+    "imperative": {
+      "spp": "locht",
+      "sps": "loch"
+    },
+    "modal": false,
+    "perfect": "gelocht",
+    "present": {
+      "fps": "loche",
+      "spp": "locht",
+      "sps": "lochst",
+      "tpp": "lochen",
+      "tps": "locht"
+    },
+    "reflexive": false,
+    "separable": false,
+    "simple": {
+      "fps": "lochte",
+      "spp": "lochtet",
+      "sps": "lochtest",
+      "tpp": "lochten",
+      "tps": "lochte"
+    },
+    "superSeparable": false,
+    "withSein": false,
+    "zuinfinitive": "zu lochen"
+  },
+  {
+    "lemma": "Locher",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [
+        "hole punch",
+        "perforator"
+      ],
+      "es": [
+        "máquina perforadora",
+        "perforador",
+        "perforadora"
+      ]
+    },
+    "frequency": 0.0000012680667814689793,
+    "cases": {
+      "accusative": {
+        "plural": "Locher",
+        "singular": "Locher"
+      },
+      "dative": {
+        "plural": "Lochern",
+        "singular": "Locher"
+      },
+      "genitive": {
+        "plural": "Locher",
+        "singular": "Lochers"
+      },
+      "nominative": {
+        "plural": "Locher",
+        "singular": "Locher"
+      }
+    },
+    "gender": "m",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false
+  },
+  {
+    "lemma": "Lockdown",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [
+        "lockdown"
+      ],
+      "es": []
+    },
+    "frequency": 0.0000012680667814689793,
+    "cases": {
+      "accusative": {
+        "plural": "Lockdowns",
+        "singular": "Lockdown"
+      },
+      "dative": {
+        "plural": "Lockdowns",
+        "singular": "Lockdown"
+      },
+      "genitive": {
+        "plural": "Lockdowns",
+        "singular": "Lockdowns"
+      },
+      "nominative": {
+        "plural": "Lockdowns",
+        "singular": "Lockdown"
+      }
+    },
+    "gender": "m",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false
+  },
+  {
+    "lemma": "Lockruf",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.0000012680667814689793,
+    "cases": {
+      "accusative": {
+        "plural": "Lockrufe",
+        "singular": "Lockruf"
+      },
+      "dative": {
+        "plural": "Lockrufen",
+        "singular": "Lockrufe"
+      },
+      "genitive": {
+        "plural": "Lockrufe",
+        "singular": "Lockrufs"
+      },
+      "nominative": {
+        "plural": "Lockrufe",
+        "singular": "Lockruf"
+      }
+    },
+    "gender": "m",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false
+  },
+  {
+    "lemma": "Lodenmantel",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": [
+        "fieltro"
+      ]
+    },
+    "frequency": 0.0000012680667814689793,
+    "cases": {
+      "accusative": {
+        "plural": "Lodenmäntel",
+        "singular": "Lodenmantel"
+      },
+      "dative": {
+        "plural": "Lodenmänteln",
+        "singular": "Lodenmantel"
+      },
+      "genitive": {
+        "plural": "Lodenmäntel",
+        "singular": "Lodenmantels"
+      },
+      "nominative": {
+        "plural": "Lodenmäntel",
+        "singular": "Lodenmantel"
+      }
+    },
+    "gender": "m",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false
+  },
+  {
     "lemma": "löffeln",
     "language": "de",
     "type": "verb",
@@ -575,6 +798,7 @@
     "commonNouns": [
       "Stadt"
     ],
+    "comparative": "lombardischer",
     "mixed": {
       "accusative": {
         "f": "lombardische",
@@ -630,6 +854,7 @@
         "p": "lombardische"
       }
     },
+    "superlative": "am lombardischsten",
     "weak": {
       "accusative": {
         "f": "lombardische",
@@ -1814,6 +2039,7 @@
     },
     "frequency": 0.0000012680667814689793,
     "commonNouns": [],
+    "comparative": "luftdurchlässiger",
     "mixed": {
       "accusative": {
         "f": "luftdurchlässige",
@@ -1869,6 +2095,7 @@
         "p": "luftdurchlässige"
       }
     },
+    "superlative": "am luftdurchlässigsten",
     "weak": {
       "accusative": {
         "f": "luftdurchlässige",
@@ -3405,6 +3632,7 @@
     },
     "frequency": 0.0000012680667814689793,
     "commonNouns": [],
+    "comparative": "lustvoller",
     "mixed": {
       "accusative": {
         "f": "lustvolle",
@@ -3460,6 +3688,7 @@
         "p": "lustvolle"
       }
     },
+    "superlative": "am lustvollsten",
     "weak": {
       "accusative": {
         "f": "lustvolle",
@@ -3572,6 +3801,7 @@
     "commonNouns": [
       "Wörterbuch"
     ],
+    "comparative": "luxemburgischer",
     "mixed": {
       "accusative": {
         "f": "luxemburgische",
@@ -3627,6 +3857,7 @@
         "p": "luxemburgische"
       }
     },
+    "superlative": "am luxemburgischsten",
     "weak": {
       "accusative": {
         "f": "luxemburgische",
@@ -3836,6 +4067,7 @@
     "commonNouns": [
       "Traum"
     ],
+    "comparative": "luzider",
     "mixed": {
       "accusative": {
         "f": "luzide",
@@ -3891,6 +4123,7 @@
         "p": "luzide"
       }
     },
+    "superlative": "am luzidesten",
     "weak": {
       "accusative": {
         "f": "luzide",
@@ -4251,6 +4484,7 @@
     },
     "frequency": 0.0000012680667814689793,
     "commonNouns": [],
+    "comparative": "machiavellistischer",
     "mixed": {
       "accusative": {
         "f": "machiavellistische",
@@ -4306,6 +4540,7 @@
         "p": "machiavellistische"
       }
     },
+    "superlative": "am machiavellistischsten",
     "weak": {
       "accusative": {
         "f": "machiavellistische",
@@ -4346,6 +4581,7 @@
     "commonNouns": [
       "Kompliment"
     ],
+    "comparative": "machohafter",
     "mixed": {
       "accusative": {
         "f": "machohafte",
@@ -4401,6 +4637,7 @@
         "p": "machohafte"
       }
     },
+    "superlative": "am machohaftesten",
     "weak": {
       "accusative": {
         "f": "machohafte",
@@ -4643,6 +4880,7 @@
     "commonNouns": [
       "Mensch"
     ],
+    "comparative": "machthungriger",
     "mixed": {
       "accusative": {
         "f": "machthungrige",
@@ -4698,6 +4936,7 @@
         "p": "machthungrige"
       }
     },
+    "superlative": "am machthungrigsten",
     "weak": {
       "accusative": {
         "f": "machthungrige",
@@ -5185,6 +5424,7 @@
     "commonNouns": [
       "Regierung"
     ],
+    "comparative": "mafiöser",
     "mixed": {
       "accusative": {
         "f": "mafiöse",
@@ -5240,6 +5480,7 @@
         "p": "mafiöse"
       }
     },
+    "superlative": "am mafiösesten",
     "weak": {
       "accusative": {
         "f": "mafiöse",
@@ -6160,6 +6401,7 @@
     "commonNouns": [
       "Welt"
     ],
+    "comparative": "malader",
     "mixed": {
       "accusative": {
         "f": "malade",
@@ -6215,6 +6457,7 @@
         "p": "malade"
       }
     },
+    "superlative": "am maladesten",
     "weak": {
       "accusative": {
         "f": "malade",
@@ -7822,6 +8065,7 @@
     },
     "frequency": 0.0000012680667814689793,
     "commonNouns": [],
+    "comparative": "mannhafter",
     "mixed": {
       "accusative": {
         "f": "mannhafte",
@@ -7877,6 +8121,7 @@
         "p": "mannhafte"
       }
     },
+    "superlative": "am mannhaftesten",
     "weak": {
       "accusative": {
         "f": "mannhafte",
@@ -8588,6 +8833,7 @@
     },
     "frequency": 0.0000012680667814689793,
     "commonNouns": [],
+    "comparative": "marginaler",
     "mixed": {
       "accusative": {
         "f": "marginale",
@@ -8643,6 +8889,7 @@
         "p": "marginale"
       }
     },
+    "superlative": "am marginalsten",
     "weak": {
       "accusative": {
         "f": "marginale",
@@ -9333,6 +9580,7 @@
     },
     "frequency": 0.0000012680667814689793,
     "commonNouns": [],
+    "comparative": "marktfähiger",
     "mixed": {
       "accusative": {
         "f": "marktfähige",
@@ -9388,6 +9636,7 @@
         "p": "marktfähige"
       }
     },
+    "superlative": "am marktfähigsten",
     "weak": {
       "accusative": {
         "f": "marktfähige",
@@ -10183,6 +10432,7 @@
     "commonNouns": [
       "Eindruck"
     ],
+    "comparative": "martialischer",
     "mixed": {
       "accusative": {
         "f": "martialische",
@@ -10238,6 +10488,7 @@
         "p": "martialische"
       }
     },
+    "superlative": "am martialischsten",
     "weak": {
       "accusative": {
         "f": "martialische",
@@ -10632,6 +10883,7 @@
     },
     "frequency": 0.0000012680667814689793,
     "commonNouns": [],
+    "comparative": "masochistischer",
     "mixed": {
       "accusative": {
         "f": "masochistische",
@@ -10687,6 +10939,7 @@
         "p": "masochistische"
       }
     },
+    "superlative": "am masochistischsten",
     "weak": {
       "accusative": {
         "f": "masochistische",
@@ -11072,6 +11325,7 @@
     },
     "frequency": 0.0000012680667814689793,
     "commonNouns": [],
+    "comparative": "massentauglicher",
     "mixed": {
       "accusative": {
         "f": "massentaugliche",
@@ -11127,6 +11381,7 @@
         "p": "massentaugliche"
       }
     },
+    "superlative": "am massentauglichsten",
     "weak": {
       "accusative": {
         "f": "massentaugliche",
@@ -11326,7 +11581,7 @@
         "p": "maßgebende"
       }
     },
-    "superlative": "maßgebendsten",
+    "superlative": "am maßgebendsten",
     "weak": {
       "accusative": {
         "f": "maßgebende",
@@ -11606,6 +11861,7 @@
     "commonNouns": [
       "See"
     ],
+    "comparative": "masurischer",
     "mixed": {
       "accusative": {
         "f": "masurische",
@@ -11661,6 +11917,7 @@
         "p": "masurische"
       }
     },
+    "superlative": "am masurischsten",
     "weak": {
       "accusative": {
         "f": "masurische",
@@ -13911,6 +14168,7 @@
     "commonNouns": [
       "Kartoffel"
     ],
+    "comparative": "mehliger",
     "mixed": {
       "accusative": {
         "f": "mehlige",
@@ -13966,6 +14224,7 @@
         "p": "mehlige"
       }
     },
+    "superlative": "am mehligsten",
     "weak": {
       "accusative": {
         "f": "mehlige",
@@ -16696,6 +16955,7 @@
     },
     "frequency": 0.0000012680667814689793,
     "commonNouns": [],
+    "comparative": "menschenverachtender",
     "mixed": {
       "accusative": {
         "f": "menschenverachtende",
@@ -16751,6 +17011,7 @@
         "p": "menschenverachtende"
       }
     },
+    "superlative": "am menschenverachtendsten",
     "weak": {
       "accusative": {
         "f": "menschenverachtende",
@@ -16822,6 +17083,7 @@
     },
     "frequency": 0.0000012680667814689793,
     "commonNouns": [],
+    "comparative": "menschenwürdiger",
     "mixed": {
       "accusative": {
         "f": "menschenwürdige",
@@ -16877,6 +17139,7 @@
         "p": "menschenwürdige"
       }
     },
+    "superlative": "am menschenwürdigsten",
     "weak": {
       "accusative": {
         "f": "menschenwürdige",
@@ -18498,6 +18761,7 @@
     },
     "frequency": 0.0000012680667814689793,
     "commonNouns": [],
+    "comparative": "mickriger",
     "mixed": {
       "accusative": {
         "f": "mickrige",
@@ -18553,6 +18817,7 @@
         "p": "mickrige"
       }
     },
+    "superlative": "am mickrigsten",
     "weak": {
       "accusative": {
         "f": "mickrige",
@@ -18663,6 +18928,7 @@
     },
     "frequency": 0.0000012680667814689793,
     "commonNouns": [],
+    "comparative": "miesepetriger",
     "mixed": {
       "accusative": {
         "f": "miesepetrige",
@@ -18718,6 +18984,7 @@
         "p": "miesepetrige"
       }
     },
+    "superlative": "am miesepetrigsten",
     "weak": {
       "accusative": {
         "f": "miesepetrige",
@@ -19747,6 +20014,7 @@
     },
     "frequency": 0.0000012680667814689793,
     "commonNouns": [],
+    "comparative": "mildtätiger",
     "mixed": {
       "accusative": {
         "f": "mildtätige",
@@ -19802,6 +20070,7 @@
         "p": "mildtätige"
       }
     },
+    "superlative": "am mildtätigsten",
     "weak": {
       "accusative": {
         "f": "mildtätige",
@@ -19972,6 +20241,7 @@
     "commonNouns": [
       "Demonstrant"
     ],
+    "comparative": "militanter",
     "mixed": {
       "accusative": {
         "f": "militante",
@@ -20027,6 +20297,7 @@
         "p": "militante"
       }
     },
+    "superlative": "am militantesten",
     "weak": {
       "accusative": {
         "f": "militante",
@@ -20839,6 +21110,7 @@
     "commonNouns": [
       "Qualität"
     ],
+    "comparative": "minder",
     "mixed": {
       "accusative": {
         "f": "mindere",
@@ -20894,7 +21166,7 @@
         "p": "mindere"
       }
     },
-    "superlative": "mindesten",
+    "superlative": "am mindesten",
     "weak": {
       "accusative": {
         "f": "mindere",
@@ -22422,7 +22694,7 @@
         "p": "missvergnügte"
       }
     },
-    "superlative": "missvergnügtesten",
+    "superlative": "am missvergnügtesten",
     "weak": {
       "accusative": {
         "f": "missvergnügte",
@@ -22520,7 +22792,7 @@
         "p": "missverständliche"
       }
     },
-    "superlative": "missverständlichsten",
+    "superlative": "am missverständlichsten",
     "weak": {
       "accusative": {
         "f": "missverständliche",
@@ -22873,6 +23145,7 @@
     },
     "frequency": 0.0000012680667814689793,
     "commonNouns": [],
+    "comparative": "mitleidloser",
     "mixed": {
       "accusative": {
         "f": "mitleidlose",
@@ -22928,6 +23201,7 @@
         "p": "mitleidlose"
       }
     },
+    "superlative": "am mitleidlosesten",
     "weak": {
       "accusative": {
         "f": "mitleidlose",
@@ -23434,6 +23708,7 @@
     "commonNouns": [
       "Zeitzone"
     ],
+    "comparative": "mitteleuropäischer",
     "mixed": {
       "accusative": {
         "f": "mitteleuropäische",
@@ -23489,6 +23764,7 @@
         "p": "mitteleuropäische"
       }
     },
+    "superlative": "am mitteleuropäischsten",
     "weak": {
       "accusative": {
         "f": "mitteleuropäische",
@@ -25106,6 +25382,7 @@
     "commonNouns": [
       "Baute"
     ],
+    "comparative": "modernistischer",
     "mixed": {
       "accusative": {
         "f": "modernistische",
@@ -25161,6 +25438,7 @@
         "p": "modernistische"
       }
     },
+    "superlative": "am modernistischsten",
     "weak": {
       "accusative": {
         "f": "modernistische",
@@ -26066,6 +26344,7 @@
     "commonNouns": [
       "Regierung"
     ],
+    "comparative": "monarchischer",
     "mixed": {
       "accusative": {
         "f": "monarchische",
@@ -26121,6 +26400,7 @@
         "p": "monarchische"
       }
     },
+    "superlative": "am monarchischsten",
     "weak": {
       "accusative": {
         "f": "monarchische",
@@ -27224,6 +27504,7 @@
     "commonNouns": [
       "Lächerlichkeit"
     ],
+    "comparative": "monströser",
     "mixed": {
       "accusative": {
         "f": "monströse",
@@ -27279,6 +27560,7 @@
         "p": "monströse"
       }
     },
+    "superlative": "am monströsesten",
     "weak": {
       "accusative": {
         "f": "monströse",
@@ -27873,6 +28155,7 @@
     },
     "frequency": 0.0000012680667814689793,
     "commonNouns": [],
+    "comparative": "morastiger",
     "mixed": {
       "accusative": {
         "f": "morastige",
@@ -27928,6 +28211,7 @@
         "p": "morastige"
       }
     },
+    "superlative": "am morastigsten",
     "weak": {
       "accusative": {
         "f": "morastige",
@@ -31237,6 +31521,7 @@
     },
     "frequency": 0.0000012680667814689793,
     "commonNouns": [],
+    "comparative": "mürber",
     "mixed": {
       "accusative": {
         "f": "mürbe",
@@ -31292,6 +31577,7 @@
         "p": "mürbe"
       }
     },
+    "superlative": "am mürbsten",
     "weak": {
       "accusative": {
         "f": "mürbe",
@@ -32049,6 +32335,7 @@
     },
     "frequency": 0.0000012680667814689793,
     "commonNouns": [],
+    "comparative": "musischer",
     "mixed": {
       "accusative": {
         "f": "musische",
@@ -32104,6 +32391,7 @@
         "p": "musische"
       }
     },
+    "superlative": "am musischsten",
     "weak": {
       "accusative": {
         "f": "musische",
@@ -32212,6 +32500,7 @@
     },
     "frequency": 0.0000012680667814689793,
     "commonNouns": [],
+    "comparative": "muskelbepackter",
     "mixed": {
       "accusative": {
         "f": "muskelbepackte",
@@ -32267,6 +32556,7 @@
         "p": "muskelbepackte"
       }
     },
+    "superlative": "am muskelbepacktesten",
     "weak": {
       "accusative": {
         "f": "muskelbepackte",
@@ -35304,6 +35594,7 @@
     },
     "frequency": 0.0000012680667814689793,
     "commonNouns": [],
+    "comparative": "nachtblinder",
     "mixed": {
       "accusative": {
         "f": "nachtblinde",
@@ -35359,7 +35650,7 @@
         "p": "nachtblinde"
       }
     },
-    "superlative": "nachtblindsten",
+    "superlative": "am nachtblindesten",
     "weak": {
       "accusative": {
         "f": "nachtblinde",
@@ -35855,6 +36146,7 @@
     "commonNouns": [
       "Sache"
     ],
+    "comparative": "nachweisbarer",
     "mixed": {
       "accusative": {
         "f": "nachweisbare",
@@ -35910,6 +36202,7 @@
         "p": "nachweisbare"
       }
     },
+    "superlative": "am nachweisbarsten",
     "weak": {
       "accusative": {
         "f": "nachweisbare",
@@ -37283,6 +37576,7 @@
     },
     "frequency": 0.0000012680667814689793,
     "commonNouns": [],
+    "comparative": "nahtloser",
     "mixed": {
       "accusative": {
         "f": "nahtlose",
@@ -37338,6 +37632,7 @@
         "p": "nahtlose"
       }
     },
+    "superlative": "am nahtlosesten",
     "weak": {
       "accusative": {
         "f": "nahtlose",
@@ -37484,6 +37779,7 @@
     },
     "frequency": 0.0000012680667814689793,
     "commonNouns": [],
+    "comparative": "namenloser",
     "mixed": {
       "accusative": {
         "f": "namenlose",
@@ -37539,6 +37835,7 @@
         "p": "namenlose"
       }
     },
+    "superlative": "am namenlosesten",
     "weak": {
       "accusative": {
         "f": "namenlose",
@@ -37926,6 +38223,7 @@
     },
     "frequency": 0.0000012680667814689793,
     "commonNouns": [],
+    "comparative": "narkotischer",
     "mixed": {
       "accusative": {
         "f": "narkotische",
@@ -37981,6 +38279,7 @@
         "p": "narkotische"
       }
     },
+    "superlative": "am narkotischsten",
     "weak": {
       "accusative": {
         "f": "narkotische",
@@ -38096,6 +38395,7 @@
     "commonNouns": [
       "Laute"
     ],
+    "comparative": "nasaler",
     "mixed": {
       "accusative": {
         "f": "nasale",
@@ -38151,6 +38451,7 @@
         "p": "nasale"
       }
     },
+    "superlative": "am nasalsten",
     "weak": {
       "accusative": {
         "f": "nasale",
@@ -38695,6 +38996,7 @@
     "commonNouns": [
       "Art"
     ],
+    "comparative": "nassforscher",
     "mixed": {
       "accusative": {
         "f": "nassforsche",
@@ -38750,7 +39052,7 @@
         "p": "nassforsche"
       }
     },
-    "superlative": "nassforschesten",
+    "superlative": "am nassforschesten",
     "weak": {
       "accusative": {
         "f": "nassforsche",
@@ -39274,6 +39576,7 @@
     },
     "frequency": 0.0000012680667814689793,
     "commonNouns": [],
+    "comparative": "natriumärmer",
     "mixed": {
       "accusative": {
         "f": "natriumarme",
@@ -39329,6 +39632,7 @@
         "p": "natriumarme"
       }
     },
+    "superlative": "am natriumärmsten",
     "weak": {
       "accusative": {
         "f": "natriumarme",
@@ -40463,6 +40767,7 @@
     "commonNouns": [
       "Gestalten"
     ],
+    "comparative": "nebelhafter",
     "mixed": {
       "accusative": {
         "f": "nebelhafte",
@@ -40518,6 +40823,7 @@
         "p": "nebelhafte"
       }
     },
+    "superlative": "am nebelhaftesten",
     "weak": {
       "accusative": {
         "f": "nebelhafte",
@@ -40644,211 +40950,6 @@
       "nominative": {
         "plural": "Nebeltage",
         "singular": "Nebeltag"
-      }
-    },
-    "gender": "m",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": false
-  },
-  {
-    "lemma": "Nebeltröpfchen",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.0000012680667814689793,
-    "cases": {
-      "accusative": {
-        "plural": "Nebeltröpfchen",
-        "singular": "Nebeltröpfchen"
-      },
-      "dative": {
-        "plural": "Nebeltröpfchen",
-        "singular": "Nebeltröpfchen"
-      },
-      "genitive": {
-        "plural": "Nebeltröpfchen",
-        "singular": "Nebeltröpfchens"
-      },
-      "nominative": {
-        "plural": "Nebeltröpfchen",
-        "singular": "Nebeltröpfchen"
-      }
-    },
-    "gender": "n",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": false
-  },
-  {
-    "lemma": "Nebelwand",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.0000012680667814689793,
-    "cases": {
-      "accusative": {
-        "plural": "Nebelwände",
-        "singular": "Nebelwand"
-      },
-      "dative": {
-        "plural": "Nebelwänden",
-        "singular": "Nebelwand"
-      },
-      "genitive": {
-        "plural": "Nebelwände",
-        "singular": "Nebelwand"
-      },
-      "nominative": {
-        "plural": "Nebelwände",
-        "singular": "Nebelwand"
-      }
-    },
-    "gender": "f",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": false
-  },
-  {
-    "lemma": "Nebenbedeutung",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [
-        "subsense"
-      ],
-      "es": []
-    },
-    "frequency": 0.0000012680667814689793,
-    "cases": {
-      "accusative": {
-        "plural": "Nebenbedeutungen",
-        "singular": "Nebenbedeutung"
-      },
-      "dative": {
-        "plural": "Nebenbedeutungen",
-        "singular": "Nebenbedeutung"
-      },
-      "genitive": {
-        "plural": "Nebenbedeutungen",
-        "singular": "Nebenbedeutung"
-      },
-      "nominative": {
-        "plural": "Nebenbedeutungen",
-        "singular": "Nebenbedeutung"
-      }
-    },
-    "gender": "f",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": false
-  },
-  {
-    "lemma": "Nebenform",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [
-        "variety"
-      ],
-      "es": [
-        "variante",
-        "variedad"
-      ]
-    },
-    "frequency": 0.0000012680667814689793,
-    "cases": {
-      "accusative": {
-        "plural": "Nebenformen",
-        "singular": "Nebenform"
-      },
-      "dative": {
-        "plural": "Nebenformen",
-        "singular": "Nebenform"
-      },
-      "genitive": {
-        "plural": "Nebenformen",
-        "singular": "Nebenform"
-      },
-      "nominative": {
-        "plural": "Nebenformen",
-        "singular": "Nebenform"
-      }
-    },
-    "gender": "f",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": false
-  },
-  {
-    "lemma": "Nebenfrau",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.0000012680667814689793,
-    "cases": {
-      "accusative": {
-        "plural": "Nebenfrauen",
-        "singular": "Nebenfrau"
-      },
-      "dative": {
-        "plural": "Nebenfrauen",
-        "singular": "Nebenfrau"
-      },
-      "genitive": {
-        "plural": "Nebenfrauen",
-        "singular": "Nebenfrau"
-      },
-      "nominative": {
-        "plural": "Nebenfrauen",
-        "singular": "Nebenfrau"
-      }
-    },
-    "gender": "f",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": false
-  },
-  {
-    "lemma": "Nebengedanke",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.0000012680667814689793,
-    "cases": {
-      "accusative": {
-        "plural": "Nebengedanken",
-        "singular": "Nebengedanken"
-      },
-      "dative": {
-        "plural": "Nebengedanken",
-        "singular": "Nebengedanken"
-      },
-      "genitive": {
-        "plural": "Nebengedanken",
-        "singular": "Nebengedankens"
-      },
-      "nominative": {
-        "plural": "Nebengedanken",
-        "singular": "Nebengedanke"
       }
     },
     "gender": "m",

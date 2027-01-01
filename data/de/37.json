@@ -1,5 +1,221 @@
 [
   {
+    "lemma": "Gerüchteküche",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [
+        "grapevine",
+        "rumor mill"
+      ],
+      "es": []
+    },
+    "frequency": 0.0000012680667814689793,
+    "cases": {
+      "accusative": {
+        "plural": "Gerüchteküchen",
+        "singular": "Gerüchteküche"
+      },
+      "dative": {
+        "plural": "Gerüchteküchen",
+        "singular": "Gerüchteküche"
+      },
+      "genitive": {
+        "plural": "Gerüchteküchen",
+        "singular": "Gerüchteküche"
+      },
+      "nominative": {
+        "plural": "Gerüchteküchen",
+        "singular": "Gerüchteküche"
+      }
+    },
+    "gender": "f",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false
+  },
+  {
+    "lemma": "geruhen",
+    "language": "de",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [
+        "consent",
+        "deign"
+      ],
+      "es": []
+    },
+    "frequency": 0.0000012680667814689793,
+    "gerund": "geruhend",
+    "imperative": {
+      "spp": "geruht",
+      "sps": "geruh"
+    },
+    "modal": false,
+    "perfect": "geruht",
+    "present": {
+      "fps": "geruhe",
+      "spp": "geruht",
+      "sps": "geruhst",
+      "tpp": "geruhen",
+      "tps": "geruht"
+    },
+    "reflexive": false,
+    "separable": false,
+    "simple": {
+      "fps": "geruhte",
+      "spp": "geruhtet",
+      "sps": "geruhtest",
+      "tpp": "geruhten",
+      "tps": "geruhte"
+    },
+    "superSeparable": false,
+    "withSein": false,
+    "zuinfinitive": "zu geruhen"
+  },
+  {
+    "lemma": "Gerüstbauer",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.0000012680667814689793,
+    "cases": {
+      "accusative": {
+        "plural": "Gerüstbauer",
+        "singular": "Gerüstbauer"
+      },
+      "dative": {
+        "plural": "Gerüstbauern",
+        "singular": "Gerüstbauer"
+      },
+      "genitive": {
+        "plural": "Gerüstbauer",
+        "singular": "Gerüstbauers"
+      },
+      "nominative": {
+        "plural": "Gerüstbauer",
+        "singular": "Gerüstbauer"
+      }
+    },
+    "gender": "m",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false
+  },
+  {
+    "lemma": "Gesamtauflage",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [
+        "total circulation",
+        "total edition"
+      ],
+      "es": []
+    },
+    "frequency": 0.0000012680667814689793,
+    "cases": {
+      "accusative": {
+        "plural": "Gesamtauflagen",
+        "singular": "Gesamtauflage"
+      },
+      "dative": {
+        "plural": "Gesamtauflagen",
+        "singular": "Gesamtauflage"
+      },
+      "genitive": {
+        "plural": "Gesamtauflagen",
+        "singular": "Gesamtauflage"
+      },
+      "nominative": {
+        "plural": "Gesamtauflagen",
+        "singular": "Gesamtauflage"
+      }
+    },
+    "gender": "f",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false
+  },
+  {
+    "lemma": "Gesamtausgabe",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [
+        "collected works",
+        "omnibus"
+      ],
+      "es": []
+    },
+    "frequency": 0.0000012680667814689793,
+    "cases": {
+      "accusative": {
+        "plural": "Gesamtausgaben",
+        "singular": "Gesamtausgabe"
+      },
+      "dative": {
+        "plural": "Gesamtausgaben",
+        "singular": "Gesamtausgabe"
+      },
+      "genitive": {
+        "plural": "Gesamtausgaben",
+        "singular": "Gesamtausgabe"
+      },
+      "nominative": {
+        "plural": "Gesamtausgaben",
+        "singular": "Gesamtausgabe"
+      }
+    },
+    "gender": "f",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false
+  },
+  {
+    "lemma": "Gesamtbetrag",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [
+        "total amount"
+      ],
+      "es": []
+    },
+    "frequency": 0.0000012680667814689793,
+    "cases": {
+      "accusative": {
+        "plural": "Gesamtbeträge",
+        "singular": "Gesamtbetrag"
+      },
+      "dative": {
+        "plural": "Gesamtbeträgen",
+        "singular": "Gesamtbetrage"
+      },
+      "genitive": {
+        "plural": "Gesamtbeträge",
+        "singular": "Gesamtbetrags"
+      },
+      "nominative": {
+        "plural": "Gesamtbeträge",
+        "singular": "Gesamtbetrag"
+      }
+    },
+    "gender": "m",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false
+  },
+  {
     "lemma": "Gesamteindruck",
     "language": "de",
     "type": "noun",
@@ -652,7 +868,7 @@
         "p": "geschäftsmäßige"
       }
     },
-    "superlative": "geschäftsmäßigsten",
+    "superlative": "am geschäftsmäßigsten",
     "weak": {
       "accusative": {
         "f": "geschäftsmäßige",
@@ -830,6 +1046,7 @@
     },
     "frequency": 0.0000012680667814689793,
     "commonNouns": [],
+    "comparative": "geschäftstüchtiger",
     "mixed": {
       "accusative": {
         "f": "geschäftstüchtige",
@@ -885,6 +1102,7 @@
         "p": "geschäftstüchtige"
       }
     },
+    "superlative": "am geschäftstüchtigsten",
     "weak": {
       "accusative": {
         "f": "geschäftstüchtige",
@@ -2217,6 +2435,7 @@
     "commonNouns": [
       "Verbindung"
     ],
+    "comparative": "geschwisterlicher",
     "mixed": {
       "accusative": {
         "f": "geschwisterliche",
@@ -2272,6 +2491,7 @@
         "p": "geschwisterliche"
       }
     },
+    "superlative": "am geschwisterlichsten",
     "weak": {
       "accusative": {
         "f": "geschwisterliche",
@@ -2345,6 +2565,7 @@
     "commonNouns": [
       "Hülle"
     ],
+    "comparative": "gesellschaftsfähiger",
     "mixed": {
       "accusative": {
         "f": "gesellschaftsfähige",
@@ -2400,6 +2621,7 @@
         "p": "gesellschaftsfähige"
       }
     },
+    "superlative": "am gesellschaftsfähigsten",
     "weak": {
       "accusative": {
         "f": "gesellschaftsfähige",
@@ -2934,7 +3156,7 @@
         "p": "gesetzmäßige"
       }
     },
-    "superlative": "gesetzmäßigsten",
+    "superlative": "am gesetzmäßigsten",
     "weak": {
       "accusative": {
         "f": "gesetzmäßige",
@@ -3204,6 +3426,7 @@
     },
     "frequency": 0.0000012680667814689793,
     "commonNouns": [],
+    "comparative": "gesichtsloser",
     "mixed": {
       "accusative": {
         "f": "gesichtslose",
@@ -3259,6 +3482,7 @@
         "p": "gesichtslose"
       }
     },
+    "superlative": "am gesichtslosesten",
     "weak": {
       "accusative": {
         "f": "gesichtslose",
@@ -3402,6 +3626,7 @@
     "commonNouns": [
       "Heulen"
     ],
+    "comparative": "gespensterhafter",
     "mixed": {
       "accusative": {
         "f": "gespensterhafte",
@@ -3457,6 +3682,7 @@
         "p": "gespensterhafte"
       }
     },
+    "superlative": "am gespensterhaftesten",
     "weak": {
       "accusative": {
         "f": "gespensterhafte",
@@ -3497,6 +3723,7 @@
     },
     "frequency": 0.0000012680667814689793,
     "commonNouns": [],
+    "comparative": "gesprächsbereiter",
     "mixed": {
       "accusative": {
         "f": "gesprächsbereite",
@@ -3552,6 +3779,7 @@
         "p": "gesprächsbereite"
       }
     },
+    "superlative": "am gesprächsbereitesten",
     "weak": {
       "accusative": {
         "f": "gesprächsbereite",
@@ -3918,6 +4146,7 @@
     "commonNouns": [
       "Herr"
     ],
+    "comparative": "gestrenger",
     "mixed": {
       "accusative": {
         "f": "gestrenge",
@@ -3973,6 +4202,7 @@
         "p": "gestrenge"
       }
     },
+    "superlative": "am gestrengsten",
     "weak": {
       "accusative": {
         "f": "gestrenge",
@@ -6226,6 +6456,7 @@
     },
     "frequency": 0.0000012680667814689793,
     "commonNouns": [],
+    "comparative": "gewöhnungsbedürftiger",
     "mixed": {
       "accusative": {
         "f": "gewöhnungsbedürftige",
@@ -6281,6 +6512,7 @@
         "p": "gewöhnungsbedürftige"
       }
     },
+    "superlative": "am gewöhnungsbedürftigsten",
     "weak": {
       "accusative": {
         "f": "gewöhnungsbedürftige",
@@ -6323,6 +6555,7 @@
     "commonNouns": [
       "Lächeln"
     ],
+    "comparative": "gewollter",
     "mixed": {
       "accusative": {
         "f": "gewollte",
@@ -6378,6 +6611,7 @@
         "p": "gewollte"
       }
     },
+    "superlative": "am gewolltesten",
     "weak": {
       "accusative": {
         "f": "gewollte",
@@ -7606,6 +7840,7 @@
     "commonNouns": [
       "Leben"
     ],
+    "comparative": "glamouröser",
     "mixed": {
       "accusative": {
         "f": "glamouröse",
@@ -7661,6 +7896,7 @@
         "p": "glamouröse"
       }
     },
+    "superlative": "am glamourösesten",
     "weak": {
       "accusative": {
         "f": "glamouröse",
@@ -7949,6 +8185,7 @@
     },
     "frequency": 0.0000012680667814689793,
     "commonNouns": [],
+    "comparative": "glasiger",
     "mixed": {
       "accusative": {
         "f": "glasige",
@@ -8004,6 +8241,7 @@
         "p": "glasige"
       }
     },
+    "superlative": "am glasigsten",
     "weak": {
       "accusative": {
         "f": "glasige",
@@ -9687,6 +9925,7 @@
     "commonNouns": [
       "Welt"
     ],
+    "comparative": "globalisierter",
     "mixed": {
       "accusative": {
         "f": "globalisierte",
@@ -9742,6 +9981,7 @@
         "p": "globalisierte"
       }
     },
+    "superlative": "am globalisiertesten",
     "weak": {
       "accusative": {
         "f": "globalisierte",
@@ -12340,6 +12580,7 @@
     },
     "frequency": 0.0000012680667814689793,
     "commonNouns": [],
+    "comparative": "gotteslästerlicher",
     "mixed": {
       "accusative": {
         "f": "gotteslästerliche",
@@ -12395,6 +12636,7 @@
         "p": "gotteslästerliche"
       }
     },
+    "superlative": "am gotteslästerlichsten",
     "weak": {
       "accusative": {
         "f": "gotteslästerliche",
@@ -12796,6 +13038,7 @@
     "commonNouns": [
       "Ego"
     ],
+    "comparative": "gottverfluchter",
     "mixed": {
       "accusative": {
         "f": "gottverfluchte",
@@ -12851,6 +13094,7 @@
         "p": "gottverfluchte"
       }
     },
+    "superlative": "am gottverfluchtesten",
     "weak": {
       "accusative": {
         "f": "gottverfluchte",
@@ -14355,6 +14599,7 @@
     "commonNouns": [
       "Fisch"
     ],
+    "comparative": "grätiger",
     "mixed": {
       "accusative": {
         "f": "grätige",
@@ -14410,6 +14655,7 @@
         "p": "grätige"
       }
     },
+    "superlative": "am grätigsten",
     "weak": {
       "accusative": {
         "f": "grätige",
@@ -15099,6 +15345,7 @@
     },
     "frequency": 0.0000012680667814689793,
     "commonNouns": [],
+    "comparative": "gravitätischer",
     "mixed": {
       "accusative": {
         "f": "gravitätische",
@@ -15154,6 +15401,7 @@
         "p": "gravitätische"
       }
     },
+    "superlative": "am gravitätischsten",
     "weak": {
       "accusative": {
         "f": "gravitätische",
@@ -16900,7 +17148,7 @@
         "p": "großkalibrige"
       }
     },
-    "superlative": "großkalibrigsten",
+    "superlative": "am großkalibrigsten",
     "weak": {
       "accusative": {
         "f": "großkalibrige",
@@ -16980,6 +17228,7 @@
     },
     "frequency": 0.0000012680667814689793,
     "commonNouns": [],
+    "comparative": "großkotziger",
     "mixed": {
       "accusative": {
         "f": "großkotzige",
@@ -17035,7 +17284,7 @@
         "p": "großkotzige"
       }
     },
-    "superlative": "großkotzigsten",
+    "superlative": "am großkotzigsten",
     "weak": {
       "accusative": {
         "f": "großkotzige",
@@ -17570,6 +17819,7 @@
     },
     "frequency": 0.0000012680667814689793,
     "commonNouns": [],
+    "comparative": "grottiger",
     "mixed": {
       "accusative": {
         "f": "grottige",
@@ -17625,6 +17875,7 @@
         "p": "grottige"
       }
     },
+    "superlative": "am grottigsten",
     "weak": {
       "accusative": {
         "f": "grottige",
@@ -18999,6 +19250,7 @@
         "p": "gruslige"
       }
     },
+    "superlative": "am grusligsten",
     "weak": {
       "accusative": {
         "f": "gruslige",
@@ -19764,6 +20016,7 @@
     },
     "frequency": 0.0000012680667814689793,
     "commonNouns": [],
+    "comparative": "gustiöser",
     "mixed": {
       "accusative": {
         "f": "gustiöse",
@@ -19819,6 +20072,7 @@
         "p": "gustiöse"
       }
     },
+    "superlative": "am gustiösesten",
     "weak": {
       "accusative": {
         "f": "gustiöse",
@@ -20065,6 +20319,7 @@
     "commonNouns": [
       "Eindruck"
     ],
+    "comparative": "besser gelaunt",
     "mixed": {
       "accusative": {
         "f": "gutgelaunte",
@@ -20120,6 +20375,7 @@
         "p": "gutgelaunte"
       }
     },
+    "superlative": "bestgelaunt",
     "weak": {
       "accusative": {
         "f": "gutgelaunte",
@@ -23098,6 +23354,7 @@
     },
     "frequency": 0.0000012680667814689793,
     "commonNouns": [],
+    "comparative": "halsstarriger",
     "mixed": {
       "accusative": {
         "f": "halsstarrige",
@@ -23153,6 +23410,7 @@
         "p": "halsstarrige"
       }
     },
+    "superlative": "am halsstarrigsten",
     "weak": {
       "accusative": {
         "f": "halsstarrige",
@@ -25028,6 +25286,7 @@
     "commonNouns": [
       "Ersatz"
     ],
+    "comparative": "handlungsfähiger",
     "mixed": {
       "accusative": {
         "f": "handlungsfähige",
@@ -25083,6 +25342,7 @@
         "p": "handlungsfähige"
       }
     },
+    "superlative": "am handlungsfähigsten",
     "weak": {
       "accusative": {
         "f": "handlungsfähige",
@@ -25154,6 +25414,7 @@
     },
     "frequency": 0.0000012680667814689793,
     "commonNouns": [],
+    "comparative": "handlungsunfähiger",
     "mixed": {
       "accusative": {
         "f": "handlungsunfähige",
@@ -25209,6 +25470,7 @@
         "p": "handlungsunfähige"
       }
     },
+    "superlative": "am handlungsunfähigsten",
     "weak": {
       "accusative": {
         "f": "handlungsunfähige",
@@ -25970,6 +26232,7 @@
     },
     "frequency": 0.0000012680667814689793,
     "commonNouns": [],
+    "comparative": "happiger",
     "mixed": {
       "accusative": {
         "f": "happige",
@@ -26025,6 +26288,7 @@
         "p": "happige"
       }
     },
+    "superlative": "am happigsten",
     "weak": {
       "accusative": {
         "f": "happige",
@@ -26102,6 +26366,7 @@
     "commonNouns": [
       "Gefühl"
     ],
+    "comparative": "haptischer",
     "mixed": {
       "accusative": {
         "f": "haptische",
@@ -26157,6 +26422,7 @@
         "p": "haptische"
       }
     },
+    "superlative": "am haptischsten",
     "weak": {
       "accusative": {
         "f": "haptische",
@@ -26264,6 +26530,7 @@
     },
     "frequency": 0.0000012680667814689793,
     "commonNouns": [],
+    "comparative": "harmoniebedürftiger",
     "mixed": {
       "accusative": {
         "f": "harmoniebedürftige",
@@ -26319,6 +26586,7 @@
         "p": "harmoniebedürftige"
       }
     },
+    "superlative": "am harmoniebedürftigsten",
     "weak": {
       "accusative": {
         "f": "harmoniebedürftige",
@@ -26730,6 +26998,7 @@
         "p": "hartgesottene"
       }
     },
+    "superlative": "am hartgesottensten",
     "weak": {
       "accusative": {
         "f": "hartgesottene",
@@ -31803,6 +32072,7 @@
     },
     "frequency": 0.0000012680667814689793,
     "commonNouns": [],
+    "comparative": "heikliger",
     "mixed": {
       "accusative": {
         "f": "heiklige",
@@ -31858,6 +32128,7 @@
         "p": "heiklige"
       }
     },
+    "superlative": "am heikligsten",
     "weak": {
       "accusative": {
         "f": "heiklige",
@@ -33258,6 +33529,7 @@
     },
     "frequency": 0.0000012680667814689793,
     "commonNouns": [],
+    "comparative": "hellenistischer",
     "mixed": {
       "accusative": {
         "f": "hellenistische",
@@ -33313,6 +33585,7 @@
         "p": "hellenistische"
       }
     },
+    "superlative": "am hellenistischsten",
     "weak": {
       "accusative": {
         "f": "hellenistische",
@@ -33451,6 +33724,7 @@
     },
     "frequency": 0.0000012680667814689793,
     "commonNouns": [],
+    "comparative": "hellsichtiger",
     "mixed": {
       "accusative": {
         "f": "hellsichtige",
@@ -33506,6 +33780,7 @@
         "p": "hellsichtige"
       }
     },
+    "superlative": "am hellsichtigsten",
     "weak": {
       "accusative": {
         "f": "hellsichtige",
@@ -38020,6 +38295,7 @@
     },
     "frequency": 0.0000012680667814689793,
     "commonNouns": [],
+    "comparative": "herziger",
     "mixed": {
       "accusative": {
         "f": "herzige",
@@ -38075,6 +38351,7 @@
         "p": "herzige"
       }
     },
+    "superlative": "am herzigsten",
     "weak": {
       "accusative": {
         "f": "herzige",
@@ -39591,6 +39868,7 @@
     "commonNouns": [
       "Igel"
     ],
+    "comparative": "hilfsbedürftiger",
     "mixed": {
       "accusative": {
         "f": "hilfsbedürftige",
@@ -39646,6 +39924,7 @@
         "p": "hilfsbedürftige"
       }
     },
+    "superlative": "am hilfsbedürftigsten",
     "weak": {
       "accusative": {
         "f": "hilfsbedürftige",
@@ -41510,6 +41789,7 @@
     },
     "frequency": 0.0000012680667814689793,
     "commonNouns": [],
+    "comparative": "hinterfotziger",
     "mixed": {
       "accusative": {
         "f": "hinterfotzige",
@@ -41565,6 +41845,7 @@
         "p": "hinterfotzige"
       }
     },
+    "superlative": "am hinterfotzigsten",
     "weak": {
       "accusative": {
         "f": "hinterfotzige",
@@ -41856,6 +42137,7 @@
     "commonNouns": [
       "Dorf"
     ],
+    "comparative": "hinterwäldlerischer",
     "mixed": {
       "accusative": {
         "f": "hinterwäldlerische",
@@ -41911,6 +42193,7 @@
         "p": "hinterwäldlerische"
       }
     },
+    "superlative": "am hinterwäldlerischsten",
     "weak": {
       "accusative": {
         "f": "hinterwäldlerische",
@@ -42126,227 +42409,5 @@
     "superSeparable": false,
     "withSein": true,
     "zuinfinitive": "hinunterzukippen"
-  },
-  {
-    "lemma": "hinunterkommen",
-    "language": "de",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.0000012680667814689793,
-    "gerund": "hinunterkommend",
-    "imperative": {
-      "spp": "kommt hinunter",
-      "sps": "komm hinunter"
-    },
-    "modal": false,
-    "perfect": "hinuntergekommen",
-    "present": {
-      "fps": "komme hinunter",
-      "spp": "kommt hinunter",
-      "sps": "kommst hinunter",
-      "tpp": "kommen hinunter",
-      "tps": "kommt hinunter"
-    },
-    "reflexive": false,
-    "separable": true,
-    "simple": {
-      "fps": "kam hinunter",
-      "spp": "kamt hinunter",
-      "sps": "kamst hinunter",
-      "tpp": "kamen hinunter",
-      "tps": "kam hinunter"
-    },
-    "superSeparable": false,
-    "withSein": true,
-    "zuinfinitive": "hinunterzukommen"
-  },
-  {
-    "lemma": "hinunterspringen",
-    "language": "de",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.0000012680667814689793,
-    "gerund": "hinunterspringend",
-    "imperative": {
-      "spp": "springt hinunter",
-      "sps": "spring hinunter"
-    },
-    "modal": false,
-    "perfect": "hinuntergesprungen",
-    "present": {
-      "fps": "springe hinunter",
-      "spp": "springt hinunter",
-      "sps": "springst hinunter",
-      "tpp": "springen hinunter",
-      "tps": "springt hinunter"
-    },
-    "reflexive": false,
-    "separable": true,
-    "simple": {
-      "fps": "sprang hinunter",
-      "spp": "sprangt hinunter",
-      "sps": "sprangst hinunter",
-      "tpp": "sprangen hinunter",
-      "tps": "sprang hinunter"
-    },
-    "superSeparable": false,
-    "withSein": true,
-    "zuinfinitive": "hinunterzuspringen"
-  },
-  {
-    "lemma": "hinunterstoßen",
-    "language": "de",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.0000012680667814689793,
-    "gerund": "hinunterstoßend",
-    "imperative": {
-      "spp": "stoßt hinunter",
-      "sps": "stoß hinunter"
-    },
-    "modal": false,
-    "perfect": "hinuntergestoßen",
-    "present": {
-      "fps": "stoße hinunter",
-      "spp": "stoßt hinunter",
-      "sps": "stößt hinunter",
-      "tpp": "stoßen hinunter",
-      "tps": "stößt hinunter"
-    },
-    "reflexive": false,
-    "separable": true,
-    "simple": {
-      "fps": "stieß hinunter",
-      "spp": "stießt hinunter",
-      "sps": "stießest hinunter",
-      "tpp": "stießen hinunter",
-      "tps": "stieß hinunter"
-    },
-    "superSeparable": false,
-    "withSein": true,
-    "zuinfinitive": "hinunterzustoßen"
-  },
-  {
-    "lemma": "hinunterzwingen",
-    "language": "de",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.0000012680667814689793,
-    "gerund": "hinunterzwingend",
-    "imperative": {
-      "spp": "zwingt hinunter",
-      "sps": "zwing hinunter"
-    },
-    "modal": false,
-    "perfect": "hinuntergezwungen",
-    "present": {
-      "fps": "zwinge hinunter",
-      "spp": "zwingt hinunter",
-      "sps": "zwingst hinunter",
-      "tpp": "zwingen hinunter",
-      "tps": "zwingt hinunter"
-    },
-    "reflexive": false,
-    "separable": true,
-    "simple": {
-      "fps": "zwang hinunter",
-      "spp": "zwangt hinunter",
-      "sps": "zwangst hinunter",
-      "tpp": "zwangen hinunter",
-      "tps": "zwang hinunter"
-    },
-    "superSeparable": false,
-    "withSein": false,
-    "zuinfinitive": "hinunterzuzwingen"
-  },
-  {
-    "lemma": "hinweghelfen",
-    "language": "de",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.0000012680667814689793,
-    "gerund": "hinweghelfend",
-    "imperative": {
-      "spp": "helft hinweg",
-      "sps": "hilf hinweg"
-    },
-    "modal": false,
-    "perfect": "hinweggeholfen",
-    "present": {
-      "fps": "helfe hinweg",
-      "spp": "helft hinweg",
-      "sps": "hilfst hinweg",
-      "tpp": "helfen hinweg",
-      "tps": "hilft hinweg"
-    },
-    "reflexive": false,
-    "separable": true,
-    "simple": {
-      "fps": "half hinweg",
-      "spp": "halft hinweg",
-      "sps": "halfst hinweg",
-      "tpp": "halfen hinweg",
-      "tps": "half hinweg"
-    },
-    "superSeparable": false,
-    "withSein": false,
-    "zuinfinitive": "hinwegzuhelfen"
-  },
-  {
-    "lemma": "hinwegschweben",
-    "language": "de",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.0000012680667814689793,
-    "gerund": "hinwegschwebend",
-    "imperative": {
-      "spp": "schwebt hinweg",
-      "sps": "schweb hinweg"
-    },
-    "modal": false,
-    "perfect": "hinweggeschwebt",
-    "present": {
-      "fps": "schwebe hinweg",
-      "spp": "schwebt hinweg",
-      "sps": "schwebst hinweg",
-      "tpp": "schweben hinweg",
-      "tps": "schwebt hinweg"
-    },
-    "reflexive": false,
-    "separable": true,
-    "simple": {
-      "fps": "schwebte hinweg",
-      "spp": "schwebtet hinweg",
-      "sps": "schwebtest hinweg",
-      "tpp": "schwebten hinweg",
-      "tps": "schwebte hinweg"
-    },
-    "superSeparable": false,
-    "withSein": true,
-    "zuinfinitive": "hinwegzuschweben"
   }
 ]

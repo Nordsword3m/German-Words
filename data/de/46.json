@@ -1,5 +1,220 @@
 [
   {
+    "lemma": "Wahljahr",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [
+        "election year"
+      ],
+      "es": []
+    },
+    "frequency": 0.0000012680667814689793,
+    "cases": {
+      "accusative": {
+        "plural": "Wahljahre",
+        "singular": "Wahljahr"
+      },
+      "dative": {
+        "plural": "Wahljahren",
+        "singular": "Wahljahre"
+      },
+      "genitive": {
+        "plural": "Wahljahre",
+        "singular": "Wahljahrs"
+      },
+      "nominative": {
+        "plural": "Wahljahre",
+        "singular": "Wahljahr"
+      }
+    },
+    "gender": "n",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false
+  },
+  {
+    "lemma": "Wahlkampagne",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [
+        "election campaign",
+        "electoral campaign"
+      ],
+      "es": [
+        "campaña electoral"
+      ]
+    },
+    "frequency": 0.0000012680667814689793,
+    "cases": {
+      "accusative": {
+        "plural": "Wahlkampagnen",
+        "singular": "Wahlkampagne"
+      },
+      "dative": {
+        "plural": "Wahlkampagnen",
+        "singular": "Wahlkampagne"
+      },
+      "genitive": {
+        "plural": "Wahlkampagnen",
+        "singular": "Wahlkampagne"
+      },
+      "nominative": {
+        "plural": "Wahlkampagnen",
+        "singular": "Wahlkampagne"
+      }
+    },
+    "gender": "f",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false
+  },
+  {
+    "lemma": "Wahlkampfveranstaltung",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.0000012680667814689793,
+    "cases": {
+      "accusative": {
+        "plural": "Wahlkampfveranstaltungen",
+        "singular": "Wahlkampfveranstaltung"
+      },
+      "dative": {
+        "plural": "Wahlkampfveranstaltungen",
+        "singular": "Wahlkampfveranstaltung"
+      },
+      "genitive": {
+        "plural": "Wahlkampfveranstaltungen",
+        "singular": "Wahlkampfveranstaltung"
+      },
+      "nominative": {
+        "plural": "Wahlkampfveranstaltungen",
+        "singular": "Wahlkampfveranstaltung"
+      }
+    },
+    "gender": "f",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false
+  },
+  {
+    "lemma": "Wahlniederlage",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [
+        "election defeat"
+      ],
+      "es": [
+        "derrota electoral"
+      ]
+    },
+    "frequency": 0.0000012680667814689793,
+    "cases": {
+      "accusative": {
+        "plural": "Wahlniederlagen",
+        "singular": "Wahlniederlage"
+      },
+      "dative": {
+        "plural": "Wahlniederlagen",
+        "singular": "Wahlniederlage"
+      },
+      "genitive": {
+        "plural": "Wahlniederlagen",
+        "singular": "Wahlniederlage"
+      },
+      "nominative": {
+        "plural": "Wahlniederlagen",
+        "singular": "Wahlniederlage"
+      }
+    },
+    "gender": "f",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false
+  },
+  {
+    "lemma": "Wahlpflicht",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [
+        "compulsory voting",
+        "mandatory voting"
+      ],
+      "es": [
+        "sufragio obligatorio",
+        "voto obligatorio"
+      ]
+    },
+    "frequency": 0.0000012680667814689793,
+    "cases": {
+      "accusative": {
+        "plural": "Wahlpflichten",
+        "singular": "Wahlpflicht"
+      },
+      "dative": {
+        "plural": "Wahlpflichten",
+        "singular": "Wahlpflicht"
+      },
+      "genitive": {
+        "plural": "Wahlpflichten",
+        "singular": "Wahlpflicht"
+      },
+      "nominative": {
+        "plural": "Wahlpflichten",
+        "singular": "Wahlpflicht"
+      }
+    },
+    "gender": "f",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false
+  },
+  {
+    "lemma": "Wahlprognose",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.0000012680667814689793,
+    "cases": {
+      "accusative": {
+        "plural": "Wahlprognosen",
+        "singular": "Wahlprognose"
+      },
+      "dative": {
+        "plural": "Wahlprognosen",
+        "singular": "Wahlprognose"
+      },
+      "genitive": {
+        "plural": "Wahlprognosen",
+        "singular": "Wahlprognose"
+      },
+      "nominative": {
+        "plural": "Wahlprognosen",
+        "singular": "Wahlprognose"
+      }
+    },
+    "gender": "f",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false
+  },
+  {
     "lemma": "Wahlverfahren",
     "language": "de",
     "type": "noun",
@@ -1253,6 +1468,7 @@
     "commonNouns": [
       "Parlament"
     ],
+    "comparative": "wallonischer",
     "mixed": {
       "accusative": {
         "f": "wallonische",
@@ -1308,6 +1524,7 @@
         "p": "wallonische"
       }
     },
+    "superlative": "am wallonischsten",
     "weak": {
       "accusative": {
         "f": "wallonische",
@@ -1577,6 +1794,7 @@
     },
     "frequency": 0.0000012680667814689793,
     "commonNouns": [],
+    "comparative": "wandelbarer",
     "mixed": {
       "accusative": {
         "f": "wandelbare",
@@ -1632,6 +1850,7 @@
         "p": "wandelbare"
       }
     },
+    "superlative": "am wandelbarsten",
     "weak": {
       "accusative": {
         "f": "wandelbare",
@@ -1958,6 +2177,7 @@
     },
     "frequency": 0.0000012680667814689793,
     "commonNouns": [],
+    "comparative": "wandlungsfähiger",
     "mixed": {
       "accusative": {
         "f": "wandlungsfähige",
@@ -2013,6 +2233,7 @@
         "p": "wandlungsfähige"
       }
     },
+    "superlative": "am wandlungsfähigsten",
     "weak": {
       "accusative": {
         "f": "wandlungsfähige",
@@ -2680,6 +2901,7 @@
     },
     "frequency": 0.0000012680667814689793,
     "commonNouns": [],
+    "comparative": "wärmeisolierender",
     "mixed": {
       "accusative": {
         "f": "wärmeisolierende",
@@ -2735,6 +2957,7 @@
         "p": "wärmeisolierende"
       }
     },
+    "superlative": "am wärmeisolierendsten",
     "weak": {
       "accusative": {
         "f": "wärmeisolierende",
@@ -2777,6 +3000,7 @@
     "commonNouns": [
       "Pfirsichbaum"
     ],
+    "comparative": "wärmeliebender",
     "mixed": {
       "accusative": {
         "f": "wärmeliebende",
@@ -2832,6 +3056,7 @@
         "p": "wärmeliebende"
       }
     },
+    "superlative": "am wärmeliebendsten",
     "weak": {
       "accusative": {
         "f": "wärmeliebende",
@@ -4599,6 +4824,7 @@
     },
     "frequency": 0.0000012680667814689793,
     "commonNouns": [],
+    "comparative": "wasserscheuer",
     "mixed": {
       "accusative": {
         "f": "wasserscheue",
@@ -4654,7 +4880,7 @@
         "p": "wasserscheue"
       }
     },
-    "superlative": "wasserscheuesten",
+    "superlative": "am wasserscheuesten",
     "weak": {
       "accusative": {
         "f": "wasserscheue",
@@ -6617,6 +6843,7 @@
     },
     "frequency": 0.0000012680667814689793,
     "commonNouns": [],
+    "comparative": "wegweisender",
     "mixed": {
       "accusative": {
         "f": "wegweisende",
@@ -6672,6 +6899,7 @@
         "p": "wegweisende"
       }
     },
+    "superlative": "am wegweisendsten",
     "weak": {
       "accusative": {
         "f": "wegweisende",
@@ -6710,6 +6938,7 @@
     },
     "frequency": 0.0000012680667814689793,
     "commonNouns": [],
+    "comparative": "wehleidiger",
     "mixed": {
       "accusative": {
         "f": "wehleidige",
@@ -6765,6 +6994,7 @@
         "p": "wehleidige"
       }
     },
+    "superlative": "am wehleidigsten",
     "weak": {
       "accusative": {
         "f": "wehleidige",
@@ -6846,6 +7076,7 @@
     "commonNouns": [
       "Mauer"
     ],
+    "comparative": "wehrhafter",
     "mixed": {
       "accusative": {
         "f": "wehrhafte",
@@ -6901,6 +7132,7 @@
         "p": "wehrhafte"
       }
     },
+    "superlative": "am wehrhaftesten",
     "weak": {
       "accusative": {
         "f": "wehrhafte",
@@ -12187,6 +12419,7 @@
     },
     "frequency": 0.0000012680667814689793,
     "commonNouns": [],
+    "comparative": "werbewirksamer",
     "mixed": {
       "accusative": {
         "f": "werbewirksame",
@@ -12242,6 +12475,7 @@
         "p": "werbewirksame"
       }
     },
+    "superlative": "am werbewirksamsten",
     "weak": {
       "accusative": {
         "f": "werbewirksame",
@@ -13143,6 +13377,7 @@
     "commonNouns": [
       "Frieden"
     ],
+    "comparative": "westfälischer",
     "mixed": {
       "accusative": {
         "f": "westfälische",
@@ -13198,6 +13433,7 @@
         "p": "westfälische"
       }
     },
+    "superlative": "am westfälischsten",
     "weak": {
       "accusative": {
         "f": "westfälische",
@@ -14262,6 +14498,7 @@
     },
     "frequency": 0.0000012680667814689793,
     "commonNouns": [],
+    "comparative": "widersinniger",
     "mixed": {
       "accusative": {
         "f": "widersinnige",
@@ -14317,6 +14554,7 @@
         "p": "widersinnige"
       }
     },
+    "superlative": "am widersinnigsten",
     "weak": {
       "accusative": {
         "f": "widersinnige",
@@ -14698,6 +14936,7 @@
     },
     "frequency": 0.0000012680667814689793,
     "commonNouns": [],
+    "comparative": "widerstandsloser",
     "mixed": {
       "accusative": {
         "f": "widerstandslose",
@@ -14753,6 +14992,7 @@
         "p": "widerstandslose"
       }
     },
+    "superlative": "am widerstandslosesten",
     "weak": {
       "accusative": {
         "f": "widerstandslose",
@@ -16049,6 +16289,7 @@
     "commonNouns": [
       "Ort"
     ],
+    "comparative": "windgeschützter",
     "mixed": {
       "accusative": {
         "f": "windgeschützte",
@@ -16104,6 +16345,7 @@
         "p": "windgeschützte"
       }
     },
+    "superlative": "am windgeschütztesten",
     "weak": {
       "accusative": {
         "f": "windgeschützte",
@@ -16248,6 +16490,7 @@
     },
     "frequency": 0.0000012680667814689793,
     "commonNouns": [],
+    "comparative": "windschiefer",
     "mixed": {
       "accusative": {
         "f": "windschiefe",
@@ -16303,6 +16546,7 @@
         "p": "windschiefe"
       }
     },
+    "superlative": "am windschiefsten",
     "weak": {
       "accusative": {
         "f": "windschiefe",
@@ -17887,6 +18131,7 @@
     "commonNouns": [
       "Armut"
     ],
+    "comparative": "wissenschaftsfeindlicher",
     "mixed": {
       "accusative": {
         "f": "wissenschaftsfeindliche",
@@ -17942,6 +18187,7 @@
         "p": "wissenschaftsfeindliche"
       }
     },
+    "superlative": "am wissenschaftsfeindlichsten",
     "weak": {
       "accusative": {
         "f": "wissenschaftsfeindliche",
@@ -18114,6 +18360,7 @@
     "commonNouns": [
       "Arbeiter"
     ],
+    "comparative": "witzloser",
     "mixed": {
       "accusative": {
         "f": "witzlose",
@@ -18169,6 +18416,7 @@
         "p": "witzlose"
       }
     },
+    "superlative": "am witzlosesten",
     "weak": {
       "accusative": {
         "f": "witzlose",
@@ -18579,6 +18827,7 @@
     "commonNouns": [
       "Busen"
     ],
+    "comparative": "wohlgeformter",
     "mixed": {
       "accusative": {
         "f": "wohlgeformte",
@@ -18634,6 +18883,7 @@
         "p": "wohlgeformte"
       }
     },
+    "superlative": "am wohlgeformtesten",
     "weak": {
       "accusative": {
         "f": "wohlgeformte",
@@ -18707,6 +18957,7 @@
     "commonNouns": [
       "Beistrich"
     ],
+    "comparative": "wohlgesetzter",
     "mixed": {
       "accusative": {
         "f": "wohlgesetzte",
@@ -18762,6 +19013,7 @@
         "p": "wohlgesetzte"
       }
     },
+    "superlative": "am wohlgesetztesten",
     "weak": {
       "accusative": {
         "f": "wohlgesetzte",
@@ -18839,6 +19091,7 @@
     "commonNouns": [
       "Mensch"
     ],
+    "comparative": "wohlmeinender",
     "mixed": {
       "accusative": {
         "f": "wohlmeinende",
@@ -18894,6 +19147,7 @@
         "p": "wohlmeinende"
       }
     },
+    "superlative": "am wohlmeinendsten",
     "weak": {
       "accusative": {
         "f": "wohlmeinende",
@@ -19511,6 +19765,7 @@
     "commonNouns": [
       "Mob"
     ],
+    "comparative": "woker",
     "mixed": {
       "accusative": {
         "f": "woke",
@@ -19566,6 +19821,7 @@
         "p": "woke"
       }
     },
+    "superlative": "am wokesten",
     "weak": {
       "accusative": {
         "f": "woke",
@@ -20041,6 +20297,7 @@
     "commonNouns": [
       "Ausschweifung"
     ],
+    "comparative": "wollüstiger",
     "mixed": {
       "accusative": {
         "f": "wollüstige",
@@ -20096,6 +20353,7 @@
         "p": "wollüstige"
       }
     },
+    "superlative": "am wollüstigsten",
     "weak": {
       "accusative": {
         "f": "wollüstige",
@@ -20567,6 +20825,7 @@
     "commonNouns": [
       "Einleitung"
     ],
+    "comparative": "wortmächtiger",
     "mixed": {
       "accusative": {
         "f": "wortmächtige",
@@ -20622,6 +20881,7 @@
         "p": "wortmächtige"
       }
     },
+    "superlative": "am wortmächtigsten",
     "weak": {
       "accusative": {
         "f": "wortmächtige",
@@ -20948,6 +21208,7 @@
     },
     "frequency": 0.0000012680667814689793,
     "commonNouns": [],
+    "comparative": "wulstiger",
     "mixed": {
       "accusative": {
         "f": "wulstige",
@@ -21003,6 +21264,7 @@
         "p": "wulstige"
       }
     },
+    "superlative": "am wulstigsten",
     "weak": {
       "accusative": {
         "f": "wulstige",
@@ -21119,6 +21381,7 @@
     "commonNouns": [
       "Idee"
     ],
+    "comparative": "wunderhübscher",
     "mixed": {
       "accusative": {
         "f": "wunderhübsche",
@@ -21174,6 +21437,7 @@
         "p": "wunderhübsche"
       }
     },
+    "superlative": "am wunderhübschesten",
     "weak": {
       "accusative": {
         "f": "wunderhübsche",
@@ -21421,6 +21685,7 @@
     },
     "frequency": 0.0000012680667814689793,
     "commonNouns": [],
+    "comparative": "würdeloser",
     "mixed": {
       "accusative": {
         "f": "würdelose",
@@ -21476,6 +21741,7 @@
         "p": "würdelose"
       }
     },
+    "superlative": "am würdelosesten",
     "weak": {
       "accusative": {
         "f": "würdelose",
@@ -23414,6 +23680,7 @@
     },
     "frequency": 0.0000012680667814689793,
     "commonNouns": [],
+    "comparative": "zahlungsfähiger",
     "mixed": {
       "accusative": {
         "f": "zahlungsfähige",
@@ -23469,6 +23736,7 @@
         "p": "zahlungsfähige"
       }
     },
+    "superlative": "am zahlungsfähigsten",
     "weak": {
       "accusative": {
         "f": "zahlungsfähige",
@@ -24339,6 +24607,7 @@
     "commonNouns": [
       "Psyche"
     ],
+    "comparative": "zartbesaiteter",
     "mixed": {
       "accusative": {
         "f": "zartbesaitete",
@@ -24394,6 +24663,7 @@
         "p": "zartbesaitete"
       }
     },
+    "superlative": "am zartbesaitetsten",
     "weak": {
       "accusative": {
         "f": "zartbesaitete",
@@ -27899,6 +28169,7 @@
     "commonNouns": [
       "Gesicht"
     ],
+    "comparative": "zermürbter",
     "mixed": {
       "accusative": {
         "f": "zermürbte",
@@ -27954,6 +28225,7 @@
         "p": "zermürbte"
       }
     },
+    "superlative": "am zermürbtesten",
     "weak": {
       "accusative": {
         "f": "zermürbte",
@@ -32438,6 +32710,7 @@
     },
     "frequency": 0.0000012680667814689793,
     "commonNouns": [],
+    "comparative": "zukunftsfähiger",
     "mixed": {
       "accusative": {
         "f": "zukunftsfähige",
@@ -32493,6 +32766,7 @@
         "p": "zukunftsfähige"
       }
     },
+    "superlative": "am zukunftsfähigsten",
     "weak": {
       "accusative": {
         "f": "zukunftsfähige",
@@ -32702,6 +32976,7 @@
     },
     "frequency": 0.0000012680667814689793,
     "commonNouns": [],
+    "comparative": "zukunftsweisender",
     "mixed": {
       "accusative": {
         "f": "zukunftsweisende",
@@ -32757,6 +33032,7 @@
         "p": "zukunftsweisende"
       }
     },
+    "superlative": "am zukunftsweisendsten",
     "weak": {
       "accusative": {
         "f": "zukunftsweisende",
@@ -35117,6 +35393,7 @@
     },
     "frequency": 0.0000012680667814689793,
     "commonNouns": [],
+    "comparative": "zusammenhangsloser",
     "mixed": {
       "accusative": {
         "f": "zusammenhangslose",
@@ -35172,6 +35449,7 @@
         "p": "zusammenhangslose"
       }
     },
+    "superlative": "am zusammenhangslosesten",
     "weak": {
       "accusative": {
         "f": "zusammenhangslose",
@@ -40870,6 +41148,7 @@
     "commonNouns": [
       "Phänomen"
     ],
+    "comparative": "zyklischer",
     "mixed": {
       "accusative": {
         "f": "zyklische",
@@ -40925,6 +41204,7 @@
         "p": "zyklische"
       }
     },
+    "superlative": "am zyklischsten",
     "weak": {
       "accusative": {
         "f": "zyklische",

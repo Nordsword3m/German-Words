@@ -1,5 +1,211 @@
 [
   {
+    "lemma": "Schleifer",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [
+        "polisher"
+      ],
+      "es": [
+        "afilador",
+        "vaciador"
+      ]
+    },
+    "frequency": 0.0000012680667814689793,
+    "cases": {
+      "accusative": {
+        "plural": "Schleifer",
+        "singular": "Schleifer"
+      },
+      "dative": {
+        "plural": "Schleifern",
+        "singular": "Schleifer"
+      },
+      "genitive": {
+        "plural": "Schleifer",
+        "singular": "Schleifers"
+      },
+      "nominative": {
+        "plural": "Schleifer",
+        "singular": "Schleifer"
+      }
+    },
+    "gender": "m",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false
+  },
+  {
+    "lemma": "Schleifmaschine",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.0000012680667814689793,
+    "cases": {
+      "accusative": {
+        "plural": "Schleifmaschinen",
+        "singular": "Schleifmaschine"
+      },
+      "dative": {
+        "plural": "Schleifmaschinen",
+        "singular": "Schleifmaschine"
+      },
+      "genitive": {
+        "plural": "Schleifmaschinen",
+        "singular": "Schleifmaschine"
+      },
+      "nominative": {
+        "plural": "Schleifmaschinen",
+        "singular": "Schleifmaschine"
+      }
+    },
+    "gender": "f",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false
+  },
+  {
+    "lemma": "Schleifstein",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [
+        "hone",
+        "whetstone"
+      ],
+      "es": []
+    },
+    "frequency": 0.0000012680667814689793,
+    "cases": {
+      "accusative": {
+        "plural": "Schleifsteine",
+        "singular": "Schleifstein"
+      },
+      "dative": {
+        "plural": "Schleifsteinen",
+        "singular": "Schleifsteine"
+      },
+      "genitive": {
+        "plural": "Schleifsteine",
+        "singular": "Schleifsteines"
+      },
+      "nominative": {
+        "plural": "Schleifsteine",
+        "singular": "Schleifstein"
+      }
+    },
+    "gender": "m",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false
+  },
+  {
+    "lemma": "Schleimbatzen",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.0000012680667814689793,
+    "cases": {
+      "accusative": {
+        "plural": "Schleimbatzen",
+        "singular": "Schleimbatzen"
+      },
+      "dative": {
+        "plural": "Schleimbatzen",
+        "singular": "Schleimbatzen"
+      },
+      "genitive": {
+        "plural": "Schleimbatzen",
+        "singular": "Schleimbatzens"
+      },
+      "nominative": {
+        "plural": "Schleimbatzen",
+        "singular": "Schleimbatzen"
+      }
+    },
+    "gender": "m",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false
+  },
+  {
+    "lemma": "Schleimscheißer",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.0000012680667814689793,
+    "cases": {
+      "accusative": {
+        "plural": "Schleimscheißer",
+        "singular": "Schleimscheißer"
+      },
+      "dative": {
+        "plural": "Schleimscheißern",
+        "singular": "Schleimscheißer"
+      },
+      "genitive": {
+        "plural": "Schleimscheißer",
+        "singular": "Schleimscheißers"
+      },
+      "nominative": {
+        "plural": "Schleimscheißer",
+        "singular": "Schleimscheißer"
+      }
+    },
+    "gender": "m",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": false
+  },
+  {
+    "lemma": "Schlendrian",
+    "language": "de",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.0000012680667814689793,
+    "cases": {
+      "accusative": {
+        "plural": null,
+        "singular": "Schlendrian"
+      },
+      "dative": {
+        "plural": null,
+        "singular": "Schlendrian"
+      },
+      "genitive": {
+        "plural": null,
+        "singular": "Schlendrians"
+      },
+      "nominative": {
+        "plural": null,
+        "singular": "Schlendrian"
+      }
+    },
+    "gender": "m",
+    "noArticle": false,
+    "pluralOnly": false,
+    "singularOnly": true
+  },
+  {
     "lemma": "schlenzen",
     "language": "de",
     "type": "verb",
@@ -191,6 +397,7 @@
     "commonNouns": [
       "Richtung"
     ],
+    "comparative": "schleuniger",
     "mixed": {
       "accusative": {
         "f": "schleunige",
@@ -246,6 +453,7 @@
         "p": "schleunige"
       }
     },
+    "superlative": "am schleunigsten",
     "weak": {
       "accusative": {
         "f": "schleunige",
@@ -1388,6 +1596,7 @@
     },
     "frequency": 0.0000012680667814689793,
     "commonNouns": [],
+    "comparative": "schmachvoller",
     "mixed": {
       "accusative": {
         "f": "schmachvolle",
@@ -1443,6 +1652,7 @@
         "p": "schmachvolle"
       }
     },
+    "superlative": "am schmachvollsten",
     "weak": {
       "accusative": {
         "f": "schmachvolle",
@@ -1593,6 +1803,7 @@
     "commonNouns": [
       "Jüngling"
     ],
+    "comparative": "schmalbrüstiger",
     "mixed": {
       "accusative": {
         "f": "schmalbrüstige",
@@ -1648,6 +1859,7 @@
         "p": "schmalbrüstige"
       }
     },
+    "superlative": "am schmalbrüstigsten",
     "weak": {
       "accusative": {
         "f": "schmalbrüstige",
@@ -2041,6 +2253,7 @@
     },
     "frequency": 0.0000012680667814689793,
     "commonNouns": [],
+    "comparative": "schmerzlindernder",
     "mixed": {
       "accusative": {
         "f": "schmerzlindernde",
@@ -2096,6 +2309,7 @@
         "p": "schmerzlindernde"
       }
     },
+    "superlative": "am schmerzlinderndsten",
     "weak": {
       "accusative": {
         "f": "schmerzlindernde",
@@ -2303,6 +2517,7 @@
     "commonNouns": [
       "Metall"
     ],
+    "comparative": "schmiedbarer",
     "mixed": {
       "accusative": {
         "f": "schmiedbare",
@@ -2358,6 +2573,7 @@
         "p": "schmiedbare"
       }
     },
+    "superlative": "am schmiedbarsten",
     "weak": {
       "accusative": {
         "f": "schmiedbare",
@@ -2746,6 +2962,7 @@
     "commonNouns": [
       "Haus"
     ],
+    "comparative": "schmucker",
     "mixed": {
       "accusative": {
         "f": "schmucke",
@@ -2801,6 +3018,7 @@
         "p": "schmucke"
       }
     },
+    "superlative": "am schmuckesten",
     "weak": {
       "accusative": {
         "f": "schmucke",
@@ -3815,6 +4033,7 @@
     },
     "frequency": 0.0000012680667814689793,
     "commonNouns": [],
+    "comparative": "schneidiger",
     "mixed": {
       "accusative": {
         "f": "schneidige",
@@ -3870,6 +4089,7 @@
         "p": "schneidige"
       }
     },
+    "superlative": "am schneidigsten",
     "weak": {
       "accusative": {
         "f": "schneidige",
@@ -4465,6 +4685,7 @@
     "commonNouns": [
       "Stil"
     ],
+    "comparative": "schnörkelloser",
     "mixed": {
       "accusative": {
         "f": "schnörkellose",
@@ -4520,6 +4741,7 @@
         "p": "schnörkellose"
       }
     },
+    "superlative": "am schnörkellosesten",
     "weak": {
       "accusative": {
         "f": "schnörkellose",
@@ -4560,6 +4782,7 @@
     "commonNouns": [
       "Fachwerkhaus"
     ],
+    "comparative": "schnuckeliger",
     "mixed": {
       "accusative": {
         "f": "schnuckelige",
@@ -4615,6 +4838,7 @@
         "p": "schnuckelige"
       }
     },
+    "superlative": "am schnuckeligsten",
     "weak": {
       "accusative": {
         "f": "schnuckelige",
@@ -4688,6 +4912,7 @@
     },
     "frequency": 0.0000012680667814689793,
     "commonNouns": [],
+    "comparative": "schnuckliger",
     "mixed": {
       "accusative": {
         "f": "schnucklige",
@@ -4743,6 +4968,7 @@
         "p": "schnucklige"
       }
     },
+    "superlative": "am schnuckligsten",
     "weak": {
       "accusative": {
         "f": "schnucklige",
@@ -6430,6 +6656,7 @@
     },
     "frequency": 0.0000012680667814689793,
     "commonNouns": [],
+    "comparative": "schreckenerregender",
     "mixed": {
       "accusative": {
         "f": "schreckenerregende",
@@ -6485,6 +6712,7 @@
         "p": "schreckenerregende"
       }
     },
+    "superlative": "am schreckenerregendsten",
     "weak": {
       "accusative": {
         "f": "schreckenerregende",
@@ -7915,6 +8143,7 @@
     },
     "frequency": 0.0000012680667814689793,
     "commonNouns": [],
+    "comparative": "schuftiger",
     "mixed": {
       "accusative": {
         "f": "schuftige",
@@ -7970,6 +8199,7 @@
         "p": "schuftige"
       }
     },
+    "superlative": "am schuftigsten",
     "weak": {
       "accusative": {
         "f": "schuftige",
@@ -11272,6 +11502,7 @@
     },
     "frequency": 0.0000012680667814689793,
     "commonNouns": [],
+    "comparative": "schwarzäugiger",
     "mixed": {
       "accusative": {
         "f": "schwarzäugige",
@@ -11327,6 +11558,7 @@
         "p": "schwarzäugige"
       }
     },
+    "superlative": "am schwarzäugigsten",
     "weak": {
       "accusative": {
         "f": "schwarzäugige",
@@ -11807,6 +12039,7 @@
     "commonNouns": [
       "Wolke"
     ],
+    "comparative": "schwärzlicher",
     "mixed": {
       "accusative": {
         "f": "schwärzliche",
@@ -11862,6 +12095,7 @@
         "p": "schwärzliche"
       }
     },
+    "superlative": "am schwärzlichsten",
     "weak": {
       "accusative": {
         "f": "schwärzliche",
@@ -12178,6 +12412,7 @@
     "commonNouns": [
       "Schwiegermutter"
     ],
+    "comparative": "schwatzhafter",
     "mixed": {
       "accusative": {
         "f": "schwatzhafte",
@@ -12233,6 +12468,7 @@
         "p": "schwatzhafte"
       }
     },
+    "superlative": "am schwatzhaftesten",
     "weak": {
       "accusative": {
         "f": "schwatzhafte",
@@ -13710,6 +13946,7 @@
     "commonNouns": [
       "Farbe"
     ],
+    "comparative": "schwesterlicher",
     "mixed": {
       "accusative": {
         "f": "schwesterliche",
@@ -13765,6 +14002,7 @@
         "p": "schwesterliche"
       }
     },
+    "superlative": "am schwesterlichsten",
     "weak": {
       "accusative": {
         "f": "schwesterliche",
@@ -13805,6 +14043,7 @@
     "commonNouns": [
       "Hand"
     ],
+    "comparative": "schwieliger",
     "mixed": {
       "accusative": {
         "f": "schwielige",
@@ -13860,6 +14099,7 @@
         "p": "schwielige"
       }
     },
+    "superlative": "am schwieligsten",
     "weak": {
       "accusative": {
         "f": "schwielige",
@@ -14073,6 +14313,7 @@
     },
     "frequency": 0.0000012680667814689793,
     "commonNouns": [],
+    "comparative": "schwindelfreier",
     "mixed": {
       "accusative": {
         "f": "schwindelfreie",
@@ -14128,6 +14369,7 @@
         "p": "schwindelfreie"
       }
     },
+    "superlative": "am schwindelfreiesten",
     "weak": {
       "accusative": {
         "f": "schwindelfreie",
@@ -15505,6 +15747,7 @@
     },
     "frequency": 0.0000012680667814689793,
     "commonNouns": [],
+    "comparative": "seelenverwandter",
     "mixed": {
       "accusative": {
         "f": "seelenverwandte",
@@ -15560,6 +15803,7 @@
         "p": "seelenverwandte"
       }
     },
+    "superlative": "am seelenverwandtesten",
     "weak": {
       "accusative": {
         "f": "seelenverwandte",
@@ -15602,6 +15846,7 @@
     "commonNouns": [
       "Mensch"
     ],
+    "comparative": "seelenvoller",
     "mixed": {
       "accusative": {
         "f": "seelenvolle",
@@ -15657,6 +15902,7 @@
         "p": "seelenvolle"
       }
     },
+    "superlative": "am seelenvollsten",
     "weak": {
       "accusative": {
         "f": "seelenvolle",
@@ -17009,6 +17255,7 @@
     "commonNouns": [
       "Glanz"
     ],
+    "comparative": "seidiger",
     "mixed": {
       "accusative": {
         "f": "seidige",
@@ -17064,6 +17311,7 @@
         "p": "seidige"
       }
     },
+    "superlative": "am seidigsten",
     "weak": {
       "accusative": {
         "f": "seidige",
@@ -17211,6 +17459,7 @@
     "commonNouns": [
       "Hand"
     ],
+    "comparative": "seifiger",
     "mixed": {
       "accusative": {
         "f": "seifige",
@@ -17266,6 +17515,7 @@
         "p": "seifige"
       }
     },
+    "superlative": "am seifigsten",
     "weak": {
       "accusative": {
         "f": "seifige",
@@ -19011,6 +19261,7 @@
     "commonNouns": [
       "Äußerung"
     ],
+    "comparative": "selbstironischer",
     "mixed": {
       "accusative": {
         "f": "selbstironische",
@@ -19066,6 +19317,7 @@
         "p": "selbstironische"
       }
     },
+    "superlative": "am selbstironischsten",
     "weak": {
       "accusative": {
         "f": "selbstironische",
@@ -19553,6 +19805,7 @@
     },
     "frequency": 0.0000012680667814689793,
     "commonNouns": [],
+    "comparative": "selbstverliebter",
     "mixed": {
       "accusative": {
         "f": "selbstverliebte",
@@ -19608,6 +19861,7 @@
         "p": "selbstverliebte"
       }
     },
+    "superlative": "am selbstverliebtesten",
     "weak": {
       "accusative": {
         "f": "selbstverliebte",
@@ -20752,6 +21006,7 @@
     },
     "frequency": 0.0000012680667814689793,
     "commonNouns": [],
+    "comparative": "sensationslüsterner",
     "mixed": {
       "accusative": {
         "f": "sensationslüsterne",
@@ -20807,6 +21062,7 @@
         "p": "sensationslüsterne"
       }
     },
+    "superlative": "am sensationslüsternsten",
     "weak": {
       "accusative": {
         "f": "sensationslüsterne",
@@ -21267,6 +21523,7 @@
     "commonNouns": [
       "Schock"
     ],
+    "comparative": "septischer",
     "mixed": {
       "accusative": {
         "f": "septische",
@@ -21322,6 +21579,7 @@
         "p": "septische"
       }
     },
+    "superlative": "am septischsten",
     "weak": {
       "accusative": {
         "f": "septische",
@@ -22596,6 +22854,7 @@
     "commonNouns": [
       "Zwilling"
     ],
+    "comparative": "siamesischer",
     "mixed": {
       "accusative": {
         "f": "siamesische",
@@ -22651,6 +22910,7 @@
         "p": "siamesische"
       }
     },
+    "superlative": "am siamesischsten",
     "weak": {
       "accusative": {
         "f": "siamesische",
@@ -23412,6 +23672,7 @@
     "commonNouns": [
       "Fügung"
     ],
+    "comparative": "sichtbarlicher",
     "mixed": {
       "accusative": {
         "f": "sichtbarliche",
@@ -23467,6 +23728,7 @@
         "p": "sichtbarliche"
       }
     },
+    "superlative": "am sichtbarlichsten",
     "weak": {
       "accusative": {
         "f": "sichtbarliche",
@@ -24508,6 +24770,7 @@
     "commonNouns": [
       "Kraftlosigkeit"
     ],
+    "comparative": "siecher",
     "mixed": {
       "accusative": {
         "f": "sieche",
@@ -24563,6 +24826,7 @@
         "p": "sieche"
       }
     },
+    "superlative": "am siechsten",
     "weak": {
       "accusative": {
         "f": "sieche",
@@ -25956,6 +26220,7 @@
     "commonNouns": [
       "Dichtung"
     ],
+    "comparative": "sinfonischer",
     "mixed": {
       "accusative": {
         "f": "sinfonische",
@@ -26011,6 +26276,7 @@
         "p": "sinfonische"
       }
     },
+    "superlative": "am sinfonischsten",
     "weak": {
       "accusative": {
         "f": "sinfonische",
@@ -26216,6 +26482,7 @@
     },
     "frequency": 0.0000012680667814689793,
     "commonNouns": [],
+    "comparative": "sinnfälliger",
     "mixed": {
       "accusative": {
         "f": "sinnfällige",
@@ -26271,6 +26538,7 @@
         "p": "sinnfällige"
       }
     },
+    "superlative": "am sinnfälligsten",
     "weak": {
       "accusative": {
         "f": "sinnfällige",
@@ -26317,6 +26585,7 @@
     },
     "frequency": 0.0000012680667814689793,
     "commonNouns": [],
+    "comparative": "sinnfreier",
     "mixed": {
       "accusative": {
         "f": "sinnfreie",
@@ -26372,7 +26641,7 @@
         "p": "sinnfreie"
       }
     },
-    "superlative": "sinnfreisten",
+    "superlative": "am sinnfreisten",
     "weak": {
       "accusative": {
         "f": "sinnfreie",
@@ -26446,6 +26715,7 @@
     },
     "frequency": 0.0000012680667814689793,
     "commonNouns": [],
+    "comparative": "sinniger",
     "mixed": {
       "accusative": {
         "f": "sinnige",
@@ -26501,6 +26771,7 @@
         "p": "sinnige"
       }
     },
+    "superlative": "am sinnigsten",
     "weak": {
       "accusative": {
         "f": "sinnige",
@@ -26611,6 +26882,7 @@
     "commonNouns": [
       "Gesang"
     ],
+    "comparative": "sirenenhafter",
     "mixed": {
       "accusative": {
         "f": "sirenenhafte",
@@ -26666,6 +26938,7 @@
         "p": "sirenenhafte"
       }
     },
+    "superlative": "am sirenenhaftesten",
     "weak": {
       "accusative": {
         "f": "sirenenhafte",
@@ -32341,6 +32614,7 @@
     "commonNouns": [
       "Bild"
     ],
+    "comparative": "spannungsreicher",
     "mixed": {
       "accusative": {
         "f": "spannungsreiche",
@@ -32396,6 +32670,7 @@
         "p": "spannungsreiche"
       }
     },
+    "superlative": "am spannungsreichsten",
     "weak": {
       "accusative": {
         "f": "spannungsreiche",
@@ -32766,6 +33041,7 @@
     },
     "frequency": 0.0000012680667814689793,
     "commonNouns": [],
+    "comparative": "spassiger",
     "mixed": {
       "accusative": {
         "f": "spassige",
@@ -32821,6 +33097,7 @@
         "p": "spassige"
       }
     },
+    "superlative": "am spassigsten",
     "weak": {
       "accusative": {
         "f": "spassige",
@@ -33519,6 +33796,7 @@
     },
     "frequency": 0.0000012680667814689793,
     "commonNouns": [],
+    "comparative": "speditiver",
     "mixed": {
       "accusative": {
         "f": "speditive",
@@ -33574,6 +33852,7 @@
         "p": "speditive"
       }
     },
+    "superlative": "am speditivsten",
     "weak": {
       "accusative": {
         "f": "speditive",
@@ -34918,6 +35197,7 @@
     },
     "frequency": 0.0000012680667814689793,
     "commonNouns": [],
+    "comparative": "spielsüchtiger",
     "mixed": {
       "accusative": {
         "f": "spielsüchtige",
@@ -34973,6 +35253,7 @@
         "p": "spielsüchtige"
       }
     },
+    "superlative": "am spielsüchtigsten",
     "weak": {
       "accusative": {
         "f": "spielsüchtige",
@@ -35693,6 +35974,7 @@
     "commonNouns": [
       "Phänomen"
     ],
+    "comparative": "spiritistischer",
     "mixed": {
       "accusative": {
         "f": "spiritistische",
@@ -35748,6 +36030,7 @@
         "p": "spiritistische"
       }
     },
+    "superlative": "am spiritistischsten",
     "weak": {
       "accusative": {
         "f": "spiritistische",
@@ -36042,7 +36325,7 @@
         "p": "spitzenmäßige"
       }
     },
-    "superlative": "spitzenmäßigsten",
+    "superlative": "am spitzenmäßigsten",
     "weak": {
       "accusative": {
         "f": "spitzenmäßige",
@@ -36219,6 +36502,7 @@
     },
     "frequency": 0.0000012680667814689793,
     "commonNouns": [],
+    "comparative": "spitzfindiger",
     "mixed": {
       "accusative": {
         "f": "spitzfindige",
@@ -36274,6 +36558,7 @@
         "p": "spitzfindige"
       }
     },
+    "superlative": "am spitzfindigsten",
     "weak": {
       "accusative": {
         "f": "spitzfindige",
@@ -37561,6 +37846,7 @@
     "commonNouns": [
       "Rede"
     ],
+    "comparative": "sprachgewaltiger",
     "mixed": {
       "accusative": {
         "f": "sprachgewaltige",
@@ -37616,6 +37902,7 @@
         "p": "sprachgewaltige"
       }
     },
+    "superlative": "am sprachgewaltigsten",
     "weak": {
       "accusative": {
         "f": "sprachgewaltige",
@@ -37660,6 +37947,7 @@
     "commonNouns": [
       "Frau"
     ],
+    "comparative": "sprachgewandter",
     "mixed": {
       "accusative": {
         "f": "sprachgewandte",
@@ -37715,6 +38003,7 @@
         "p": "sprachgewandte"
       }
     },
+    "superlative": "am sprachgewandtesten",
     "weak": {
       "accusative": {
         "f": "sprachgewandte",
@@ -41258,206 +41547,6 @@
       }
     },
     "gender": "f",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": false
-  },
-  {
-    "lemma": "Stadtgebiet",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [
-        "urban area"
-      ],
-      "es": []
-    },
-    "frequency": 0.0000012680667814689793,
-    "cases": {
-      "accusative": {
-        "plural": "Stadtgebiete",
-        "singular": "Stadtgebiet"
-      },
-      "dative": {
-        "plural": "Stadtgebieten",
-        "singular": "Stadtgebiete"
-      },
-      "genitive": {
-        "plural": "Stadtgebiete",
-        "singular": "Stadtgebiets"
-      },
-      "nominative": {
-        "plural": "Stadtgebiete",
-        "singular": "Stadtgebiet"
-      }
-    },
-    "gender": "n",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": false
-  },
-  {
-    "lemma": "Stadtgeschichte",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.0000012680667814689793,
-    "cases": {
-      "accusative": {
-        "plural": "Stadtgeschichten",
-        "singular": "Stadtgeschichte"
-      },
-      "dative": {
-        "plural": "Stadtgeschichten",
-        "singular": "Stadtgeschichte"
-      },
-      "genitive": {
-        "plural": "Stadtgeschichten",
-        "singular": "Stadtgeschichte"
-      },
-      "nominative": {
-        "plural": "Stadtgeschichten",
-        "singular": "Stadtgeschichte"
-      }
-    },
-    "gender": "f",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": false
-  },
-  {
-    "lemma": "Stadtgrenze",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.0000012680667814689793,
-    "cases": {
-      "accusative": {
-        "plural": "Stadtgrenzen",
-        "singular": "Stadtgrenze"
-      },
-      "dative": {
-        "plural": "Stadtgrenzen",
-        "singular": "Stadtgrenze"
-      },
-      "genitive": {
-        "plural": "Stadtgrenzen",
-        "singular": "Stadtgrenze"
-      },
-      "nominative": {
-        "plural": "Stadtgrenzen",
-        "singular": "Stadtgrenze"
-      }
-    },
-    "gender": "f",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": false
-  },
-  {
-    "lemma": "Stadtkind",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.0000012680667814689793,
-    "cases": {
-      "accusative": {
-        "plural": "Stadtkinder",
-        "singular": "Stadtkind"
-      },
-      "dative": {
-        "plural": "Stadtkindern",
-        "singular": "Stadtkinde"
-      },
-      "genitive": {
-        "plural": "Stadtkinder",
-        "singular": "Stadtkinds"
-      },
-      "nominative": {
-        "plural": "Stadtkinder",
-        "singular": "Stadtkind"
-      }
-    },
-    "gender": "n",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": false
-  },
-  {
-    "lemma": "Stadtmädchen",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.0000012680667814689793,
-    "cases": {
-      "accusative": {
-        "plural": "Stadtmädchen",
-        "singular": "Stadtmädchen"
-      },
-      "dative": {
-        "plural": "Stadtmädchen",
-        "singular": "Stadtmädchen"
-      },
-      "genitive": {
-        "plural": "Stadtmädchen",
-        "singular": "Stadtmädchens"
-      },
-      "nominative": {
-        "plural": "Stadtmädchen",
-        "singular": "Stadtmädchen"
-      }
-    },
-    "gender": "n",
-    "noArticle": false,
-    "pluralOnly": false,
-    "singularOnly": false
-  },
-  {
-    "lemma": "Stadtmuseum",
-    "language": "de",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.0000012680667814689793,
-    "cases": {
-      "accusative": {
-        "plural": "Stadtmuseen",
-        "singular": "Stadtmuseum"
-      },
-      "dative": {
-        "plural": "Stadtmuseen",
-        "singular": "Stadtmuseum"
-      },
-      "genitive": {
-        "plural": "Stadtmuseen",
-        "singular": "Stadtmuseums"
-      },
-      "nominative": {
-        "plural": "Stadtmuseen",
-        "singular": "Stadtmuseum"
-      }
-    },
-    "gender": "n",
     "noArticle": false,
     "pluralOnly": false,
     "singularOnly": false
