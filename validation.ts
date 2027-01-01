@@ -27,7 +27,7 @@ const allowedChars: { [key in LanguageCode]: string } = {
 export const CharBlacklist: { [key in LanguageCode]: string } = {
   [LanguageCode.English]: 'ä(λ/íóñèïüε',
   [LanguageCode.German]: 'óêíúè',
-  [LanguageCode.Spanish]: ''
+  [LanguageCode.Spanish]: 'ä'
 };
 
 export class Validator {

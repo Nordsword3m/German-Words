@@ -4,7 +4,6 @@ import {
   GermanAdjective,
   LanguageCode,
   Genders,
-  Pronouns,
   LanguageCases,
   SimpleForms,
   Pronoun,
@@ -70,7 +69,13 @@ export const validateGermanVerb = (verb: GermanVerb) => {
 
   const numBaseWords = verb.separable ? (verb.superSeparable ? 3 : 2) : 1;
 
-  Pronouns.forEach((p) => {
+  [
+    Pronoun.FirstPersonSingular,
+    Pronoun.SecondPersonSingular,
+    Pronoun.ThirdPersonSingular,
+    Pronoun.SecondPersonPlural,
+    Pronoun.ThirdPersonPlural
+  ].forEach((p) => {
     validator.validateWord(`present.${p}`, verb.present[p], '/' + separableChar);
     validator.validateWordCount(`present.${p}`, verb.present[p], numBaseWords);
 
