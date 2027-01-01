@@ -1,5 +1,114 @@
 [
   {
+    "lemma": "municipalidad",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000022513344785121375,
+    "cases": {
+      "na": {
+        "plural": "municipalidades",
+        "singular": "municipalidad"
+      }
+    },
+    "gender": "f"
+  },
+  {
+    "lemma": "muscular",
+    "language": "es",
+    "type": "adjective",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000022513344785121375,
+    "commonNouns": [],
+    "forms": {
+      "na": {
+        "f": "muscular",
+        "fp": "musculares",
+        "m": "muscular",
+        "p": "musculares"
+      }
+    },
+    "invariable": true
+  },
+  {
+    "lemma": "narración",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [
+        "Erzählung"
+      ],
+      "en": [
+        "narration"
+      ],
+      "es": []
+    },
+    "frequency": 0.000022513344785121375,
+    "cases": {
+      "na": {
+        "plural": "narraciones",
+        "singular": "narración"
+      }
+    },
+    "gender": "f"
+  },
+  {
+    "lemma": "nasal",
+    "language": "es",
+    "type": "adjective",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000022513344785121375,
+    "commonNouns": [
+      "derecha"
+    ],
+    "forms": {
+      "na": {
+        "f": "nasal",
+        "fp": "nasales",
+        "m": "nasal",
+        "p": "nasales"
+      }
+    },
+    "invariable": true
+  },
+  {
+    "lemma": "necesitado",
+    "language": "es",
+    "type": "adjective",
+    "translations": {
+      "de": [
+        "Bedürftige"
+      ],
+      "en": [
+        "needy"
+      ],
+      "es": []
+    },
+    "frequency": 0.000022513344785121375,
+    "commonNouns": [],
+    "forms": {
+      "na": {
+        "f": "necesitada",
+        "fp": "necesitadas",
+        "m": "necesitado",
+        "p": "necesitados"
+      }
+    },
+    "invariable": false
+  },
+  {
     "lemma": "neerlandés",
     "language": "es",
     "type": "adjective",
@@ -7003,6 +7112,18 @@
       }
     },
     "gender": "f"
+  },
+  {
+    "lemma": "dar, con el pronombre «se» enclítico",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000020262010306609238,
+    "gerund": "dándose"
   },
   {
     "lemma": "decimotercero",
@@ -26781,6 +26902,18 @@
     "gender": "f"
   },
   {
+    "lemma": "pelear, con el pronombre «se» enclítico",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.0000180106758280971,
+    "gerund": "peleándose"
+  },
+  {
     "lemma": "peña",
     "language": "es",
     "type": "noun",
@@ -28101,242 +28234,5 @@
       "tps": "refirió"
     },
     "pronomial": false
-  },
-  {
-    "lemma": "reformar",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.0000180106758280971,
-    "future": {
-      "fpp": "reformaremos",
-      "fps": "reformaré",
-      "spp": "reformaréis",
-      "sps": "reformarás",
-      "tpp": "reformarán",
-      "tps": "reformará"
-    },
-    "gerund": "reformando",
-    "imperative": {
-      "spp": "reformad",
-      "sps": "reforma"
-    },
-    "imperfect": {
-      "fpp": "reformábamos",
-      "fps": "reformaba",
-      "spp": "reformabais",
-      "sps": "reformabas",
-      "tpp": "reformaban",
-      "tps": "reformaba"
-    },
-    "modal": false,
-    "participle": "reformado",
-    "present": {
-      "fpp": "reformamos",
-      "fps": "reformo",
-      "spp": "reformáis",
-      "sps": "reformas",
-      "tpp": "reforman",
-      "tps": "reforma"
-    },
-    "preterite": {
-      "fpp": "reformamos",
-      "fps": "reformé",
-      "spp": "reformasteis",
-      "sps": "reformaste",
-      "tpp": "reformaron",
-      "tps": "reformó"
-    },
-    "pronomial": false
-  },
-  {
-    "lemma": "regalado",
-    "language": "es",
-    "type": "adjective",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.0000180106758280971,
-    "commonNouns": [],
-    "forms": {
-      "na": {
-        "f": "regalada",
-        "fp": "regaladas",
-        "m": "regalado",
-        "p": "regalados"
-      }
-    },
-    "invariable": false
-  },
-  {
-    "lemma": "reglamento",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.0000180106758280971,
-    "cases": {
-      "na": {
-        "plural": "reglamentos",
-        "singular": "reglamento"
-      }
-    },
-    "gender": "m"
-  },
-  {
-    "lemma": "remendar",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.0000180106758280971,
-    "future": {
-      "fpp": "remendaremos",
-      "fps": "remendaré",
-      "spp": "remendaréis",
-      "sps": "remendarás",
-      "tpp": "remendarán",
-      "tps": "remendará"
-    },
-    "gerund": "remendando",
-    "imperative": {
-      "spp": "remendad",
-      "sps": "remienda"
-    },
-    "imperfect": {
-      "fpp": "remendábamos",
-      "fps": "remendaba",
-      "spp": "remendabais",
-      "sps": "remendabas",
-      "tpp": "remendaban",
-      "tps": "remendaba"
-    },
-    "modal": false,
-    "participle": "remendado",
-    "present": {
-      "fpp": "remendamos",
-      "fps": "remiendo",
-      "spp": "remendáis",
-      "sps": "remiendas",
-      "tpp": "remiendan",
-      "tps": "remienda"
-    },
-    "preterite": {
-      "fpp": "remendamos",
-      "fps": "remendé",
-      "spp": "remendasteis",
-      "sps": "remendaste",
-      "tpp": "remendaron",
-      "tps": "remendó"
-    },
-    "pronomial": false
-  },
-  {
-    "lemma": "remontarse",
-    "language": "es",
-    "type": "verb",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.0000180106758280971,
-    "future": {
-      "fpp": "nos remontaremos",
-      "fps": "me remontaré",
-      "spp": "os remontaréis",
-      "sps": "te remontarás",
-      "tpp": "se remontarán",
-      "tps": "se remontará"
-    },
-    "gerund": "remontándose",
-    "imperative": {
-      "spp": "remontaos",
-      "sps": "remóntate"
-    },
-    "imperfect": {
-      "fpp": "nos remontábamos",
-      "fps": "me remontaba",
-      "spp": "os remontabais",
-      "sps": "te remontabas",
-      "tpp": "se remontaban",
-      "tps": "se remontaba"
-    },
-    "modal": false,
-    "participle": "remontado",
-    "present": {
-      "fpp": "nos remontamos",
-      "fps": "me remonto",
-      "spp": "os remontáis",
-      "sps": "te remontas",
-      "tpp": "se remontan",
-      "tps": "se remonta"
-    },
-    "preterite": {
-      "fpp": "nos remontamos",
-      "fps": "me remonté",
-      "spp": "os remontasteis",
-      "sps": "te remontaste",
-      "tpp": "se remontaron",
-      "tps": "se remontó"
-    },
-    "pronomial": true
-  },
-  {
-    "lemma": "renacimiento",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [
-        "Renaissance"
-      ],
-      "en": [
-        "revival"
-      ],
-      "es": []
-    },
-    "frequency": 0.0000180106758280971,
-    "cases": {
-      "na": {
-        "plural": "renacimientos",
-        "singular": "renacimiento"
-      }
-    },
-    "gender": "m"
-  },
-  {
-    "lemma": "renacuajo",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [
-        "Kaulquappe"
-      ],
-      "en": [
-        "polliwog",
-        "tadpole"
-      ],
-      "es": []
-    },
-    "frequency": 0.0000180106758280971,
-    "cases": {
-      "na": {
-        "plural": "renacuajos",
-        "singular": "renacuajo"
-      }
-    },
-    "gender": "m"
   }
 ]

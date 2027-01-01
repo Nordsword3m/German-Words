@@ -1,5 +1,54 @@
 [
   {
+    "lemma": "riguroso",
+    "language": "es",
+    "type": "adjective",
+    "translations": {
+      "de": [
+        "rigoros"
+      ],
+      "en": [
+        "rigurous"
+      ],
+      "es": []
+    },
+    "frequency": 0.000029267348220657786,
+    "commonNouns": [
+      "demostración",
+      "investigación",
+      "proceso"
+    ],
+    "forms": {
+      "na": {
+        "f": "rigurosa",
+        "fp": "rigurosas",
+        "m": "riguroso",
+        "p": "rigurosos"
+      }
+    },
+    "invariable": false
+  },
+  {
+    "lemma": "rima",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [],
+      "en": [
+        "rhyme"
+      ],
+      "es": []
+    },
+    "frequency": 0.000029267348220657786,
+    "cases": {
+      "na": {
+        "plural": "rimas",
+        "singular": "rima"
+      }
+    },
+    "gender": "f"
+  },
+  {
     "lemma": "saciar",
     "language": "es",
     "type": "verb",
@@ -5543,6 +5592,18 @@
       }
     },
     "gender": "m"
+  },
+  {
+    "lemma": "hacer, con el pronombre «se» enclítico",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.00002701601374214565,
+    "gerund": "haciéndose"
   },
   {
     "lemma": "haiku",
@@ -20947,6 +21008,18 @@
     "pronomial": false
   },
   {
+    "lemma": "besar, con el pronombre «se» enclítico",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000022513344785121375,
+    "gerund": "besándose"
+  },
+  {
     "lemma": "biblia",
     "language": "es",
     "type": "noun",
@@ -22250,6 +22323,18 @@
       }
     },
     "gender": "f"
+  },
+  {
+    "lemma": "compincharse, con el pronombre «se» enclítico",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.000022513344785121375,
+    "gerund": "compinchándose"
   },
   {
     "lemma": "computación",
@@ -26936,114 +27021,5 @@
       }
     },
     "gender": "m"
-  },
-  {
-    "lemma": "municipalidad",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000022513344785121375,
-    "cases": {
-      "na": {
-        "plural": "municipalidades",
-        "singular": "municipalidad"
-      }
-    },
-    "gender": "f"
-  },
-  {
-    "lemma": "muscular",
-    "language": "es",
-    "type": "adjective",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000022513344785121375,
-    "commonNouns": [],
-    "forms": {
-      "na": {
-        "f": "muscular",
-        "fp": "musculares",
-        "m": "muscular",
-        "p": "musculares"
-      }
-    },
-    "invariable": true
-  },
-  {
-    "lemma": "narración",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [
-        "Erzählung"
-      ],
-      "en": [
-        "narration"
-      ],
-      "es": []
-    },
-    "frequency": 0.000022513344785121375,
-    "cases": {
-      "na": {
-        "plural": "narraciones",
-        "singular": "narración"
-      }
-    },
-    "gender": "f"
-  },
-  {
-    "lemma": "nasal",
-    "language": "es",
-    "type": "adjective",
-    "translations": {
-      "de": [],
-      "en": [],
-      "es": []
-    },
-    "frequency": 0.000022513344785121375,
-    "commonNouns": [
-      "derecha"
-    ],
-    "forms": {
-      "na": {
-        "f": "nasal",
-        "fp": "nasales",
-        "m": "nasal",
-        "p": "nasales"
-      }
-    },
-    "invariable": true
-  },
-  {
-    "lemma": "necesitado",
-    "language": "es",
-    "type": "adjective",
-    "translations": {
-      "de": [
-        "Bedürftige"
-      ],
-      "en": [
-        "needy"
-      ],
-      "es": []
-    },
-    "frequency": 0.000022513344785121375,
-    "commonNouns": [],
-    "forms": {
-      "na": {
-        "f": "necesitada",
-        "fp": "necesitadas",
-        "m": "necesitado",
-        "p": "necesitados"
-      }
-    },
-    "invariable": false
   }
 ]

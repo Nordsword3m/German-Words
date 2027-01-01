@@ -1,5 +1,27 @@
 [
   {
+    "lemma": "cuestionario",
+    "language": "es",
+    "type": "noun",
+    "translations": {
+      "de": [
+        "Fragebogen"
+      ],
+      "en": [
+        "questionnaire"
+      ],
+      "es": []
+    },
+    "frequency": 0.0000360213516561942,
+    "cases": {
+      "na": {
+        "plural": "cuestionarios",
+        "singular": "cuestionario"
+      }
+    },
+    "gender": "m"
+  },
+  {
     "lemma": "cumplido",
     "language": "es",
     "type": "noun",
@@ -3345,6 +3367,18 @@
       }
     },
     "invariable": false
+  },
+  {
+    "lemma": "preparar, con el pronombre «se» enclítico",
+    "language": "es",
+    "type": "verb",
+    "translations": {
+      "de": [],
+      "en": [],
+      "es": []
+    },
+    "frequency": 0.0000360213516561942,
+    "gerund": "preparándose"
   },
   {
     "lemma": "preparatoria",
@@ -28194,54 +28228,5 @@
       "tps": "revivió"
     },
     "pronomial": false
-  },
-  {
-    "lemma": "riguroso",
-    "language": "es",
-    "type": "adjective",
-    "translations": {
-      "de": [
-        "rigoros"
-      ],
-      "en": [
-        "rigurous"
-      ],
-      "es": []
-    },
-    "frequency": 0.000029267348220657786,
-    "commonNouns": [
-      "demostración",
-      "investigación",
-      "proceso"
-    ],
-    "forms": {
-      "na": {
-        "f": "rigurosa",
-        "fp": "rigurosas",
-        "m": "riguroso",
-        "p": "rigurosos"
-      }
-    },
-    "invariable": false
-  },
-  {
-    "lemma": "rima",
-    "language": "es",
-    "type": "noun",
-    "translations": {
-      "de": [],
-      "en": [
-        "rhyme"
-      ],
-      "es": []
-    },
-    "frequency": 0.000029267348220657786,
-    "cases": {
-      "na": {
-        "plural": "rimas",
-        "singular": "rima"
-      }
-    },
-    "gender": "f"
   }
 ]
